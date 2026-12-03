@@ -1,0 +1,708 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-cross-fairfield",
+  "status": "approved",
+  "as_of": "2026-11-24T00:33:10Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:11:01Z",
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:34:58Z",
+  "summary": "One church (Holy Cross, Fairfield). Both issues read (Nov 15, Nov 29) print the same box: Mon-Thu 9:00 AM, Sat 4:30 PM vigil, Sun 10:00 AM, confession Sat 3:45-4:15 PM; no Friday Mass. Dated: a 5:30 PM Immaculate Conception Mass on Dec 8 from the pastor's notice. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+      "fetched_at": "2026-11-24T00:33:10Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8661c519a455f381a1496c07785bf44a0014964ce0a4d270513da70085dd9abf",
+      "fetched_at": "2026-11-15T16:26:09Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+      "bulletins": [
+        "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+        "8661c519a455f381a1496c07785bf44a0014964ce0a4d270513da70085dd9abf"
+      ],
+      "cached": false,
+      "cost_usd": 0.002967,
+      "at": "2026-12-03T03:12:24.847798+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2713dad0",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8661c519",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday: 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues read (Nov 15, Nov 29); the intentions list 9:00 am Mon-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2713dad0",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8661c519",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday: 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues read (Nov 15, Nov 29); the intentions list 9:00 am Mon-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2713dad0",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8661c519",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday: 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues read (Nov 15, Nov 29); the intentions list 9:00 am Mon-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2713dad0",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8661c519",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Thursday: 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues read (Nov 15, Nov 29); the intentions list 9:00 am Mon-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2713dad0",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8661c519",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass: 4:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues read; intentions list Sat 4:30 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2713dad0",
+          "page": 1,
+          "said": "Sunday Masses: 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8661c519",
+          "page": 1,
+          "said": "Sunday Masses: 10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 10:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues read; intentions list Sun 10:00 am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-fairfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:45",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2713dad0",
+          "page": 1,
+          "said": "Confession: Saturday, 3:45-4:15 pm and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8661c519",
+          "page": 1,
+          "said": "Confession: Saturday, 3:45-4:15 pm and by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession: Saturday, 3:45-4:15 pm and by appointment”"
+        }
+      ],
+      "rationale": "R1: printed under SACRAMENTS on p1 of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2713dad0",
+          "page": 1,
+          "said": "Confession: ... and by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2713dad0",
+          "page": 2,
+          "said": "There will be two Masses on Tuesday, December 8th: the usual 9:00 am Mass, and a 5:30 pm Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “There will be two Masses on Tuesday, December 8th: the usual 9:00 am Mass, and a 5:30 pm Mass.”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: a holy-day Mass outside the weekly schedule, dated by the pastor's notice and after as_of. The 9:00 am is the weekly Tuesday Mass (no separate slot); no vigil is announced, so none is recorded (the box says 'Holy Day Masses: As announced').",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "92a24f9ae3da95cb4ffe657ac3266b72",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-03T03:12:24.847798+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2713dad014042aeeb64ef137dc356966870be9371993b3c5393b4556d08ef38b",
+        "fetched_at": "2026-11-24T00:33:10Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "8661c519a455f381a1496c07785bf44a0014964ce0a4d270513da70085dd9abf",
+        "fetched_at": "2026-11-15T16:26:09Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002967,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-cross-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-cross-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-cross-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-cross-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-cross-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-cross-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-cross-fairfield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:45",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession: Saturday, 3:45-4:15 pm and by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession: Saturday, 3:45-4:15 pm and by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-cross-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "There will be two Masses on Tuesday, December 8th: the usual 9:00 am Mass, and a 5:30 pm Mass."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4f5406b7a5149649efa45540db0d5e60f1ba95636cac53849c143117f25c9f05",
+    "differences": []
+  }
+}

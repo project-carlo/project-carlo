@@ -1,0 +1,2523 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-peter-danbury",
+  "status": "approved",
+  "as_of": "2026-11-24T00:33:20Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T04:43:58Z",
+  "reviewer": "agent:seed-review@2079e87ffe75",
+  "approved_at": "2026-12-03T08:56:44Z",
+  "summary": "Two churches, St. Peter and Sacred Heart (Danbury). Weekend, weekday and Confession times agree in both issues' p1 box; the website places Confessions at St. Peter. Open: the Thanksgiving 9:00 AM Mass's church, and the Immaculate Conception Masses, which the bulletin announces but only the website times.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+      "fetched_at": "2026-11-24T00:33:20Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "79513edee98cb4f3e01dd9a015724fcebea7f2e9a899dd157c8c61670ab600c8",
+      "fetched_at": "2026-11-15T16:26:54Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+      "bulletins": [
+        "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+        "79513edee98cb4f3e01dd9a015724fcebea7f2e9a899dd157c8c61670ab600c8"
+      ],
+      "cached": false,
+      "cost_usd": 0.006349,
+      "at": "2026-12-03T04:47:53.771417+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "St. Peter Church Saturday Vigil 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "St. Peter Church Saturday Vigil 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Peter Church\nSaturday Vigil\n5:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p3) agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "St. Peter Church Sunday 7:30, 9:00 a.m. (Spanish) 10:30 a.m. with Adult Choir and 12:00 N"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "St. Peter Church Sunday 7:30, 9:00 a.m. (Spanish) 10:30 a.m. with Adult Choir and 12:00 N"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:30, 9:00 a.m. (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p3) agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "St. Peter Church Sunday 7:30, 9:00 a.m. (Spanish) 10:30 a.m. with Adult Choir and 12:00 N"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "St. Peter Church Sunday 7:30, 9:00 a.m. (Spanish) 10:30 a.m. with Adult Choir and 12:00 N"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30 a.m. with Adult Choir”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p3) agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "St. Peter Church Sunday 7:30, 9:00 a.m. (Spanish) 10:30 a.m. with Adult Choir and 12:00 N"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "St. Peter Church Sunday 7:30, 9:00 a.m. (Spanish) 10:30 a.m. with Adult Choir and 12:00 N"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “and 12:00 N”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p3) agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "St. Peter Church Sunday 7:30, 9:00 a.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "St. Peter Church Sunday 7:30, 9:00 a.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 3,
+          "said": "9:00 AM Spanish Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:30, 9:00 a.m. (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions call it the Spanish Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "St. Peter Church Sunday ... 5:00 p.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "St. Peter Church Sunday ... 5:00 p.m. (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:00 p.m. (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p3) agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday - 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 7:30 AM daily at St. Peter.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday - 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 7:30 AM daily at St. Peter.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday - 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 7:30 AM daily at St. Peter.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday - 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 7:30 AM daily at St. Peter.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday - 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 7:30 AM daily at St. Peter.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Saturday - 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Saturday - 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 7:30 AM daily at St. Peter.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Friday - 12:10 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Friday - 12:10 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 12:10 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 12:10 N weekdays. History has none; the website widget's 12:00 PM is a rounding the bulletin and its own IC event page (12:10 pm) contradict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Friday - 12:10 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Friday - 12:10 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 12:10 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 12:10 N weekdays. History has none; the website widget's 12:00 PM is a rounding the bulletin and its own IC event page (12:10 pm) contradict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Friday - 12:10 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Friday - 12:10 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 12:10 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 12:10 N weekdays. History has none; the website widget's 12:00 PM is a rounding the bulletin and its own IC event page (12:10 pm) contradict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Friday - 12:10 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Friday - 12:10 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 12:10 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 12:10 N weekdays. History has none; the website widget's 12:00 PM is a rounding the bulletin and its own IC event page (12:10 pm) contradict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Weekdays Monday through Friday - 12:10 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Weekdays Monday through Friday - 12:10 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 12:10 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed under St. Peter Church in the p1 box of both issues; the p3 intentions list 12:10 N weekdays. History has none; the website widget's 12:00 PM is a rounding the bulletin and its own IC event page (12:10 pm) contradict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Sacred Heart Church 16 Cottage Street, Danbury Saturday Vigil 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Sacred Heart Church 16 Cottage Street, Danbury Saturday Vigil 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sacred Heart Church\n16 Cottage Street, Danbury\nSaturday Vigil\n5:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p3) agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Sacred Heart Church Sunday 7:30, 9:00 a.m., and 12:00 noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Sacred Heart Church Sunday 7:30, 9:00 a.m., and 12:00 noon (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:30, 9:00 a.m., and”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p3) agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Sacred Heart Church Sunday 7:30, 9:00 a.m., and 12:00 noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Sacred Heart Church Sunday 7:30, 9:00 a.m., and 12:00 noon (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:30, 9:00 a.m., and”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p3) agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Sacred Heart Church Sunday ... 12:00 noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Sacred Heart Church Sunday ... 12:00 noon (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 3,
+          "said": "12:00 N Spanish Mass - Our Parishioners"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00 noon (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "CONFESSIONS Saturday - 3:30 to 4:30 p.m. and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "CONFESSIONS Saturday - 3:30 to 4:30 p.m. and by appointment"
+        },
+        {
+          "source": "website",
+          "url": "https://stpeterdanb.org/",
+          "said": "Saturday 3:30 PM to 4:30 PM or by appointment , call rectory, Confessions in English Confessions are heard at St. Peter Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 3:30 to 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1, R6: the p1 box of both issues gives the time under a parish-wide heading; the parish website's Mass Times section places Confessions at St. Peter Church with the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "Confessions in Spanish: Wednesday - 5:30 to 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 1,
+          "said": "Confessions in Spanish: Wednesday - 5:30 to 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 5,
+          "said": "Spanish Confessions 5:30 t0 7:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://stpeterdanb.org/",
+          "said": "Wednesday 5:30 PM to 7:00 PM Confessions in Spanish ... Confessions are heard at St. Peter Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions in Spanish:\nWednesday - 5:30 to 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R6: p1 box of both issues and the weekly calendar (p5); the parish website places Confessions at St. Peter Church with the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 1,
+          "said": "and by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-danbury",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour for Vocations"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 5,
+          "said": "Saturday December 5 9:00 a.m. SHC Holy Hour for Vocations"
+        },
+        {
+          "source": "website",
+          "url": "https://stpeterdanb.org/events/holy-hour-for-vocations-4",
+          "said": "Saturday , December 5 , 2026 Sacred Heart Church 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “9:00 a.m. SHC Holy Hour for Vocations”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 3: a dated Holy Hour at Sacred Heart (SHC) in the newest calendar; no week of the month is named, so it is dated. No end time is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 5,
+          "said": "Thursday November 26 Thanksgiving. Mass at 9:00 a.m. only."
+        },
+        {
+          "source": "c1",
+          "bulletin": "79513edee98cb4f3e01dd9a015724fcebea7f2e9a899dd157c8c61670ab600c8",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B2 p5 “Thanksgiving. Mass at 9:00 a.m. only.”"
+        }
+      ],
+      "rationale": "R19, R16, R17: the Nov 15 issue states that Thanksgiving has the 9:00 a.m. Mass only, so the weekday 7:30 and 12:10 (both at St. Peter, the only church with weekday Masses) do not take place. Nov 26 is after as_of (Nov 24); the newest issue's intentions start Nov 28 and say nothing against it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 5,
+          "said": "Thursday November 26 Thanksgiving. Mass at 9:00 a.m. only."
+        },
+        {
+          "source": "c1",
+          "bulletin": "79513edee98cb4f3e01dd9a015724fcebea7f2e9a899dd157c8c61670ab600c8",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B2 p5 “Thanksgiving. Mass at 9:00 a.m. only.”"
+        }
+      ],
+      "rationale": "R19, R16, R17: the Nov 15 issue states that Thanksgiving has the 9:00 a.m. Mass only, so the weekday 7:30 and 12:10 (both at St. Peter, the only church with weekday Masses) do not take place. Nov 26 is after as_of (Nov 24); the newest issue's intentions start Nov 28 and say nothing against it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "79513ede",
+          "page": 5,
+          "said": "Thursday November 26 Thanksgiving. Mass at 9:00 a.m. only."
+        },
+        {
+          "source": "c1",
+          "bulletin": "79513edee98cb4f3e01dd9a015724fcebea7f2e9a899dd157c8c61670ab600c8",
+          "page": 5,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p5 “Thanksgiving. Mass at 9:00 a.m. only.”"
+        }
+      ],
+      "rationale": "R32, R19: the Nov 15 calendar gives the date and time but no church; other calendar lines tag their venue (SP/SHC) and this one doesn't. All weekday Masses are at St. Peter (p1), so I lean St. Peter.",
+      "question": "Record the Thanksgiving Thu Nov 26 9:00 AM Mass at St. Peter Church?",
+      "options": [
+        {
+          "label": "Nov 26 9:00 AM at St. Peter",
+          "entry": {
+            "church_slug": "st-peter-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:44Z"
+      }
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpeterdanb.org/events/solemnity-of-the-immaculate-conception",
+          "said": "Tuesday , December 8 , 2026 Masses at St. Peter: Monday at 5:30 pm Tuesday at 7:30 am Tuesday at 12:10 pm Tuesday at 5:30 pm (en español) Tuesday at 7:00 pm (en español) Masses at Sacred Heart: Tuesday at 10:00 am Tuesday at 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 5,
+          "said": "Tuesday December 8 Solemnity of the Immaculate Conception (A holy day of Obligation - see schedule)"
+        }
+      ],
+      "rationale": "R29, R6: the newest issue (p5) names 'December 8 Solemnity of the Immaculate Conception (A holy day of Obligation - see schedule)' but prints no times; the parish website's event dated 'Tuesday , December 8 , 2026' gives them, and its weekday times (7:30 am, 12:10 pm) match the bulletin's weekly Masses, which stay as weekly slots. Unlike st-francis-of-assisi-weston s17 (website widget only, no bulletin mention, year unknown), here the bulletin itself announces the holy day and points to a schedule, and the event page is dated 2026. The home-page widget differs a little (Dec 8 7:30 AM, 12:00 PM, 7:00 PM), so the event page is the specific source. The '(en español)' lines sit after the 5:30 and 7:00 pm St. Peter lines; I note no language. Leaning include.",
+      "question": "Record the Immaculate Conception Masses (Mon Dec 7 vigil, Tue Dec 8) from the parish website's dated event?",
+      "options": [
+        {
+          "label": "Include the website times",
+          "entry": {
+            "church_slug": "st-peter-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "17:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:44Z"
+      },
+      "group": "ic"
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpeterdanb.org/events/solemnity-of-the-immaculate-conception",
+          "said": "Tuesday , December 8 , 2026 Masses at St. Peter: Monday at 5:30 pm Tuesday at 7:30 am Tuesday at 12:10 pm Tuesday at 5:30 pm (en español) Tuesday at 7:00 pm (en español) Masses at Sacred Heart: Tuesday at 10:00 am Tuesday at 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 5,
+          "said": "Tuesday December 8 Solemnity of the Immaculate Conception (A holy day of Obligation - see schedule)"
+        }
+      ],
+      "rationale": "R29, R6: the newest issue (p5) names 'December 8 Solemnity of the Immaculate Conception (A holy day of Obligation - see schedule)' but prints no times; the parish website's event dated 'Tuesday , December 8 , 2026' gives them, and its weekday times (7:30 am, 12:10 pm) match the bulletin's weekly Masses, which stay as weekly slots. Unlike st-francis-of-assisi-weston s17 (website widget only, no bulletin mention, year unknown), here the bulletin itself announces the holy day and points to a schedule, and the event page is dated 2026. The home-page widget differs a little (Dec 8 7:30 AM, 12:00 PM, 7:00 PM), so the event page is the specific source. The '(en español)' lines sit after the 5:30 and 7:00 pm St. Peter lines; I note no language. Leaning include.",
+      "question": "Record the Immaculate Conception Masses (Mon Dec 7 vigil, Tue Dec 8) from the parish website's dated event?",
+      "options": [
+        {
+          "label": "Include the website times",
+          "entry": {
+            "church_slug": "st-peter-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "17:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:44Z"
+      },
+      "group": "ic"
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-peter-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpeterdanb.org/events/solemnity-of-the-immaculate-conception",
+          "said": "Tuesday , December 8 , 2026 Masses at St. Peter: Monday at 5:30 pm Tuesday at 7:30 am Tuesday at 12:10 pm Tuesday at 5:30 pm (en español) Tuesday at 7:00 pm (en español) Masses at Sacred Heart: Tuesday at 10:00 am Tuesday at 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 5,
+          "said": "Tuesday December 8 Solemnity of the Immaculate Conception (A holy day of Obligation - see schedule)"
+        }
+      ],
+      "rationale": "R29, R6: the newest issue (p5) names 'December 8 Solemnity of the Immaculate Conception (A holy day of Obligation - see schedule)' but prints no times; the parish website's event dated 'Tuesday , December 8 , 2026' gives them, and its weekday times (7:30 am, 12:10 pm) match the bulletin's weekly Masses, which stay as weekly slots. Unlike st-francis-of-assisi-weston s17 (website widget only, no bulletin mention, year unknown), here the bulletin itself announces the holy day and points to a schedule, and the event page is dated 2026. The home-page widget differs a little (Dec 8 7:30 AM, 12:00 PM, 7:00 PM), so the event page is the specific source. The '(en español)' lines sit after the 5:30 and 7:00 pm St. Peter lines; I note no language. Leaning include.",
+      "question": "Record the Immaculate Conception Masses (Mon Dec 7 vigil, Tue Dec 8) from the parish website's dated event?",
+      "options": [
+        {
+          "label": "Include the website times",
+          "entry": {
+            "church_slug": "st-peter-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:44Z"
+      },
+      "group": "ic"
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpeterdanb.org/events/solemnity-of-the-immaculate-conception",
+          "said": "Tuesday , December 8 , 2026 Masses at St. Peter: Monday at 5:30 pm Tuesday at 7:30 am Tuesday at 12:10 pm Tuesday at 5:30 pm (en español) Tuesday at 7:00 pm (en español) Masses at Sacred Heart: Tuesday at 10:00 am Tuesday at 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 5,
+          "said": "Tuesday December 8 Solemnity of the Immaculate Conception (A holy day of Obligation - see schedule)"
+        }
+      ],
+      "rationale": "R29, R6: the newest issue (p5) names 'December 8 Solemnity of the Immaculate Conception (A holy day of Obligation - see schedule)' but prints no times; the parish website's event dated 'Tuesday , December 8 , 2026' gives them, and its weekday times (7:30 am, 12:10 pm) match the bulletin's weekly Masses, which stay as weekly slots. Unlike st-francis-of-assisi-weston s17 (website widget only, no bulletin mention, year unknown), here the bulletin itself announces the holy day and points to a schedule, and the event page is dated 2026. The home-page widget differs a little (Dec 8 7:30 AM, 12:00 PM, 7:00 PM), so the event page is the specific source. The '(en español)' lines sit after the 5:30 and 7:00 pm St. Peter lines; I note no language. Leaning include.",
+      "question": "Record the Immaculate Conception Masses (Mon Dec 7 vigil, Tue Dec 8) from the parish website's dated event?",
+      "options": [
+        {
+          "label": "Include the website times",
+          "entry": {
+            "church_slug": "sacred-heart-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:44Z"
+      },
+      "group": "ic"
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stpeterdanb.org/events/solemnity-of-the-immaculate-conception",
+          "said": "Tuesday , December 8 , 2026 Masses at St. Peter: Monday at 5:30 pm Tuesday at 7:30 am Tuesday at 12:10 pm Tuesday at 5:30 pm (en español) Tuesday at 7:00 pm (en español) Masses at Sacred Heart: Tuesday at 10:00 am Tuesday at 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e387d00",
+          "page": 5,
+          "said": "Tuesday December 8 Solemnity of the Immaculate Conception (A holy day of Obligation - see schedule)"
+        }
+      ],
+      "rationale": "R29, R6: the newest issue (p5) names 'December 8 Solemnity of the Immaculate Conception (A holy day of Obligation - see schedule)' but prints no times; the parish website's event dated 'Tuesday , December 8 , 2026' gives them, and its weekday times (7:30 am, 12:10 pm) match the bulletin's weekly Masses, which stay as weekly slots. Unlike st-francis-of-assisi-weston s17 (website widget only, no bulletin mention, year unknown), here the bulletin itself announces the holy day and points to a schedule, and the event page is dated 2026. The home-page widget differs a little (Dec 8 7:30 AM, 12:00 PM, 7:00 PM), so the event page is the specific source. The '(en español)' lines sit after the 5:30 and 7:00 pm St. Peter lines; I note no language. Leaning include.",
+      "question": "Record the Immaculate Conception Masses (Mon Dec 7 vigil, Tue Dec 8) from the parish website's dated event?",
+      "options": [
+        {
+          "label": "Include the website times",
+          "entry": {
+            "church_slug": "sacred-heart-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:44Z"
+      },
+      "group": "ic"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b244e881b2f99dce053442b67f593418",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-03T04:47:53.771417+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3e387d00815c68c2a2a530d5aab51a68d2e923412e9f45b18260689ab64bdb08",
+        "fetched_at": "2026-11-24T00:33:20Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "79513edee98cb4f3e01dd9a015724fcebea7f2e9a899dd157c8c61670ab600c8",
+        "fetched_at": "2026-11-15T16:26:54Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006349,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Peter Church\nSaturday Vigil\n5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Peter Church\nSaturday Vigil\n5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30, 9:00 a.m. (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30, 9:00 a.m. (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30, 9:00 a.m. (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30, 9:00 a.m. (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30 a.m. with Adult Choir"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30 a.m. with Adult Choir"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "and 12:00 N"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "and 12:00 N"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:00 p.m. (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:00 p.m. (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Saturday - 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 12:10 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 12:10 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 12:10 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 12:10 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 12:10 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 12:10 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 12:10 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 12:10 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 12:10 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 12:10 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "sacred-heart-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sacred Heart Church\n16 Cottage Street, Danbury\nSaturday Vigil\n5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sacred Heart Church\n16 Cottage Street, Danbury\nSaturday Vigil\n5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "sacred-heart-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30, 9:00 a.m., and"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30, 9:00 a.m., and"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "sacred-heart-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30, 9:00 a.m., and"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30, 9:00 a.m., and"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "sacred-heart-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00 noon (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00 noon (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 3:30 to 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 3:30 to 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions in Spanish:\nWednesday - 5:30 to 7:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions in Spanish:\nWednesday - 5:30 to 7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Thanksgiving. Mass at 9:00 a.m. only."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "sacred-heart-danbury",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "For Vocations",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "9:00 a.m. SHC Holy Hour for Vocations"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Thanksgiving. Mass at 9:00 a.m. only."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-peter-danbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Thanksgiving. Mass at 9:00 a.m. only."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "d8d1d2bed4bc4dc1700340484af0993e5ba16e05b3ca48474883d7a719a1e745",
+    "differences": []
+  }
+}

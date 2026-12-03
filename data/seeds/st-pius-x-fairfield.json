@@ -1,0 +1,2201 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-pius-x-fairfield",
+  "status": "approved",
+  "as_of": "2026-11-29T17:59:12Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:40:19Z",
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:15Z",
+  "summary": "One church (St. Pius X, Fairfield). The Nov 15, 22 and 29 issues print the same schedule: daily 8:30 AM Mass Mon-Sat, Monday 7 PM Sung Latin Mass, Sat 5:15 PM, Sun 7:30/9/11, Confession Sat 4-5 and Wed 7-8 PM, and continuous chapel Adoration Monday 9 AM to Friday 9 PM (written as daily slots). Dated: Rorate Masses Dec 5/12/19 at 6 AM and the Immaculate Conception vigil (Dec 7) and 5:30 PM Masses. Christmas times (on the website only) are left for update mode. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+      "fetched_at": "2026-11-29T17:59:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e69a587180973c45423db84522f9f22b1bec487eea00f10c67095e2684671a2a",
+      "fetched_at": "2026-11-24T00:19:54Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "46dd95763f64d13203dbca532f1aa1263100a4a0ec7312a26906f593313ed556",
+      "fetched_at": "2026-11-15T16:58:50Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+      "bulletins": [
+        "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+        "e69a587180973c45423db84522f9f22b1bec487eea00f10c67095e2684671a2a",
+        "46dd95763f64d13203dbca532f1aa1263100a4a0ec7312a26906f593313ed556"
+      ],
+      "cached": false,
+      "cost_usd": 0.004123,
+      "at": "2026-12-03T03:45:12.333862+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Daily 8:30AM, Monday-Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues (Nov 15, 22, 29); the intentions list an 8:30AM Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Daily 8:30AM, Monday-Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues (Nov 15, 22, 29); the intentions list an 8:30AM Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Daily 8:30AM, Monday-Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues (Nov 15, 22, 29); the intentions list an 8:30AM Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Daily 8:30AM, Monday-Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues (Nov 15, 22, 29); the intentions list an 8:30AM Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Daily 8:30AM, Monday-Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues (Nov 15, 22, 29); the intentions list an 8:30AM Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Daily 8:30AM, Monday-Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Daily 8:30AM, Monday-Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues (Nov 15, 22, 29); the intentions list an 8:30AM Mass each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Sung Latin Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Monday 7:00 PM, Sung Latin Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Monday 7:00 PM, Sung Latin Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Monday 7:00 PM, Sung Latin Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday 7:00 PM, Sung Latin Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues; the note gives the language.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Saturday 5:15PM, Anticipated Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Saturday 5:15PM, Anticipated Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Saturday 5:15PM, Anticipated Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday 5:15PM, Anticipated Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Sunday 7:30AM, 9AM, 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Sunday 7:30AM, 9AM, 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Sunday 7:30AM, 9AM, 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday 7:30AM, 9AM, 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Sunday 7:30AM, 9AM, 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Sunday 7:30AM, 9AM, 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Sunday 7:30AM, 9AM, 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday 7:30AM, 9AM, 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "Sunday 7:30AM, 9AM, 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Sunday 7:30AM, 9AM, 11AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Sunday 7:30AM, 9AM, 11AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday 7:30AM, 9AM, 11AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "CONFESSIONS Saturday, 4-5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Saturday, 4-5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Saturday, 4-5PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday, 4-5PM”"
+        }
+      ],
+      "rationale": "R1: printed under Sacraments, Confessions in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 3,
+          "said": "CONFESSIONS Wednesday, 7-8PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 2,
+          "said": "Wednesday, 7-8PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 2,
+          "said": "Wednesday, 7-8PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Wednesday, 7-8PM”"
+        }
+      ],
+      "rationale": "R1: printed under Sacraments, Confessions in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, the Holy Mother of God Chapel; access code needed 4 PM-9 AM"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 4,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM. Adore our Lord truly present in the Blessed Sacrament."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 3,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 3,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.st-pius.org/adoration",
+          "said": "We welcome you to Mary, the Holy Mother of God Chapel, located to the right of our main church. Adoration is held from Monday, 9 AM until Friday, 9 PM. If you visit the chapel between 4:00 PM and 9:00 AM, an access code is required for entry."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “ADORATION CHAPEL Monday, 9AM - Friday, 9PM”"
+        }
+      ],
+      "rationale": "R1, R38, R46: one continuous span Monday 9 AM to Friday 9 PM in all three issues; round-the-clock Adoration on some days only is weekly slots, so Mon 09:00-23:59, Tue-Thu 00:00-23:59, Fri 00:00-21:00. The website (R5/R6, location only) puts the chapel beside the main church and says the Sacrament is exposed; the bulletin gives the hours.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, the Holy Mother of God Chapel; access code needed 4 PM-9 AM"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 4,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 3,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 3,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.st-pius.org/adoration",
+          "said": "Adoration is held from Monday, 9 AM until Friday, 9 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “ADORATION CHAPEL Monday, 9AM - Friday, 9PM”"
+        }
+      ],
+      "rationale": "R1, R38, R46: the middle days of the continuous Monday 9 AM to Friday 9 PM span printed in all three issues; chapel beside the main church per the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, the Holy Mother of God Chapel; access code needed 4 PM-9 AM"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 4,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 3,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 3,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.st-pius.org/adoration",
+          "said": "Adoration is held from Monday, 9 AM until Friday, 9 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “ADORATION CHAPEL Monday, 9AM - Friday, 9PM”"
+        }
+      ],
+      "rationale": "R1, R38, R46: the middle days of the continuous Monday 9 AM to Friday 9 PM span printed in all three issues; chapel beside the main church per the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, the Holy Mother of God Chapel; access code needed 4 PM-9 AM"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 4,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 3,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 3,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.st-pius.org/adoration",
+          "said": "Adoration is held from Monday, 9 AM until Friday, 9 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “ADORATION CHAPEL Monday, 9AM - Friday, 9PM”"
+        }
+      ],
+      "rationale": "R1, R38, R46: the middle days of the continuous Monday 9 AM to Friday 9 PM span printed in all three issues; chapel beside the main church per the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, the Holy Mother of God Chapel; access code needed 4 PM-9 AM"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 4,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 3,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 3,
+          "said": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.st-pius.org/adoration",
+          "said": "Adoration is held from Monday, 9 AM until Friday, 9 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “ADORATION CHAPEL Monday, 9AM - Friday, 9PM”"
+        }
+      ],
+      "rationale": "R1, R38, R46: the last day of the continuous Monday 9 AM to Friday 9 PM span printed in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 7,
+          "said": "HOLY DAY OF OBLIGATION THE IMMACULATE CONCEPTION OF MARY Tuesday, December 8 Masses - Mon Vigil, 5:30PM, Tues, 8:30AM, 5:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “HOLY DAY OF OBLIGATION THE IMMACULATE CONCEPTION OF MARY Tuesday, December 8 Masses - Mon Vigil, 5:30PM, Tues, 8:30AM, 5:30PM”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: the newest issue dates the holy day and its Monday vigil (Dec 7) at 5:30 PM, outside the weekly schedule. Leaning as in st-mark-stratford s37. The Monday 7:00 PM Latin Mass is not said to be cancelled (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 7,
+          "said": "Immaculate Conception Tuesday, December 8 Masses - ... Tues, 8:30AM, 5:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “HOLY DAY OF OBLIGATION THE IMMACULATE CONCEPTION OF MARY Tuesday, December 8 Masses - Mon Vigil, 5:30PM, Tues, 8:30AM, 5:30PM”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: a dated holy-day Mass outside the weekly schedule. The 8:30 AM that day is the weekly Tuesday Mass and is not duplicated (rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rorate Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 7,
+          "said": "RORATE MASS Saturday, December 5, 12, & 19, 6AM, Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 10,
+          "said": "Rorate Mass Saturdays in Advent December 5, 12, & 19 Church, 6AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 9,
+          "said": "Rorate Mass Saturdays in Advent December 5, 12, & 19 Church, 6AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “RORATE MASS Saturday, December 5, 12, & 19, 6AM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Masses in the church on or after as_of, printed with their dates in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction after First Saturday Devotion"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 4,
+          "said": "FIRST SATURDAY DEVOTION First Saturday, 9AM, Church. ... pray the Rosary, Litany of Loreto, and follow with Benediction."
+        }
+      ],
+      "rationale": "R24, POLICY Final source checks: the 9 AM start is the Rosary devotion's; the Benediction that follows has no time of its own, and a larger event does not time its Adoration component (former C6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-19",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour for Vocations"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 6,
+          "said": "HOLY HOUR FOR VOCATIONS Thursday, November 19, 7-8PM, SPX Church"
+        }
+      ],
+      "rationale": "R16: a dated Holy Hour before as_of, printed only in the Nov 15 issue; out of seed scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rorate Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 7,
+          "said": "RORATE MASS Saturday, December 5, 12, & 19, 6AM, Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 10,
+          "said": "Rorate Mass Saturdays in Advent December 5, 12, & 19 Church, 6AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 9,
+          "said": "Rorate Mass Saturdays in Advent December 5, 12, & 19 Church, 6AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “RORATE MASS Saturday, December 5, 12, & 19, 6AM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Masses in the church on or after as_of, printed with their dates in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pius-x-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rorate Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a7610766",
+          "page": 7,
+          "said": "RORATE MASS Saturday, December 5, 12, & 19, 6AM, Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "46dd9576",
+          "page": 10,
+          "said": "Rorate Mass Saturdays in Advent December 5, 12, & 19 Church, 6AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e69a5871",
+          "page": 9,
+          "said": "Rorate Mass Saturdays in Advent December 5, 12, & 19 Church, 6AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “RORATE MASS Saturday, December 5, 12, & 19, 6AM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Masses in the church on or after as_of, printed with their dates in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "2e085140b1852137a7feb42e674bc0f0",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T03:45:12.333862+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a76107667085fc5e0466f662d1615dec91a88642f95354a4c3bd6840bc483385",
+        "fetched_at": "2026-11-29T17:59:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e69a587180973c45423db84522f9f22b1bec487eea00f10c67095e2684671a2a",
+        "fetched_at": "2026-11-24T00:19:54Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "46dd95763f64d13203dbca532f1aa1263100a4a0ec7312a26906f593313ed556",
+        "fetched_at": "2026-11-15T16:58:50Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004123,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily        8:30AM, Monday-Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily        8:30AM, Monday-Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily        8:30AM, Monday-Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily        8:30AM, Monday-Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily        8:30AM, Monday-Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Daily 8:30AM, Monday-Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Daily        8:30AM, Monday-Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Sung Latin",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday 7:00 PM, Sung Latin Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday     7:00 PM, Sung Latin Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday       7:00 PM, Sung Latin Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday 5:15PM, Anticipated Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday   5:15PM, Anticipated Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday     5:15PM, Anticipated Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday 7:30AM, 9AM, 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday     7:30AM, 9AM, 11AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday       7:30AM, 9AM, 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday 7:30AM, 9AM, 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday     7:30AM, 9AM, 11AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday       7:30AM, 9AM, 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday 7:30AM, 9AM, 11AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday     7:30AM, 9AM, 11AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday       7:30AM, 9AM, 11AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday, 4-5PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, 4-5PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday, 4-5PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Wednesday, 7-8PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday, 7-8PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday 7-8PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "ADORATION CHAPEL Monday, 9AM - Friday, 9PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "06:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rorate Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "RORATE MASS Saturday, December 5, 12, & 19, 6AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Rorate Mass SATURDAYS IN ADVENT DECEMBER 5, 12, & 19 CHURCH, 6AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Rorate Mass SATURDAYS IN ADVENT DECEMBER 5, 12, & 19 CHURCH, 6AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception vigil",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "HOLY DAY OF OBLIGATION THE IMMACULATE CONCEPTION OF MARY Tuesday, December 8 Masses - Mon Vigil, 5:30PM, Tues, 8:30AM, 5:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "HOLY DAY OF OBLIGATION THE IMMACULATE CONCEPTION OF MARY Tuesday, December 8 Masses - Mon Vigil, 5:30PM, Tues, 8:30AM, 5:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "HOLY DAY OF OBLIGATION THE IMMACULATE CONCEPTION OF MARY Tuesday, December 8 Masses - Mon Vigil, 5:30PM, Tues, 8:30AM, 5:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "06:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rorate Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "RORATE MASS Saturday, December 5, 12, & 19, 6AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Rorate Mass SATURDAYS IN ADVENT DECEMBER 5, 12, & 19 CHURCH, 6AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Rorate Mass SATURDAYS IN ADVENT DECEMBER 5, 12, & 19 CHURCH, 6AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-pius-x-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-19",
+          "start_time": "06:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rorate Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "RORATE MASS Saturday, December 5, 12, & 19, 6AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Rorate Mass SATURDAYS IN ADVENT DECEMBER 5, 12, & 19 CHURCH, 6AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "Rorate Mass SATURDAYS IN ADVENT DECEMBER 5, 12, & 19 CHURCH, 6AM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "d620b8b342aca7494375f7b483c8a0dff1abc30cefc914e2079bf84b9b7f6c89",
+    "differences": []
+  }
+}

@@ -1,0 +1,931 @@
+{
+  "schema_version": 1,
+  "parish_slug": "notre-dame-of-easton",
+  "status": "approved",
+  "as_of": "2026-11-29T17:58:36Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:20:50Z",
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:06Z",
+  "summary": "One church. The Nov 22 and Nov 29 issues have no schedule box; Masses come from their intentions (Sat 5:00 PM, Sun 8:00 & 11:00 AM, Mon-Thu 7:30 AM, no Friday Mass), which match the Nov 15 issue's MASS SCHEDULE box and the website. Saturday Confession 4:00-4:45 PM rests on the Nov 15 box and the homepage (R6). One dated Mass: Immaculate Conception, Tue Dec 8 at 6:00 PM. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+      "fetched_at": "2026-11-29T17:58:36Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3f582d4c70c9208eddf55bb53306719c9fe35803172ef6363a2b53898cee39fb",
+      "fetched_at": "2026-11-24T00:19:09Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f82aa5a3f5cbb9a68fee75d370b6982434ebfc899011996367bc5a7fb70f18f7",
+      "fetched_at": "2026-11-15T16:58:01Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+      "bulletins": [
+        "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+        "3f582d4c70c9208eddf55bb53306719c9fe35803172ef6363a2b53898cee39fb",
+        "f82aa5a3f5cbb9a68fee75d370b6982434ebfc899011996367bc5a7fb70f18f7"
+      ],
+      "cached": false,
+      "cost_usd": 0.005554,
+      "at": "2026-12-03T03:24:15.943279+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "notre-dame-of-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c9c79e4",
+          "page": 2,
+          "said": "Mass Intentions November 27 - December 6, 2026: Sat. 5:00pm (twice, Nov 28 and Dec 5)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f582d4c",
+          "page": 2,
+          "said": "Sat. 5:00pm (Nov 21 and Nov 28)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 5:00 pm (Vigil Mass)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.notredameofeaston.org/",
+          "said": "Saturday Vigil: 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sat. 5:00pm Perry Page”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 4: the newest issue has no schedule box, but its intentions print Sat 5:00pm in both weeks they cover; the Nov 15 issue's MASS SCHEDULE box and the website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "notre-dame-of-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c9c79e4",
+          "page": 2,
+          "said": "Sun. 8:00am ... 11:00am (Nov 29 and Dec 6)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f582d4c",
+          "page": 2,
+          "said": "Sun. 8:00am ... 11:00am (Nov 22 and Nov 29)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday: 8:00 am & 11:00 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.notredameofeaston.org/",
+          "said": "Sunday: 8:00am & 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:00am Richard Naylor”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 4: the newest issue's intentions print both Sunday Masses in both weeks they cover; the Nov 15 schedule box and the website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "notre-dame-of-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c9c79e4",
+          "page": 2,
+          "said": "Sun. 8:00am ... 11:00am (Nov 29 and Dec 6)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f582d4c",
+          "page": 2,
+          "said": "Sun. 8:00am ... 11:00am (Nov 22 and Nov 29)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday: 8:00 am & 11:00 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.notredameofeaston.org/",
+          "said": "Sunday: 8:00am & 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:00am Giovanna & Nicola Pugliese”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 4: the newest issue's intentions print both Sunday Masses in both weeks they cover; the Nov 15 schedule box and the website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "notre-dame-of-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c9c79e4",
+          "page": 2,
+          "said": "Mon./Tues./Wed./Thurs 7:30am (Nov 30 - Dec 3)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 2,
+          "said": "Mon./Tues./Wed./Thurs 7:30am (Nov 16-19)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday through Thursday: 7:30 am; No Mass on Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f582d4c",
+          "page": 2,
+          "said": "Mon./Tues./Wed. 7:30am; Thurs 9:00am (Thanksgiving, Nov 26)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.notredameofeaston.org/",
+          "said": "Daily Mass: Monday through Thursday: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Mon. 7:30am Joan McGrath”"
+        }
+      ],
+      "rationale": "R1, R35: the newest intentions print 7:30am Mon-Thu, matching the Nov 15 issue's intentions and MASS SCHEDULE box and the website. The Nov 22 issue's Thursday 9:00am (in red) was Thanksgiving, Nov 26, before as_of (R16, R40); it does not change the weekly Thursday. Friday is 'No Mass' in every issue.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "notre-dame-of-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c9c79e4",
+          "page": 2,
+          "said": "Mon./Tues./Wed./Thurs 7:30am (Nov 30 - Dec 3)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 2,
+          "said": "Mon./Tues./Wed./Thurs 7:30am (Nov 16-19)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday through Thursday: 7:30 am; No Mass on Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f582d4c",
+          "page": 2,
+          "said": "Mon./Tues./Wed. 7:30am; Thurs 9:00am (Thanksgiving, Nov 26)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.notredameofeaston.org/",
+          "said": "Daily Mass: Monday through Thursday: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tues. 7:30am Anna Andras”"
+        }
+      ],
+      "rationale": "R1, R35: the newest intentions print 7:30am Mon-Thu, matching the Nov 15 issue's intentions and MASS SCHEDULE box and the website. The Nov 22 issue's Thursday 9:00am (in red) was Thanksgiving, Nov 26, before as_of (R16, R40); it does not change the weekly Thursday. Friday is 'No Mass' in every issue.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "notre-dame-of-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c9c79e4",
+          "page": 2,
+          "said": "Mon./Tues./Wed./Thurs 7:30am (Nov 30 - Dec 3)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 2,
+          "said": "Mon./Tues./Wed./Thurs 7:30am (Nov 16-19)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday through Thursday: 7:30 am; No Mass on Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f582d4c",
+          "page": 2,
+          "said": "Mon./Tues./Wed. 7:30am; Thurs 9:00am (Thanksgiving, Nov 26)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.notredameofeaston.org/",
+          "said": "Daily Mass: Monday through Thursday: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wed. 7:30am Michael & Florence Andras”"
+        }
+      ],
+      "rationale": "R1, R35: the newest intentions print 7:30am Mon-Thu, matching the Nov 15 issue's intentions and MASS SCHEDULE box and the website. The Nov 22 issue's Thursday 9:00am (in red) was Thanksgiving, Nov 26, before as_of (R16, R40); it does not change the weekly Thursday. Friday is 'No Mass' in every issue.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "notre-dame-of-easton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c9c79e4",
+          "page": 2,
+          "said": "Mon./Tues./Wed./Thurs 7:30am (Nov 30 - Dec 3)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 2,
+          "said": "Mon./Tues./Wed./Thurs 7:30am (Nov 16-19)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday through Thursday: 7:30 am; No Mass on Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f582d4c",
+          "page": 2,
+          "said": "Mon./Tues./Wed. 7:30am; Thurs 9:00am (Thanksgiving, Nov 26)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.notredameofeaston.org/",
+          "said": "Daily Mass: Monday through Thursday: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thurs. 7:30am George J. Ford, Jr.”"
+        }
+      ],
+      "rationale": "R1, R35: the newest intentions print 7:30am Mon-Thu, matching the Nov 15 issue's intentions and MASS SCHEDULE box and the website. The Nov 22 issue's Thursday 9:00am (in red) was Thanksgiving, Nov 26, before as_of (R16, R40); it does not change the weekly Thursday. Friday is 'No Mass' in every issue.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "notre-dame-of-easton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c9c79e4",
+          "page": 5,
+          "said": "Save the Date: Tuesday, December 8 at 6:00PM Immaculate Conception Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f582d4c",
+          "page": 5,
+          "said": "Tuesday, December 8 at 6:00PM Immaculate Conception Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Tuesday, December 8 at 6:00PM Immaculate Conception Mass”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: a holy-day Mass outside the weekly schedule, dated in the newest issue's Save the Date list (and the Nov 22 issue's). No other holy-day time is printed, so none is added; the weekly Tuesday 7:30 AM is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "notre-dame-of-easton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.notredameofeaston.org/",
+          "said": "Confession: Saturday: 4:00pm - 4:45pm",
+          "schedule_check": {
+            "checked_at": "2026-12-03T03:23:39Z",
+            "current_because": "Homepage Mass Times block, read 2026-12-03, gives the same Sat 5:00pm, Sun 8:00 & 11:00, Mon-Thu 7:30am Masses as the November 2026 bulletins' intentions; nothing on the page belongs to an earlier period.",
+            "bulletin": "0c9c79e4",
+            "fits_because": "The newest bulletin (0c9c79e4, Nov 29) carries no schedule box at all, only intentions, so it cannot show Confession; the Nov 15 issue's box prints the same 'SACRAMENT OF RECONCILIATION Saturday: 4:00 - 4:45 pm' just before the 5:00 pm Vigil the newest issue still lists."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "f82aa5a3",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturday: 4:00 - 4:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f82aa5a3f5cbb9a68fee75d370b6982434ebfc899011996367bc5a7fb70f18f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B3 p1 “Saturday: 4:00 - 4:45 pm”"
+        }
+      ],
+      "rationale": "R6: the parish homepage's current schedule gives Saturday Confession 4:00-4:45, matching the Nov 15 bulletin's schedule box; the Nov 22 and Nov 29 issues print no schedule box, so they are silent, not contradictory.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "566565c121ff2fc4143c3b682c88f6af",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T03:24:15.943279+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "0c9c79e4d108a5004f1432a873e07bf033a0d8b316d0e33b07ab6bdda70d4060",
+        "fetched_at": "2026-11-29T17:58:36Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3f582d4c70c9208eddf55bb53306719c9fe35803172ef6363a2b53898cee39fb",
+        "fetched_at": "2026-11-24T00:19:09Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "f82aa5a3f5cbb9a68fee75d370b6982434ebfc899011996367bc5a7fb70f18f7",
+        "fetched_at": "2026-11-15T16:58:01Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005554,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "notre-dame-of-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sat. 5:00pm Perry Page"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sat. 5:00pm John Raymond Morgan"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 5:00 pm (Vigil Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "notre-dame-of-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:00am Richard Naylor"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:00am Alvaro Cortina"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 am & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "notre-dame-of-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:00am Giovanna & Nicola Pugliese"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:00am Filomena & Antonio DiCocco"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 am & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "notre-dame-of-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Mon. 7:30am Joan McGrath"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mon. 7:30am Anna Andras"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Thursday: 7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "notre-dame-of-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tues. 7:30am Anna Andras"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tues. 7:30am Rev. Edward C. Powell"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Thursday: 7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "notre-dame-of-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wed. 7:30am Michael & Florence Andras"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wed. 7:30am Kevin Visokay"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Thursday: 7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "notre-dame-of-easton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thurs. 7:30am George J. Ford, Jr."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Thursday: 7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "notre-dame-of-easton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00 - 4:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "notre-dame-of-easton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Tuesday, December 8 at 6:00PM Immaculate Conception Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Tuesday, December 8 at 6:00PM Immaculate Conception Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Tuesday, December 8 at 6:00PM Immaculate Conception Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c419f6c496d05a7f3b4d9043c4caad29fa4212ceab3418db68e10640fa5149fe",
+    "differences": []
+  }
+}

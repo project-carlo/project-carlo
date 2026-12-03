@@ -1,0 +1,1577 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-clement-of-rome-stamford",
+  "status": "approved",
+  "as_of": "2026-11-29T17:58:48Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T08:24:12Z",
+  "reviewer": "agent:seed-review@2079e87ffe75",
+  "approved_at": "2026-12-03T08:57:16Z",
+  "summary": "One church; weekday and Saturday-morning Masses and First Friday Adoration are in the chapel behind the rectory. The p1 schedule box is identical in all three issues and the website agrees. Christmas and New Year's dated Masses come from the newest issue; the generic Holy Days line is left out because no issue names Dec 8. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+      "fetched_at": "2026-11-29T17:58:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "81ebe963a962cab104bd34eced2df11db4d28c45c8d7be7d542d350e3c1afd7d",
+      "fetched_at": "2026-11-24T00:19:26Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8a4809597c4a0308b0b02eb86ba4ce085f6f4ac7160219ae75807e94e2fc8fa3",
+      "fetched_at": "2026-11-15T16:58:19Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+      "bulletins": [
+        "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+        "81ebe963a962cab104bd34eced2df11db4d28c45c8d7be7d542d350e3c1afd7d",
+        "8a4809597c4a0308b0b02eb86ba4ce085f6f4ac7160219ae75807e94e2fc8fa3"
+      ],
+      "cached": false,
+      "cost_usd": 0.002377,
+      "at": "2026-12-03T08:26:11.358986+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Church Schedule ... Saturday Vigil: 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Church Schedule ... Saturday Vigil: 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Church Schedule ... Saturday Vigil: 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil: 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Church Schedule box of all three issues; the p2 Mass lists and the website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Sunday: 8:00 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Sunday: 8:00 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Sunday: 8:00 a.m., 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 a.m., 10:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Church Schedule box of all three issues; the p2 Mass lists and the website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Sunday: 8:00 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Sunday: 8:00 a.m., 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Sunday: 8:00 a.m., 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 a.m., 10:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Church Schedule box of all three issues; the p2 Mass lists and the website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 4:00 - 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 4:00 - 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 4:00 - 4:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 - 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel behind the rectory"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in all three issues and in each week's p2 Mass list. The chapel is behind the parish rectory, on the grounds of the parish's only church (the bulletin and website give the one address, 535 Fairfield Ave; the website lists 'M-Tu-W-F: 7:30A.M. (Chapel)' under the church's Mass times), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel behind the rectory"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in all three issues and in each week's p2 Mass list. The chapel is behind the parish rectory, on the grounds of the parish's only church (the bulletin and website give the one address, 535 Fairfield Ave; the website lists 'M-Tu-W-F: 7:30A.M. (Chapel)' under the church's Mass times), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel behind the rectory"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in all three issues and in each week's p2 Mass list. The chapel is behind the parish rectory, on the grounds of the parish's only church (the bulletin and website give the one address, 535 Fairfield Ave; the website lists 'M-Tu-W-F: 7:30A.M. (Chapel)' under the church's Mass times), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel behind the rectory"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Chapel Schedule Chapel is located in the rear of the rectory. Monday, Tuesday, Wednesday & Friday ... Mass: 7:30 a.m. (No Mass on Thursday except for Thanksgiving & Holy Days)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in all three issues and in each week's p2 Mass list. The chapel is behind the parish rectory, on the grounds of the parish's only church (the bulletin and website give the one address, 535 Fairfield Ave; the website lists 'M-Tu-W-F: 7:30A.M. (Chapel)' under the church's Mass times), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel behind the rectory"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Chapel Schedule ... Saturday Prayers & Rosary: 8:30 a.m. Mass: 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Chapel Schedule ... Saturday Prayers & Rosary: 8:30 a.m. Mass: 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Chapel Schedule ... Saturday Prayers & Rosary: 8:30 a.m. Mass: 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday\nPrayers & Rosary: 8:30 a.m.\nMass: 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in all three issues and in each week's p2 Mass list; the website says 'Saturday: 9:00 A.M. in the Chapel'. Chapel is on the church's grounds, behind the rectory.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel behind the rectory"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Chapel Schedule ... First Friday Adoration: 8:00 - 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Chapel Schedule ... First Friday Adoration: 8:00 - 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Chapel Schedule ... First Friday Adoration: 8:00 - 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday\nAdoration: 8:00 - 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R1, R11: a named first-Friday service printed in the chapel schedule of all three issues; the newest issue's week holds Fri Dec 4, a first Friday. POLICY Weekly or dated rule 2.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 2,
+          "said": "Christmas & New Year's Mass Schedule Christmas Eve 4:00pm & 5:30pm Vigil Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Christmas Eve\n4:00pm & 5:30pm Vigil Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses in the newest issue, after as_of. No church is named; the parish has one church and the regular Sunday Masses are in it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 2,
+          "said": "Christmas & New Year's Mass Schedule Christmas Eve 4:00pm & 5:30pm Vigil Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Christmas Eve\n4:00pm & 5:30pm Vigil Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses in the newest issue, after as_of. No church is named; the parish has one church and the regular Sunday Masses are in it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 2,
+          "said": "Christmas Day 8:00am & 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Christmas Day\n8:00am & 10:30am”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses. The weekly Friday 7:30 AM chapel Mass is not stated cancelled, so it stays (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 2,
+          "said": "Christmas Day 8:00am & 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Christmas Day\n8:00am & 10:30am”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses. The weekly Friday 7:30 AM chapel Mass is not stated cancelled, so it stays (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 2,
+          "said": "New Year's Day Solemnity of Mary, Mother of God 9:00am & 12:10pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “New Year’s Day\nSolemnity of Mary,\nMother of God\n9:00am & 12:10pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated New Year's Day Masses. The weekly Friday 7:30 AM chapel Mass is not stated cancelled, so it stays (R17); no Dec 31 vigil is printed for it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clement-of-rome-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 2,
+          "said": "New Year's Day Solemnity of Mary, Mother of God 9:00am & 12:10pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “New Year’s Day\nSolemnity of Mary,\nMother of God\n9:00am & 12:10pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated New Year's Day Masses. The weekly Friday 7:30 AM chapel Mass is not stated cancelled, so it stays (R17); no Dec 31 vigil is printed for it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Holy Days: Vigil: 5:30 p.m. Day: 7:30 a.m., & 12:10 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Holy Days: Vigil: 5:30 p.m. Day: 7:30 a.m., & 12:10 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Holy Days: Vigil: 5:30 p.m. Day: 7:30 a.m., & 12:10 p.m."
+        }
+      ],
+      "rationale": "POLICY Dates: a generic holy-day line with no date. No issue names Dec 8 (Immaculate Conception), so its date can't be pinned; as at st-joseph-shelton s18 / st-lawrence-shelton s16, and unlike st-mark-stratford s37 where the issue named Dec 8. Jan 1 has its own dated times (above).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Monday Miraculous Medal Novena: 6:30 p.m.; Prayers & Rosary: 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 1,
+          "said": "Monday Miraculous Medal Novena: 6:30 p.m.; Prayers & Rosary: 7:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a480959",
+          "page": 1,
+          "said": "Monday Miraculous Medal Novena: 6:30 p.m.; Prayers & Rosary: 7:00 a.m."
+        }
+      ],
+      "rationale": "R24: a Novena and Rosary are not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "690b0c6f",
+          "page": 1,
+          "said": "Chapel is open daily between 7:00 a.m. & 7:00 p.m. for personal prayer."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stclementofstamford.com/",
+          "said": "Our chapel is open twenty-four hours a day. Anyone can come and pray before the Blessed Sacrament. Of course it is always wise to practice physical distancing."
+        }
+      ],
+      "rationale": "R38, R46: a chapel open for personal prayer is not an Adoration schedule; the website's 24-hour line is stale (pandemic 'physical distancing') and contradicts the bulletin's 7 AM-7 PM hours, and neither calls it Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "81ebe963",
+          "page": 2,
+          "said": "THURSDAY (Nov. 26) – Thanksgiving Day 9:00a Intentions of All Parishioners"
+        }
+      ],
+      "rationale": "R16: a dated Thanksgiving Mass before as_of is out of scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "8e8cbe6fe347cee3c69a1d409afded5a",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T08:26:11.358986+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "690b0c6f97cab7a353385633ab309b9e858b397c3b3b2f2e2a406b309910b3f4",
+        "fetched_at": "2026-11-29T17:58:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "81ebe963a962cab104bd34eced2df11db4d28c45c8d7be7d542d350e3c1afd7d",
+        "fetched_at": "2026-11-24T00:19:26Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "8a4809597c4a0308b0b02eb86ba4ce085f6f4ac7160219ae75807e94e2fc8fa3",
+        "fetched_at": "2026-11-15T16:58:19Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002377,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": null,
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": null,
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": null,
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil: 5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil: 5:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil: 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel in the rear of the rectory",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday\nPrayers & Rosary: 8:30 a.m.\nMass: 9:00 a.m."
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday\nPrayers & Rosary: 8:30 a.m.\nMass: 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday\nPrayers & Rosary: 8:30 a.m.\nMass: 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 a.m., 10:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 a.m., 10:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 a.m., 10:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 a.m., 10:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 a.m., 10:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 a.m., 10:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel in the rear of the rectory",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel in the rear of the rectory",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel in the rear of the rectory",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel in the rear of the rectory",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Tuesday, Wednesday & Friday\nPrayers & Rosary: 7:00 a.m.\nMass: 7:30 a.m.\n(No Mass on Thursday except for\nThanksgiving & Holy Days)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 - 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 - 4:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00 - 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel in the rear of the rectory",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday\nAdoration: 8:00 - 9:00 a.m."
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday\nAdoration: 8:00 - 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday\nAdoration: 8:00 - 9:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel is located in the rear of the rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Christmas Eve\n4:00pm & 5:30pm Vigil Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Christmas Eve\n4:00pm & 5:30pm Vigil Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Christmas Day\n8:00am & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Christmas Day\n8:00am & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "New Year’s Day\nSolemnity of Mary,\nMother of God\n9:00am & 12:10pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-clement-of-rome-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "New Year’s Day\nSolemnity of Mary,\nMother of God\n9:00am & 12:10pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4a3809bd29f6a05acc4736be50c6c2ec58c8b531b2295612cbf7dcc460e8ccf8",
+    "differences": []
+  }
+}

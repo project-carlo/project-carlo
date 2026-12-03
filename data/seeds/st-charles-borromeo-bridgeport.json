@@ -1,0 +1,3019 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-charles-borromeo-bridgeport",
+  "status": "approved",
+  "as_of": "2026-11-29T17:16:07Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:01:26Z",
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:34:55Z",
+  "summary": "Two churches, St. Charles Borromeo (upper and lower church) and St. George. The weekend, weekday, Confession and First Friday Adoration times are the same in the p7 schedule box of all three issues and on the website. The newest issue announces a new St. Charles Sunday schedule from Dec 6, left out under R20. Open: a second-Friday 10 PM Mass's church, the 24-hour Adoration chapel's location, and Tue/Wed 7:30 PM intentions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+      "fetched_at": "2026-11-29T17:16:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ac518fd988e7ef276b63bfa06e20803338b9bd5a146cedfd25a72bac814f1263",
+      "fetched_at": "2026-11-24T00:15:25Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8845ee49b2f4005c345b1a0ec52716b1b403f0939c1035671f167f6b75f320b4",
+      "fetched_at": "2026-11-15T16:32:32Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+      "bulletins": [
+        "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+        "ac518fd988e7ef276b63bfa06e20803338b9bd5a146cedfd25a72bac814f1263",
+        "8845ee49b2f4005c345b1a0ec52716b1b403f0939c1035671f167f6b75f320b4"
+      ],
+      "cached": false,
+      "cost_usd": 0.003814,
+      "at": "2026-12-03T03:06:08.206974+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Saint Charles Borromeo Saturday Vigil: 5:00 pm Spanish (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Saint Charles Borromeo Saturday Vigil: 5:00 pm Spanish (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Saint Charles Borromeo Saturday Vigil: 5:00 pm Spanish (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “5:00 pm Spanish (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29) and on the website. R20: p3 of the newest issue announces a new St. Charles Mass schedule from Sunday Dec 6 (8:30, 10:30, 11:00, 12:30, 6:00 PM); that change is for later, so the current schedule is kept and update mode will read the issues that show it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Saturday Vigil: 7:00 pm Portuguese (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Saturday Vigil: 7:00 pm Portuguese (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Saturday Vigil: 7:00 pm Portuguese (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “7:00 pm Portuguese (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29) and on the website. R20: p3 of the newest issue announces a new St. Charles Mass schedule from Sunday Dec 6 (8:30, 10:30, 11:00, 12:30, 6:00 PM); that change is for later, so the current schedule is kept and update mode will read the issues that show it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Haitian, lower church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Sunday: 7:00 am Haitian (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Sunday: 7:00 am Haitian (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Sunday: 7:00 am Haitian (L.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “7:00 am Haitian (L.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29) and on the website. R20: p3 of the newest issue announces a new St. Charles Mass schedule from Sunday Dec 6 (8:30, 10:30, 11:00, 12:30, 6:00 PM); that change is for later, so the current schedule is kept and update mode will read the issues that show it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Sunday: 8:45 am Spanish (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Sunday: 8:45 am Spanish (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Sunday: 8:45 am Spanish (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “8:45 am Spanish (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29) and on the website. R20: p3 of the newest issue announces a new St. Charles Mass schedule from Sunday Dec 6 (8:30, 10:30, 11:00, 12:30, 6:00 PM); that change is for later, so the current schedule is kept and update mode will read the issues that show it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Sunday: 10:45 am Portuguese (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Sunday: 10:45 am Portuguese (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Sunday: 10:45 am Portuguese (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “10:45 am Portuguese (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29) and on the website. R20: p3 of the newest issue announces a new St. Charles Mass schedule from Sunday Dec 6 (8:30, 10:30, 11:00, 12:30, 6:00 PM); that change is for later, so the current schedule is kept and update mode will read the issues that show it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, lower church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Sunday: 11:00 am English (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Sunday: 11:00 am English (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Sunday: 11:00 am English (L.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “11:00 am English (L.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29) and on the website. R20: p3 of the newest issue announces a new St. Charles Mass schedule from Sunday Dec 6 (8:30, 10:30, 11:00, 12:30, 6:00 PM); that change is for later, so the current schedule is kept and update mode will read the issues that show it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Sunday: 12:45 pm Spanish (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Sunday: 12:45 pm Spanish (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Sunday: 12:45 pm Spanish (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “12:45 pm Spanish (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29) and on the website. R20: p3 of the newest issue announces a new St. Charles Mass schedule from Sunday Dec 6 (8:30, 10:30, 11:00, 12:30, 6:00 PM); that change is for later, so the current schedule is kept and update mode will read the issues that show it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Haitian, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Sunday: 5:00 pm Haitian (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Sunday: 5:00 pm Haitian (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Sunday: 5:00 pm Haitian (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “5:00 pm Haitian (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29) and on the website. R20: p3 of the newest issue announces a new St. Charles Mass schedule from Sunday Dec 6 (8:30, 10:30, 11:00, 12:30, 6:00 PM); that change is for later, so the current schedule is kept and update mode will read the issues that show it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Saint George Vigilia del Sabado (Saturday): 6:30 pm – Spanish; Sábado – 6:30 pm | Saturday – 6:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Saint George Vigilia del Sabado (Saturday): 6:30 pm – Spanish; Sábado – 6:30 pm | Saturday – 6:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Saint George Vigilia del Sabado (Saturday): 6:30 pm – Spanish; Sábado – 6:30 pm | Saturday – 6:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “6:30 pm – Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches. The p3 notice says St. George Masses are not changing.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Saint George Domingo (Sunday): 10:30 am – Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Saint George Domingo (Sunday): 10:30 am – Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Saint George Domingo (Sunday): 10:30 am – Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “10:30 am – Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches. The p3 notice says St. George Masses are not changing.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Mon-Fri: 7:30 am English (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Mon-Fri: 7:30 am English (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Mon-Fri: 7:30 am English (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Mon-Fri: 7:30 am English (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Weekday Masses Saint Charles Borromeo Mon–Fri: 7:30 am English (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Mon-Fri: 7:30 am English (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Haitian, lower church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Tue & Fri: 7:00 pm Haitian (L.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Haitian, lower church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Tue & Fri: 7:00 pm Haitian (L.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, lower church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Wed & Thu: 7:00 pm Spanish (L.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, lower church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Wed & Thu: 7:00 pm Spanish (L.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Thu & Fri: 7:30 pm Portuguese (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese, upper church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Thu & Fri: 7:30 pm Portuguese (U.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, lower church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Sat: 8:00 am Spanish (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Sat: 8:00 am Spanish (L.Ch)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Sat: 8:00 am Spanish (L.Ch)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Sat: 8:00 am Spanish (L.Ch)”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches. The Dec 5 Rosario de Aurora Mass (latest p4, 8:00 AM) is this weekly Mass (POLICY, Weekly or dated, rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Saint George Lunes – 7:00 pm | Monday – 7:00 pm; Martes – 7:00 pm | Tuesday – 7:00 pm; Viernes – 7:00 pm | Friday – 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Saint George Lunes – 7:00 pm | Monday – 7:00 pm; Martes – 7:00 pm | Tuesday – 7:00 pm; Viernes – 7:00 pm | Friday – 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Saint George Lunes – 7:00 pm | Monday – 7:00 pm; Martes – 7:00 pm | Tuesday – 7:00 pm; Viernes – 7:00 pm | Friday – 7:00 pm"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Saint George Lunes – 7:00 pm | Monday – 7:00 pm; Martes – 7:00 pm | Tuesday – 7:00 pm; Viernes – 7:00 pm | Friday – 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Saint George Lunes – 7:00 pm | Monday – 7:00 pm; Martes – 7:00 pm | Tuesday – 7:00 pm; Viernes – 7:00 pm | Friday – 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Saint George Lunes – 7:00 pm | Monday – 7:00 pm; Martes – 7:00 pm | Tuesday – 7:00 pm; Viernes – 7:00 pm | Friday – 7:00 pm"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Saint George Lunes – 7:00 pm | Monday – 7:00 pm; Martes – 7:00 pm | Tuesday – 7:00 pm; Viernes – 7:00 pm | Friday – 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Saint George Lunes – 7:00 pm | Monday – 7:00 pm; Martes – 7:00 pm | Tuesday – 7:00 pm; Viernes – 7:00 pm | Friday – 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Saint George Lunes – 7:00 pm | Monday – 7:00 pm; Martes – 7:00 pm | Tuesday – 7:00 pm; Viernes – 7:00 pm | Friday – 7:00 pm"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Saint George Primer Viernes del Mes – 6:00 pm Adoración / First Friday – 6:00 pm Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Saint George Primer Viernes del Mes – 6:00 pm Adoración / First Friday – 6:00 pm Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Saint George Primer Viernes del Mes – 6:00 pm Adoración / First Friday – 6:00 pm Adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “First Friday – 6:00 pm Adoration”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches. The newest issue's week holds the first Friday (Dec 4); no end time is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Confessions Saint Charles Borromeo Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Confessions Saint Charles Borromeo Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Confessions Saint Charles Borromeo Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Confessions Saint Charles Borromeo Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Confessions Saint Charles Borromeo Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Confessions Saint Charles Borromeo Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-george-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Saint George Sábados: 5:00 pm / Saturdays: 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Saint George Sábados: 5:00 pm / Saturdays: 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Saint George Sábados: 5:00 pm / Saturdays: 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Sábados: 5:00 pm / Saturdays: 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p7 Mass Schedule box of all three issues read (Nov 15, 22, 29); the website's schedule matches. No end time is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 4,
+          "said": "Viernes 11 de Diciembre 10:00 pm Santa Misa ... Parroquia St. Charles Borromeo 391 Ogden St."
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass at the parish's St. Charles church (391 Ogden St. is the church's side of the campus; the flyer names Parroquia St. Charles Borromeo), outside the weekly schedule unless the 2nd-Friday 10 PM question is answered include. The Dec 12 5:00 pm Mass on the same flyer is the weekly Saturday 5:00 PM (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 4,
+          "said": "Novena 3 al 11 de Diciembre 8:30 pm; Rosario de Aurora 6:00 AM Santo Rosario"
+        }
+      ],
+      "rationale": "R24: a novena and a Rosary are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Misa en Honor al Cristo de Esquipulas: Cada 15 de Mes, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Misa en Honor al Cristo de Esquipulas: Cada 15 de Mes, 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Misa en Honor al Cristo de Esquipulas: Cada 15 de Mes, 7:00 PM"
+        }
+      ],
+      "rationale": "R33: a Mass on the 15th of every month can't be written as a weekly slot, and no issue prints a specific date for it (POLICY, Dates: no projecting). No church is named either. The other Special Monthly Masses (2nd/3rd Sunday 12:45 PM, last Sunday 8:45 AM) are occasions at the weekly St. Charles Masses and need no slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 3,
+          "said": "St. Charles Nuevo Horario de Misas, as of Sunday, December 6, 2026: 8:30 AM Spanish, 10:30 AM Brazilian, 11:00 AM English, 12:30 PM Spanish, 6:00 PM Spanish; St. George Masses are not changing"
+        }
+      ],
+      "rationale": "R20: a change announced for later (from Dec 6, after as_of). The current schedule is kept and the new one is left for update mode, which reads the issues that print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "For the Holy Souls in Purgatory"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Special Monthly Masses ... Por los Difuntos y Almas del Purgatorio: Segundo viernes del mes, 10:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Special Monthly Masses ... Por los Difuntos y Almas del Purgatorio: Segundo viernes del mes, 10:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Special Monthly Masses ... Por los Difuntos y Almas del Purgatorio: Segundo viernes del mes, 10:00 PM"
+        }
+      ],
+      "rationale": "R32: the Special Monthly Masses box names no church. Leaning St. Charles: the box's other entries (2nd and 3rd Sunday 12:45 PM, last Sunday 8:45 AM) are St. Charles Mass times, and the Dec 11 (a second Friday) 10:00 pm Guadalupe Mass is at St. Charles (latest p4). If included, the dated Dec 11 slot duplicates it.",
+      "question": "Add a 10:00 PM Mass for the Holy Souls on the second Friday of each month, at St. Charles?",
+      "options": [
+        {
+          "label": "Second Fridays 10:00 PM at St. Charles",
+          "entry": {
+            "church_slug": "st-charles-borromeo-bridgeport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "22:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "second"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "For the Holy Souls in Purgatory"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Second Fridays 10:00 PM at St. George",
+          "entry": {
+            "church_slug": "st-george-bridgeport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "22:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "second"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "For the Holy Souls in Purgatory"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:34:55Z"
+      },
+      "group": "second-friday"
+    },
+    {
+      "id": "s35",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Padre Pio Perpetual Adoration Chapel",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Perpetual Adoration Chapel. Our Perpetual Adoration Chapel is now open. You still have the opportunity to be part of this blessing."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Perpetual Adoration Chapel. Our Perpetual Adoration Chapel is now open. You still have the opportunity to be part of this blessing."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Perpetual Adoration Chapel. Our Perpetual Adoration Chapel is now open. You still have the opportunity to be part of this blessing."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stcharlesbridgeport.org/",
+          "said": "Come find peace and renewal in our 24-hour St. Padre Pio Perpetual Adoration Chapel"
+        }
+      ],
+      "rationale": "R32, R46: the bulletins (a fundraising box) and website say the chapel is open around the clock but neither says where it is; POLICY leaves out a chapel whose location is unclear. Leaning leave out unless the reviewer knows its church; access is not stated (the site asks adorers to sign up for an hour).",
+      "question": "Add the 24-hour St. Padre Pio Perpetual Adoration Chapel, and at which church?",
+      "options": [
+        {
+          "label": "At St. Charles, open 24 hours",
+          "entry": {
+            "church_slug": "st-charles-borromeo-bridgeport",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "St. Padre Pio Perpetual Adoration Chapel",
+            "access": "not_stated",
+            "open_from": null,
+            "open_until": null
+          }
+        },
+        {
+          "label": "At St. George, open 24 hours",
+          "entry": {
+            "church_slug": "st-george-bridgeport",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "St. Padre Pio Perpetual Adoration Chapel",
+            "access": "not_stated",
+            "open_from": null,
+            "open_until": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 2,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:34:55Z"
+      }
+    },
+    {
+      "id": "s36",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Tue 17 7:30 PM Custodia Cardenas; Wed 18 7:30 PM Manuel Rivera Ortiz"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Tue 24 7:30 PM Yanelle Erazo Vasquez Cumpleaños; Wed 25 7:30 PM Armando Mendoza"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Tue 1 7:00 PM En honor a la Virge de Juquila (no 7:30 PM Tue or Wed)"
+        }
+      ],
+      "rationale": "C1 (leaning leave out): two issues' intentions give Tue and Wed 7:30 PM, but the schedule box in all three issues has Tue 7:00 pm Haitian and Wed 7:00 pm Spanish and no Tue/Wed 7:30, and the newest intentions have none; likely the 7:00 PM Masses mistyped.",
+      "question": "Add weekly Tuesday and Wednesday 7:30 PM Masses that appear only in the intentions?",
+      "options": [
+        {
+          "label": "Tue and Wed 7:30 PM at St. Charles",
+          "entry": {
+            "church_slug": "st-charles-borromeo-bridgeport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:34:55Z"
+      },
+      "group": "tue-wed-730"
+    },
+    {
+      "id": "s37",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8845ee49",
+          "page": 7,
+          "said": "Tue 17 7:30 PM Custodia Cardenas; Wed 18 7:30 PM Manuel Rivera Ortiz"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ac518fd9",
+          "page": 7,
+          "said": "Tue 24 7:30 PM Yanelle Erazo Vasquez Cumpleaños; Wed 25 7:30 PM Armando Mendoza"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1042e210",
+          "page": 7,
+          "said": "Tue 1 7:00 PM En honor a la Virge de Juquila (no 7:30 PM Tue or Wed)"
+        }
+      ],
+      "rationale": "C1 (leaning leave out): two issues' intentions give Tue and Wed 7:30 PM, but the schedule box in all three issues has Tue 7:00 pm Haitian and Wed 7:00 pm Spanish and no Tue/Wed 7:30, and the newest intentions have none; likely the 7:00 PM Masses mistyped.",
+      "question": "Add weekly Tuesday and Wednesday 7:30 PM Masses that appear only in the intentions?",
+      "options": [
+        {
+          "label": "Tue and Wed 7:30 PM at St. Charles",
+          "entry": {
+            "church_slug": "st-charles-borromeo-bridgeport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:34:55Z"
+      },
+      "group": "tue-wed-730"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "1f5b9c5cd7ef72e6a89abf91208fb8c4",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T03:06:08.206974+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "1042e2105e17df09c0c8c00406c0367e3a57d98c8792eb244c2548c3f3bf294b",
+        "fetched_at": "2026-11-29T17:16:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "ac518fd988e7ef276b63bfa06e20803338b9bd5a146cedfd25a72bac814f1263",
+        "fetched_at": "2026-11-24T00:15:25Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "8845ee49b2f4005c345b1a0ec52716b1b403f0939c1035671f167f6b75f320b4",
+        "fetched_at": "2026-11-15T16:32:32Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003814,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "5:00 pm Spanish (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "5:00 pm Spanish (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "5:00 pm Spanish (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "7:00 pm Portuguese (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "7:00 pm Portuguese (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "7:00 pm Portuguese (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian, Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "7:00 am Haitian (L.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "7:00 am Haitian (L.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "7:00 am Haitian (L.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "8:45 am Spanish (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "8:45 am Spanish (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "8:45 am Spanish (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "10:45 am Portuguese (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "10:45 am Portuguese (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "10:45 am Portuguese (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English, Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "11:00 am English (L.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "11:00 am English (L.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "11:00 am English (L.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "12:45 pm Spanish (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "12:45 pm Spanish (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "12:45 pm Spanish (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "5:00 pm Haitian (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "5:00 pm Haitian (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "5:00 pm Haitian (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Mon-Fri: 7:30 am English (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian, Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian, Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Tue & Fri: 7:00 pm Haitian (L.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish, Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish, Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Wed & Thu: 7:00 pm Spanish (L.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese, Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Thu & Fri: 7:30 pm Portuguese (U.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish, Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Sat: 8:00 am Spanish (L.Ch)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Sat: 8:00 am Spanish (L.Ch)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Sat: 8:00 am Spanish (L.Ch)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-george-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "6:30 pm – Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "6:30 pm – Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "6:30 pm – Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-george-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "10:30 am – Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "10:30 am – Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "10:30 am – Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-charles-borromeo-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Saturday: 11:00 am–12:00 pm y 3:00 pm–4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-george-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Sábados: 5:00 pm / Saturdays: 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Sábados: 5:00 pm / Saturdays: 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Sábados: 5:00 pm / Saturdays: 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-george-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "First Friday – 6:00 pm Adoration"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "First Friday – 6:00 pm Adoration"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "First Friday – 6:00 pm Adoration"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "1e0da9e5d8c5f140a87e86f9fd474ebdc1366552465a2359b3bf8392e1188204",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s23",
+          "s24",
+          "s25"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Mon,Tue,Fri 19:00 @st-george-bridgeport",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "1042e210",
+              "page": 7,
+              "said": "Weekday Masses ... Saint George Lunes – 7:00 pm | Monday – 7:00 pm; Martes – 7:00 pm | Tuesday – 7:00 pm; Viernes – 7:00 pm | Friday – 7:00 pm"
+            }
+          ],
+          "why": "R1: printed under WEEKDAY MASSES, Saint George, in the p7 schedule box of all three issues (also ac518fd9 p7, 8845ee49 p7); p3 says St. George Masses are not changing.",
+          "at": "2026-12-03T03:06:48Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-11 22:00 @st-charles-borromeo-bridgeport",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "1042e210",
+              "page": 4,
+              "said": "Novena ... Viernes 11 de Diciembre 9:00 pm Santo Rosario 10:00 pm Santa Misa 11:00 pm Mañanitas a la virgen ... Parroquia St. Charles Borromeo 391 Ogden St. Bridgeport CT 06608"
+            }
+          ],
+          "why": "R1, R16: a dated feast Mass after as_of, outside the weekly schedule. The flyer places it at Parroquia St. Charles Borromeo, 391 Ogden St., which is the parish's own address (website footer: '391 Ogden Street, Bridgeport, CT 06608 Telephone (203) 333-2147', the office 'located in Saint Charles'), so it is the St. Charles church.",
+          "at": "2026-12-03T03:06:52Z"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2984 @@
+{
+  "schema_version": 1,
+  "parish_slug": "cathedral-parish-bridgeport",
+  "status": "approved",
+  "as_of": "2026-11-24T00:14:58Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T20:16:43Z",
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:34:53Z",
+  "summary": "Two churches (St. Augustine Cathedral, St. Patrick). Weekend, weekday, Spanish, Vietnamese and 4th-Sunday Igbo Masses, confessions and Adoration agree in the Nov 15 and Nov 29 issues; the Vietnamese page adds Friday/Saturday Adoration, Friday confession and a Dec 8 7:00 PM Mass at the cathedral. The Tuesday Holy Hour time comes from the website (R6). Open: whether to record the federal-holiday cancellation of St. Patrick's 7:00 AM Mass on Thanksgiving, Nov 26.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+      "fetched_at": "2026-11-24T00:14:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4335398cd16f0441dde3b9872fecfa908374e1dfd079339d8b41eacf4af6a809",
+      "fetched_at": "2026-11-15T16:31:28Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+      "bulletins": [
+        "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+        "4335398cd16f0441dde3b9872fecfa908374e1dfd079339d8b41eacf4af6a809"
+      ],
+      "cached": false,
+      "cost_usd": 0.008371,
+      "at": "2026-12-02T20:22:08.518173+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Saturday / Sábado 4:00 pm St. Patrick (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Saturday / Sábado 4:00 pm St. Patrick (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday/Sabado 4:00 pm St. Patrick (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; the intentions list it each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Sunday / Domingo 7:00 am St. Augustine; 10:00 am St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Sunday / Domingo 7:00 am St. Augustine; 10:00 am St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday/Domingo 7:00 am St. Augustine”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Sunday / Domingo 7:00 am St. Augustine; 10:00 am St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Sunday / Domingo 7:00 am St. Augustine; 10:00 am St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “10:00 am St. Augustine”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Sunday / Domingo 8:30 am St. Patrick"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Sunday / Domingo 8:30 am St. Patrick"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 am St. Patrick”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and intentions of both issues (the website's list omits it, which is no conflict).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "11:30 am St. Augustine (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "11:30 am St. Augustine (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:30 am St. Augustine (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "2:00 pm St. Augustine (Vietnamese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "2:00 pm St. Augustine (Vietnamese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 9,
+          "said": "Thánh Lễ: Chúa Nhật: 2:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 9,
+          "said": "Thánh Lễ: Chúa Nhật: 2:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “2:00pm St. Augustine (Vietnamese)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the Vietnamese page of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "fourth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Igbo Community"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "4:00 pm St. Patrick (Every 4th Sunday - Igbo Community)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "4:00 pm St. Patrick (Every 4th Sunday - Igbo Community)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “4:00 pm St. Patrick (Every 4th Sunday—Igbo Community)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the standing schedule box of both issues names the 4th Sunday. The Nov 15 issue's intentions for Sun Nov 22 (a fourth Sunday) list no 4:00 PM line, but the intentions also omit other community details and no cancellation is stated (R17, R39), so the standing box decides.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 7:00 am St. Patrick"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 7:00 am St. Patrick"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 7:00 am St. Patrick”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list it every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 7:00 am St. Patrick"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 7:00 am St. Patrick"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 7:00 am St. Patrick”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list it every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 7:00 am St. Patrick"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 7:00 am St. Patrick"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 7:00 am St. Patrick”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list it every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 7:00 am St. Patrick"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 7:00 am St. Patrick"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 7:00 am St. Patrick”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list it every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 7:00 am St. Patrick"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 7:00 am St. Patrick"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 7:00 am St. Patrick”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list it every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 12:10 pm St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 12:10 pm St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list it every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 12:10 pm St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 12:10 pm St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list it every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 12:10 pm St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 12:10 pm St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list it every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 12:10 pm St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 12:10 pm St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list it every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 12:10 pm St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Monday to Friday / Lunes a Viernes 12:10 pm St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list it every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Tuesday / Martes 7:00 pm St. Patrick (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Tuesday / Martes 7:00 pm St. Patrick (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday/Martes 7:00 pm St. Patrick (Español)”"
+        }
+      ],
+      "rationale": "R1: weekday box of both issues; intentions list Tue Dec 1 and Nov 17 7:00 PM St. Patrick.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Friday / Viernes 7:00 pm St. Augustine (Vietnamese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Friday / Viernes 7:00 pm St. Augustine (Vietnamese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 9,
+          "said": "Thánh Lễ: Thứ Sáu: 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday/Viernes 7:00 pm St. Augustine (Vietnamese)”"
+        }
+      ],
+      "rationale": "R1: weekday box and Vietnamese page of both issues; intentions list Fri Dec 4 and Nov 20 7:00 PM St. Augustine.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "ADORATION Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am - 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "ADORATION Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am - 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: Adoration box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "ADORATION Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am - 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "ADORATION Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am - 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: Adoration box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "ADORATION Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am - 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "ADORATION Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am - 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: Adoration box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "ADORATION Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am - 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "ADORATION Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am - 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: Adoration box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "ADORATION Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am - 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "ADORATION Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am - 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: Adoration box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Friday Holy Hour"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "HOLY HOUR Every First Friday of the Month St. Augustine Cathedral 11:30 am - 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "HOLY HOUR Every First Friday of the Month St. Augustine Cathedral 11:30 am - 12:00 pm"
+        }
+      ],
+      "rationale": "R37: the First Friday Holy Hour (11:30-12:00 in the printed image; the PDF's hidden text layer says 11:00-12:00) lies inside the Mon-Fri 11:00-12:00 Adoration at the same church, so the longer period is kept and no second slot is added.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Confessions Monday to Friday / Lunes a Viernes 11:15 am - 11:50 am - St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Confessions Monday to Friday / Lunes a Viernes 11:15 am - 11:50 am - St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine”"
+        }
+      ],
+      "rationale": "R1: Confessions strip of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Confessions Monday to Friday / Lunes a Viernes 11:15 am - 11:50 am - St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Confessions Monday to Friday / Lunes a Viernes 11:15 am - 11:50 am - St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine”"
+        }
+      ],
+      "rationale": "R1: Confessions strip of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Confessions Monday to Friday / Lunes a Viernes 11:15 am - 11:50 am - St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Confessions Monday to Friday / Lunes a Viernes 11:15 am - 11:50 am - St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine”"
+        }
+      ],
+      "rationale": "R1: Confessions strip of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Confessions Monday to Friday / Lunes a Viernes 11:15 am - 11:50 am - St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Confessions Monday to Friday / Lunes a Viernes 11:15 am - 11:50 am - St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine”"
+        }
+      ],
+      "rationale": "R1: Confessions strip of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Confessions Monday to Friday / Lunes a Viernes 11:15 am - 11:50 am - St. Augustine"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Confessions Monday to Friday / Lunes a Viernes 11:15 am - 11:50 am - St. Augustine"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine”"
+        }
+      ],
+      "rationale": "R1: Confessions strip of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:15",
+        "end_time": "18:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Tuesday / Martes 6:15 pm - 6:50 pm con Hora Santa - St. Patrick"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Tuesday / Martes 6:15 pm - 6:50 pm con Hora Santa - St. Patrick"
+        },
+        {
+          "source": "website",
+          "url": "https://www.thecathedralparish.org/",
+          "said": "Tuesday: 6:15-6:45pm at St. Patrick"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “6:15 pm- 6:50 pm - con Hora Santa - St. Patrick”"
+        }
+      ],
+      "rationale": "R1: Confessions strip of both issues gives 6:15-6:50; the website's 6:45 end is older, the newest bulletin wins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "Saturday / Sábado 2:30 pm - 3:15 pm St. Patrick (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "Saturday / Sábado 2:30 pm - 3:15 pm St. Patrick (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “2:30 pm - 3:15 pm St. Patrick (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: Confessions strip of both issues. (The PDF's hidden text layer says Bilingual; the printed image says Español.)",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.thecathedralparish.org/",
+          "said": "Eucharist Adoration: Tuesday: 6:00-7:00pm at St. Patrick",
+          "schedule_check": {
+            "checked_at": "2026-12-02T20:20:42Z",
+            "current_because": "The homepage Mass Times block lists the current clergy-era schedule (Sat 4pm St. Patrick, weekday 7:00/12:10, Tue 7pm Spanish, the same confession and Mon-Fri adoration times as the Nov 29, 2026 bulletin); nothing on it points to an earlier period.",
+            "bulletin": "1ef9677a",
+            "fits_because": "The newest bulletin (1ef9677a p2) prints Tuesday confession 6:15-6:50 pm 'con Hora Santa - St. Patrick' without the Holy Hour's own times; the site's Tuesday 6:00-7:00 pm Adoration at St. Patrick is that Holy Hour and ends at the 7:00 pm Spanish Mass."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletin confirms a Tuesday Holy Hour at St. Patrick with the confessions but gives no clock time; the parish website supplies 6:00-7:00 pm and fits it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese community"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 9,
+          "said": "Chầu Thánh Thể: Thứ Sáu: 6:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 9,
+          "said": "Chầu Thánh Thể: Thứ Sáu: 6:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Chầu Thánh Thể: * Thứ Sáu: 6:30 pm”"
+        }
+      ],
+      "rationale": "R1: the Vietnamese page's weekly liturgy box (labelled with St. Augustine Cathedral in the newest issue, and holding the St. Augustine Sunday 2:00 and Friday 7:00 Masses) gives Friday Adoration 6:30 pm in both issues; no end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese community"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 9,
+          "said": "Chầu Thánh Thể: Thứ Bảy: 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 9,
+          "said": "Chầu Thánh Thể: Thứ Bảy: 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Chầu Thánh Thể: * Thứ Bảy: 7:00 pm”"
+        }
+      ],
+      "rationale": "R1: the same Vietnamese weekly liturgy box (labelled St. Augustine Cathedral; the community's weekly activities are separately placed at St. Monica) gives Saturday Adoration 7:00 pm in both issues; no end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "18:25",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese community"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 9,
+          "said": "Giải tội: (Có thể hẹn trước) Thứ Sáu 6:00-6:25 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 9,
+          "said": "Giải tội: (Có thể hẹn trước) Thứ Sáu 6:00-6:25 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Giải tội: * Thứ Sáu 6:00-6:25 pm”"
+        }
+      ],
+      "rationale": "R1: the Vietnamese weekly liturgy box of both issues gives Friday confession 6:00-6:25 pm (also by appointment).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-augustine-cathedral-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Vietnamese"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 9,
+          "said": "Ngày 08/12: Lễ Đức Mẹ Vô Nhiễm NT 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 9,
+          "said": "Lễ Trọng trong Tuần: 7:00 pm"
+        }
+      ],
+      "rationale": "R1, R16: the Vietnamese page dates the Immaculate Conception Mass Dec 8 at 7:00 PM, in the liturgy box labelled St. Augustine Cathedral where weekday solemnities are at 7:00 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "no Holy Days schedule printed; 4335398c p9: Ngày 26 Tháng 11: Lễ Tạ Ơn (Thanksgiving)"
+        }
+      ],
+      "rationale": "R26: the Vietnamese Thanksgiving celebration on Nov 26 has no time; no English holy-day times for Dec 8 are printed in either issue, so none are recorded (unlike st-mark-stratford s37, there is no Holy Days box).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ef9677a",
+          "page": 2,
+          "said": "FEDERAL HOLIDAYS: 12:10 pm St. Augustine - NO Mass at St. Patrick"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 2,
+          "said": "FEDERAL HOLIDAYS: 12:10 pm St. Augustine - NO Mass at St. Patrick"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4335398c",
+          "page": 9,
+          "said": "Ngày 26 Tháng 11: Lễ Tạ Ơn (Thanksgiving)"
+        }
+      ],
+      "rationale": "R16/R30: the standing line cancels St. Patrick's weekday Mass on federal holidays; the Nov 15 issue names Nov 26 as Thanksgiving, which is on/after as_of (Nov 24). POLICY forbids projecting dates, but here a bulletin names the date; leaning include by analogy with st-mark-stratford s37 (standing times applied to a date the bulletin names). Dec 25 and Jan 1 are not named in any issue, so they are left out.",
+      "question": "Record the federal-holiday cancellation of St. Patrick's 7:00 AM Mass on Thanksgiving, Thu Nov 26?",
+      "options": [
+        {
+          "label": "Cancel Nov 26 7:00 AM at St. Patrick",
+          "entry": {
+            "church_slug": "st-patrick-bridgeport",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "07:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:34:53Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "7919d77f94f890e95f638945731c460b",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T20:22:08.518173+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "1ef9677a70780a3d8b0f9810d1cdcb4fa79e0aa61e3962adcf9e0466bc5a0d6b",
+        "fetched_at": "2026-11-24T00:14:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4335398cd16f0441dde3b9872fecfa908374e1dfd079339d8b41eacf4af6a809",
+        "fetched_at": "2026-11-15T16:31:28Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008371,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday/Sabado 4:00 pm St. Patrick (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday/Sabado 4:00 pm St. Patrick (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday/Domingo 7:00 am St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday/Domingo 7:00 am St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 am St. Patrick"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:30 am St. Patrick"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:00 am St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "10:00 am St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:30 am St. Augustine (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:30 am St. Augustine (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "2:00pm St. Augustine (Vietnamese)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "2:00pm St. Augustine (Vietnamese)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "fourth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Igbo Community",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "4:00 pm St. Patrick (Every 4th Sunday—Igbo Community)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "4:00 pm St. Patrick (Every 4th Sunday—Igbo Community)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 7:00 am St. Patrick"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 7:00 am St. Patrick"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 7:00 am St. Patrick"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 7:00 am St. Patrick"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 7:00 am St. Patrick"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 7:00 am St. Patrick"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 7:00 am St. Patrick"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 7:00 am St. Patrick"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 7:00 am St. Patrick"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 7:00 am St. Patrick"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 12:10 pm St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday/Martes 7:00 pm St. Patrick (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday/Martes 7:00 pm St. Patrick (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday/Viernes 7:00 pm St. Augustine (Vietnamese)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday/Viernes 7:00 pm St. Augustine (Vietnamese)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday/Lunes a Viernes 11:15 am- 11:50 am - St. Augustine"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:15",
+          "end_time": "18:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "With Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "6:15 pm- 6:50 pm - con Hora Santa - St. Patrick"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "6:15 pm- 6:50 pm - con Hora Santa - St. Patrick"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-patrick-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": "15:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "2:30 pm - 3:15 pm St. Patrick (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "2:30 pm - 3:15 pm St. Patrick (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "18:25",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Giải tội: * Thứ Sáu 6:00-6:25 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Giải tội: * Thứ Sáu 6:00-6:25 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "First Friday Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Every First Friday of the Month ... St. Augustine Cathedral 11:00 am—12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday to Friday / Lunes a Viernes St. Augustine Cathedral 11:00 am- 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Every First Friday of the Month ... St. Augustine Cathedral 11:00 am—12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Chầu Thánh Thể: * Thứ Sáu: 6:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Chầu Thánh Thể: * Thứ Sáu: 6:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-augustine-cathedral-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Chầu Thánh Thể: * Thứ Bảy: 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Chầu Thánh Thể: * Thứ Bảy: 7:00 pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "87cfc1b41aac2d676ee440e7b14cb0738d3f5e396aebae6b4beed513e84c632f",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s33"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Tue 18:00-19:00 @st-patrick-bridgeport",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s37"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 19:00 @st-augustine-cathedral-bridgeport",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "1ef9677a",
+              "page": 9,
+              "said": "Ngày 08/12: Lễ Đức Mẹ Vô Nhiễm NT 7:00 PM"
+            }
+          ],
+          "why": "R1, R16: the Vietnamese page's upcoming-liturgy list dates the Immaculate Conception Mass Dec 8 at 7:00 PM; the same page's weekly liturgy box, labelled St. Augustine Cathedral, gives weekday solemnities (Lễ Trọng trong Tuần) at 7:00 pm, so the church is St. Augustine. Dated, on/after as_of.",
+          "at": "2026-12-03T03:00:34Z"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1969 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-paul-greenwich-ct",
+  "status": "approved",
+  "as_of": "2026-11-29T17:59:08Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T09:27:35Z",
+  "reviewer": "agent:seed-review@9ef80b3b6525",
+  "approved_at": "2026-12-03T09:44:20Z",
+  "summary": "One church. Weekend, weekday and Confession times agree in all three issues' p1 box and on the homepage (which adds the Saturday 3:45 PM confession end). Weekly Wednesday 4-7 PM Exposition and First Friday Exposition after the 8 AM Mass. Open: whether to record the generic holy-day times for Dec 8, which no source names (leaning leave out).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+      "fetched_at": "2026-11-29T17:59:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b4ef628a95918bc1f812c798e35d73dc70e6bc2d139072bd67f509a0ca1a5bb6",
+      "fetched_at": "2026-11-24T00:19:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0ebfc10d4771d59f9d18108bd7e141cb9cf5851691a33488f5d9312af7181267",
+      "fetched_at": "2026-11-15T16:58:48Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+      "bulletins": [
+        "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+        "b4ef628a95918bc1f812c798e35d73dc70e6bc2d139072bd67f509a0ca1a5bb6",
+        "0ebfc10d4771d59f9d18108bd7e141cb9cf5851691a33488f5d9312af7181267"
+      ],
+      "cached": false,
+      "cost_usd": 0.003322,
+      "at": "2026-12-03T09:30:43.199354+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "SUNDAY MASS Saturday Vigil 4 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "SUNDAY MASS Saturday Vigil 4 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "SUNDAY MASS Saturday Vigil 4 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Saturday, December 5th 4:00 pm Irene and Andrew Lanni"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil 4 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Sunday, December 6th 7:30 am / 9:30 am / 11:30 am / 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30, 9:30, 11:30 AM and 5 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Sunday, December 6th 7:30 am / 9:30 am / 11:30 am / 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30, 9:30, 11:30 AM and 5 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Sunday, December 6th 7:30 am / 9:30 am / 11:30 am / 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30, 9:30, 11:30 AM and 5 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Sunday, December 6th 7:30 am / 9:30 am / 11:30 am / 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30, 9:30, 11:30 AM and 5 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Monday, November 30th 8:00 am ... Friday, December 4th - First Friday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions give 8:00 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Monday, November 30th 8:00 am ... Friday, December 4th - First Friday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions give 8:00 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Monday, November 30th 8:00 am ... Friday, December 4th - First Friday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions give 8:00 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Monday, November 30th 8:00 am ... Friday, December 4th - First Friday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions give 8:00 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "DAILY MASS Monday - Friday 8 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Monday, November 30th 8:00 am ... Friday, December 4th - First Friday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions give 8:00 am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues with no end time, so end_time is null (POLICY, Times). The First Friday box's 'Confessions will also be available 7:30 - 7:55 am' (latest p2) is the same Friday 7:30 slot, not a second one.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues with no end time, so end_time is null (POLICY, Times). The First Friday box's 'Confessions will also be available 7:30 - 7:55 am' (latest p2) is the same Friday 7:30 slot, not a second one.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues with no end time, so end_time is null (POLICY, Times). The First Friday box's 'Confessions will also be available 7:30 - 7:55 am' (latest p2) is the same Friday 7:30 slot, not a second one.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues with no end time, so end_time is null (POLICY, Times). The First Friday box's 'Confessions will also be available 7:30 - 7:55 am' (latest p2) is the same Friday 7:30 slot, not a second one.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "CONFESSIONS Monday-Friday 7:30 AM"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues with no end time, so end_time is null (POLICY, Times). The First Friday box's 'Confessions will also be available 7:30 - 7:55 am' (latest p2) is the same Friday 7:30 slot, not a second one.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "CONFESSIONS ... Saturday 3 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "CONFESSIONS ... Saturday 3 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "CONFESSIONS ... Saturday 3 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpaulgreenwich.org/",
+          "said": "CONFESSIONS Monday - Friday 7:30 AM Saturdays 3 - 3:45 PM",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:30:16Z",
+            "current_because": "The homepage Mass Schedule block matches every time in the Nov 29, 2026 bulletin box (Sat 4pm, Sun 7:30/9:30/11:30/5pm, Mon-Fri 8 AM, holy days 8/12/5:30, Mon-Fri 7:30 confession); checked 2026-12-03.",
+            "bulletin": "f1352183",
+            "fits_because": "The bulletin prints Saturday 3 PM confession with no end; the site gives the same start with an end of 3:45, before the 4 PM vigil."
+          }
+        }
+      ],
+      "rationale": "R1 for the 3 PM start (p1 box of all three issues); R6: the parish homepage, whose schedule block matches the bulletin in every other time, gives the end 3:45 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction at 6:45 PM"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "Wednesday night Exposition of The Blessed Sacrament is from 4 PM to 7 PM, but please feel free to attend at any time. Benediction is at 6:45 PM each week."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 2,
+          "said": "Wednesday night Exposition of The Blessed Sacrament is from 4 PM to 7 PM ... Benediction is at 6:45 PM each week."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpaulgreenwich.org/adoration",
+          "said": "Adoration is held every Wednesday from 4:00-7:00 PM."
+        }
+      ],
+      "rationale": "R1: the newest issue's p2 box and the Nov 15 issue's give a weekly 4-7 PM Exposition with Benediction at 6:45 (Nov 22 issue omits the box). The website's list of no-Adoration dates (Nov 26, Dec 3, Dec 24, Dec 31 as Wednesdays; Ash Wednesday Feb 18) is the 2025-26 year, so no 2026 cancellation follows from it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 8:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "First Friday Devotion Friday, December 4th ... there will be 8 am Mass, followed by Exposition of the Blessed Sacrament, Litany of the Sacred Heart of Jesus, Divine Mercy Chaplet, Act of Consecration, and Benediction with the Blessed Sacrament."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpaulgreenwich.org/",
+          "said": "Mass begins at 8 AM followed by the Exposition ... Devotions conclude with Benediction of the Most Blessed Sacrament around 8:45 AM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday, December 4th First Friday to honor the Sacred Heart of our Redeemer, there will be 8 am Mass, followed by Exposition of the Blessed Sacrament, Litany of the Sacred Heart of Jesus, Divine Mercy Chaplet, Act of Consecration, and Benediction with the Blessed Sacrament.”"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 2 and R10: a named First Friday devotion is weekly with weeks_of_month first; Exposition follows the weekday 8:00 AM Mass, so it starts 30 minutes after, 8:30 AM. No end is printed in the bulletin; the website's 'around 8:45 AM' is approximate (and its card is dated July 4th, an old year), so end_time stays null. R11: the older issues' weeks (Nov 15, Nov 22) hold no first Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 2,
+          "said": "First Saturday Devotion ... praying the Rosary Saturday, December 5th at 9AM"
+        }
+      ],
+      "rationale": "R24: a Rosary is not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "HOLY DAY OF OBLIGATION 8 AM, 12 Noon and 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "HOLY DAY OF OBLIGATION 8 AM, 12 Noon and 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "HOLY DAY OF OBLIGATION 8 AM, 12 Noon and 5:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stpaulgreenwich.org/",
+          "said": "HOLY DAYS OF OBLIGATION 8 AM & 12 PM (Low Mass) 5:30 PM (Solemn Mass)"
+        }
+      ],
+      "rationale": "R30, leaning per precedent st-joseph-shelton s18 / st-francis-of-assisi-weston s17: no issue and no website page names Dec 8 or the Immaculate Conception, only the generic holy-day line; st-mark-stratford s37 included only because an issue named Dec 8. The 8 AM is the weekly Tuesday Mass either way.",
+      "question": "Record Immaculate Conception (Tue Dec 8) Masses at 12:00 noon and 5:30 PM from the standing Holy Day line?",
+      "options": [
+        {
+          "label": "Dec 8 12:00 and 5:30 PM",
+          "entry": {
+            "church_slug": "st-paul-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:20Z"
+      },
+      "group": "holyday"
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f1352183",
+          "page": 1,
+          "said": "HOLY DAY OF OBLIGATION 8 AM, 12 Noon and 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b4ef628a",
+          "page": 1,
+          "said": "HOLY DAY OF OBLIGATION 8 AM, 12 Noon and 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0ebfc10d",
+          "page": 1,
+          "said": "HOLY DAY OF OBLIGATION 8 AM, 12 Noon and 5:30 PM"
+        }
+      ],
+      "rationale": "R30, leaning per precedent st-joseph-shelton s18 / st-francis-of-assisi-weston s17: no issue and no website page names Dec 8 or the Immaculate Conception, only the generic holy-day line; st-mark-stratford s37 included only because an issue named Dec 8. The 8 AM is the weekly Tuesday Mass either way.",
+      "question": "Record Immaculate Conception (Tue Dec 8) Masses at 12:00 noon and 5:30 PM from the standing Holy Day line?",
+      "options": [
+        {
+          "label": "Dec 8 12:00 and 5:30 PM",
+          "entry": {
+            "church_slug": "st-paul-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "17:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:20Z"
+      },
+      "group": "holyday"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "687065c84f4143fd7def7edbf6ef5fc3",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T09:30:43.199354+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "f13521837b1d37bb4efcae948f1f9269fc4309b68de6e607134a78a75302199c",
+        "fetched_at": "2026-11-29T17:59:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "b4ef628a95918bc1f812c798e35d73dc70e6bc2d139072bd67f509a0ca1a5bb6",
+        "fetched_at": "2026-11-24T00:19:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "0ebfc10d4771d59f9d18108bd7e141cb9cf5851691a33488f5d9312af7181267",
+        "fetched_at": "2026-11-15T16:58:48Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003322,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil 4 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil 4 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil 4 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30, 9:30, 11:30 AM and 5 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": "07:55",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions will also be available 7:30 – 7:55 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 3 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 3 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 3 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday night Exposition of The Blessed Sacrament is from 4 PM to 7 PM, but please feel free to attend at any time. Benediction is at 6:45 PM each week."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday night Exposition of The Blessed Sacrament is from 4 PM to 7 PM, but please feel free to attend at any time. Benediction is at 6:45 PM each week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-paul-greenwich-ct",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, December 4th First Friday to honor the Sacred Heart of our Redeemer, there will be 8 am Mass, followed by Exposition of the Blessed Sacrament, Litany of the Sacred Heart of Jesus, Divine Mercy Chaplet, Act of Consecration, and Benediction with the Blessed Sacrament."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9fa5048bfc4d57e44e7300e7a72ebe6d3e8d1aaee62ccf5afdb0dcfbec24397c",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o15"
+        ],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "confession Fri 07:30-07:55 @st-paul-greenwich-ct",
+        "seed_said": "confession Fri 07:30 @st-paul-greenwich-ct",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "f1352183",
+              "page": 1,
+              "said": "CONFESSIONS Monday—Friday 7:30 AM"
+            }
+          ],
+          "why": "R1, POLICY Times: the standing box gives no end for weekday Confession. The 7:30-7:55 am line (p2) is inside the 'First Friday Devotion, Friday, December 4th' box and times only that first-Friday occurrence; under R40 it does not set an end for every Friday.",
+          "at": "2026-12-03T09:31:21Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "confession Sat 15:00 @st-paul-greenwich-ct",
+        "seed_said": "confession Sat 15:00-15:45 @st-paul-greenwich-ct",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "adoration Wed 16:00-18:45 @st-paul-greenwich-ct",
+        "seed_said": "adoration Wed 16:00-19:00 @st-paul-greenwich-ct",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "f1352183",
+              "page": 2,
+              "said": "Wednesday night Exposition of The Blessed Sacrament is from 4 PM to 7 PM, but please feel free to attend at any time. Benediction is at 6:45 PM each week."
+            }
+          ],
+          "why": "R1, POLICY Times: the bulletin states the end time, 7 PM; Benediction at 6:45 is the closing devotion inside that period (recorded in the note), not a new end. The website also says 4:00-7:00 PM.",
+          "at": "2026-12-03T09:31:00Z"
+        }
+      }
+    ]
+  }
+}

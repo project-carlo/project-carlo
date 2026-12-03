@@ -1,0 +1,1253 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-stephen-trumbull",
+  "status": "approved",
+  "as_of": "2026-11-29T17:16:51Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T04:06:50Z",
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:26Z",
+  "summary": "One church (St. Stephen, Trumbull). All three bulletins (Nov 15, 22, 29; image-only pages) print the same p2 schedule box: Sat 5:15 PM, Sun 7:30/9:30/11:30, Mon-Fri 9:00 AM, Friday Adoration 8 AM-7 PM, Confession Fri 8:15-8:45 AM and Sat 3:30-4:30 PM. No open questions; no Immaculate Conception times printed yet.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+      "fetched_at": "2026-11-29T17:16:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e11f7ade9fa60b7d5bb3a4e40b49a545975921d4673db425469c2e3abf273550",
+      "fetched_at": "2026-11-24T00:16:15Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "82184b104e1df1755a508c5c6079d58db6d88cab66d47094dfb3f9a804a04018",
+      "fetched_at": "2026-11-15T16:34:15Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+      "bulletins": [
+        "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+        "e11f7ade9fa60b7d5bb3a4e40b49a545975921d4673db425469c2e3abf273550",
+        "82184b104e1df1755a508c5c6079d58db6d88cab66d47094dfb3f9a804a04018"
+      ],
+      "cached": false,
+      "cost_usd": 0.002802,
+      "at": "2026-12-03T04:09:54.220147+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Mass Schedule Saturday 5:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Mass Schedule Saturday 5:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Mass Schedule Saturday 5:15 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 5:15 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Schedule box of all three bulletins read; the intentions list Saturday 5:15 PM each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Mass Schedule Sunday 7:30, 9:30, 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Mass Schedule Sunday 7:30, 9:30, 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Mass Schedule Sunday 7:30, 9:30, 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 7:30, 9:30, 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Schedule box of all three bulletins read; the intentions match. The Dec 6 11:30 'Anniversary Celebration' and the 2nd/4th-Sunday 9:30 'Family Mass' are occasions at regular Masses (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Mass Schedule Sunday 7:30, 9:30, 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Mass Schedule Sunday 7:30, 9:30, 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Mass Schedule Sunday 7:30, 9:30, 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 7:30, 9:30, 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Schedule box of all three bulletins read; the intentions match. The Dec 6 11:30 'Anniversary Celebration' and the 2nd/4th-Sunday 9:30 'Family Mass' are occasions at regular Masses (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Mass Schedule Sunday 7:30, 9:30, 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Mass Schedule Sunday 7:30, 9:30, 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Mass Schedule Sunday 7:30, 9:30, 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 7:30, 9:30, 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Schedule box of all three bulletins read; the intentions match. The Dec 6 11:30 'Anniversary Celebration' and the 2nd/4th-Sunday 9:30 'Family Mass' are occasions at regular Masses (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Schedule box of all three bulletins read; each weekday's intentions give 9:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Schedule box of all three bulletins read; each weekday's intentions give 9:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Schedule box of all three bulletins read; each weekday's intentions give 9:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Schedule box of all three bulletins read; each weekday's intentions give 9:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass Schedule box of all three bulletins read; each weekday's intentions give 9:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Adoration - Fridays 8:00 am to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Adoration - Fridays 8:00 am to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Adoration - Fridays 8:00 am to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 6,
+          "said": "We need adorers for each hour of the day. The winter schedule is 8:00 am to 7:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 6,
+          "said": "We need adorers for each hour of the day. The winter schedule is 8:00 am to 7:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 6,
+          "said": "We need adorers for each hour of the day. The winter schedule is 8:00 am to 7:00 pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Adoration - Fridays 8:00 am to 7:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 schedule box of all three bulletins. p6 calls 8-7 'the winter schedule' without months, so no season (R15). Its 'every Friday, except for Holy Days and Holidays' is about adorers' commitments and pins no date, so no cancellation is recorded (POLICY, Dates; R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "08:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Reconciliation Friday at 8:15-8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Reconciliation Friday at 8:15-8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Reconciliation Friday at 8:15-8:45 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday at 8:15-8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stephen-trumbull",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Reconciliation Saturday 3:30-4:30 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11f7ade",
+          "page": 2,
+          "said": "Reconciliation Saturday 3:30-4:30 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "82184b10",
+          "page": 2,
+          "said": "Reconciliation Saturday 3:30-4:30 pm or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 3:30-4:30 pm or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Saturday 3:30-4:30 pm or by appointment"
+        }
+      ],
+      "rationale": "R26: Confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "Rosary is prayed weekdays at 8:30 am"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "951cd9fb",
+          "page": 2,
+          "said": "no Immaculate Conception (Dec 8) Mass times in Mass Intentions or Coming This Week"
+        }
+      ],
+      "rationale": "POLICY, Dates: none of the three issues prints holy-day times or names Dec 8 (Immaculate Conception), so nothing is recorded; unlike st-mark-stratford s37, where the bulletin printed the holy-day times and named Dec 8. Update mode will read the issue that gives them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c7bed83d6725771b73951cad19c61bc3",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T04:09:54.220147+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "951cd9fb7018da87c4806eb530ba4ee4b875c96df054f74802ceaea7ef57c0ce",
+        "fetched_at": "2026-11-29T17:16:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e11f7ade9fa60b7d5bb3a4e40b49a545975921d4673db425469c2e3abf273550",
+        "fetched_at": "2026-11-24T00:16:15Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "82184b104e1df1755a508c5c6079d58db6d88cab66d47094dfb3f9a804a04018",
+        "fetched_at": "2026-11-15T16:34:15Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002802,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 5:15 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 5:15 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday 5:15 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 7:30, 9:30, 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 7:30, 9:30, 11:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday 7:30, 9:30, 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 7:30, 9:30, 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 7:30, 9:30, 11:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday 7:30, 9:30, 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 7:30, 9:30, 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 7:30, 9:30, 11:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday 7:30, 9:30, 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "08:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday at 8:15-8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday at 8:15-8:45 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Friday at 8:15-8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 3:30-4:30 pm or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 3:30-4:30 pm or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday 3:30-4:30 pm or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-stephen-trumbull",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Adoration - Fridays 8:00 am to 7:00 pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "The winter schedule is 8:00 am to 7:00 pm. Please note that you are committing to spend an hour with the Lord every Friday, except for Holy Days and Holidays."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Adoration - Fridays 8:00 am to 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "visit our own Adoration Chapel on Friday:"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "The winter schedule is 8:00 am to 7:00 pm. Please note that you are committing to spend an hour with the Lord every Friday, except for Holy Days and Holidays."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Adoration - Fridays 8:00 am to 7:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "The winter schedule is 8:00 am to 7:00 pm. Please note that you are committing to spend an hour with the Lord every Friday, except for Holy Days and Holidays."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "307e98bbf5148df0f203aa84b408cad16c83beb71e7b254739d65feba4dc9718",
+    "differences": []
+  }
+}

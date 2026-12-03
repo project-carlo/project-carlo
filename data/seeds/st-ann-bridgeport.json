@@ -1,0 +1,2495 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-ann-bridgeport",
+  "status": "approved",
+  "as_of": "2026-11-29T17:15:58Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:18:07Z",
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:04Z",
+  "summary": "One church, St. Ann (Black Rock). The p1 schedule box is identical in all three bulletins (Nov 15, 22, 29): weekend, weekday, Wed Spanish Mass, weekday Confession during the 8:30-9:00 Adoration, Sat Confession; Friday 7pm Rosary with Exposition every week. Dated: Immaculate Conception 7pm (Dec 8), Guadalupe Masses Dec 11 11pm and Dec 12 9am. Open: the Dec 5 8:45 AM Cursillo Mass seen only in the intentions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+      "fetched_at": "2026-11-29T17:15:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "388e163d73c18ad0747319f4250b39e7e0a18a1e09deb642a298f742e584ccce",
+      "fetched_at": "2026-11-24T00:15:15Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "633de6366fb6c0c7a0d86b8fecb0b046304b4ee98c473b42351da9fb6e6957a4",
+      "fetched_at": "2026-11-15T16:32:08Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+      "bulletins": [
+        "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+        "388e163d73c18ad0747319f4250b39e7e0a18a1e09deb642a298f742e584ccce",
+        "633de6366fb6c0c7a0d86b8fecb0b046304b4ee98c473b42351da9fb6e6957a4"
+      ],
+      "cached": false,
+      "cost_usd": 0.003248,
+      "at": "2026-12-03T03:20:39.451482+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Saturday Vigil | 4:00 pm (english)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Saturday Vigil | 4:00 pm (english)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Saturday Vigil | 4:00 pm (english)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil | 4:00 pm (english)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three bulletins read; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three bulletins read; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three bulletins read; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three bulletins read; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday | Tuesday | 8:00 am (Eng)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of all three bulletins read; intentions list each weekday 8:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday | Tuesday | 8:00 am (Eng)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of all three bulletins read; intentions list each weekday 8:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday | 8:00am (Eng)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of all three bulletins read; intentions list each weekday 8:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday | Friday 8:00 am (Eng)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of all three bulletins read; intentions list each weekday 8:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Monday | Tuesday | 8:00 am (Eng) / Wednesday | 8:00am (Eng) / Thursday | Friday 8:00 am (Eng)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday | Friday 8:00 am (Eng)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of all three bulletins read; intentions list each weekday 8:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Wednesday | 8:00am (Eng) 6:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Wednesday | 8:00am (Eng) 6:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Wednesday | 8:00am (Eng) 6:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 5,
+          "said": "6:00pm Misa en espanol y grupo de Oracion"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:00 pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Weekday Masses box of all three bulletins read; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannblackrock.com/",
+          "said": "Confession: Weekdays Available only during Adoration time 8:30am - 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 8:30am—9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession box of all three bulletins read; same hours as the weekday Adoration, and the website says confession is during Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannblackrock.com/",
+          "said": "Confession: Weekdays Available only during Adoration time 8:30am - 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 8:30am—9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession box of all three bulletins read; same hours as the weekday Adoration, and the website says confession is during Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannblackrock.com/",
+          "said": "Confession: Weekdays Available only during Adoration time 8:30am - 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 8:30am—9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession box of all three bulletins read; same hours as the weekday Adoration, and the website says confession is during Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannblackrock.com/",
+          "said": "Confession: Weekdays Available only during Adoration time 8:30am - 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 8:30am—9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession box of all three bulletins read; same hours as the weekday Adoration, and the website says confession is during Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Confession Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannblackrock.com/",
+          "said": "Confession: Weekdays Available only during Adoration time 8:30am - 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 8:30am—9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession box of all three bulletins read; same hours as the weekday Adoration, and the website says confession is during Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Saturday 3:15PM-3:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Saturday 3:15PM-3:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Saturday 3:15PM-3:50 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 3:15PM-3:50 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 8:30am—9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Eucharistic Adoration box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 8:30am—9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Eucharistic Adoration box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 8:30am—9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Eucharistic Adoration box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 8:30am—9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Eucharistic Adoration box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 1,
+          "said": "Eucharistic Adoration Monday—Friday 8:30am—9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday 8:30am—9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Eucharistic Adoration box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual Rosary with Exposition"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 3,
+          "said": "EVERY FRIDAY 7:00pm IN ST. ANN CHURCH ... BILINGUAL ROSARY WITH EXPOSITION & ADORATION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 5,
+          "said": "7:00PM Bilingual Rosary and Exposition"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 4,
+          "said": "TODOS LOS VIERNES ... Exposición y Adoracion al Santísimo Sacramento Con el rezo del Rosario las 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 4,
+          "said": "TODOS LOS VIERNES ... Exposición y Adoracion al Santísimo Sacramento Con el rezo del Rosario las 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “EVERY FRIDAY 7:00pm IN ST. ANN CHURCH ALL ARE WELCOME TO ATTEND BILINGUAL ROSARY WITH EXPOSITION & ADORATION”"
+        }
+      ],
+      "rationale": "R1: weekly ('every Friday') Exposition and Adoration in the church, in all three bulletins; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, bilingual"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 3,
+          "said": "Solemnity of the Immaculate Conception ... MASS TIMES: TUESDAY DECEMBER 8 at 8:00am in English and 7:00pm Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 3,
+          "said": "TUESDAY DECEMBER 8 at 8:00am in English and 7:00pm Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 3,
+          "said": "TUESDAY DECEMBER 8 at 8:00am in English and 7:00pm Bilingual"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “TUESDAY DECEMBER 8 at 8:00am in English and 7:00pm Bilingual”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule, dated, after as_of. The 8:00am is the weekly Tuesday Mass (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 3,
+          "said": "Mass & Mañanitas for Our Lady of Guadalupe Mass: FRIDAY, December 11, 11:00 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 3,
+          "said": "Mass: FRIDAY, December 11, 11:00 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "633de636",
+          "page": 3,
+          "said": "Mass: FRIDAY, December 11, 11:00 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Mass: FRIDAY, December 11, 11:00 PM.”"
+        }
+      ],
+      "rationale": "R1, R16: dated feast Mass in the church, printed in all three bulletins, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, bilingual"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 3,
+          "said": "Join us to commemorate this tradition with a Mass December 12 at 9am Bilingual Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Join us to commemorate this tradition with a Mass December 12 at 9am Bilingual Mass.”"
+        }
+      ],
+      "rationale": "R1, R16: dated feast Mass outside the weekly schedule (no Saturday morning Mass in the schedule box), after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "388e163d",
+          "page": 5,
+          "said": "THU. NOV. 26 THANKSGIVING DAY 9:00am"
+        }
+      ],
+      "rationale": "R16: dated Thanksgiving Mass before as_of (2026-11-29).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 1,
+          "said": "Or Call for an appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Cursillo monthly Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6f0eb9e2",
+          "page": 5,
+          "said": "SAT. DEC. 5 Vigil, SECOND SUNDAY OF ADVENT 8:45am Isabel Tonacatl (living)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stannblackrock.com/",
+          "said": "[calendar, Nov 7] 8:45am Misa de Cursillos de Cristiandad de Bridgeport Hora Apostolica Mensual"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+          "page": 5,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p5 “SAT. DEC. 5 8:45am Isabel Tonacatl (living)”"
+        }
+      ],
+      "rationale": "R30: printed only in the newest bulletin's intentions, not in the schedule box; the website calendar shows the same 8:45 Saturday Mass on Nov 7 as the monthly Cursillo Mass. Whether a Cursillo group Mass is open to all is POLICY's judgment call (public/private). Leaning dated include: the bulletin gives it a Mass intention like any parish Mass and does not limit it; not weekly because no bulletin names the week (POLICY rule 2).",
+      "question": "Add the Saturday Dec 5 8:45 AM Mass (monthly Cursillo Mass)?",
+      "options": [
+        {
+          "label": "Dated Dec 5, 8:45 AM",
+          "entry": {
+            "church_slug": "st-ann-bridgeport",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "08:45",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Cursillo monthly Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Weekly, first Saturdays 8:45 AM",
+          "entry": {
+            "church_slug": "st-ann-bridgeport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:45",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Cursillo monthly Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:35:04Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f36cca84c3c3ef5be3b2ac126a1f069f",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T03:20:39.451482+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "6f0eb9e27070104bfd2af107c038fc1bc840394a4a753cdfc1b10e0372cc02d1",
+        "fetched_at": "2026-11-29T17:15:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "388e163d73c18ad0747319f4250b39e7e0a18a1e09deb642a298f742e584ccce",
+        "fetched_at": "2026-11-24T00:15:15Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "633de6366fb6c0c7a0d86b8fecb0b046304b4ee98c473b42351da9fb6e6957a4",
+        "fetched_at": "2026-11-15T16:32:08Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003248,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil | 4:00 pm (english)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil | 4:00 pm (english)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil | 4:00 pm (english)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 8:30 am (eng) , 9:45am (eng), 12:00pm (spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday | Tuesday | 8:00 am (Eng)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday | Tuesday | 8:00 am (Eng)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday | Tuesday | 8:00 am (Eng)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday | Tuesday | 8:00 am (Eng)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday | Tuesday | 8:00 am (Eng)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday | Tuesday | 8:00 am (Eng)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday | 8:00am (Eng)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday | 8:00am (Eng)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday | 8:00am (Eng)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:00 pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday | Friday 8:00 am (Eng)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday | Friday 8:00 am (Eng)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday | Friday 8:00 am (Eng)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday | Friday 8:00 am (Eng)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday | Friday 8:00 am (Eng)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday | Friday 8:00 am (Eng)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": "15:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 3:15PM-3:50 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 3:15PM-3:50 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 3:15PM-3:50 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday 8:30am—9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual Rosary",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "EVERY FRIDAY 7:00pm IN ST. ANN CHURCH ALL ARE WELCOME TO ATTEND BILINGUAL ROSARY WITH EXPOSITION & ADORATION"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "EVERY FRIDAY 7:00pm IN ST. ANN CHURCH ALL ARE WELCOME TO ATTEND BILINGUAL ROSARY WITH EXPOSITION & ADORATION"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "EVERY FRIDAY 7:00pm IN ST. ANN CHURCH ALL ARE WELCOME TO ATTEND BILINGUAL ROSARY WITH EXPOSITION & ADORATION"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "SAT. DEC. 5 8:45am Isabel Tonacatl (living)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "TUESDAY DECEMBER 8 at 8:00am in English and 7:00pm Bilingual"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "TUESDAY DECEMBER 8 at 8:00am in English and 7:00pm Bilingual"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "TUESDAY DECEMBER 8 at 8:00am in English and 7:00pm Bilingual"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "23:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Mass: FRIDAY, December 11, 11:00 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Mass & Mañanitas for Our Lady of Guadalupe FRIDAY, December 11, 11:00 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Mass & Mañanitas for Our Lady of Guadalupe FRIDAY, December 11, 11:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-ann-bridgeport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Join us to commemorate this tradition with a Mass December 12 at 9am Bilingual Mass."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Join us to commemorate this tradition with a Mass December 12 at 9am Bilingual Mass."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Join us to commemorate this tradition with a Mass December 12 at 9am Bilingual Mass."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "ecc773c5404c7c6b41e8847f43a5535648eb06db0b184e8ddb852546f0776634",
+    "differences": []
+  }
+}

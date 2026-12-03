@@ -1,0 +1,1215 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-fatima-bridgeport",
+  "status": "approved",
+  "as_of": "2026-11-29T17:58:50Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:12:38Z",
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:00Z",
+  "summary": "One church, bulletins in Portuguese and English. The schedule box is identical in all three issues (Nov 15, 22, 29): Sat 6 PM vigil, Sun 8, 9:30, 11; Mon-Thu 6:45 PM, Fri 8 AM; Confession Sat 5-6 PM and Fri 8:30-9:30 AM; Wednesday Holy Hour 12-1 PM. The generic Holy Days times are left out since no issue names Dec 8. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+      "fetched_at": "2026-11-29T17:58:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "db7ce09590e0c3f1d64072ccfc6dada08e950793d41ba489fcefe8782bf5b808",
+      "fetched_at": "2026-11-24T00:19:24Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6687c9b18df443ec503693bfd1cd0fd367cb8ff8fb138baf27f62fc98071db7e",
+      "fetched_at": "2026-11-15T16:58:16Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+      "bulletins": [
+        "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+        "db7ce09590e0c3f1d64072ccfc6dada08e950793d41ba489fcefe8782bf5b808",
+        "6687c9b18df443ec503693bfd1cd0fd367cb8ff8fb138baf27f62fc98071db7e"
+      ],
+      "cached": false,
+      "cost_usd": 0.004178,
+      "at": "2026-12-03T03:14:14.287421+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Saturday Vigil Mass - Sábado Vespertina 6:00 p.m. - Português"
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Saturday Vigil Mass - Sábado Vespertina 6:00 p.m. - Português"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Saturday Vigil Mass - Sábado Vespertina 6:00 p.m. - Português"
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass - Sábado Vespertina\n6:00 p.m. - Português”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Sunday - Domingo 8:00 a.m. - Português"
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Sunday - Domingo 8:00 a.m. - Português"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Sunday - Domingo 8:00 a.m. - Português"
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - Domingo\n8:00 a.m. - Português”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Sunday - Domingo 9:30 a.m. - Português"
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Sunday - Domingo 9:30 a.m. - Português"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Sunday - Domingo 9:30 a.m. - Português"
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - Domingo\n9:30 a.m. - Português”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Sunday - Domingo 11:00 a.m. - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Sunday - Domingo 11:00 a.m. - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Sunday - Domingo 11:00 a.m. - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - Domingo\n11:00 a.m. - English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Segunda-feira - Quinta-feira: 6:45 p.m.”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives Monday-Thursday 6:45 p.m.; each week's intentions list 6:45 p.m. Missa Mon-Thu.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Segunda-feira - Quinta-feira: 6:45 p.m.”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives Monday-Thursday 6:45 p.m.; each week's intentions list 6:45 p.m. Missa Mon-Thu.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Segunda-feira - Quinta-feira: 6:45 p.m.”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives Monday-Thursday 6:45 p.m.; each week's intentions list 6:45 p.m. Missa Mon-Thu.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Monday - Friday Segunda-feira - Quinta-feira: 6:45 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Segunda-feira - Quinta-feira: 6:45 p.m.”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives Monday-Thursday 6:45 p.m.; each week's intentions list 6:45 p.m. Missa Mon-Thu.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Sexta-feira: 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Sexta-feira: 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Sexta-feira: 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sexta-feira: 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the Friday intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Confessions - Confissões • Saturday - Sábado 5:00 p.m. - 6:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Confessions - Confissões • Saturday - Sábado 5:00 p.m. - 6:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Confessions - Confissões • Saturday - Sábado 5:00 p.m. - 6:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - Sábado\n5:00 p.m. - 6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "•Friday - Sexta-feira 8:30 a.m. - 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "•Friday - Sexta-feira 8:30 a.m. - 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "•Friday - Sexta-feira 8:30 a.m. - 9:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday - Sexta-feira\n8:30 a.m. - 9:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Holy Hour - Hora Santa: •12:00 p.m. Every Wednesday - Toda Quarta-feira."
+        },
+        {
+          "source": "agent",
+          "bulletin": "db7ce095",
+          "page": 1,
+          "said": "Holy Hour - Hora Santa: •12:00 p.m. Every Wednesday - Toda Quarta-feira."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6687c9b1",
+          "page": 1,
+          "said": "Holy Hour - Hora Santa: •12:00 p.m. Every Wednesday - Toda Quarta-feira."
+        },
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 2,
+          "said": "Quarta-Feira, 02 de Dezembro •12:00 p.m. – 1:00 p.m. Hora Santa."
+        },
+        {
+          "source": "c1",
+          "bulletin": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00 p.m. Every Wednesday - Toda Quarta-feira.”"
+        }
+      ],
+      "rationale": "R1, POLICY What to extract: a Holy Hour is Adoration; the box gives 12:00 every Wednesday and each issue's intentions give 12:00-1:00 p.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Or by appointment - Por agendamento."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy day"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "925ef64c",
+          "page": 1,
+          "said": "Holy Days - Dias Santos 12:00 p.m. - English 6:45 p.m. - Português"
+        }
+      ],
+      "rationale": "R24, POLICY Dates: the generic Holy Days line pins down no date, and none of the three issues names December 8 or the Immaculate Conception, so no dated holy-day Mass can be recorded (cf. precedent st-joseph-shelton s18, st-lawrence-shelton s16). The 6:45 p.m. on Tuesday Dec 8 is the weekly Tuesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e2823e50302723a502d3818b630bf456",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T03:14:14.287421+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "925ef64c48d246d06cb51ca439366d5c4830e47648bcd8adf2872244860cfdd9",
+        "fetched_at": "2026-11-29T17:58:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "db7ce09590e0c3f1d64072ccfc6dada08e950793d41ba489fcefe8782bf5b808",
+        "fetched_at": "2026-11-24T00:19:24Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "6687c9b18df443ec503693bfd1cd0fd367cb8ff8fb138baf27f62fc98071db7e",
+        "fetched_at": "2026-11-15T16:58:16Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004178,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass - Sábado Vespertina\n6:00 p.m. - Português"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass - Sábado Vespertina\n6:00 p.m. - Português"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil Mass - Sábado Vespertina\n6:00 p.m. - Português"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - Domingo\n8:00 a.m. - Português"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - Domingo\n8:00 a.m. - Português"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - Domingo\n8:00 a.m. - Português"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - Domingo\n9:30 a.m. - Português"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - Domingo\n9:30 a.m. - Português"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - Domingo\n9:30 a.m. - Português"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - Domingo\n11:00 a.m. - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - Domingo\n11:00 a.m. - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - Domingo\n11:00 a.m. - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Segunda-feira - Quinta-feira: 6:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sexta-feira: 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sexta-feira: 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sexta-feira: 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - Sábado\n5:00 p.m. - 6:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - Sábado\n5:00 p.m. - 6:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday - Sábado\n5:00 p.m. - 6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday - Sexta-feira\n8:30 a.m. - 9:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday - Sexta-feira\n8:30 a.m. - 9:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday - Sexta-feira\n8:30 a.m. - 9:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-bridgeport",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00 p.m. Every Wednesday - Toda Quarta-feira."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00 p.m. Every Wednesday - Toda Quarta-feira."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:00 p.m. Every Wednesday - Toda Quarta-feira."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "68145ceb7a16c7e7fc9267f5b0d60bd2863e9e4f5852c771ec88d1d0290e8e2d",
+    "differences": []
+  }
+}

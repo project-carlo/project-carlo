@@ -1,0 +1,1542 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-fatima-wilton",
+  "status": "approved",
+  "as_of": "2026-11-29T17:58:38Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:24:36Z",
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:08Z",
+  "summary": "One church. Weekend (Sat 8:00 and 4:30, Sun 8:00, 9:30, 11:00, 4:30), weekday (M/W/F 9:00, Tu/Th 12:15) and Saturday 3:30 Confession agree in all three issues; First Friday Adoration starts after the 9 AM Mass. Dated: Immaculate Conception Dec 8 9:00 AM and the 4:00 PM Christmas Eve pageant Mass. Open: the Dec 7 5:30 vigil, printed as 'Monday, Nov. 7'.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+      "fetched_at": "2026-11-29T17:58:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c0c7a23b540d88fd2f5a727e881a32cd70b8b5d96acef93e70797daaa71712a0",
+      "fetched_at": "2026-11-24T00:19:16Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c54ae2c5ddacadc95e6745e4e2d9cff28959fd3eb60e89a3c9c7d4fe4a5c0bf1",
+      "fetched_at": "2026-11-15T16:58:05Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+      "bulletins": [
+        "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+        "c0c7a23b540d88fd2f5a727e881a32cd70b8b5d96acef93e70797daaa71712a0",
+        "c54ae2c5ddacadc95e6745e4e2d9cff28959fd3eb60e89a3c9c7d4fe4a5c0bf1"
+      ],
+      "cached": false,
+      "cost_usd": 0.006702,
+      "at": "2026-12-03T03:28:42.303988+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday 8 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday 8 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday 8 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "Saturday Dec. 5 PH 8 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "Saturday 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "Saturday 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "Saturday 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "Saturday Dec. 5 VP 4:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "Sunday 8 a.m. Children's 9:30 a.m. Choir 11 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "Sunday 8 a.m. Children's 9:30 a.m. Choir 11 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "Sunday 8 a.m. Children's 9:30 a.m. Choir 11 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "Sunday Dec. 6 PH 8 a.m., PH 9:30 a.m., VP 11 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "Sunday 8 a.m. Children's 9:30 a.m. Choir 11 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "Sunday 8 a.m. Children's 9:30 a.m. Choir 11 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "Sunday 8 a.m. Children's 9:30 a.m. Choir 11 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "Sunday Dec. 6 PH 8 a.m., PH 9:30 a.m., VP 11 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Children’s 9:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "Sunday 8 a.m. Children's 9:30 a.m. Choir 11 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "Sunday 8 a.m. Children's 9:30 a.m. Choir 11 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "Sunday 8 a.m. Children's 9:30 a.m. Choir 11 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "Sunday Dec. 6 PH 8 a.m., PH 9:30 a.m., VP 11 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Choir 11 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "Teen 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "Teen 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "Teen 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "Sunday Dec. 6 ... VP 4:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Teen 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: the p1 weekend box lists Teen 4:30 p.m. after the Sunday Masses; every issue's intentions place a 4:30 p.m. Mass on Sunday as well as Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "Monday-Wednesday-Friday: 9a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "Monday-Wednesday-Friday: 9a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "Monday-Wednesday-Friday: 9a.m. Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Wednesday-Friday: 9a.m. Mass”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "Monday-Wednesday-Friday: 9a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "Monday-Wednesday-Friday: 9a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "Monday-Wednesday-Friday: 9a.m. Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Wednesday-Friday: 9a.m. Mass”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "Monday-Wednesday-Friday: 9a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "Monday-Wednesday-Friday: 9a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "Monday-Wednesday-Friday: 9a.m. Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Wednesday-Friday: 9a.m. Mass”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "Tuesday- Thursday 12:15 pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "Tuesday- Thursday 12:15 pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "Tuesday- Thursday 12:15 pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday- Thursday 12:15 pm Mass”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "Tuesday- Thursday 12:15 pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "Tuesday- Thursday 12:15 pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "Tuesday- Thursday 12:15 pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday- Thursday 12:15 pm Mass”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 1,
+          "said": "CONFESSIONS Saturday 3:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0c7a23b",
+          "page": 1,
+          "said": "CONFESSIONS Saturday 3:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 1,
+          "said": "CONFESSIONS Saturday 3:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS Saturday 3:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues; no end time given, so none recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Downstairs; after the 9:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "First Friday Adoration of the Blessed Eucharist will be on Friday, Dec. 4. Both daytime and nocturnal adorations are downstairs and start after the 9 a.m. Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 5,
+          "said": "Adoration: Daytime & Nighttime: (ministry list)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Friday Adoration of the Blessed Eucharist will be on Friday, Dec. 4. Both daytime and nocturnal adorations are downstairs and start after the 9 a.m. Mass.”"
+        }
+      ],
+      "rationale": "R1, R10: a named First Friday service (POLICY rule 2, weekly with weeks_of_month); it starts after the weekday 9:00 AM Mass, so 9:30 AM. No end time is printed (nocturnal adoration runs into the night), so none is recorded. Downstairs is within the church (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "December 8th is the Feast of the Immaculate Conception of Mary ... Tuesday, Dec. 8 the Masses are 9 am and 12:15pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “The Mass on Monday, Nov. 7 (vigil) is 5:30 and Tuesday, Dec. 8 the Masses are 9 am and 12:15pm.”"
+        }
+      ],
+      "rationale": "R1, R16: holy day Mass outside the weekly schedule, dated by the bulletin. The 12:15 PM is the weekly Tuesday Mass (POLICY rule 6), so no separate slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "The Mass on Monday, Nov. 7 (vigil) is 5:30 and Tuesday, Dec. 8 the Masses are 9 am and 12:15pm."
+        }
+      ],
+      "rationale": "R30/R31: the printed date 'Nov. 7' is a typo: Nov 7, 2026 is a Saturday and already past, while the vigil of Tuesday Dec 8 is Monday Dec 7. '5:30' has no am/pm, but an evening vigil is meant. Leaning include, per precedent st-mark-stratford s37 (holy-day vigil included where its Dec 7 date is implied rather than printed).",
+      "question": "Add the Immaculate Conception vigil Mass, Monday Dec 7 at 5:30 PM? The bulletin prints 'Monday, Nov. 7 (vigil)'.",
+      "options": [
+        {
+          "label": "Mon Dec 7 5:30 PM",
+          "entry": {
+            "church_slug": "our-lady-of-fatima-wilton",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "17:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:35:08Z"
+      }
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; children's pageant"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 5,
+          "said": "The first rehearsal for the children participating in the Pageant at the 4:00 Mass on Christmas Eve will be held on Monday, December14"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c54ae2c5",
+          "page": 5,
+          "said": "All registrations for participation in the Pageant at the 4:00 Christmas Eve Mass are due by November 19."
+        },
+        {
+          "source": "c1",
+          "bulletin": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “The first rehearsal for the children participating in the Pageant at the 4:00 Mass on Christmas Eve will be held on Monday, December 14, from 4:30 to 5:30 in the church.”"
+        }
+      ],
+      "rationale": "R1, R3, R16: Christmas Eve pins Dec 24; printed in two issues as the 4:00 Christmas Eve Mass, an evening pageant Mass (rehearsals 4:30-5:30 pm), so 4:00 PM. The full Christmas schedule is not yet printed; update mode will add the rest.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Nicholas visit"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 5,
+          "said": "Join us for a visit at the 9:30 Mass from St. Nicholas on Dec. 6"
+        }
+      ],
+      "rationale": "POLICY rule 7: a special occasion at the regular Sunday 9:30 AM Mass; only the weekly slot is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "All are welcome to join in to say the Rosary and Divine Mercy daily after each Mass ... Monday - Friday at 3 pm an informal Rosary"
+        }
+      ],
+      "rationale": "R24: Rosary and Divine Mercy are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8a121ebc",
+          "page": 2,
+          "said": "Save the date for the Taizé Prayer Service ... Sunday Dec. 13 at 7p.m."
+        }
+      ],
+      "rationale": "R24: a Taizé prayer service is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "052177966f83dca90781c1b11a135220",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T03:28:42.303988+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "8a121ebcf2cf3a1a496d378781083b6029803444f3930f4262f80b810ce65f8a",
+        "fetched_at": "2026-11-29T17:58:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c0c7a23b540d88fd2f5a727e881a32cd70b8b5d96acef93e70797daaa71712a0",
+        "fetched_at": "2026-11-24T00:19:16Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "c54ae2c5ddacadc95e6745e4e2d9cff28959fd3eb60e89a3c9c7d4fe4a5c0bf1",
+        "fetched_at": "2026-11-15T16:58:05Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006702,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Children’s Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Children’s 9:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Children’s 9:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Children’s 9:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Choir Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Choir 11 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Choir 11 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Choir 11 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Teen Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Teen 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Teen 4:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Teen 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Wednesday-Friday: 9a.m. Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Wednesday-Friday: 9a.m. Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Wednesday-Friday: 9a.m. Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Wednesday-Friday: 9a.m. Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Wednesday-Friday: 9a.m. Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Wednesday-Friday: 9a.m. Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Wednesday-Friday: 9a.m. Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Wednesday-Friday: 9a.m. Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Wednesday-Friday: 9a.m. Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday- Thursday 12:15 pm Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday- Thursday 12:15 pm Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday- Thursday 12:15 pm Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday- Thursday 12:15 pm Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday- Thursday 12:15 pm Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday- Thursday 12:15 pm Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS Saturday 3:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS Saturday 3:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS Saturday 3:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Downstairs",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Friday Adoration of the Blessed Eucharist will be on Friday, Dec. 4. Both daytime and nocturnal adorations are downstairs and start after the 9 a.m. Mass."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "The Mass on Monday, Nov. 7 (vigil) is 5:30 and Tuesday, Dec. 8 the Masses are 9 am and 12:15pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-fatima-wilton",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "The first rehearsal for the children participating in the Pageant at the 4:00 Mass on Christmas Eve will be held on Monday, December 14, from 4:30 to 5:30 in the church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Assignment of roles for the Christmas Eve Pageant at the 4:00 Mass was sent to parents."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "1b1e0562e00060d7b6e07d94467e0102c102b816f46a4888d882a59d7aeeea4b",
+    "differences": []
+  }
+}

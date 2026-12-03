@@ -1,0 +1,1127 @@
+{
+  "schema_version": 1,
+  "parish_slug": "christ-the-king-trumbull",
+  "status": "approved",
+  "as_of": "2026-11-29T17:15:09Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:50:54Z",
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:19Z",
+  "summary": "One church. Weekend (Sat 5:00 PM, Sun 8:00 and 10:00 AM), weekday (Mon/Tue/Thu/Fri 9:00 AM, no Wednesday Mass), Monday 7-8 PM Adoration with Confession, and Saturday 4:00-4:45 PM Confession agree in all three issues (Nov 15, 22, 29) and their intentions. Holy-day Masses are 'consult bulletin' and no Immaculate Conception times are printed, so none are recorded. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+      "fetched_at": "2026-11-29T17:15:09Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2d016b1896cb3611f2323c1920f88834a32605b1d30aea22414b554db73acbe9",
+      "fetched_at": "2026-11-24T00:15:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5ee2ddb42c5b19a05ecd7a05544ac6a25cce6c9bbfa0c46f2e2016f86a00fde0",
+      "fetched_at": "2026-11-15T16:31:33Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+      "bulletins": [
+        "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+        "2d016b1896cb3611f2323c1920f88834a32605b1d30aea22414b554db73acbe9",
+        "5ee2ddb42c5b19a05ecd7a05544ac6a25cce6c9bbfa0c46f2e2016f86a00fde0"
+      ],
+      "cached": false,
+      "cost_usd": 0.005798,
+      "at": "2026-12-03T03:53:22.024585+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday | 5:00pm Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 3,
+          "said": "Saturday - December 5 5:00pm|"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d016b18",
+          "page": 1,
+          "said": "Saturday | 5:00pm Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ee2ddb4",
+          "page": 1,
+          "said": "Saturday | 5:00pm Vigil"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 5:00pm Vigil”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "Sunday | 8:00am, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 3,
+          "said": "Sunday - December 6 8:00am | ... 10:00am |"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d016b18",
+          "page": 1,
+          "said": "Sunday | 8:00am, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ee2ddb4",
+          "page": 1,
+          "said": "Sunday | 8:00am, 10:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 8:00am, 10:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "Sunday | 8:00am, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 3,
+          "said": "Sunday - December 6 8:00am | ... 10:00am |"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d016b18",
+          "page": 1,
+          "said": "Sunday | 8:00am, 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ee2ddb4",
+          "page": 1,
+          "said": "Sunday | 8:00am, 10:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 8:00am, 10:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 3,
+          "said": "Monday - November 30 9:00am ... Friday - December 4 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d016b18",
+          "page": 1,
+          "said": "Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ee2ddb4",
+          "page": 1,
+          "said": "Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues, matched by every week's intentions (Wednesday NO MASS each week).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 3,
+          "said": "Monday - November 30 9:00am ... Friday - December 4 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d016b18",
+          "page": 1,
+          "said": "Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ee2ddb4",
+          "page": 1,
+          "said": "Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues, matched by every week's intentions (Wednesday NO MASS each week).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 3,
+          "said": "Monday - November 30 9:00am ... Friday - December 4 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d016b18",
+          "page": 1,
+          "said": "Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ee2ddb4",
+          "page": 1,
+          "said": "Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues, matched by every week's intentions (Wednesday NO MASS each week).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 3,
+          "said": "Monday - November 30 9:00am ... Friday - December 4 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d016b18",
+          "page": 1,
+          "said": "Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ee2ddb4",
+          "page": 1,
+          "said": "Monday | 9:00am Tuesday | 9:00am Wednesday |NO MASS Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues, matched by every week's intentions (Wednesday NO MASS each week).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-trumbull",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "ADORATION Monday | 7:00pm-8:00pm except on civil holidays and holy days."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 3,
+          "said": "Come and adore Jesus at Christ the King Monday evenings 7:00-8:00pm (except on Holy Days & civil holidays) Confessions available"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d016b18",
+          "page": 1,
+          "said": "ADORATION Monday | 7:00pm-8:00pm except on civil holidays and holy days."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ee2ddb4",
+          "page": 1,
+          "said": "ADORATION Monday | 7:00pm-8:00pm except on civil holidays and holy days."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday | 7:00pm-8:00pm except on civil holidays and holy days.”"
+        }
+      ],
+      "rationale": "R1: standing weekly Adoration in all three issues. The holiday/holy-day exception names no date; no Monday in scope is announced as skipped, so no dated cancellation (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-trumbull",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "RECONCILIATION Monday | 7:00pm-8:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 3,
+          "said": "Monday evenings 7:00-8:00pm ... Confessions available; WEEKDAY CONFESSIONS AT-A-GLANCE Monday: Christ the King,Trumbull 7-8pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d016b18",
+          "page": 1,
+          "said": "RECONCILIATION Monday | 7:00pm-8:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ee2ddb4",
+          "page": 1,
+          "said": "RECONCILIATION Monday | 7:00pm-8:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “RECONCILIATION Monday | 7:00pm-8:00pm”"
+        }
+      ],
+      "rationale": "R1: the Reconciliation box gives the clock times in all three issues; p3 says confessions are available during Monday Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-trumbull",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "RECONCILIATION ... Saturday | 4:00pm - 4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d016b18",
+          "page": 1,
+          "said": "Saturday | 4:00pm - 4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ee2ddb4",
+          "page": 1,
+          "said": "Saturday | 4:00pm - 4:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “RECONCILIATION Saturday | 4:00pm - 4:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Reconciliation box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "Other | By Appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "HOLY DAY MASSES Consult bulletin for schedules"
+        }
+      ],
+      "rationale": "R26; POLICY, Dates: holy-day Masses say only 'Consult bulletin for schedules', and none of the three issues prints holy-day times or mentions the Immaculate Conception (Tue Dec 8). Unlike st-mark-stratford s37, whose bulletin printed the holy-day times and named Dec 8, there is nothing to record (as in st-joseph-shelton s18).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 3,
+          "said": "WEEKDAY CONFESSIONS AT-A-GLANCE ... Tuesday: St.Catherine of Siena, Trumbull 6-8pm; Wednesday: St. Pius X, Fairfield 7-8pm; Thursday: St. Theresa, Trumbull 6-8:30pm; Friday: St. Theresa, Trumbull 7:30-8am, 4:30-5:30pm"
+        }
+      ],
+      "rationale": "R22: confessions at other parishes' churches belong to those parishes; only the Monday Christ the King line is ours (recorded above).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2ab057b0",
+          "page": 1,
+          "said": "ROSARY Thirty minutes prior to all Masses."
+        }
+      ],
+      "rationale": "R24: the Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "83f1d49bc7830e540c87b45798189b24",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T03:53:22.024585+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2ab057b00c410dbc0a895158bcf47ad37a01b95bc0d1e760b006f3eccb2b685b",
+        "fetched_at": "2026-11-29T17:15:09Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "2d016b1896cb3611f2323c1920f88834a32605b1d30aea22414b554db73acbe9",
+        "fetched_at": "2026-11-24T00:15:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "5ee2ddb42c5b19a05ecd7a05544ac6a25cce6c9bbfa0c46f2e2016f86a00fde0",
+        "fetched_at": "2026-11-15T16:31:33Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005798,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "christ-the-king-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 5:00pm Vigil"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 5:00pm Vigil"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 5:00pm Vigil"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "christ-the-king-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 8:00am, 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 8:00am, 10:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 8:00am, 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "christ-the-king-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 8:00am, 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 8:00am, 10:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 8:00am, 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "christ-the-king-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "christ-the-king-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "christ-the-king-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "christ-the-king-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "christ-the-king-trumbull",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "RECONCILIATION Monday | 7:00pm-8:00pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Come and adore Jesus at Christ the King Monday evenings 7:00-8:00pm (except on Holy Days & civil holidays) Confessions available"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "RECONCILIATION Monday | 7:00pm-8:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Come and adore Jesus at Christ the King Monday evenings 7:00-8:00pm (except on Holy Days & civil holidays) Confessions available"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "RECONCILIATION Monday | 7:00pm-8:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Come and adore Jesus at Christ the King Monday evenings 7:00-8:00pm (except on Holy Days & civil holidays) Confessions available"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "christ-the-king-trumbull",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "RECONCILIATION Saturday | 4:00pm - 4:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "RECONCILIATION Saturday | 4:00pm - 4:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "RECONCILIATION Saturday | 4:00pm - 4:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "christ-the-king-trumbull",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday | 7:00pm-8:00pm except on civil holidays and holy days."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday | 7:00pm-8:00pm except on civil holidays and holy days."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday | 7:00pm-8:00pm except on civil holidays and holy days."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "524441175f06bdf756a8ad3c770fdcab222445a0ead12f43a6a182bdef07f105",
+    "differences": []
+  }
+}

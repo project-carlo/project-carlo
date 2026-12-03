@@ -1,0 +1,1222 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-philip-norwalk",
+  "status": "approved",
+  "as_of": "2026-11-29T17:16:43Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T08:05:28Z",
+  "reviewer": "agent:seed-review@2079e87ffe75",
+  "approved_at": "2026-12-03T08:57:05Z",
+  "summary": "One church. Weekend and weekday Masses and Saturday 4:00-4:30 Confession agree in all three issues (Nov 15-29) and on the website. Open: First Friday Adoration 8 AM-1 PM 'in the Chapel' (time only on the website; chapel location not stated), with December's moved from Dec 4 to Dec 11.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+      "fetched_at": "2026-11-29T17:16:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "66572c8c43251795df5a9b8da92c5fae2b5d09d0fc798de04a593f2589f9aa76",
+      "fetched_at": "2026-11-24T00:16:03Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "809e916fa6d1551a4baceaf7283caf4a8ee6e1b0a2da82bab0dcc8d86335540f",
+      "fetched_at": "2026-11-15T16:33:53Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+      "bulletins": [
+        "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+        "66572c8c43251795df5a9b8da92c5fae2b5d09d0fc798de04a593f2589f9aa76",
+        "809e916fa6d1551a4baceaf7283caf4a8ee6e1b0a2da82bab0dcc8d86335540f"
+      ],
+      "cached": false,
+      "cost_usd": 0.004695,
+      "at": "2026-12-03T08:08:40.619387+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "CELEBRATION OF THE EUCHARIST Saturday 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 2,
+          "said": "CELEBRATION OF THE EUCHARIST Saturday 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 2,
+          "said": "CELEBRATION OF THE EUCHARIST Saturday 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 2,
+          "said": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 2,
+          "said": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 8:00 am, 10:00 am and 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 2,
+          "said": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 2,
+          "said": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 8:00 am, 10:00 am and 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 2,
+          "said": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 2,
+          "said": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 8:00 am, 10:00 am and 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "Monday, Wednesday and Friday - 7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 2,
+          "said": "Monday, Wednesday and Friday - 7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 2,
+          "said": "Monday, Wednesday and Friday - 7:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, Wednesday and Friday - 7:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "Monday, Wednesday and Friday - 7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 2,
+          "said": "Monday, Wednesday and Friday - 7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 2,
+          "said": "Monday, Wednesday and Friday - 7:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, Wednesday and Friday - 7:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "Monday, Wednesday and Friday - 7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 2,
+          "said": "Monday, Wednesday and Friday - 7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 2,
+          "said": "Monday, Wednesday and Friday - 7:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, Wednesday and Friday - 7:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "Tuesday and Thursday 12:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 2,
+          "said": "Tuesday and Thursday 12:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 2,
+          "said": "Tuesday and Thursday 12:15 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday and Thursday 12:15 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "Tuesday and Thursday 12:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 2,
+          "said": "Tuesday and Thursday 12:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 2,
+          "said": "Tuesday and Thursday 12:15 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday and Thursday 12:15 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 4:00- 4:30 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 4:00- 4:30 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 4:00- 4:30 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 3,
+          "said": "4pm Confessions (Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 3,
+          "said": "4pm Confessions (Church)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "809e916f",
+          "page": 3,
+          "said": "4pm Confessions (Church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 4:00- 4:30 pm or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the website gives the same (Saturday 4:00 to 4:30 pm in the Church).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 2,
+          "said": "or by appointment"
+        }
+      ],
+      "rationale": "R26: Confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "66572c8c",
+          "page": 3,
+          "said": "Thursday, November 26 HAPPY THANKSGIVING 9am Mass"
+        }
+      ],
+      "rationale": "R16: a dated Mass before as_of (2026-11-29), out of seed scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "08:00",
+        "end_time": "13:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 3,
+          "said": "Friday, December 4 ... ***First Friday Adoration moved to December 11***"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stphilipnorwalk.org/",
+          "said": "PLEASE NOTE THE DATE CHANGE FOR DECEMBER ADORATION ... FIRST FRIDAY ADORATION FOR DECEMBER: Adoration will be held on Friday, December 11 from 8am-1pm"
+        }
+      ],
+      "rationale": "R16, POLICY Weekly or dated (a moved event is a cancellation of the original date): the newest bulletin moves December's First Friday Adoration off Dec 4; the time is the website's standing 8:00 am-1:00 pm. Kept separate from the chapel question (R27) because the move is stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stphilipnorwalk.org/",
+          "said": "Adoration of the Blessed Sacrament Every First Friday of the month from 8:00 am to 1:00 pm in the Chapel."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 3,
+          "said": "***First Friday Adoration moved to December 11***"
+        }
+      ],
+      "rationale": "Leaning per precedent st-francis-of-assisi-weston s14 (one church, chapel with no address of its own). The newest bulletin confirms a First Friday Adoration exists but prints no time; the website's Mass Times section gives 8:00 am-1:00 pm 'in the Chapel' and its home page repeats 8am-1pm for Dec 11, with Mass and Confession times matching all three bulletins (R6). The parish has one church (1 Father Conlon Place) and no other address is given, so the chapel is very likely in or at the church, but no source says so (POLICY, Churches and chapels).",
+      "question": "Add First Friday Adoration 8 AM-1 PM in the Chapel at St. Philip (and its moved date, Fri Dec 11)?",
+      "options": [
+        {
+          "label": "First Fridays 8 AM-1 PM, in the Chapel",
+          "entry": {
+            "church_slug": "st-philip-norwalk",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "In the Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:57:05Z"
+      },
+      "group": "ff-adoration"
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-philip-norwalk",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "08:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel; December's First Friday Adoration, moved from Dec 4"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6772f920",
+          "page": 3,
+          "said": "***First Friday Adoration moved to December 11***"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stphilipnorwalk.org/",
+          "said": "FIRST FRIDAY ADORATION FOR DECEMBER: Adoration will be held on Friday, December 11 from 8am-1pm"
+        }
+      ],
+      "rationale": "Leaning per precedent st-francis-of-assisi-weston s14. The bulletin moves December's First Friday Adoration to Dec 11 (a second Friday, so the weekly slot doesn't cover it); the website gives 8am-1pm. Same chapel-location doubt as the weekly slot.",
+      "question": "Add First Friday Adoration 8 AM-1 PM in the Chapel at St. Philip (and its moved date, Fri Dec 11)?",
+      "options": [
+        {
+          "label": "First Fridays 8 AM-1 PM, in the Chapel",
+          "entry": {
+            "church_slug": "st-philip-norwalk",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-11",
+            "start_time": "08:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "In the Chapel; December's First Friday Adoration, moved from Dec 4"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:57:05Z"
+      },
+      "group": "ff-adoration"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "020eabfae59b5c56ff3294d8827caf4c",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T08:08:40.619387+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "6772f920de08b6f601c92e0a09118b50d1adeff8a30b129b4a19041d2692e8ad",
+        "fetched_at": "2026-11-29T17:16:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "66572c8c43251795df5a9b8da92c5fae2b5d09d0fc798de04a593f2589f9aa76",
+        "fetched_at": "2026-11-24T00:16:03Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "809e916fa6d1551a4baceaf7283caf4a8ee6e1b0a2da82bab0dcc8d86335540f",
+        "fetched_at": "2026-11-15T16:33:53Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004695,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-philip-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-philip-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-philip-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-philip-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday 8:00 am, 10:00 am and 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-philip-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, Wednesday and Friday - 7:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, Wednesday and Friday - 7:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday, Wednesday and Friday - 7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-philip-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, Wednesday and Friday - 7:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, Wednesday and Friday - 7:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday, Wednesday and Friday - 7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-philip-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, Wednesday and Friday - 7:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, Wednesday and Friday - 7:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday, Wednesday and Friday - 7:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-philip-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday and Thursday 12:15 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday and Thursday 12:15 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday and Thursday 12:15 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-philip-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday and Thursday 12:15 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday and Thursday 12:15 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday and Thursday 12:15 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-philip-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 4:00- 4:30 pm or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 4:00- 4:30 pm or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday 4:00- 4:30 pm or by appointment"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "770a8ca72ce770f74aa3e7211f3e23dacbfcee935005cc807096820d173063fa",
+    "differences": []
+  }
+}

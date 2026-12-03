@@ -1,0 +1,2061 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joseph-st-ladislaus-norwalk",
+  "status": "approved",
+  "as_of": "2026-11-29T17:58:58Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T05:15:28Z",
+  "reviewer": "agent:seed-review@2079e87ffe75",
+  "approved_at": "2026-12-03T08:56:59Z",
+  "summary": "Two churches, St. Joseph (85 S Main St) and St. Ladislaus (25 Cliff St); the p6 schedule page is identical in all three image-only issues and matches the website. Monthly First Friday Exposition and First Saturday Mass at St. Ladislaus, plus a last-Friday 8 PM Holy Hour from the Nov 22 issue (R12). St. Joselito's Chapel (14 Chestnut St, not on the church list) has weekday/Saturday/last-Sunday Masses, excluded under R23.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+      "fetched_at": "2026-11-29T17:58:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7af59e93dd5c80ff0f469fb1a428e9feccfd52cc0cb11edc67c976c11bf872f6",
+      "fetched_at": "2026-11-24T00:19:40Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3634130f69652df53213a1d5eae88ba60c90c7fbd585075a76c39ac4d448e558",
+      "fetched_at": "2026-11-15T16:58:32Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+      "bulletins": [
+        "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+        "7af59e93dd5c80ff0f469fb1a428e9feccfd52cc0cb11edc67c976c11bf872f6",
+        "3634130f69652df53213a1d5eae88ba60c90c7fbd585075a76c39ac4d448e558"
+      ],
+      "cached": false,
+      "cost_usd": 0.003242,
+      "at": "2026-12-03T05:20:15.326992+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Ladislaus schedule (p6) of all three issues; Thursday and Friday repeat 7:00 PM Holy Mass. The First Wednesday healing service, the First Friday Sacred Heart Mass and the Dec 15-23 Posadas after the 7 PM Mass fall at this weekly Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Ladislaus schedule (p6) of all three issues; Thursday and Friday repeat 7:00 PM Holy Mass. The First Wednesday healing service, the First Friday Sacred Heart Mass and the Dec 15-23 Posadas after the 7 PM Mass fall at this weekly Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Ladislaus schedule (p6) of all three issues; Thursday and Friday repeat 7:00 PM Holy Mass. The First Wednesday healing service, the First Friday Sacred Heart Mass and the Dec 15-23 Posadas after the 7 PM Mass fall at this weekly Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Ladislaus schedule (p6) of all three issues; Thursday and Friday repeat 7:00 PM Holy Mass. The First Wednesday healing service, the First Friday Sacred Heart Mass and the Dec 15-23 Posadas after the 7 PM Mass fall at this weekly Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. LADISLAUS TEMPLE MONDAY, TO FRIDAY 6:00 PM Holy Rosary (in Spanish) 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Ladislaus schedule (p6) of all three issues; Thursday and Friday repeat 7:00 PM Holy Mass. The First Wednesday healing service, the First Friday Sacred Heart Mass and the Dec 15-23 Posadas after the 7 PM Mass fall at this weekly Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "SATURDAY 4:00 PM Holy Mass (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "SATURDAY 4:00 PM Holy Mass (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "SATURDAY 4:00 PM Holy Mass (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 5,
+          "said": "Sat. 11/28/26 SL (English) 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “SATURDAY\n4:00 PM\nHoly Mass (in English)”"
+        }
+      ],
+      "rationale": "R1: St. Ladislaus schedule on p6 of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "SUNDAY 8:00 AM Holy Mass (in Spanish) 11:00 AM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "SUNDAY 8:00 AM Holy Mass (in Spanish) 11:00 AM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "SUNDAY 8:00 AM Holy Mass (in Spanish) 11:00 AM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 5,
+          "said": "SL (Español) 8:00 AM; SL (Español) 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “SUNDAY\n8:00 AM\nHoly Mass (in Spanish)”"
+        }
+      ],
+      "rationale": "R1: St. Ladislaus schedule on p6 of all three issues; the intentions agree. The Dec 13 Guadalupe 11:00 am Santa Misa (p3) is this weekly Mass (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "SUNDAY 8:00 AM Holy Mass (in Spanish) 11:00 AM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "SUNDAY 8:00 AM Holy Mass (in Spanish) 11:00 AM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "SUNDAY 8:00 AM Holy Mass (in Spanish) 11:00 AM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 5,
+          "said": "SL (Español) 8:00 AM; SL (Español) 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “SUNDAY\n11:00 AM\nHoly Mass (in Spanish)”"
+        }
+      ],
+      "rationale": "R1: St. Ladislaus schedule on p6 of all three issues; the intentions agree. The Dec 13 Guadalupe 11:00 am Santa Misa (p3) is this weekly Mass (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. JOSEPH TEMPLE SATURDAY 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. JOSEPH TEMPLE SATURDAY 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "TIMES OF MASS AT ST. JOSEPH TEMPLE SATURDAY 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 5,
+          "said": "SJ (Español) 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “SATURDAY\n7:00 PM\nHoly Mass (in Spanish)”"
+        }
+      ],
+      "rationale": "R1: St. Joseph schedule on p6 of all three issues. The Dec 12 Guadalupe 7:00 pm Santa Eucaristía at Iglesia San Jose (p3) is this weekly Mass (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "SUNDAY 09:30 AM Holy Mass (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "SUNDAY 09:30 AM Holy Mass (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "SUNDAY 09:30 AM Holy Mass (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 5,
+          "said": "SJ (English) 9:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “SUNDAY\n09:30 AM\nHoly Mass (in English)”"
+        }
+      ],
+      "rationale": "R1: St. Joseph schedule on p6 of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "12:30 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "12:30 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "12:30 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 5,
+          "said": "SJ (Español) 12:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “SUNDAY\n12:30 PM\nHoly Mass (in Spanish)”"
+        }
+      ],
+      "rationale": "R1: St. Joseph schedule on p6 of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "French Creole"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "5:15 PM Holy Mass (in French-Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "5:15 PM Holy Mass (in French-Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "5:15 PM Holy Mass (in French-Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 5,
+          "said": "SJ (French-Creole) 5:15 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “SUNDAY\n5:15 PM\nHoly Mass (in French-Creole)”"
+        }
+      ],
+      "rationale": "R1: St. Joseph schedule on p6 of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "FIRST SATURDAY 6:00 AM Holy Rosary (in Spanish) @ St. Ladislaus 7:00 AM Holy Mass in honor of Our Blessed Mother (in Spanish) @ St. Ladislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "FIRST SATURDAY 6:00 AM Holy Rosary (in Spanish) @ St. Ladislaus 7:00 AM Holy Mass in honor of Our Blessed Mother (in Spanish) @ St. Ladislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "FIRST SATURDAY 6:00 AM Holy Rosary (in Spanish) @ St. Ladislaus 7:00 AM Holy Mass in honor of Our Blessed Mother (in Spanish) @ St. Ladislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 1,
+          "said": "Primer Sábado del Mes ... Santa Misa 7:00 AM Iglesia San Ladislao"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “FIRST SATURDAY\n7:00 AM\nHoly Mass in honor of Our Blessed Mother (in Spanish) @ St. Ladislaus”"
+        }
+      ],
+      "rationale": "R1: a named first-Saturday Mass in the monthly celebrations of all three issues; POLICY rule 2 makes it weekly with weeks_of_month. The 6:00 AM Rosary is not a Mass (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "FIRST FRIDAY 12:00PM - 6:00 PM Exposition of the Blessed Sacrament @ St. Ladislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "FIRST FRIDAY 12:00PM - 6:00 PM Exposition of the Blessed Sacrament @ St. Ladislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "FIRST FRIDAY 12:00PM - 6:00 PM Exposition of the Blessed Sacrament @ St. Ladislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 1,
+          "said": "First Friday of the month Exposition of the Blessed Sacrament 12:00 PM to 6:00 PM St. Ladislaus Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “FIRST FRIDAY\n12:00PM – 6:00 PM\nExposition of the Blessed Sacrament @ St. Ladislaus”"
+        }
+      ],
+      "rationale": "R1: named first-Friday Exposition in all three issues; POLICY rule 2.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 7:00 PM Mass"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "THURSDAY 6:00 PM Exposition of the Blessed Sacrament 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "THURSDAY 6:00 PM Exposition of the Blessed Sacrament 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "THURSDAY 6:00 PM Exposition of the Blessed Sacrament 7:00 PM Holy Mass (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 4,
+          "said": "Exposition of the Blessed Sacrament Every Thursday at 6:00 PM at St. Ladislaus Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “THURSDAY\n6:00 PM\nExposition of the Blessed Sacrament”"
+        }
+      ],
+      "rationale": "R1: p6 of all three issues and p4. POLICY, Times: a clock time that runs until a Mass with no end of its own has no end_time; note names the Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "last"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hora Santa"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 1,
+          "said": "IGLESIA SAN JOSÉ SAN LADISLAO ÚLTIMO VIERNES DEL MES Rosario en Familia ... 6:00 p.m. Santo Rosario 7:00 p.m. Santa Misa 8:00 p.m. Hora Santa Iglesia San Ladislao 25 Cliff St"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7af59e93dd5c80ff0f469fb1a428e9feccfd52cc0cb11edc67c976c11bf872f6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “ÚLTIMO VIERNES DEL MES\n8:00 p.m.\nHora Santa”"
+        }
+      ],
+      "rationale": "R12: a named last-Friday Holy Hour (Adoration per POLICY). The newest issue's week (Nov 29-Dec 6) holds no last Friday; the Nov 22 issue, whose week holds Fri Nov 27, prints it. Not in the p6 monthly list, but the flyer names it as a monthly series. No end time given. Its 7:00 PM Mass is the weekly Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ladislaus-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "TIMES FOR CONFESSION SATURDAY 3:00 PM to 3:45 PM @ St. Ladislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "TIMES FOR CONFESSION SATURDAY 3:00 PM to 3:45 PM @ St. Ladislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "TIMES FOR CONFESSION SATURDAY 3:00 PM to 3:45 PM @ St. Ladislaus"
+        },
+        {
+          "source": "website",
+          "url": "https://stj-stl.org/",
+          "said": "SATURDAY 3:00 PM to 3:45 PM Confession/Sacrament of Reconciliation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “TIMES FOR CONFESSION\n3:00 PM to 3:45 PM @ St. Ladislaus”"
+        }
+      ],
+      "rationale": "R1: p6 of all three issues and the p5 Confessions graphic; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "5:30 PM to 6:30 PM @ St. Joseph"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "5:30 PM to 6:30 PM @ St. Joseph"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "5:30 PM to 6:30 PM @ St. Joseph"
+        },
+        {
+          "source": "website",
+          "url": "https://stj-stl.org/",
+          "said": "5:30 PM – 6:30 PM Confessions/Sacrament of Reconciliation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “TIMES FOR CONFESSION\n5:30 PM to 6:30 PM @ St. Joseph”"
+        }
+      ],
+      "rationale": "R1: p6 of all three issues and the p5 Confessions graphic; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Joselito's Chapel, 14 Chestnut St (English)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "CHAPEL OF SAINT JOSELITO 7:30 AM MONDAY THROUGH TUESDAY (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "CHAPEL OF SAINT JOSELITO 7:30 AM MONDAY THROUGH TUESDAY (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "CHAPEL OF SAINT JOSELITO 7:30 AM MONDAY THROUGH TUESDAY (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 4,
+          "said": "MASS SCHEDULE AT SAINT JOSELITO'S CHAPEL MONDAY AND TUESDAY 7:30 AM IN ENGLISH. St. Joseph St. Ladislaus Church 14 Chestnut St Norwalk, CT 06854"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 5,
+          "said": "St. Joselito`s Chapel (English) Tuesd. 12/01/26 7:30 AM"
+        }
+      ],
+      "rationale": "R23: St. Joselito's Chapel is at 14 Chestnut St (the parish office address, p2), a separate address from both listed churches (85 South Main St, 25 Cliff St); data/churches.csv lacks it. Listed in church_list_issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Joselito's Chapel, 14 Chestnut St (English)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "CHAPEL OF SAINT JOSELITO 7:30 AM MONDAY THROUGH TUESDAY (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "CHAPEL OF SAINT JOSELITO 7:30 AM MONDAY THROUGH TUESDAY (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "CHAPEL OF SAINT JOSELITO 7:30 AM MONDAY THROUGH TUESDAY (in English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 4,
+          "said": "MASS SCHEDULE AT SAINT JOSELITO'S CHAPEL MONDAY AND TUESDAY 7:30 AM IN ENGLISH. St. Joseph St. Ladislaus Church 14 Chestnut St Norwalk, CT 06854"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 5,
+          "said": "St. Joselito`s Chapel (English) Tuesd. 12/01/26 7:30 AM"
+        }
+      ],
+      "rationale": "R23: St. Joselito's Chapel is at 14 Chestnut St (the parish office address, p2), a separate address from both listed churches (85 South Main St, 25 Cliff St); data/churches.csv lacks it. Listed in church_list_issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Joselito's Chapel, 14 Chestnut St (Spanish)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "CHAPEL OF SAINT JOSELITO ... 8:00 AM Holy Mass in honor of Our Blessed Mother Every Saturday (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "CHAPEL OF SAINT JOSELITO ... 8:00 AM Holy Mass in honor of Our Blessed Mother Every Saturday (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "CHAPEL OF SAINT JOSELITO ... 8:00 AM Holy Mass in honor of Our Blessed Mother Every Saturday (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://stj-stl.org/",
+          "said": "SATURDAY 8:00 AM Holy Mass (in Spanish) – SJ Chapel, Except on the First Sat. of month"
+        }
+      ],
+      "rationale": "R23: printed under the Chapel of Saint Joselito heading, and the website places it at the SJ Chapel; the chapel (14 Chestnut St) is not on the church list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "last"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Joselito's Chapel, 14 Chestnut St (Spanish)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "LAST SUNDAY 8:30 AM Holy Mass in honor of St. Joselito's (in Spanish) @ St. Joselito's Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "LAST SUNDAY 8:30 AM Holy Mass in honor of St. Joselito's (in Spanish) @ St. Joselito's Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "LAST SUNDAY 8:30 AM Holy Mass in honor of St. Joselito's (in Spanish) @ St. Joselito's Chapel"
+        }
+      ],
+      "rationale": "R23: at St. Joselito's Chapel, 14 Chestnut St, which the church list lacks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "SJ Chapel, French Creole"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stj-stl.org/",
+          "said": "MONDAY – TUESDAY 7:30 AM Holy Mass (in English) – SJ Chapel 7:00 PM Wednesdays Holy Mass (in French Creole) – SJ Chapel"
+        }
+      ],
+      "rationale": "R23: website only, at the SJ (St. Joselito's) Chapel, which the church list lacks; no bulletin prints it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2adc38c0",
+          "page": 6,
+          "said": "FIRST WEDNESDAY 7:00 PM Special Prayer for Physical, Mental, and Spiritual Healing (in Spanish) @ St. Ladislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 6,
+          "said": "FIRST WEDNESDAY 7:00 PM Special Prayer for Physical, Mental, and Spiritual Healing (in Spanish) @ St. Ladislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 6,
+          "said": "FIRST WEDNESDAY 7:00 PM Special Prayer for Physical, Mental, and Spiritual Healing (in Spanish) @ St. Ladislaus"
+        }
+      ],
+      "rationale": "R24: a prayer service, not a separate Mass; p1 calls it Santa Eucaristía at 7:00 PM, which is the weekly Wednesday 7:00 PM Mass at St. Ladislaus.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7af59e93",
+          "page": 3,
+          "said": "Santa Misa Acción de Gracias Jueves Noviembre 26, 2026 10:00 am Iglesia San José 85 S Main St"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3634130f",
+          "page": 3,
+          "said": "Santa Misa Acción de Gracias Jueves Noviembre 26, 2026 10:00 am Iglesia San José 85 S Main St"
+        }
+      ],
+      "rationale": "R16: a dated Mass before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "church_list_issues": [
+    {
+      "church": "St. Joselito's Chapel (SJ Chapel), 14 Chestnut St, Norwalk, CT 06854",
+      "said": "Mass Schedule at Saint Joselito's Chapel Monday and Tuesday 7:30 AM in English, St. Joseph St. Ladislaus Church 14 Chestnut St Norwalk; p6: Saturday 8:00 AM, Last Sunday 8:30 AM",
+      "bulletin": "2adc38c0",
+      "page": 4
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "5abc4f9c1b04b96772fd5344cbdd8602",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T05:20:15.326992+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2adc38c0cc41128995a7ed5f09ab3f12ac64eaec166be845439bd2863f07591f",
+        "fetched_at": "2026-11-29T17:58:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "7af59e93dd5c80ff0f469fb1a428e9feccfd52cc0cb11edc67c976c11bf872f6",
+        "fetched_at": "2026-11-24T00:19:40Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "3634130f69652df53213a1d5eae88ba60c90c7fbd585075a76c39ac4d448e558",
+        "fetched_at": "2026-11-15T16:58:32Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003242,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "MONDAY, TO FRIDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "SATURDAY\n4:00 PM\nHoly Mass (in English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "SATURDAY\n4:00 PM\nHoly Mass (in English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "SATURDAY\n4:00 PM\nHoly Mass (in English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "SUNDAY\n8:00 AM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "SUNDAY\n8:00 AM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "SUNDAY\n8:00 AM\nHoly Mass (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "SUNDAY\n11:00 AM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "SUNDAY\n11:00 AM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "SUNDAY\n11:00 AM\nHoly Mass (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "FIRST SATURDAY\n7:00 AM\nHoly Mass in honor of Our Blessed Mother (in Spanish) @ St. Ladislaus"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "FIRST SATURDAY\n7:00 AM\nHoly Mass in honor of Our Blessed Mother (in Spanish) @ St. Ladislaus"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "FIRST SATURDAY\n7:00 AM\nHoly Mass in honor of Our Blessed Mother (in Spanish) @ St. Ladislaus"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joseph-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "SATURDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "SATURDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "SATURDAY\n7:00 PM\nHoly Mass (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joseph-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "SUNDAY\n09:30 AM\nHoly Mass (in English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "SUNDAY\n09:30 AM\nHoly Mass (in English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "SUNDAY\n09:30 AM\nHoly Mass (in English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joseph-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "SUNDAY\n12:30 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "SUNDAY\n12:30 PM\nHoly Mass (in Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "SUNDAY\n12:30 PM\nHoly Mass (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "French-Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "SUNDAY\n5:15 PM\nHoly Mass (in French-Creole)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "SUNDAY\n5:15 PM\nHoly Mass (in French-Creole)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "SUNDAY\n5:15 PM\nHoly Mass (in French-Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "TIMES FOR CONFESSION\n3:00 PM to 3:45 PM @ St. Ladislaus"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "TIMES FOR CONFESSION\n3:00 PM to 3:45 PM @ St. Ladislaus"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "TIMES FOR CONFESSION\n3:00 PM to 3:45 PM @ St. Ladislaus"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-joseph-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "TIMES FOR CONFESSION\n5:30 PM to 6:30 PM @ St. Joseph"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "TIMES FOR CONFESSION\n5:30 PM to 6:30 PM @ St. Joseph"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "TIMES FOR CONFESSION\n5:30 PM to 6:30 PM @ St. Joseph"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "THURSDAY\n6:00 PM\nExposition of the Blessed Sacrament"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "THURSDAY\n6:00 PM\nExposition of the Blessed Sacrament"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "THURSDAY\n6:00 PM\nExposition of the Blessed Sacrament"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "FIRST FRIDAY\n12:00PM – 6:00 PM\nExposition of the Blessed Sacrament @ St. Ladislaus"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "FIRST FRIDAY\n12:00PM – 6:00 PM\nExposition of the Blessed Sacrament @ St. Ladislaus"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "FIRST FRIDAY\n12:00PM – 6:00 PM\nExposition of the Blessed Sacrament @ St. Ladislaus"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-ladislaus-norwalk",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "last"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ÚLTIMO VIERNES DEL MES\n8:00 p.m.\nHora Santa"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a53fbbe8b305012e9747a19549de3cd8e92723530419b5c943804502fe6d11ea",
+    "differences": []
+  }
+}

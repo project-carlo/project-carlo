@@ -1,0 +1,3462 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-norwalk",
+  "status": "approved",
+  "as_of": "2026-11-29T17:16:15Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T05:20:31Z",
+  "reviewer": "agent:seed-review@2079e87ffe75",
+  "approved_at": "2026-12-03T08:57:01Z",
+  "summary": "One church (St. Mary, Norwalk; Latin, English and Spanish Masses). The p2 schedule box is identical in all three issues: Tue-Fri 12:10 PM, Sat 4/7 PM, Sun 8/10/12; Confession Tue-Fri 11:30-12, Sat 3-3:45 and a dated list of Sunday 9:30-10:30 sessions; Tuesday and First Friday Adoration and a First Thursday Holy Hour. Open: First Friday morning Adoration end time (11:00 vs 11:15), intentions-only Masses on Dec 3 9:00 and Dec 4 8:00, and the Dec 17 young-adult Latin Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+      "fetched_at": "2026-11-29T17:16:15Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b225e888dd325361182eb4704f4b657e7e7ab7839cf6b65ed63a7ee81baec3bb",
+      "fetched_at": "2026-11-24T00:15:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "38cda52f124ccbbf51e233c802244e7ba0e31e3b0713a4551fa369c9bbaeeead",
+      "fetched_at": "2026-11-15T16:33:28Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+      "bulletins": [
+        "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+        "b225e888dd325361182eb4704f4b657e7e7ab7839cf6b65ed63a7ee81baec3bb",
+        "38cda52f124ccbbf51e233c802244e7ba0e31e3b0713a4551fa369c9bbaeeead"
+      ],
+      "cached": false,
+      "cost_usd": 0.011919,
+      "at": "2026-12-03T05:23:44.546313+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Latin"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass schedule box of all three issues; the p3 intentions list 12:10 Noon Masses on these days.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Latin"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass schedule box of all three issues; the p3 intentions list 12:10 Noon Masses on these days.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Latin"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass schedule box of all three issues; the p3 intentions list 12:10 Noon Masses on these days.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Latin"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Mass schedule box of all three issues; the p3 intentions list 12:10 Noon Masses on these days.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 weekend Mass box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 weekend Mass box of all three issues. The Dec 12 Our Lady of Guadalupe 'Mass at 7 PM' (p4 flyer) is this weekly Mass (POLICY, Weekly or dated, rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "SUNDAY/DOMINGO 8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "SUNDAY/DOMINGO 8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "SUNDAY/DOMINGO 8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 weekend Mass box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Latin"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "SUNDAY/DOMINGO 8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "SUNDAY/DOMINGO 8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "SUNDAY/DOMINGO 8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 weekend Mass box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "SUNDAY/DOMINGO 8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "SUNDAY/DOMINGO 8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "SUNDAY/DOMINGO 8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 weekend Mass box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Confessions box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Confessions box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Confessions box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Confessions box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Saturday/Sábado | 3:00PM to 3:45PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Saturday/Sábado | 3:00PM to 3:45PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Saturday/Sábado | 3:00PM to 3:45PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday/Sábado | 3:00PM to 3:45PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 Confessions box of all three issues (the older website page says 3:50; the bulletin is newer).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, Dec. 13 - 9:30 AM -10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-10",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, Jan. 10 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-02-07",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, Feb. 7 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-03-14",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, Mar. 14 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-04-04",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, Apr. 4 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-05-02",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, May 2 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-06-13",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, June 13 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-07-11",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, July 11 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-08-08",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, Aug. 8 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-09-12",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, Sept. 12 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-10-03",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, Oct. 3 - 9:30 AM -10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-11-07",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, Nov. 7 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-12-12",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "Sunday, Dec. 13 - 9:30 AM -10:30 AM ... Sunday, May 2 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, Dec. 13 ... Sunday, May 9 - 9:30 AM - 10:30 AM ... Sunday, Dec. 12"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, Dec. 12 - 9:30 AM - 10:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16: the p2 Confessions box lists these Sundays by date (each date checked to be a Sunday, Dec 13 2026 to Dec 12 2027); dated, since no week of the month is named. R40: the newest issue prints May 2 where the two older ones printed May 9, a newer correction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-05-09",
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "Sunday, May 9 - 9:30 AM - 10:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "Sunday, May 9 - 9:30 AM - 10:30 AM"
+        }
+      ],
+      "rationale": "R40: the newest issue (3e6d1d90 p2) corrects this date to Sunday, May 2.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "ADORATION TUESDAY / EXPOSICIÓN DEL SANTÍSIMO MARTES 1:00PM to 4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "ADORATION TUESDAY / EXPOSICIÓN DEL SANTÍSIMO MARTES 1:00PM to 4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "ADORATION TUESDAY / EXPOSICIÓN DEL SANTÍSIMO MARTES 1:00PM to 4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 3,
+          "said": "Every TUESDAY from 1-4 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “ADORATION TUESDAY\n1:00PM to 4:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p2 schedule box and the p3 Adoration box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "FIRST FRIDAYS / PRIMEROS VIERNES 9:00AM to 11:15AM & 1:00PM to 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "FIRST FRIDAYS / PRIMEROS VIERNES 9:00AM to 11:15AM & 1:00PM to 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "FIRST FRIDAYS / PRIMEROS VIERNES 9:00AM to 11:15AM & 1:00PM to 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 3,
+          "said": "First Fridays from 9-11 AM and 1:00 PM TO 8:00PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “FIRST FRIDAYS / PRIMEROS VIERNES\n9:00AM to 11:15AM & 1:00PM to 8:00PM”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 2: a named first-Friday slot printed in all three issues; the afternoon block agrees everywhere. The newest issue's week holds the first Friday (Dec 4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "FIRST FRIDAYS / PRIMEROS VIERNES 9:00AM to 11:15AM & 1:00PM to 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "FIRST FRIDAYS / PRIMEROS VIERNES 9:00AM to 11:15AM & 1:00PM to 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "FIRST FRIDAYS / PRIMEROS VIERNES 9:00AM to 11:15AM & 1:00PM to 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 3,
+          "said": "First Fridays from 9-11 AM and 1:00 PM TO 8:00PM. ... Primeros Viernes de 9 a 11 de la mañana"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 3,
+          "said": "First Fridays from 9-11 AM and 1:00 PM TO 8:00PM. ... Primeros Viernes de 9 a 11 de la mañana"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 3,
+          "said": "First Fridays from 9-11 AM and 1:00 PM TO 8:00PM. ... Primeros Viernes de 9 a 11 de la mañana"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stmarynorwalk.net/liturgy/",
+          "said": "First Fridays: 9-11:30AM and 1–8 PM Suspended for summer and resumes Sept 4"
+        }
+      ],
+      "rationale": "C8: two standing statements in the same issues disagree (p2 11:15, p3 9-11), and the older website page says 11:30. Leaning 9:00-11:00, which falls inside every reading, as st-catherine-of-siena-trumbull s25 did (leaning per precedent st-catherine-of-siena-trumbull s25).",
+      "question": "First Friday morning Adoration: end at 11:00 AM or 11:15 AM?",
+      "options": [
+        {
+          "label": "First Fridays 9:00-11:00 AM",
+          "entry": {
+            "church_slug": "st-mary-norwalk",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "11:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Fridays 9:00-11:15 AM",
+          "entry": {
+            "church_slug": "st-mary-norwalk",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "11:15",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:57:01Z"
+      }
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour to pray for priests"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 2,
+          "said": "HOLY HOUR TO PRAY FOR PRIESTS ... First Thursday of the month | 1:00PM to 2:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 2,
+          "said": "HOLY HOUR TO PRAY FOR PRIESTS ... First Thursday of the month | 1:00PM to 2:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 2,
+          "said": "HOLY HOUR TO PRAY FOR PRIESTS ... First Thursday of the month | 1:00PM to 2:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “HOLY HOUR TO PRAY FOR PRIESTS\nFirst Thursday of the month\nPrimer Jueves del mes | 1:00PM to 2:00PM”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 2: a Holy Hour is Adoration; named first-Thursday slot printed in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rorate Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 3,
+          "said": "Saturday, 12/5/2026 6:00 AM Rorate Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 4,
+          "said": "RORATE MASS SATURDAY, DECEMBER 5 ... Mass at 6 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday, 12/5/2026\n6:00 AM     Rorate Mass”"
+        }
+      ],
+      "rationale": "R1, R16: dated special Mass in the p4 flyer and p3 intentions, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 4,
+          "said": "IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY TUESDDAY, DECEMBER 8 ... Masses at 8 AM, 12:10 PM, 7 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY\nTUESDAY, DECEMBER 8\nMasses at\n8 AM, 12:10 PM, 7 PM”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses in the p4 flyer outside the weekly schedule; the 12:10 PM is the weekly Tuesday Mass (POLICY rule 6), so not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 4,
+          "said": "IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY TUESDDAY, DECEMBER 8 ... Masses at 8 AM, 12:10 PM, 7 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY\nTUESDAY, DECEMBER 8\nMasses at\n8 AM, 12:10 PM, 7 PM”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses in the p4 flyer outside the weekly schedule; the 12:10 PM is the weekly Tuesday Mass (POLICY rule 6), so not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 3,
+          "said": "Thursday, 12/3/2026 St. Francis Xavier, Confessor 9:00 AM +Shawn Michael Genovese"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b225e888",
+          "page": 3,
+          "said": "Thursday, 11/26/2026 St. Sylvester, Abbot 9:00 AM Intentions of the People of the Parish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "38cda52f",
+          "page": 3,
+          "said": "Thursday, 11/19/2026 ... 12:10 Noon Intentions of Vinnie Di Mauro"
+        }
+      ],
+      "rationale": "C1, R39: only the intentions give it; the p2 box in all three issues gives Tue-Fri 12:10 and no notice of a change. The previous issue's Thursday (Thanksgiving, Nov 26) was 9:00 AM, so this is likely a carried-over template time. No cancellation of Dec 3's 12:10 is stated (R17). Leaning per precedent st-mark-stratford s36.",
+      "question": "Add the Thursday, December 3 9:00 AM Mass printed only in the intentions?",
+      "options": [
+        {
+          "label": "Dec 3 9:00 AM",
+          "entry": {
+            "church_slug": "st-mary-norwalk",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out (keep the weekly Thursday 12:10)",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:57:01Z"
+      }
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 3,
+          "said": "Friday, 12/4/2026 St. Peter Chrysologus ... 8:00 AM Special Intention 12:10 Noon Intentions of Yanira Torres..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Friday, 12/4/2026 St. Peter Chrysologus, Bishop, Conf. & Dr.\n8:00 AM”"
+        }
+      ],
+      "rationale": "POLICY rule 3: a dated intentions-only Mass with nothing limiting it, on First Friday before the 9:00 AM Adoration; the 12:10 is also listed, so it is an addition, not a template carry-over. No earlier issue shows an 8:00 (Nov 20, Nov 27 Fridays had only 12:10), so a weekly first-Friday pattern is not established. Leaning per precedent st-ann-bridgeport s28 and our-lady-of-the-assumption-fairfield s22.",
+      "question": "Add the First Friday, December 4 8:00 AM Mass printed only in the intentions?",
+      "options": [
+        {
+          "label": "Dec 4 8:00 AM",
+          "entry": {
+            "church_slug": "st-mary-norwalk",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:57:01Z"
+      }
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Young Adult Traditional Latin Mass (High Mass)"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 5,
+          "said": "Southern Connecticut Young Adult Traditional Latin Mass St. Mary's, Norwalk December 17, 2026 at 7:00pm Ages 21-35 Social at Colony Grill After Mass ... High Mass ... Confession will be offered before and during Mass beginning at 6:30pm"
+        }
+      ],
+      "rationale": "R30: POLICY leaves out a Mass limited to a group; 'Ages 21-35' may only describe whom the young-adult event and social target. A High Mass in the parish church is usually open to all (cf. C7). Leaning include.",
+      "question": "Record the Dec 17 Southern Connecticut Young Adult Traditional Latin Mass (7:00 PM, 'Ages 21-35') and its Confession from 6:30 PM?",
+      "options": [
+        {
+          "label": "Include both",
+          "entry": {
+            "church_slug": "st-mary-norwalk",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-17",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Young Adult Traditional Latin Mass (High Mass)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:57:01Z"
+      },
+      "group": "young-adult"
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before and during the Young Adult Latin Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 5,
+          "said": "Confession will be offered before and during Mass beginning at 6:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+          "page": 7,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p7 “December 17, 2026 at 7:00pm”"
+        }
+      ],
+      "rationale": "R30: goes with the Mass above; POLICY, Times: clock start 6:30 PM, no end time given. Leaning include.",
+      "question": "Record the Dec 17 Southern Connecticut Young Adult Traditional Latin Mass (7:00 PM, 'Ages 21-35') and its Confession from 6:30 PM?",
+      "options": [
+        {
+          "label": "Include both",
+          "entry": {
+            "church_slug": "st-mary-norwalk",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-17",
+            "start_time": "18:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before and during the Young Adult Latin Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:57:01Z"
+      },
+      "group": "young-adult"
+    },
+    {
+      "id": "s40",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3e6d1d90",
+          "page": 4,
+          "said": "OUR LADY OF GUADALUPE SATURDAY, DECEMBER 12 ... Mass at 7 PM Reception to follow"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated, rule 7: the feast is celebrated at the weekly Saturday 7:00 PM Spanish Mass, recorded only as the weekly slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "33a75ed15f83da8dd7698ff624f5092c",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T05:23:44.546313+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3e6d1d90af3f991988aa5f8c6d312a083c91a6bf7f44c90616b0f9bcd7fe31cf",
+        "fetched_at": "2026-11-29T17:16:15Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "b225e888dd325361182eb4704f4b657e7e7ab7839cf6b65ed63a7ee81baec3bb",
+        "fetched_at": "2026-11-24T00:15:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "38cda52f124ccbbf51e233c802244e7ba0e31e3b0713a4551fa369c9bbaeeead",
+        "fetched_at": "2026-11-15T16:33:28Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.011919,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Latin",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Latin",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Latin",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Latin",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 12:10 Noon (Latin)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday/Sábado | 4:00PM (English), 7:00PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Latin",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:00AM (English), 10:00AM (Latin), 12:00PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday-Friday / Martes-Viernes | 11:30 AM-12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday/Sábado | 3:00PM to 3:45PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday/Sábado | 3:00PM to 3:45PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday/Sábado | 3:00PM to 3:45PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "ADORATION TUESDAY\n1:00PM to 4:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "ADORATION TUESDAY\n1:00PM to 4:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "ADORATION TUESDAY\n1:00PM to 4:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "11:15",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "FIRST FRIDAYS / PRIMEROS VIERNES\n9:00AM to 11:15AM & 1:00PM to 8:00PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "First Fridays from 9-11 AM and 1:00 PM TO 8:00PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "FIRST FRIDAYS / PRIMEROS VIERNES\n9:00AM to 11:15AM & 1:00PM to 8:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "First Fridays from 9-11 AM and 1:00 PM TO 8:00PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "FIRST FRIDAYS / PRIMEROS VIERNES\n9:00AM to 11:15AM & 1:00PM to 8:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "First Fridays from 9-11 AM and 1:00 PM TO 8:00PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "FIRST FRIDAYS / PRIMEROS VIERNES\n9:00AM to 11:15AM & 1:00PM to 8:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "FIRST FRIDAYS / PRIMEROS VIERNES\n9:00AM to 11:15AM & 1:00PM to 8:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "FIRST FRIDAYS / PRIMEROS VIERNES\n9:00AM to 11:15AM & 1:00PM to 8:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Holy Hour to pray for priests",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "HOLY HOUR TO PRAY FOR PRIESTS\nFirst Thursday of the month\nPrimer Jueves del mes | 1:00PM to 2:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "HOLY HOUR TO PRAY FOR PRIESTS\nFirst Thursday of the month\nPrimer Jueves del mes | 1:00PM to 2:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "HOLY HOUR TO PRAY FOR PRIESTS\nFirst Thursday of the month\nPrimer Jueves del mes | 1:00PM to 2:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Francis Xavier",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday, 12/3/2026 St. Francis Xavier, Confessor\n9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Peter Chrysologus",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday, 12/4/2026 St. Peter Chrysologus, Bishop, Conf. & Dr.\n8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "06:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rorate Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday, 12/5/2026\n6:00 AM     Rorate Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY\nTUESDAY, DECEMBER 8\nMasses at\n8 AM, 12:10 PM, 7 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY\nTUESDAY, DECEMBER 8\nMasses at\n8 AM, 12:10 PM, 7 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-13",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, Dec. 13 - 9:30 AM -10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-10",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, Jan. 10 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-02-07",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, Feb. 7 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-03-14",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, Mar. 14 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-04-04",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, Apr. 4 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-05-02",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, May 2 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-06-13",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, June 13 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-07-11",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, July 11 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-08-08",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, Aug. 8 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-09-12",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, Sept. 12 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-10-03",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, Oct. 3 - 9:30 AM -10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-11-07",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, Nov. 7 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-12-12",
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, Dec. 12 - 9:30 AM - 10:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "st-mary-norwalk",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before and during Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "December 17, 2026 at 7:00pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Confession will be offered before and during Mass beginning at 6:30pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a59a15e2d328173780ab79978eae8e8eb379108e97e6c664230fb61318221792",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "adoration Fri 09:00-11:15 @st-mary-norwalk first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o19"
+        ],
+        "slots": [
+          "s36"
+        ],
+        "opinion_said": "mass 2026-12-03 09:00 @st-mary-norwalk",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

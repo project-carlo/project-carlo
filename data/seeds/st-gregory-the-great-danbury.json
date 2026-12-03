@@ -1,0 +1,1784 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-gregory-the-great-danbury",
+  "status": "approved",
+  "as_of": "2026-11-29T17:58:51Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T04:35:47Z",
+  "reviewer": "agent:seed-review@2079e87ffe75",
+  "approved_at": "2026-12-03T08:56:40Z",
+  "summary": "One church. Weekend Masses, weekday 8:00 AM (Mon-Fri), First Saturday 7:15 Confession and 8:00 Mass, Saturday 3:00-3:45 Confession and Wednesday 8:30 AM-8:30 PM Adoration agree in all three issues. Friday 9:30 AM Mass is settled weekly from the Masses for the Week (R35). Open: the website-only Christmas Masses (leaning leave out). Undated holy-day and holiday lines left out.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+      "fetched_at": "2026-11-29T17:58:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "970fac10a61b522e4a38817cd877bff38991c3a1ab80c652947c161075b2463f",
+      "fetched_at": "2026-11-24T00:19:33Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e329d301e92fcc4831501f8ce58640a6498a56e80de2e53cff5a0051de919b1e",
+      "fetched_at": "2026-11-15T16:58:22Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+      "bulletins": [
+        "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+        "970fac10a61b522e4a38817cd877bff38991c3a1ab80c652947c161075b2463f",
+        "e329d301e92fcc4831501f8ce58640a6498a56e80de2e53cff5a0051de919b1e"
+      ],
+      "cached": false,
+      "cost_usd": 0.008005,
+      "at": "2026-12-03T04:39:17.902508+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Mass Schedule Saturday 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Mass Schedule Saturday 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Mass Schedule Saturday 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; each issue's p2 Masses for the Week lists Saturday 4:30 p.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 am, 10:00 am, 12 noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues and in each p2 Masses for the Week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 am, 10:00 am, 12 noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues and in each p2 Masses for the Week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Sunday: 8:00 am, 10:00 am, 12 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 am, 10:00 am, 12 noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues and in each p2 Masses for the Week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 2,
+          "said": "Monday Nov. 30 ... Friday Dec. 4 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Weekday: 8:00 am / Holiday 9:30 am”"
+        }
+      ],
+      "rationale": "R1: the p1 box of all three issues gives Daily Weekday 8:00 am. Saturday is not a weekday here: p2 lists no Saturday 8:00 except First Saturday Dec 5 (Nov 21 and Nov 28 Saturdays show only 4:30 p.m.).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 2,
+          "said": "Monday Nov. 30 ... Friday Dec. 4 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Weekday: 8:00 am / Holiday 9:30 am”"
+        }
+      ],
+      "rationale": "R1: the p1 box of all three issues gives Daily Weekday 8:00 am. Saturday is not a weekday here: p2 lists no Saturday 8:00 except First Saturday Dec 5 (Nov 21 and Nov 28 Saturdays show only 4:30 p.m.).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 2,
+          "said": "Monday Nov. 30 ... Friday Dec. 4 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Weekday: 8:00 am / Holiday 9:30 am”"
+        }
+      ],
+      "rationale": "R1: the p1 box of all three issues gives Daily Weekday 8:00 am. Saturday is not a weekday here: p2 lists no Saturday 8:00 except First Saturday Dec 5 (Nov 21 and Nov 28 Saturdays show only 4:30 p.m.).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 2,
+          "said": "Monday Nov. 30 ... Friday Dec. 4 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Weekday: 8:00 am / Holiday 9:30 am”"
+        }
+      ],
+      "rationale": "R1: the p1 box of all three issues gives Daily Weekday 8:00 am. Saturday is not a weekday here: p2 lists no Saturday 8:00 except First Saturday Dec 5 (Nov 21 and Nov 28 Saturdays show only 4:30 p.m.).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 2,
+          "said": "Monday Nov. 30 ... Friday Dec. 4 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Weekday: 8:00 am / Holiday 9:30 am”"
+        }
+      ],
+      "rationale": "R1: the p1 box of all three issues gives Daily Weekday 8:00 am. Saturday is not a weekday here: p2 lists no Saturday 8:00 except First Saturday Dec 5 (Nov 21 and Nov 28 Saturdays show only 4:30 p.m.).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 2,
+          "said": "Friday Dec. 4 8:00 a.m. ... 9:30 a.m. For the Parish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 2,
+          "said": "Friday Nov. 20 8:00 a.m. Tony Marsicano / 9:30 a.m. For the Parish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 2,
+          "said": "Friday Nov. 27 9:30 a.m. For the Parish"
+        }
+      ],
+      "rationale": "R30, leaning per R35: Masses for the Week (p2) lists Friday 9:30 a.m. 'For the Parish' beside the 8:00 on Nov 20 and Dec 4 (Nov 27, the day after Thanksgiving, has only 9:30, the holiday time), with no special marking. But the p1 Mass Schedule box in all three issues gives only 'Daily Weekday: 8:00 am', and the parish has a school (p7), so it may be a school-year Friday Mass. Nothing limits it to students (POLICY: open unless limited). gpt-6-luna left it out.",
+      "question": "Add a weekly Friday 9:30 AM Mass, shown only in the Masses for the Week lists?",
+      "options": [
+        {
+          "label": "Fridays 9:30 AM",
+          "entry": {
+            "church_slug": "st-gregory-the-great-danbury",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Only Fri Dec 4 9:30 AM",
+          "entry": {
+            "church_slug": "st-gregory-the-great-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:40Z"
+      }
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "First Saturday Devotion 7:15 am confession, 8:00 am Mass, Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "First Saturday Devotion 7:15 am confession, 8:00 am Mass, Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "First Saturday Devotion 7:15 am confession, 8:00 am Mass, Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 2,
+          "said": "Saturday Dec. 5 8:00 a.m. Daniel Pasquence; 1rst Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 6,
+          "said": "FIRST SATURDAY DEVOTION Confession @7:15am Mass @ 8:00am Rosary after Mass EVERY FIRST SATURDAY"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:15 am confession, 8:00 am Mass, Rosary”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the p1 box names First Saturday; p2 lists the 8:00 only on first Saturday Dec 5.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 8:00 AM First Saturday Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "First Saturday Devotion 7:15 am confession, 8:00 am Mass, Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "First Saturday Devotion 7:15 am confession, 8:00 am Mass, Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "First Saturday Devotion 7:15 am confession, 8:00 am Mass, Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 6,
+          "said": "Confession @7:15am Mass @ 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:15 am confession, 8:00 am Mass, Rosary”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock start before a Mass with no end time of its own has no end_time and a note naming the Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Reconciliation Saturday from 3:00 pm to 3:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Reconciliation Saturday from 3:00 pm to 3:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Reconciliation Saturday from 3:00 pm to 3:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 2,
+          "said": "Sat. Dec. 5 3:00 p.m. Confession Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday from 3:00 pm to 3:45 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Reconciliation ... By Appointment, anytime."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "20:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Adoration Wednesday: 8:30 am - 8:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Adoration Wednesday: 8:30 am - 8:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Adoration Wednesday: 8:30 am - 8:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 5,
+          "said": "Adoration is on Wednesdays from 8:30 am to 8:30 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 2,
+          "said": "Wed. Dec. 2 8:30 a.m. Adoration Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday: 8:30 am - 8:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues and on p5.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Holy Day Vigil Mass: 7:00 pm / Holy Day Mass: 8:00 am, 9:30 am, 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Holy Day Vigil Mass: 7:00 pm / Holy Day Mass: 8:00 am, 9:30 am, 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Holy Day Vigil Mass: 7:00 pm / Holy Day Mass: 8:00 am, 9:30 am, 5:30 pm"
+        }
+      ],
+      "rationale": "POLICY, Dates: a standing holy-day line with no date. No issue read names Dec 8 or another holy day (seed grep for Immaculate/Dec 8 finds nothing), so no date is pinned down; as st-joseph-shelton s18 (contrast st-mark-stratford s37, where an issue named Dec 8).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5719a485",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "970fac10",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e329d301",
+          "page": 1,
+          "said": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+        }
+      ],
+      "rationale": "POLICY, Dates: 'Holiday 9:30 am' names no date; no holiday on or after as_of is named in the issues read (Thanksgiving Nov 26-27 is before as_of, R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stgregdanbury.org/",
+          "said": "Christmas Masses: 12/24 8am, 4:30pm, 10pm (Midnight Mass) 12/25 9am, 11 am"
+        }
+      ],
+      "rationale": "R29/R6: none of the three bulletins mentions Christmas Masses; only the homepage's undated 'Christmas Masses' box gives them, and its year is not shown (the clergy and other times match the bulletin). Leaning per precedent st-francis-of-assisi-weston s17 (website-only holy-day times, year unknown: leave out). The 12/24 8am is the weekly Thursday 8:00.",
+      "question": "Add the website's Christmas Masses: Dec 24 4:30 PM and 10:00 PM, Dec 25 9:00 AM and 11:00 AM?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include the four Masses",
+          "entry": {
+            "church_slug": "st-gregory-the-great-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:40Z"
+      },
+      "group": "christmas"
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Midnight Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stgregdanbury.org/",
+          "said": "Christmas Masses: 12/24 8am, 4:30pm, 10pm (Midnight Mass)"
+        }
+      ],
+      "rationale": "R29/R6: as the 4:30 PM slot of this group. Leaning per precedent st-francis-of-assisi-weston s17.",
+      "question": "Add the website's Christmas Masses: Dec 24 4:30 PM and 10:00 PM, Dec 25 9:00 AM and 11:00 AM?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include the four Masses",
+          "entry": {
+            "church_slug": "st-gregory-the-great-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "22:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Midnight Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:40Z"
+      },
+      "group": "christmas"
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stgregdanbury.org/",
+          "said": "Christmas Masses: ... 12/25 9am, 11 am"
+        }
+      ],
+      "rationale": "R29/R6: as the 4:30 PM slot of this group. Leaning per precedent st-francis-of-assisi-weston s17.",
+      "question": "Add the website's Christmas Masses: Dec 24 4:30 PM and 10:00 PM, Dec 25 9:00 AM and 11:00 AM?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include the four Masses",
+          "entry": {
+            "church_slug": "st-gregory-the-great-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:40Z"
+      },
+      "group": "christmas"
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stgregdanbury.org/",
+          "said": "Christmas Masses: ... 12/25 9am, 11 am"
+        }
+      ],
+      "rationale": "R29/R6: as the 4:30 PM slot of this group. Leaning per precedent st-francis-of-assisi-weston s17.",
+      "question": "Add the website's Christmas Masses: Dec 24 4:30 PM and 10:00 PM, Dec 25 9:00 AM and 11:00 AM?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Include the four Masses",
+          "entry": {
+            "church_slug": "st-gregory-the-great-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:40Z"
+      },
+      "group": "christmas"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "fa179e75a846ce8357baec6b587d01f0",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T04:39:17.902508+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5719a485b81f0972cd93c1c66a5b70a2897b323c569dccf2815b265a703abcd6",
+        "fetched_at": "2026-11-29T17:58:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "970fac10a61b522e4a38817cd877bff38991c3a1ab80c652947c161075b2463f",
+        "fetched_at": "2026-11-24T00:19:33Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "e329d301e92fcc4831501f8ce58640a6498a56e80de2e53cff5a0051de919b1e",
+        "fetched_at": "2026-11-15T16:58:22Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008005,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Weekday: 8:00 am / Holiday 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 4:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:15 am confession, 8:00 am Mass, Rosary"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:15 am confession, 8:00 am Mass, Rosary"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:15 am confession, 8:00 am Mass, Rosary"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12 noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12 noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12 noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12 noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12 noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12 noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 am, 10:00 am, 12 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:15 am confession, 8:00 am Mass, Rosary"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:15 am confession, 8:00 am Mass, Rosary"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:15 am confession, 8:00 am Mass, Rosary"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday from 3:00 pm to 3:45 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday from 3:00 pm to 3:45 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday from 3:00 pm to 3:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "20:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday: 8:30 am - 8:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday: 8:30 am - 8:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday: 8:30 am - 8:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-gregory-the-great-danbury",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday Dec. 4 8:00 a.m. 9:30 a.m. For the Parish"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "afa18373d42eace7e3eebd9af7448da137f6334f5351dab39c7844aff53cf416",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s10"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Fri 09:30 @st-gregory-the-great-danbury",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [
+          "s10"
+        ],
+        "opinion_said": "mass 2026-12-04 09:30 @st-gregory-the-great-danbury",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

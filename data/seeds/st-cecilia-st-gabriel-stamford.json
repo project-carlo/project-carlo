@@ -1,0 +1,1950 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-cecilia-st-gabriel-stamford",
+  "status": "approved",
+  "as_of": "2026-11-29T17:16:04Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T09:10:27Z",
+  "reviewer": "agent:seed-review@9ef80b3b6525",
+  "approved_at": "2026-12-03T09:44:12Z",
+  "summary": "Two churches on Newfield Ave. Weekday, weekend, Confession and Wednesday Adoration times agree in all three issues and on the website; the Haitian community Notre Dame du Perpetuel Secours has Creole and English Masses at St. Gabriel. Open: the Thursday 6:30 PM Mass & Exposition at St. Gabriel, and the website-only Immaculate Conception Masses (Dec 7 vigil, Dec 8 5:30 PM).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+      "fetched_at": "2026-11-29T17:16:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "207530f36644541253a5afa0087928f23ce5f077b2a61f10fa36b6db2105e27b",
+      "fetched_at": "2026-11-24T00:15:23Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9e9ed033c61e9051a7a385182e1848bafa061105454ecc7d756ece763996ff9c",
+      "fetched_at": "2026-11-15T16:32:27Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+      "bulletins": [
+        "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+        "207530f36644541253a5afa0087928f23ce5f077b2a61f10fa36b6db2105e27b",
+        "9e9ed033c61e9051a7a385182e1848bafa061105454ecc7d756ece763996ff9c"
+      ],
+      "cached": false,
+      "cost_usd": 0.007363,
+      "at": "2026-12-03T09:13:24.134353+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues; the p2 intentions list 7:30 a.m. each weekday at St. Cecilia.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues; the p2 intentions list 7:30 a.m. each weekday at St. Cecilia.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues; the p2 intentions list 7:30 a.m. each weekday at St. Cecilia.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues; the p2 intentions list 7:30 a.m. each weekday at St. Cecilia.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Daily Masses at St. Cecilia Church Monday through Friday 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues; the p2 intentions list 7:30 a.m. each weekday at St. Cecilia.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Masses at St. Gabriel Church Saturday 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Masses at St. Gabriel Church Saturday 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Masses at St. Gabriel Church Saturday 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Masses at St. Gabriel Church\nSaturday 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues and the p2 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Masses at St. Gabriel Church ... Saturday (Vigil Mass) 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Masses at St. Gabriel Church ... Saturday (Vigil Mass) 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Masses at St. Gabriel Church ... Saturday (Vigil Mass) 4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday (Vigil Mass) 4:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues and the p2 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church Saturday (Vigil Mass) 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church Saturday (Vigil Mass) 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church Saturday (Vigil Mass) 5:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Masses at St. Cecilia Church\nSaturday (Vigil Mass) 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues and the p2 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church ... Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church ... Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church ... Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues and the p2 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church ... Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church ... Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church ... Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues and the p2 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church ... Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church ... Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Masses at St. Cecilia Church ... Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule of all three issues and the p2 intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "French Creole; Notre Dame du Perpetuel Secours community"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church French Creole Masses Saturday (Vigil Mass) 6:00 p.m. & Sunday 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church French Creole Masses Saturday (Vigil Mass) 6:00 p.m. & Sunday 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church French Creole Masses Saturday (Vigil Mass) 6:00 p.m. & Sunday 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Notre Dame du Perpetuel Secours\nSt. Gabriel Church\nFrench Creole Masses\nSaturday (Vigil Mass) 6:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: the Haitian community's Masses at St. Gabriel Church, a listed church of this parish, printed on p1 of all three issues; nothing limits them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "French Creole; Notre Dame du Perpetuel Secours community"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church French Creole Masses Saturday (Vigil Mass) 6:00 p.m. & Sunday 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church French Creole Masses Saturday (Vigil Mass) 6:00 p.m. & Sunday 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church French Creole Masses Saturday (Vigil Mass) 6:00 p.m. & Sunday 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “French Creole Masses\nSaturday (Vigil Mass) 6:00 p.m. & Sunday 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: the Haitian community's Masses at St. Gabriel Church, a listed church of this parish, printed on p1 of all three issues; nothing limits them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English; Notre Dame du Perpetuel Secours community"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church ... English Masses - Sunday 11:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church ... English Masses - Sunday 11:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church ... English Masses - Sunday 11:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “English Masses - Sunday 11:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: listed under the Notre Dame du Perpetuel Secours heading, which places it at St. Gabriel Church; p1 of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Confession Schedule Wednesdays: 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Confession Schedule Wednesdays: 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Confession Schedule Wednesdays: 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+        },
+        {
+          "source": "website",
+          "url": "https://stcecilia-stgabriel.org/",
+          "said": "Wednesdays: 7:00-9pm (Church of St. Cecilia)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesdays: 7:00 p.m. - 9:00 p.m. at St. Cecilia Church”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession Schedule of all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Saturdays: 3:00 p.m. - 3:45 p.m. at St. Gabriel Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Saturdays: 3:00 p.m. - 3:45 p.m. at St. Gabriel Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Saturdays: 3:00 p.m. - 3:45 p.m. at St. Gabriel Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays: 3:00 p.m. - 3:45 p.m. at St. Gabriel Church”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession Schedule of all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Sundays: 8:15 a.m. - 9:00 a.m. at St. Cecilia Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Sundays: 8:15 a.m. - 9:00 a.m. at St. Cecilia Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Sundays: 8:15 a.m. - 9:00 a.m. at St. Cecilia Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 8:15 a.m. - 9:00 a.m. at St. Cecilia Church”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession Schedule of all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "The Blessed Sacrament will be exposed for personal devotion Adoration is Wednesday evenings from 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "The Blessed Sacrament will be exposed for personal devotion Adoration is Wednesday evenings from 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "The Blessed Sacrament will be exposed for personal devotion Adoration is Wednesday evenings from 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “The Blessed Sacrament will be exposed for personal devotion\nAdoration is Wednesday evenings from 7:00 p.m. - 9:00 p.m. at St. Cecilia Church”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Notre Dame du Perpetuel Secours community; followed by Exposition"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church ... Mass & Exposition of the Blessed Sacrament Thursdays from 6:30 p.m. - 8:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "207530f3",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church ... Mass & Exposition of the Blessed Sacrament Thursdays from 6:30 p.m. - 8:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e9ed033",
+          "page": 1,
+          "said": "Notre Dame du Perpetuel Secours St. Gabriel Church ... Mass & Exposition of the Blessed Sacrament Thursdays from 6:30 p.m. - 8:30 p.m."
+        }
+      ],
+      "rationale": "R30: the 6:30-8:30 window is for Mass and Exposition together; Mass is named first, so 6:30 is most likely the Mass's start, but the bulletin does not time the Mass on its own. Printed in all three issues at St. Gabriel, a listed church.",
+      "question": "Add a Thursday 6:30 PM Mass at St. Gabriel (Notre Dame du Perpetuel Secours 'Mass & Exposition, Thursdays 6:30-8:30 PM')?",
+      "options": [
+        {
+          "label": "Thursdays 6:30 PM Mass",
+          "entry": {
+            "church_slug": "st-gabriel-stamford",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "18:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Notre Dame du Perpetuel Secours community; followed by Exposition"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:12Z"
+      }
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-stamford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "20:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Notre Dame du Perpetuel Secours community"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Mass & Exposition of the Blessed Sacrament Thursdays from 6:30 p.m. - 8:30 p.m."
+        }
+      ],
+      "rationale": "POLICY, Final source checks: the 6:30-8:30 window covers Mass and Exposition together and gives Exposition no start time of its own, so the combined hours are not copied onto Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Charismatic Prayer Services - Tuesday at 7:00 p.m."
+        }
+      ],
+      "rationale": "R24: a prayer service, not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4c9f88d",
+          "page": 1,
+          "said": "Daily Recitation of the Rosary in the Cry Room Monday through Friday 7:00 a.m. prior to Mass"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gabriel-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stcecilia-stgabriel.org/",
+          "said": "Solemnity of the Immaculate Conception ... Monday (12/7) Vigil Mass – 4pm at St. Gabriel Church Tuesday (12/8) 7:30am at St. Cecilia Church 5:30pm at St. Cecilia Church"
+        }
+      ],
+      "rationale": "R29: no bulletin mentions Dec 8. The homepage gives a dated schedule whose weekdays fit 2026 (Mon 12/7, Tue 12/8) and match its standing 'Holy Days of Obligation 4pm Vigil (St. Gabriel), 7:30am, 5:30pm (St. Cecilia)'; its weekly Mass and Confession times match all three bulletins (R6). The 7:30 AM is the weekly Tuesday Mass; the standing line's '8:30am – when school is in session' is not in the dated list and is left out. Leaning per precedent st-joseph-brookfield s19 (standing holy-day line plus a current source naming the day, on the website), unlike st-francis-of-assisi-weston s17 where the year was unknown.",
+      "question": "Add the Immaculate Conception Masses from the website (Mon Dec 7 4:00 PM vigil at St. Gabriel; Tue Dec 8 5:30 PM at St. Cecilia)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-gabriel-stamford",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:12Z"
+      },
+      "group": "ic"
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stcecilia-stgabriel.org/",
+          "said": "Solemnity of the Immaculate Conception ... Monday (12/7) Vigil Mass – 4pm at St. Gabriel Church Tuesday (12/8) 7:30am at St. Cecilia Church 5:30pm at St. Cecilia Church"
+        }
+      ],
+      "rationale": "R29: no bulletin mentions Dec 8. The homepage gives a dated schedule whose weekdays fit 2026 (Mon 12/7, Tue 12/8) and match its standing 'Holy Days of Obligation 4pm Vigil (St. Gabriel), 7:30am, 5:30pm (St. Cecilia)'; its weekly Mass and Confession times match all three bulletins (R6). The 7:30 AM is the weekly Tuesday Mass; the standing line's '8:30am – when school is in session' is not in the dated list and is left out. Leaning per precedent st-joseph-brookfield s19 (standing holy-day line plus a current source naming the day, on the website), unlike st-francis-of-assisi-weston s17 where the year was unknown.",
+      "question": "Add the Immaculate Conception Masses from the website (Mon Dec 7 4:00 PM vigil at St. Gabriel; Tue Dec 8 5:30 PM at St. Cecilia)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-cecilia-stamford",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "17:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:12Z"
+      },
+      "group": "ic"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "dd363175fb427579507116670ccff8cb",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T09:13:24.134353+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "e4c9f88dad842dc48d39bddb381ca55bb97a02efb581f458da877f0ef5a2b915",
+        "fetched_at": "2026-11-29T17:16:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "207530f36644541253a5afa0087928f23ce5f077b2a61f10fa36b6db2105e27b",
+        "fetched_at": "2026-11-24T00:15:23Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "9e9ed033c61e9051a7a385182e1848bafa061105454ecc7d756ece763996ff9c",
+        "fetched_at": "2026-11-15T16:32:27Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007363,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Masses at St. Cecilia Church\nMonday through Friday 7:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Masses at St. Cecilia Church\nSaturday (Vigil Mass) 5:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Masses at St. Cecilia Church\nSaturday (Vigil Mass) 5:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Masses at St. Cecilia Church\nSaturday (Vigil Mass) 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30 a.m., 9:00 a.m. & 11:15 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-gabriel-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Masses at St. Gabriel Church\nSaturday 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Masses at St. Gabriel Church\nSaturday 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Masses at St. Gabriel Church\nSaturday 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-gabriel-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday (Vigil Mass) 4:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday (Vigil Mass) 4:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday (Vigil Mass) 4:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-gabriel-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "French Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Notre Dame du Perpetuel Secours\nSt. Gabriel Church\nFrench Creole Masses\nSaturday (Vigil Mass) 6:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Notre Dame du Perpetuel Secours\nSt. Gabriel Church\nFrench Creole Masses\nSaturday (Vigil Mass) 6:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Notre Dame du Perpetuel Secours\nSt. Gabriel Church\nFrench Creole Masses\nSaturday (Vigil Mass) 6:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-gabriel-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "French Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "French Creole Masses\nSaturday (Vigil Mass) 6:00 p.m. & Sunday 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "French Creole Masses\nSaturday (Vigil Mass) 6:00 p.m. & Sunday 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "French Creole Masses\nSaturday (Vigil Mass) 6:00 p.m. & Sunday 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-gabriel-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "English Masses - Sunday 11:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "English Masses - Sunday 11:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "English Masses - Sunday 11:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesdays: 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesdays: 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesdays: 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-gabriel-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays: 3:00 p.m. - 3:45 p.m. at St. Gabriel Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays: 3:00 p.m. - 3:45 p.m. at St. Gabriel Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays: 3:00 p.m. - 3:45 p.m. at St. Gabriel Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 8:15 a.m. - 9:00 a.m. at St. Cecilia Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 8:15 a.m. - 9:00 a.m. at St. Cecilia Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sundays: 8:15 a.m. - 9:00 a.m. at St. Cecilia Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-cecilia-stamford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "The Blessed Sacrament will be exposed for personal devotion\nAdoration is Wednesday evenings from 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "The Blessed Sacrament will be exposed for personal devotion\nAdoration is Wednesday evenings from 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "The Blessed Sacrament will be exposed for personal devotion\nAdoration is Wednesday evenings from 7:00 p.m. - 9:00 p.m. at St. Cecilia Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "744de174e0a52de2f0843dae9bd41446df1fc80602b572db45636a8c29644130",
+    "differences": []
+  }
+}

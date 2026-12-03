@@ -1,0 +1,1911 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-jerome-norwalk",
+  "status": "approved",
+  "as_of": "2026-11-29T17:58:56Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T05:09:52Z",
+  "reviewer": "agent:seed-review@2079e87ffe75",
+  "approved_at": "2026-12-03T08:56:55Z",
+  "summary": "One church (St. Jerome, Norwalk). Weekend, weekday, Confession, Wednesday Adoration, last-Tuesday Healing Mass and first-Saturday Mass are printed identically in the schedule box of all three issues. The Dec 8 6:00 PM Immaculate Conception Mass comes only from the parish website's news flash dated 11.29.26 (R6); no open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+      "fetched_at": "2026-11-29T17:58:56Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c0160b0034c98b5b6b480e0f664e8fd327c3362c5d062e761adabbe011b6bf52",
+      "fetched_at": "2026-11-24T00:19:37Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5775de24004e976256974668c1e5e7e77b07d91832afecc39d9f02e78ba23478",
+      "fetched_at": "2026-11-15T16:58:30Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+      "bulletins": [
+        "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+        "c0160b0034c98b5b6b480e0f664e8fd327c3362c5d062e761adabbe011b6bf52",
+        "5775de24004e976256974668c1e5e7e77b07d91832afecc39d9f02e78ba23478"
+      ],
+      "cached": false,
+      "cost_usd": 0.005372,
+      "at": "2026-12-03T05:12:36.535283+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Weekends Saturday 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Weekends Saturday 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Weekends Saturday 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Sunday 8:00 am & 10:00 am (10:00 am live streamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Sunday 8:00 am & 10:00 am (10:00 am live streamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Sunday 8:00 am & 10:00 am (10:00 am live streamed)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00 am & 10:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Sunday 8:00 am & 10:00 am (10:00 am live streamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Sunday 8:00 am & 10:00 am (10:00 am live streamed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Sunday 8:00 am & 10:00 am (10:00 am live streamed)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00 am & 10:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 am Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 am Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 am Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 am Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 am Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjeromenorwalk.org/",
+          "said": "Sacrament of Reconciliation: Every day after 9:00 AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession available after 9 am Mass and anytime upon request”"
+        }
+      ],
+      "rationale": "R1, R10: a standing offer after the weekday 9:00 AM Mass, timed 30 minutes after a weekday Mass starts; 'anytime upon request' has no time (R26). The website's 'every day after 9:00 AM Mass' agrees. Not added after the first-Saturday 9:00 AM Mass: a general after-Mass line covers the regular weekly Masses (POLICY, Times; cf. sts-cyril-methodius-bridgeport s21).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjeromenorwalk.org/",
+          "said": "Sacrament of Reconciliation: Every day after 9:00 AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession available after 9 am Mass and anytime upon request”"
+        }
+      ],
+      "rationale": "R1, R10: a standing offer after the weekday 9:00 AM Mass, timed 30 minutes after a weekday Mass starts; 'anytime upon request' has no time (R26). The website's 'every day after 9:00 AM Mass' agrees. Not added after the first-Saturday 9:00 AM Mass: a general after-Mass line covers the regular weekly Masses (POLICY, Times; cf. sts-cyril-methodius-bridgeport s21).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjeromenorwalk.org/",
+          "said": "Sacrament of Reconciliation: Every day after 9:00 AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession available after 9 am Mass and anytime upon request”"
+        }
+      ],
+      "rationale": "R1, R10: a standing offer after the weekday 9:00 AM Mass, timed 30 minutes after a weekday Mass starts; 'anytime upon request' has no time (R26). The website's 'every day after 9:00 AM Mass' agrees. Not added after the first-Saturday 9:00 AM Mass: a general after-Mass line covers the regular weekly Masses (POLICY, Times; cf. sts-cyril-methodius-bridgeport s21).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjeromenorwalk.org/",
+          "said": "Sacrament of Reconciliation: Every day after 9:00 AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession available after 9 am Mass and anytime upon request”"
+        }
+      ],
+      "rationale": "R1, R10: a standing offer after the weekday 9:00 AM Mass, timed 30 minutes after a weekday Mass starts; 'anytime upon request' has no time (R26). The website's 'every day after 9:00 AM Mass' agrees. Not added after the first-Saturday 9:00 AM Mass: a general after-Mass line covers the regular weekly Masses (POLICY, Times; cf. sts-cyril-methodius-bridgeport s21).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Monday - Friday 9:00 am Mass Confession available after 9 am Mass and anytime upon request"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjeromenorwalk.org/",
+          "said": "Sacrament of Reconciliation: Every day after 9:00 AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession available after 9 am Mass and anytime upon request”"
+        }
+      ],
+      "rationale": "R1, R10: a standing offer after the weekday 9:00 AM Mass, timed 30 minutes after a weekday Mass starts; 'anytime upon request' has no time (R26). The website's 'every day after 9:00 AM Mass' agrees. Not added after the first-Saturday 9:00 AM Mass: a general after-Mass line covers the regular weekly Masses (POLICY, Times; cf. sts-cyril-methodius-bridgeport s21).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Confessions Saturday 3:00-3:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Confessions Saturday 3:00-3:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Confessions Saturday 3:00-3:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 3:00-3:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "last"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mass for the Sick (Healing Mass)"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Mass for the Sick (Healing mass) at 5:00 pm every last Tuesday of the month"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Mass for the Sick (Healing mass) at 5:00 pm every last Tuesday of the month"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Mass for the Sick (Healing mass) at 5:00 pm every last Tuesday of the month"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 7,
+          "said": "Tuesday November 24th Mass for the Sick (Healing Mass) every last Tuesday of the month at 5:00 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass for the Sick (Healing mass) at 5:00 pm every last Tuesday of the month”"
+        }
+      ],
+      "rationale": "R1: printed in the standing schedule box of all three issues as every last Tuesday (POLICY rule 2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mass of the Blessed Virgin Mary"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Mass of the Blessed Virgin Mary every first Saturday of the month at 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Mass of the Blessed Virgin Mary every first Saturday of the month at 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Mass of the Blessed Virgin Mary every first Saturday of the month at 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 6,
+          "said": "Saturday December 5th Mass of the Blessed Virgin Mary every first Saturday of the month at 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mass of the Blessed Virgin Mary every first Saturday of the month at 9:00 am followed by the Rosary immediately following Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues as every first Saturday (POLICY rule 2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Wednesdays 8:00 am Adoration of the Blessed Sacrament and benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Wednesdays 8:00 am Adoration of the Blessed Sacrament and benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Wednesdays 8:00 am Adoration of the Blessed Sacrament and benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 8,
+          "said": "Come spend an hour with Our Lord, present in the Blessed Sacrament, every Wednesday at 8:00 AM in the Church."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjeromenorwalk.org/",
+          "said": "Adoration of the Blessed Sacrament and benediction (every Wednesday) 8:00 AM - 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesdays 8:00 am Adoration of the Blessed Sacrament and benediction”"
+        }
+      ],
+      "rationale": "R1, R3: weekly in the schedule box of all three issues; the 9:00 AM end is the 'hour' the Nov 15 issue gives (POLICY, Times: a duration gives the end) and the website's 8:00-9:00 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mass of the Sacred Heart of Jesus"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 1,
+          "said": "Mass of the Sacred Heart of Jesus Mass every first Friday of the month at 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 1,
+          "said": "Mass of the Sacred Heart of Jesus Mass every first Friday of the month at 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5775de24",
+          "page": 1,
+          "said": "Mass of the Sacred Heart of Jesus Mass every first Friday of the month at 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "456dba7e",
+          "page": 6,
+          "said": "Friday December 4th Mass of the Sacred Heart of Jesus Mass every first Friday of the month at 9:00 AM."
+        }
+      ],
+      "rationale": "POLICY rule 7: the first-Friday Sacred Heart Mass is the regular weekday 9:00 AM Mass on that Friday, already covered by the weekly Friday 9:00 AM slot; no second slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c0160b00",
+          "page": 8,
+          "said": "Thanksgiving morning 9 AM Mass"
+        }
+      ],
+      "rationale": "R16: dated before as_of (Nov 29); it is also the weekly Thursday 9:00 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjeromenorwalk.org/",
+          "said": "Weekly News Flash -11.29.26 ... December 8 - Solemnity of the Immaculate Conception (Holy Day of Obligation). Masses at 9:00 AM and 6:00 PM.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T05:11:48Z",
+            "current_because": "The homepage's 'Weekly News Flash -11.29.26' is dated the same week as the newest bulletin (Nov 29, 2026), names the current pastor Fr. Hygi, and names Dec 8 with this year's times.",
+            "bulletin": "456dba7e",
+            "fits_because": "The newest bulletin (456dba7e) gives no holy-day times; its weekday 9:00 AM Mass covers the other Dec 8 Mass, and the 6:00 PM is an extra holy-day Mass, as the website's standing Holy Days line also has an evening Mass."
+          }
+        }
+      ],
+      "rationale": "R6, POLICY rule 7: the parish's own dated news flash (11.29.26) gives Dec 8 Masses at 9:00 AM and 6:00 PM; the 9:00 AM is the weekly Tuesday Mass, so only the 6:00 PM is dated. The dated 6:00 PM wins over the site's generic 'Holy Days of Obligation 9:00 AM & 7:00 PM' (R40). Unlike st-francis-of-assisi-weston s17 (undated widget, year unknown), this notice is dated this week, the case that precedent said the owner may include.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-norwalk",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Days of Obligation (website, generic)"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjeromenorwalk.org/",
+          "said": "Holy Days of Obligation 9:00 AM & 7:00 PM"
+        }
+      ],
+      "rationale": "R40, R45: a generic holy-days line names no date (POLICY, Dates); for Dec 8 the dated news flash gives 6:00 PM instead, recorded separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjeromenorwalk.org/",
+          "said": "Church is open for prayer Monday - Sunday 8:30 AM to 6PM"
+        }
+      ],
+      "rationale": "R38: a church open for prayer is not an Adoration schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b3b1b6b49f84c539796301d0c3382e4a",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T05:12:36.535283+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "456dba7edc1101b2117574dfb840321d27bdfabc881242896b59629fb8c19e9c",
+        "fetched_at": "2026-11-29T17:58:56Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c0160b0034c98b5b6b480e0f664e8fd327c3362c5d062e761adabbe011b6bf52",
+        "fetched_at": "2026-11-24T00:19:37Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "5775de24004e976256974668c1e5e7e77b07d91832afecc39d9f02e78ba23478",
+        "fetched_at": "2026-11-15T16:58:30Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005372,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00 am & 10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00 am & 10:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 am & 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00 am & 10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00 am & 10:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 am & 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "last"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass for the Sick (Healing mass) at 5:00 pm every last Tuesday of the month"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass for the Sick (Healing mass) at 5:00 pm every last Tuesday of the month"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mass for the Sick (Healing mass) at 5:00 pm every last Tuesday of the month"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass of the Sacred Heart of Jesus Mass every first Friday of the month at 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass of the Sacred Heart of Jesus Mass every first Friday of the month at 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mass of the Sacred Heart of Jesus Mass every first Friday of the month at 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mass of the Blessed Virgin Mary every first Saturday of the month at 9:00 am followed by the Rosary immediately following Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mass of the Blessed Virgin Mary every first Saturday of the month at 9:00 am followed by the Rosary immediately following Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mass of the Blessed Virgin Mary every first Saturday of the month at 9:00 am followed by the Rosary immediately following Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confession available after 9 am Mass and anytime upon request"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 3:00-3:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 3:00-3:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 3:00-3:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-jerome-norwalk",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesdays 8:00 am Adoration of the Blessed Sacrament and benediction"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesdays 8:00 am Adoration of the Blessed Sacrament and benediction"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesdays 8:00 am Adoration of the Blessed Sacrament and benediction"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Come spend an hour with Our Lord, present in the Blessed Sacrament, every Wednesday at 8:00 AM in the Church."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "26891dbb97ceb1826c3d27112490af49942cf2454eaf1d99813efc6f0f0a6168",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o10"
+        ],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "mass Fri 09:00 @st-jerome-norwalk first",
+        "seed_said": "mass Fri 09:00 @st-jerome-norwalk first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "456dba7e",
+              "page": 1,
+              "said": "Monday - Friday 9:00 am Mass ... Mass of the Sacred Heart of Jesus Mass every first Friday of the month at 9:00 am"
+            }
+          ],
+          "why": "POLICY, Weekly or dated rule 7: the same p1 schedule box (all three issues) lists Monday - Friday 9:00 am Mass in the same column, so the first-Friday Sacred Heart Mass is that weekly Friday 9:00 AM Mass under a name; s8 (Fri 09:00 weekly) already covers it, and a first-Friday slot would duplicate it.",
+          "at": "2026-12-03T05:12:50Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-08 18:00 @st-jerome-norwalk",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

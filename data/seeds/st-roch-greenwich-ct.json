@@ -1,0 +1,1711 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-roch-greenwich-ct",
+  "status": "approved",
+  "as_of": "2026-11-29T17:16:44Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T09:31:53Z",
+  "reviewer": "agent:seed-review@9ef80b3b6525",
+  "approved_at": "2026-12-03T09:44:22Z",
+  "summary": "One church. Mass and Confession times agree in the p1 box of all three issues (Nov 15, 22, 29) and on the website. Includes First Friday Adoration 9-5 and the dated Guadalupe Mass Dec 11 7:30 PM; the generic holy-day line is left out because nothing names Dec 8. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+      "fetched_at": "2026-11-29T17:16:44Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5761012cf7d741d3aa7a2c80589c313bbbedab0eb1aff25752f1433e317cfcbf",
+      "fetched_at": "2026-11-24T00:16:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "16f60f7a198b2a7fc88c1140d1a35672a472f9de68c96e7b298d1fd5d49b6203",
+      "fetched_at": "2026-11-15T16:34:03Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+      "bulletins": [
+        "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+        "5761012cf7d741d3aa7a2c80589c313bbbedab0eb1aff25752f1433e317cfcbf",
+        "16f60f7a198b2a7fc88c1140d1a35672a472f9de68c96e7b298d1fd5d49b6203"
+      ],
+      "cached": false,
+      "cost_usd": 0.002253,
+      "at": "2026-12-03T09:34:03.345281+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Weekend Masses Saturday: 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues, marked Spanish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 6:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; every weekday intention is at 6:00 p.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 6:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; every weekday intention is at 6:00 p.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 6:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; every weekday intention is at 6:00 p.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 6:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; every weekday intention is at 6:00 p.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Weekday Masses Monday-Friday: 6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 6:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; every weekday intention is at 6:00 p.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 5:30-6:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues (the website gives 5:30 p.m. with no end; the bulletin's end time is used).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 5:30-6:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues (the website gives 5:30 p.m. with no end; the bulletin's end time is used).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 5:30-6:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues (the website gives 5:30 p.m. with no end; the bulletin's end time is used).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 5:30-6:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues (the website gives 5:30 p.m. with no end; the bulletin's end time is used).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Confessions Monday-Friday: 5:30-6:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 5:30-6:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues (the website gives 5:30 p.m. with no end; the bulletin's end time is used).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Saturday: 4:00-4:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Saturday: 4:00-4:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Saturday: 4:00-4:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00-4:45 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Sunday: 11:30 am-12:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 1,
+          "said": "Sunday: 11:30 am-12:00 pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 1,
+          "said": "Sunday: 11:30 am-12:00 pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 11:30 am-12:00 pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues, marked Spanish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 5,
+          "said": "FIRST FRIDAY ADORATION Friday, December 4, 2026 9 a.m. to 5 p.m. The sign-up sheet will be on the table near the entrance to the church."
+        },
+        {
+          "source": "website",
+          "url": "https://www.strochchurch.com/",
+          "said": "First Friday Exposition of the Most Blessed Sacrament: 9:00 a.m. to 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “FIRST FRIDAY ADORATION\nFriday, December 4, 2026\n9 a.m. to 5 p.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the newest issue names it First Friday Adoration, so it is weekly on first Fridays even with this month's date; the homepage's standing Mass Times block gives the same hours. R11: the two older issues (Nov 15, Nov 22) hold no first Friday, so their silence says nothing.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-roch-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Feast of Our Lady of Guadalupe"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 4,
+          "said": "NUESTRA SEÑORA DE GUADALUPE Fiesta de Guadalupe 11 de diciembre de 2026 Misa a las 7:30 p.m. ... Todos están invitados!"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5761012c",
+          "page": 4,
+          "said": "Fiesta de Nuestra Señora de Guadalupe 11 de diciembre de 2026 Misa a las 7:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "16f60f7a",
+          "page": 4,
+          "said": "Fiesta de Nuestra Señora de Guadalupe 11 de diciembre de 2026 Misa a las 7:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “11 de diciembre de 2026\nMisa a las 7:30 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast-day Mass on or after as_of, printed in all three issues, open to all. It is outside the weekly schedule; the Friday 6:00 PM Mass is not stated to be cancelled (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Holy Days of Obligation 7:00 am, 6:00 pm, 7:30 pm (Spanish)"
+        }
+      ],
+      "rationale": "POLICY, Dates: a generic holy-day line with no date. No issue or the website names Dec 8 (Immaculate Conception), so no date can be pinned down; as in st-joseph-shelton s18 (contrast st-mark-stratford s37, where an issue named Dec 8).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b0ecfda",
+          "page": 1,
+          "said": "Confessions ... or by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0be92b6bcf8ef6143152a5c7bf2c16b1",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T09:34:03.345281+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "4b0ecfda08c42dada296554eb848902d804c9f122f71186d4ed3e1c7a41a474d",
+        "fetched_at": "2026-11-29T17:16:44Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5761012cf7d741d3aa7a2c80589c313bbbedab0eb1aff25752f1433e317cfcbf",
+        "fetched_at": "2026-11-24T00:16:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "16f60f7a198b2a7fc88c1140d1a35672a472f9de68c96e7b298d1fd5d49b6203",
+        "fetched_at": "2026-11-15T16:34:03Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002253,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:30 am, 10:00 am, 12:00 pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 5:30-6:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00-4:45 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00-4:45 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00-4:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 11:30 am-12:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 11:30 am-12:00 pm (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 11:30 am-12:00 pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "FIRST FRIDAY ADORATION\nFriday, December 4, 2026\n9 a.m. to 5 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-roch-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "11 de diciembre de 2026\nMisa a las 7:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "11 de diciembre de 2026\nMisa a las 7:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "11 de diciembre de 2026\nMisa a las 7:30 p.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9a8e1f7310e107b49b10fdd279d9bab2c05046ee5ff7cdb9618ea59c99a74288",
+    "differences": []
+  }
+}

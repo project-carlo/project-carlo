@@ -1,0 +1,2743 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mark-stratford",
+  "status": "approved",
+  "as_of": "2026-11-24T00:15:48Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T20:01:02Z",
+  "reviewer": "agent:seed-review@fae5bc2bcbb1",
+  "approved_at": "2026-12-02T20:16:16Z",
+  "summary": "One church, St. Mark, with a 24-hour Chapel of Divine Mercy inside it. Weekend, weekday and Saturday confession times agree in both image-only issues read (Nov 22, Nov 29) and on the website; Christmas, Jan 1 and Thanksgiving dated Masses recorded. Open: a 9:00 AM Dec 3 intention that looks like a carried-over template time, and whether to date the Dec 8 Immaculate Conception Masses from the standing Holy Days line.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+      "fetched_at": "2026-11-24T00:15:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "98bd83fa0019763c9f494d095e5a24c86be39dfedcdcf05f4574158bad41e517",
+      "fetched_at": "2026-11-15T16:33:23Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+      "bulletins": [
+        "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+        "98bd83fa0019763c9f494d095e5a24c86be39dfedcdcf05f4574158bad41e517"
+      ],
+      "cached": false,
+      "cost_usd": 0.008516,
+      "at": "2026-12-02T20:05:49.487007+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday 5:00pm Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday 5:00pm Vigil"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKEND MASS\nSaturday 5:00pm Vigil”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read (Nov 22 and Nov 29); the website's Mass schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:30am, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:30am, 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKEND MASS\nSunday 7:30am, 9:30am, 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:30am, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:30am, 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKEND MASS\nSunday 7:30am, 9:30am, 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:30am, 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:30am, 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKEND MASS\nSunday 7:30am, 9:30am, 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS\nMonday through Saturday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the intentions list 8:00am Mon-Sat; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS\nMonday through Saturday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the intentions list 8:00am Mon-Sat; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS\nMonday through Saturday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the intentions list 8:00am Mon-Sat; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS\nMonday through Saturday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the intentions list 8:00am Mon-Sat; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS\nMonday through Saturday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the intentions list 8:00am Mon-Sat; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Saturday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS\nMonday through Saturday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the intentions list 8:00am Mon-Sat; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "RECONCILIATION Saturday 3:30pm - 4:30pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "RECONCILIATION Saturday 3:30pm - 4:30pm or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “RECONCILIATION\nSaturday 3:30pm - 4:30pm\nor by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "RECONCILIATION ... or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Divine Mercy",
+        "access": "code_after_hours",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "ADORATION CHAPEL Open 24 hours a day, 7 days a week"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "ADORATION CHAPEL Open 24 hours a day, 7 days a week"
+        },
+        {
+          "source": "website",
+          "url": "https://stmarkstfd.org/parish-life/adoration-chapel/",
+          "said": "The Chapel of Divine Mercy is open 24 hours a day, seven days a week. ... Via the Exterior Entrance ... This entrance requires a security access code. Via the Main Church: When the front doors of the church are open, the chapel can be accessed without a code. From the main vestibule, turn left and proceed through the two doors."
+        }
+      ],
+      "rationale": "R46: a standing chapel open around the clock; the parish website places it inside St. Mark (off the main vestibule) and says the exterior door needs a code while the church doors open it without one; no unlocked hours are given, so no open= range.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Friday Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "First Friday Holy Hour Friday, December 4, 2026 at 3:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 1,
+          "said": "First Friday Holy Hour Friday, December 4, 2026 at 3:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 2,
+          "said": "Dec 4 First Friday Holy Hour 3:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 2,
+          "said": "Dec 4 First Friday Holy Hour 3:00 pm"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: named First Friday, so weekly on first Fridays even though this month's date is given; R37/R46 keep a scheduled Holy Hour as its own slot beside the 24-hour chapel. No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": "Children's Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "CHILDREN'S MASS First Sunday of the Month at 9:30am September through June"
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 7: a named Mass at the usual Sunday 9:30 AM Mass, already covered by the weekly slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "ROSARY Daily following the 8:00am Mass"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Lent"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmarkstfd.org/",
+          "said": "Daily Mass: Monday-Saturday: 8:00 AM 6:00 PM (During Lent)"
+        }
+      ],
+      "rationale": "R33: the website's Lenten 6:00 PM daily Mass follows the liturgical season, which the season field (fixed months) cannot express; not printed in the bulletins. Update mode will read the Lent bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Lent"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmarkstfd.org/",
+          "said": "Daily Mass: Monday-Saturday: 8:00 AM 6:00 PM (During Lent)"
+        }
+      ],
+      "rationale": "R33: the website's Lenten 6:00 PM daily Mass follows the liturgical season, which the season field (fixed months) cannot express; not printed in the bulletins. Update mode will read the Lent bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Lent"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmarkstfd.org/",
+          "said": "Daily Mass: Monday-Saturday: 8:00 AM 6:00 PM (During Lent)"
+        }
+      ],
+      "rationale": "R33: the website's Lenten 6:00 PM daily Mass follows the liturgical season, which the season field (fixed months) cannot express; not printed in the bulletins. Update mode will read the Lent bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Lent"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmarkstfd.org/",
+          "said": "Daily Mass: Monday-Saturday: 8:00 AM 6:00 PM (During Lent)"
+        }
+      ],
+      "rationale": "R33: the website's Lenten 6:00 PM daily Mass follows the liturgical season, which the season field (fixed months) cannot express; not printed in the bulletins. Update mode will read the Lent bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Lent"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmarkstfd.org/",
+          "said": "Daily Mass: Monday-Saturday: 8:00 AM 6:00 PM (During Lent)"
+        }
+      ],
+      "rationale": "R33: the website's Lenten 6:00 PM daily Mass follows the liturgical season, which the season field (fixed months) cannot express; not printed in the bulletins. Update mode will read the Lent bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Lent"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmarkstfd.org/",
+          "said": "Daily Mass: Monday-Saturday: 8:00 AM 6:00 PM (During Lent)"
+        }
+      ],
+      "rationale": "R33: the website's Lenten 6:00 PM daily Mass follows the liturgical season, which the season field (fixed months) cannot express; not printed in the bulletins. Update mode will read the Lent bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "HOLY DAYS Vigil: 5:30pm 8:00am, 12:00 noon, 6:00pm"
+        }
+      ],
+      "rationale": "POLICY Dates: a generic holy-day schedule pins down no date; dated holy days are recorded where the bulletin dates them (Jan 1 printed with its own times; Dec 8 asked separately).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 2,
+          "said": "Thursday, November 26 Thanksgiving Day 9:00am; Morning Mass on Thanksgiving Day will be celebrated at 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "98bd83fa0019763c9f494d095e5a24c86be39dfedcdcf05f4574158bad41e517",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “Morning Mass on Thanksgiving Day will be celebrated at 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R19, R16: the Nov 22 issue announces the Thanksgiving Mass on a date after as_of; nothing newer contradicts it (the parish's Nov 25 Flocknote on the website repeats it).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 2,
+          "said": "Morning Mass on Thanksgiving Day will be celebrated at 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "98bd83fa0019763c9f494d095e5a24c86be39dfedcdcf05f4574158bad41e517",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “Morning Mass on Thanksgiving Day will be celebrated at 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R19, R16, POLICY Weekly or dated (moved = cancellation plus new time): the weekday 8:00 Mass moves to 9:00 on Thanksgiving.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; overflow in the church basement"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 4,
+          "said": "Thursday, December 24, 2026 4:00 p.m. in the Church (livestreamed) Overflow in the church basement"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Thursday, December 24, 2026\n4:00 p.m. in the Church (livestreamed)”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: a Christmas Mass outside the weekly schedule is dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 4,
+          "said": "6:00 p.m. in the Church; 10:00 p.m. in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Thursday, December 24, 2026\n6:00 p.m. in the Church”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Masses outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 4,
+          "said": "6:00 p.m. in the Church; 10:00 p.m. in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Thursday, December 24, 2026\n10:00 p.m. in the Church”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Masses outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 4,
+          "said": "Friday December 25, 2026 8:30 a.m. 10:30 a.m. (livestreamed) 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Friday, December 25, 2026\n8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses. The weekday 8:00 is not stated cancelled, so the weekly slot is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 4,
+          "said": "Friday December 25, 2026 8:30 a.m. 10:30 a.m. (livestreamed) 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Friday, December 25, 2026\n10:30 a.m. (livestreamed)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses. The weekday 8:00 is not stated cancelled, so the weekly slot is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 4,
+          "said": "Friday December 25, 2026 8:30 a.m. 10:30 a.m. (livestreamed) 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Friday, December 25, 2026\n12:00 noon”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses. The weekday 8:00 is not stated cancelled, so the weekly slot is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary, Mother of God (vigil)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 4,
+          "said": "Solemnity of Mary, Mother of God a Holy Day of Obligation Thursday, December 31, 2026 5:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Thursday, December 31, 2026\n5:30 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holy-day vigil outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary, Mother of God"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 4,
+          "said": "Friday, January 1, 2027 10:00 a.m. 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Friday, January 1, 2027\n10:00 a.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses. The weekday 8:00 is not stated cancelled (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary, Mother of God"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 4,
+          "said": "Friday, January 1, 2027 10:00 a.m. 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Friday, January 1, 2027\n12:00 noon”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses. The weekday 8:00 is not stated cancelled (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Parish Center"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 4,
+          "said": "Please note, there will be no 4:00 p.m. Christmas Eve Mass in the Parish Center"
+        }
+      ],
+      "rationale": "R25: a note that no Parish Center overflow Mass is held this year; nothing scheduled is cancelled (the 4:00 PM Mass in the church stands), so no cancellation is recorded. Holy Family (Dec 26 5:00 PM; Dec 27 7:30, 9:30, 11:30) and the Dec 19 3:30-4:30 confessions match weekly slots and get no dated entries (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 2,
+          "said": "Thursday, December 3 9:00am † Genevieve Romanosky RB Family"
+        },
+        {
+          "source": "agent",
+          "bulletin": "98bd83fa",
+          "page": 2,
+          "said": "Thursday, November 26 Thanksgiving Day 9:00am"
+        }
+      ],
+      "rationale": "R39/R17: only the intentions give 9:00 for Dec 3, with no notice; the schedule box says Mon-Sat 8:00 and the previous issue's Thursday line was Thanksgiving's 9:00, so this looks like a carried-over template time. Leaning leave out; if it is real, it is a dated Mass with no stated cancellation of 8:00.",
+      "question": "Record a one-off 9:00 AM Mass on Thursday, December 3?",
+      "options": [
+        {
+          "label": "Dated Dec 3 9:00 AM Mass",
+          "entry": {
+            "church_slug": "st-mark-stratford",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out (keep the weekly Thursday 8:00)",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@fae5bc2bcbb1",
+        "at": "2026-12-02T20:16:16Z"
+      }
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception (vigil)"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "HOLY DAYS Vigil: 5:30pm 8:00am, 12:00 noon, 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 2,
+          "said": "Dec 8 Immaculate Conception of the Most Blessed Virgin Mary"
+        }
+      ],
+      "rationale": "R30: the bulletin dates Dec 8 as the Immaculate Conception (events and collection lists) but its times come only from the generic Holy Days line, and the vigil's date (Dec 7) is implied. Leaning include: the parish prints the holy-day times standing in every issue. The 8:00 AM matches the weekly Tuesday Mass and needs no entry.",
+      "question": "Record the Immaculate Conception (Tue Dec 8) holy-day Masses from the standing Holy Days times?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-mark-stratford",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "17:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception (vigil)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@fae5bc2bcbb1",
+        "at": "2026-12-02T20:16:16Z"
+      },
+      "group": "immaculate"
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "HOLY DAYS Vigil: 5:30pm 8:00am, 12:00 noon, 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 2,
+          "said": "Dec 8 Immaculate Conception of the Most Blessed Virgin Mary"
+        }
+      ],
+      "rationale": "R30: the bulletin dates Dec 8 as the Immaculate Conception (events and collection lists) but its times come only from the generic Holy Days line, and the vigil's date (Dec 7) is implied. Leaning include: the parish prints the holy-day times standing in every issue. The 8:00 AM matches the weekly Tuesday Mass and needs no entry.",
+      "question": "Record the Immaculate Conception (Tue Dec 8) holy-day Masses from the standing Holy Days times?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-mark-stratford",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@fae5bc2bcbb1",
+        "at": "2026-12-02T20:16:16Z"
+      },
+      "group": "immaculate"
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 1,
+          "said": "HOLY DAYS Vigil: 5:30pm 8:00am, 12:00 noon, 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2a21b3ca",
+          "page": 2,
+          "said": "Dec 8 Immaculate Conception of the Most Blessed Virgin Mary"
+        }
+      ],
+      "rationale": "R30: the bulletin dates Dec 8 as the Immaculate Conception (events and collection lists) but its times come only from the generic Holy Days line, and the vigil's date (Dec 7) is implied. Leaning include: the parish prints the holy-day times standing in every issue. The 8:00 AM matches the weekly Tuesday Mass and needs no entry.",
+      "question": "Record the Immaculate Conception (Tue Dec 8) holy-day Masses from the standing Holy Days times?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-mark-stratford",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@fae5bc2bcbb1",
+        "at": "2026-12-02T20:16:16Z"
+      },
+      "group": "immaculate"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "60f8ed80bf683b0c302ce8759ef2c2bd",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-02T20:05:49.487007+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2a21b3ca22e684def9871e7abe3710e92733a4748f30cc481a3ad64d7122105e",
+        "fetched_at": "2026-11-24T00:15:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "98bd83fa0019763c9f494d095e5a24c86be39dfedcdcf05f4574158bad41e517",
+        "fetched_at": "2026-11-15T16:33:23Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.008516,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS\nMonday through Saturday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKEND MASS\nSaturday 5:00pm Vigil"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKEND MASS\nSaturday 5:00pm Vigil"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKEND MASS\nSunday 7:30am, 9:30am, 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKEND MASS\nSunday 7:30am, 9:30am, 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKEND MASS\nSunday 7:30am, 9:30am, 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKEND MASS\nSunday 7:30am, 9:30am, 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKEND MASS\nSunday 7:30am, 9:30am, 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKEND MASS\nSunday 7:30am, 9:30am, 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "RECONCILIATION\nSaturday 3:30pm - 4:30pm\nor by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "RECONCILIATION\nSaturday 3:30pm - 4:30pm\nor by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL\nOpen 24 hours a day, 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Morning Mass on Thanksgiving Day will be celebrated at 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, December 3\n9:00am † Genevieve Romanosky\nRB Family"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Thursday, December 24, 2026\n4:00 p.m. in the Church (livestreamed)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Thursday, December 24, 2026\n6:00 p.m. in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Thursday, December 24, 2026\n10:00 p.m. in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Friday, December 25, 2026\n8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Friday, December 25, 2026\n10:30 a.m. (livestreamed)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Friday, December 25, 2026\n12:00 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, Mother of God vigil",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Thursday, December 31, 2026\n5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Friday, January 1, 2027\n10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Friday, January 1, 2027\n12:00 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Morning Mass on Thanksgiving Day will be celebrated at 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-mark-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, December 3\n9:00am † Genevieve Romanosky\nRB Family"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "ba6a9004d2cae1a270c3c1d1ed1eed08581640f8d088ac9c501dfc2fe55c4764",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o20"
+        ],
+        "slots": [
+          "s36"
+        ],
+        "opinion_said": "mass 2026-12-03 09:00 @st-mark-stratford",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o12",
+          "o13",
+          "o14",
+          "o15",
+          "o17",
+          "o18"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Mon,Tue,Wed,Thu,Sat,Sun 00:00-23:59 @st-mark-stratford",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "2a21b3ca",
+              "page": 1,
+              "said": "ADORATION CHAPEL Open 24 hours a day, 7 days a week"
+            }
+          ],
+          "why": "R46/POLICY Chapels open 24 hours: a round-the-clock chapel is one continuous entry (s13), never 00:00-23:59 weekly slots.",
+          "at": "2026-12-02T20:06:13Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "differs",
+        "fields": [
+          "start time",
+          "end time",
+          "weeks/season"
+        ],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "adoration Fri 00:00-23:59 @st-mark-stratford",
+        "seed_said": "adoration Fri 15:00 @st-mark-stratford first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "2a21b3ca",
+              "page": 1,
+              "said": "First Friday Holy Hour Friday, December 4, 2026 at 3:00 p.m."
+            }
+          ],
+          "why": "R37/R46 and POLICY Weekly or dated rule 2: the 24h chapel is the continuous entry s13; the named First Friday Holy Hour at 3:00 PM keeps its own weekly first-Friday slot.",
+          "at": "2026-12-02T20:06:21Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o31"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-03 08:00 cancelled @st-mark-stratford",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "2a21b3ca",
+              "page": 2,
+              "said": "Thursday, December 3 9:00am † Genevieve Romanosky RB Family"
+            }
+          ],
+          "why": "R17/R39: the bulletin says nothing about cancelling or moving the 8:00 Mass; an intention printed at another time is not a stated cancellation. Whether the 9:00 time is real is already asked in s36.",
+          "at": "2026-12-02T20:06:25Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration None None @st-mark-stratford",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "2a21b3ca",
+              "page": 1,
+              "said": "ADORATION CHAPEL Open 24 hours a day, 7 days a week"
+            }
+          ],
+          "why": "R46: s13 is the single continuous adoration entry for this chapel; the reading's per-day 00:00-23:59 slots express the same thing in the form R46 forbids.",
+          "at": "2026-12-02T20:06:17Z"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2262 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joseph-brookfield",
+  "status": "approved",
+  "as_of": "2026-11-29T17:59:00Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T04:56:09Z",
+  "reviewer": "agent:seed-review@2079e87ffe75",
+  "approved_at": "2026-12-03T08:56:49Z",
+  "summary": "One church, St. Joseph, Brookfield. Weekend, weekday and Confession times agree in all three issues and on the website; Christmas Eve/Day Masses come from the newest issue's flyer, and the website adds a Tuesday 7-8 PM Holy Hour (R6). Open: a website-only Dec 8 7:00 PM holy-day Mass, and an Adoration Chapel open daily 5 AM-9 PM seen in one older issue.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+      "fetched_at": "2026-11-29T17:59:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "1ab575e52e1cbc29d7a8ea291256e668443d30b180b4cdded15f7cf616fa7f63",
+      "fetched_at": "2026-11-24T00:19:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a973806d7c04b832556cd7834919d4eea6ac44d85158b630c9a992d44a323053",
+      "fetched_at": "2026-11-15T16:58:33Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+      "bulletins": [
+        "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+        "1ab575e52e1cbc29d7a8ea291256e668443d30b180b4cdded15f7cf616fa7f63",
+        "a973806d7c04b832556cd7834919d4eea6ac44d85158b630c9a992d44a323053"
+      ],
+      "cached": false,
+      "cost_usd": 0.006258,
+      "at": "2026-12-03T05:00:39.844799+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "MASS SCHEDULE WEEKEND Saturday 8:00am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "MASS SCHEDULE WEEKEND Saturday 8:00am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "MASS SCHEDULE WEEKEND Saturday 8:00am, 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:00am, 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the p2 intentions list Sat 8:00am and 5:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "MASS SCHEDULE WEEKEND Saturday 8:00am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "MASS SCHEDULE WEEKEND Saturday 8:00am, 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "MASS SCHEDULE WEEKEND Saturday 8:00am, 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:00am, 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the p2 intentions list Sat 8:00am and 5:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:00am, 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30am, 9:00am, 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the p2 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:00am, 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30am, 9:00am, 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the p2 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "Sunday 7:30am, 9:00am, 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 7:30am, 9:00am, 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the p2 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday 7:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the p2 intentions list 7:45am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday 7:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the p2 intentions list 7:45am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday 7:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the p2 intentions list 7:45am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday 7:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the p2 intentions list 7:45am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "WEEKDAY Monday 7:45am ... Friday 7:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday 7:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the p2 intentions list 7:45am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "CONFESSION Tuesday 7:00-8:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "CONFESSION Tuesday 7:00-8:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "CONFESSION Tuesday 7:00-8:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday 7:00-8:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 1,
+          "said": "CONFESSION Saturday 4:00-4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 1,
+          "said": "CONFESSION Saturday 4:00-4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a973806d",
+          "page": 1,
+          "said": "CONFESSION Saturday 4:00-4:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 4:00-4:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Confession box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Children's Mass"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 6,
+          "said": "ST. JOSEPH CHRISTMAS MASS SCHEDULE CHRISTMAS EVE: THURSDAY, DECEMBER 24 4:00PM, 6:30PM, 10:00PM (CHILDREN'S MASS AT 4PM)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “CHRISTMAS EVE: THURSDAY, DECEMBER 24 4:00PM, 6:30PM, 10:00PM (CHILDREN'S MASS AT 4PM)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: the newest issue's Christmas flyer (p6, an image) dates these Masses; a children's Mass is open (POLICY: not limited to a group).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 6,
+          "said": "CHRISTMAS EVE: THURSDAY, DECEMBER 24 4:00PM, 6:30PM, 10:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “CHRISTMAS EVE: THURSDAY, DECEMBER 24 4:00PM, 6:30PM, 10:00PM (CHILDREN'S MASS AT 4PM)”"
+        }
+      ],
+      "rationale": "R1: the newest issue's Christmas flyer (p6) dates these Christmas Eve Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 6,
+          "said": "CHRISTMAS EVE: THURSDAY, DECEMBER 24 4:00PM, 6:30PM, 10:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “CHRISTMAS EVE: THURSDAY, DECEMBER 24 4:00PM, 6:30PM, 10:00PM (CHILDREN'S MASS AT 4PM)”"
+        }
+      ],
+      "rationale": "R1: the newest issue's Christmas flyer (p6) dates these Christmas Eve Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 6,
+          "said": "CHRISTMAS DAY: FRIDAY, DECEMBER 25 7:30AM, 11:00AM (NO 9AM MASS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “CHRISTMAS DAY: FRIDAY, DECEMBER 25 7:30AM; 11:00AM (NO 9AM MASS)”"
+        }
+      ],
+      "rationale": "R1: the newest issue's Christmas flyer (p6). '(NO 9AM MASS)' cancels no weekly slot (there is no Friday 9:00); the weekly Friday 7:45 is not said to be cancelled, so it is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "598af4af",
+          "page": 6,
+          "said": "CHRISTMAS DAY: FRIDAY, DECEMBER 25 7:30AM, 11:00AM (NO 9AM MASS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “CHRISTMAS DAY: FRIDAY, DECEMBER 25 7:30AM; 11:00AM (NO 9AM MASS)”"
+        }
+      ],
+      "rationale": "R1: the newest issue's Christmas flyer (p6). '(NO 9AM MASS)' cancels no weekly slot (there is no Friday 9:00); the weekly Friday 7:45 is not said to be cancelled, so it is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephbrookfield.com/",
+          "said": "Holy Hour and Confession: Tuesday: 7:00pm -8:00pm",
+          "schedule_check": {
+            "checked_at": "2026-12-03T04:59:36Z",
+            "current_because": "Homepage Mass Times block sits beside a December 2026 events calendar and a 2026 Christmas Mass Schedule link; every Mass and Confession time on it matches the newest bulletin exactly.",
+            "bulletin": "598af4af",
+            "fits_because": "Newest bulletin (598af4aface3 p1) prints Confession Tuesday 7:00-8:00pm; the site says the same hour is a Holy Hour with Confession, which fits and adds only the Holy Hour."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own current Mass Times block names the Tuesday 7-8 PM hour a Holy Hour (Adoration per POLICY); the bulletin prints the same hour as Confession, so it fits.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stjosephbrookfield.com/",
+          "said": "Holy Days of Obligation 7:45am & 7:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjosephbrookfield.com/",
+          "said": "Events Calendar December 2026 ... 8 Feast of the Immaculate Conception"
+        }
+      ],
+      "rationale": "R29/R30: none of the three bulletins mentions Dec 8 or holy-day times. The homepage's standing 'Holy Days of Obligation 7:45am & 7:00pm' sits in a Mass Times block whose other times all match the bulletin, and its December 2026 events calendar names Dec 8 the Feast of the Immaculate Conception. The 7:45 AM is the weekly Tuesday Mass. Leaning include, against the lean of st-francis-of-assisi-weston s17 (website-only Dec 8 left out) because there the widget's year was unknown, while here the calendar is plainly December 2026, like st-mark-stratford s37 (standing holy-day times plus a source naming Dec 8). No vigil time is given anywhere.",
+      "question": "Add the Immaculate Conception (Tue Dec 8) 7:00 PM Mass from the website's Holy Days times?",
+      "options": [
+        {
+          "label": "Dec 8 7:00 PM",
+          "entry": {
+            "church_slug": "st-joseph-brookfield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:49Z"
+      }
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 6,
+          "said": "Prayer Campaign: Sanctity of Human Life ... Adoration Chapel: Year 2 Stats to Date 2,085 visitors 1,118 hours of prayer. The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ab575e52e1cbc29d7a8ea291256e668443d30b180b4cdded15f7cf616fa7f63",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p6 “The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m.”"
+        }
+      ],
+      "rationale": "R29: printed only in the Nov 22 issue (1ab575e52e1c p6, an image), not in the newest or the Nov 15 issue, and the website names no chapel. R38: the parish calls it the Adoration Chapel and gives its hours (no exposition claimed). Location is not printed, but the parish has one church and gives no other address; leaning include per precedent st-francis-of-assisi-weston s14 (one-church parish, chapel placed at the church). If included, the Tuesday 7-8 PM Holy Hour (s18) may sit inside these hours (R37) unless it is in the church; reviewer may drop s18 then.",
+      "question": "Add the Adoration Chapel, open daily 5:00 AM-9:00 PM, at St. Joseph church?",
+      "options": [
+        {
+          "label": "Daily 5:00 AM-9:00 PM",
+          "entry": {
+            "church_slug": "st-joseph-brookfield",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "05:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:49Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 6,
+          "said": "Prayer Campaign: Sanctity of Human Life ... Adoration Chapel: Year 2 Stats to Date 2,085 visitors 1,118 hours of prayer. The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ab575e52e1cbc29d7a8ea291256e668443d30b180b4cdded15f7cf616fa7f63",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p6 “The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m.”"
+        }
+      ],
+      "rationale": "R29: printed only in the Nov 22 issue (1ab575e52e1c p6, an image), not in the newest or the Nov 15 issue, and the website names no chapel. R38: the parish calls it the Adoration Chapel and gives its hours (no exposition claimed). Location is not printed, but the parish has one church and gives no other address; leaning include per precedent st-francis-of-assisi-weston s14 (one-church parish, chapel placed at the church). If included, the Tuesday 7-8 PM Holy Hour (s18) may sit inside these hours (R37) unless it is in the church; reviewer may drop s18 then.",
+      "question": "Add the Adoration Chapel, open daily 5:00 AM-9:00 PM, at St. Joseph church?",
+      "options": [
+        {
+          "label": "Daily 5:00 AM-9:00 PM",
+          "entry": {
+            "church_slug": "st-joseph-brookfield",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "05:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:49Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 6,
+          "said": "Prayer Campaign: Sanctity of Human Life ... Adoration Chapel: Year 2 Stats to Date 2,085 visitors 1,118 hours of prayer. The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ab575e52e1cbc29d7a8ea291256e668443d30b180b4cdded15f7cf616fa7f63",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p6 “The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m.”"
+        }
+      ],
+      "rationale": "R29: printed only in the Nov 22 issue (1ab575e52e1c p6, an image), not in the newest or the Nov 15 issue, and the website names no chapel. R38: the parish calls it the Adoration Chapel and gives its hours (no exposition claimed). Location is not printed, but the parish has one church and gives no other address; leaning include per precedent st-francis-of-assisi-weston s14 (one-church parish, chapel placed at the church). If included, the Tuesday 7-8 PM Holy Hour (s18) may sit inside these hours (R37) unless it is in the church; reviewer may drop s18 then.",
+      "question": "Add the Adoration Chapel, open daily 5:00 AM-9:00 PM, at St. Joseph church?",
+      "options": [
+        {
+          "label": "Daily 5:00 AM-9:00 PM",
+          "entry": {
+            "church_slug": "st-joseph-brookfield",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "05:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:49Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 6,
+          "said": "Prayer Campaign: Sanctity of Human Life ... Adoration Chapel: Year 2 Stats to Date 2,085 visitors 1,118 hours of prayer. The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ab575e52e1cbc29d7a8ea291256e668443d30b180b4cdded15f7cf616fa7f63",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p6 “The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m.”"
+        }
+      ],
+      "rationale": "R29: printed only in the Nov 22 issue (1ab575e52e1c p6, an image), not in the newest or the Nov 15 issue, and the website names no chapel. R38: the parish calls it the Adoration Chapel and gives its hours (no exposition claimed). Location is not printed, but the parish has one church and gives no other address; leaning include per precedent st-francis-of-assisi-weston s14 (one-church parish, chapel placed at the church). If included, the Tuesday 7-8 PM Holy Hour (s18) may sit inside these hours (R37) unless it is in the church; reviewer may drop s18 then.",
+      "question": "Add the Adoration Chapel, open daily 5:00 AM-9:00 PM, at St. Joseph church?",
+      "options": [
+        {
+          "label": "Daily 5:00 AM-9:00 PM",
+          "entry": {
+            "church_slug": "st-joseph-brookfield",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "05:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:49Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 6,
+          "said": "Prayer Campaign: Sanctity of Human Life ... Adoration Chapel: Year 2 Stats to Date 2,085 visitors 1,118 hours of prayer. The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ab575e52e1cbc29d7a8ea291256e668443d30b180b4cdded15f7cf616fa7f63",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p6 “The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m.”"
+        }
+      ],
+      "rationale": "R29: printed only in the Nov 22 issue (1ab575e52e1c p6, an image), not in the newest or the Nov 15 issue, and the website names no chapel. R38: the parish calls it the Adoration Chapel and gives its hours (no exposition claimed). Location is not printed, but the parish has one church and gives no other address; leaning include per precedent st-francis-of-assisi-weston s14 (one-church parish, chapel placed at the church). If included, the Tuesday 7-8 PM Holy Hour (s18) may sit inside these hours (R37) unless it is in the church; reviewer may drop s18 then.",
+      "question": "Add the Adoration Chapel, open daily 5:00 AM-9:00 PM, at St. Joseph church?",
+      "options": [
+        {
+          "label": "Daily 5:00 AM-9:00 PM",
+          "entry": {
+            "church_slug": "st-joseph-brookfield",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "05:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:49Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 6,
+          "said": "Prayer Campaign: Sanctity of Human Life ... Adoration Chapel: Year 2 Stats to Date 2,085 visitors 1,118 hours of prayer. The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ab575e52e1cbc29d7a8ea291256e668443d30b180b4cdded15f7cf616fa7f63",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p6 “The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m.”"
+        }
+      ],
+      "rationale": "R29: printed only in the Nov 22 issue (1ab575e52e1c p6, an image), not in the newest or the Nov 15 issue, and the website names no chapel. R38: the parish calls it the Adoration Chapel and gives its hours (no exposition claimed). Location is not printed, but the parish has one church and gives no other address; leaning include per precedent st-francis-of-assisi-weston s14 (one-church parish, chapel placed at the church). If included, the Tuesday 7-8 PM Holy Hour (s18) may sit inside these hours (R37) unless it is in the church; reviewer may drop s18 then.",
+      "question": "Add the Adoration Chapel, open daily 5:00 AM-9:00 PM, at St. Joseph church?",
+      "options": [
+        {
+          "label": "Daily 5:00 AM-9:00 PM",
+          "entry": {
+            "church_slug": "st-joseph-brookfield",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "05:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:49Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "05:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ab575e5",
+          "page": 6,
+          "said": "Prayer Campaign: Sanctity of Human Life ... Adoration Chapel: Year 2 Stats to Date 2,085 visitors 1,118 hours of prayer. The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ab575e52e1cbc29d7a8ea291256e668443d30b180b4cdded15f7cf616fa7f63",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p6 “The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m.”"
+        }
+      ],
+      "rationale": "R29: printed only in the Nov 22 issue (1ab575e52e1c p6, an image), not in the newest or the Nov 15 issue, and the website names no chapel. R38: the parish calls it the Adoration Chapel and gives its hours (no exposition claimed). Location is not printed, but the parish has one church and gives no other address; leaning include per precedent st-francis-of-assisi-weston s14 (one-church parish, chapel placed at the church). If included, the Tuesday 7-8 PM Holy Hour (s18) may sit inside these hours (R37) unless it is in the church; reviewer may drop s18 then.",
+      "question": "Add the Adoration Chapel, open daily 5:00 AM-9:00 PM, at St. Joseph church?",
+      "options": [
+        {
+          "label": "Daily 5:00 AM-9:00 PM",
+          "entry": {
+            "church_slug": "st-joseph-brookfield",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "05:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:56:49Z"
+      },
+      "group": "chapel"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "966baf9b9f7c8440699ce1b7addac503",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T05:00:39.844799+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "598af4aface328f1aeb0d6b229c0b14cefc10c447e1b65fb50cf0a57c9bf815e",
+        "fetched_at": "2026-11-29T17:59:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "1ab575e52e1cbc29d7a8ea291256e668443d30b180b4cdded15f7cf616fa7f63",
+        "fetched_at": "2026-11-24T00:19:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "a973806d7c04b832556cd7834919d4eea6ac44d85158b630c9a992d44a323053",
+        "fetched_at": "2026-11-15T16:58:33Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006258,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday 7:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday 7:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday 7:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday 7:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday 7:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday 7:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday 7:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday 7:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday 7:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday 7:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday 7:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday 7:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday 7:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday 7:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday 7:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:00am, 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:00am, 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:00am, 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:00am, 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:00am, 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:00am, 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30am, 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30am, 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30am, 9:00am, 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30am, 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30am, 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30am, 9:00am, 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 7:30am, 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 7:30am, 9:00am, 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 7:30am, 9:00am, 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday 7:00-8:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday 7:00-8:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday 7:00-8:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 4:00-4:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 4:00-4:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 4:00-4:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "05:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "The Adoration Chapel is open daily from 5:00 a.m. to 9:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve; Children's Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "CHRISTMAS EVE: THURSDAY, DECEMBER 24 4:00PM, 6:30PM, 10:00PM (CHILDREN'S MASS AT 4PM)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "CHRISTMAS EVE: THURSDAY, DECEMBER 24 4:00PM, 6:30PM, 10:00PM (CHILDREN'S MASS AT 4PM)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "CHRISTMAS EVE: THURSDAY, DECEMBER 24 4:00PM, 6:30PM, 10:00PM (CHILDREN'S MASS AT 4PM)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "CHRISTMAS DAY: FRIDAY, DECEMBER 25 7:30AM; 11:00AM (NO 9AM MASS)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-joseph-brookfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "CHRISTMAS DAY: FRIDAY, DECEMBER 25 7:30AM; 11:00AM (NO 9AM MASS)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "74e4e9dd945b21c56ff804f9592d9d7a59d2c2c454d564ccfd995f572e38825c",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Tue 19:00-20:00 @st-joseph-brookfield",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

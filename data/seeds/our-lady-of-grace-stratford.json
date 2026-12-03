@@ -1,0 +1,1240 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-grace-stratford",
+  "status": "approved",
+  "as_of": "2026-11-29T17:15:12Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-02T19:45:16Z",
+  "reviewer": "agent:seed-review@fae5bc2bcbb1",
+  "approved_at": "2026-12-02T20:16:07Z",
+  "summary": "One church. The schedule box, parish information and intentions agree in all three November bulletins (Nov 15, 22, 29): Sat 4 PM, Sun 9 and 11:30 AM, Mon/Tue/Thu/Fri 9 AM Mass (Wednesday is a Rosary, not a Mass), Friday Adoration 9:30-10, Saturday Confession 3-3:45. Dated: Immaculate Conception vigil Dec 7 5:30 PM and Dec 8 noon. No open questions; no history stored.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+      "fetched_at": "2026-11-29T17:15:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e791f68b57daf91c07425f87ef8b5ff114eac2b899efb3839e80db987ca7961d",
+      "fetched_at": "2026-11-24T00:15:05Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d7193a284466fdf52d7a9bbaa65aef9ceedf70fd09b643820f17a10de9c7b3d7",
+      "fetched_at": "2026-11-15T16:31:43Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+      "bulletins": [
+        "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+        "e791f68b57daf91c07425f87ef8b5ff114eac2b899efb3839e80db987ca7961d",
+        "d7193a284466fdf52d7a9bbaa65aef9ceedf70fd09b643820f17a10de9c7b3d7"
+      ],
+      "cached": false,
+      "cost_usd": 0.004008,
+      "at": "2026-12-02T19:48:04.819662+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "Weekend Masses Saturday | 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 1,
+          "said": "Weekend Masses Saturday | 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 1,
+          "said": "Weekend Masses Saturday | 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 3,
+          "said": "Saturday ... 4:00pm (Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 3,
+          "said": "Saturday ... 4:00pm (Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 3,
+          "said": "Saturday ... 4:00pm (Mass intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 4:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box and the intentions of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 9:00am & 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box and the intentions of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 1,
+          "said": "Sunday | 9:00am & 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 9:00am & 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box and the intentions of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday Mass schedule box and the 9:00am intentions of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday Mass schedule box and the 9:00am intentions of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday Mass schedule box and the 9:00am intentions of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 1,
+          "said": "Weekday Masses Monday | 9:00am Tuesday | 9:00am ... Thursday | 9:00am Friday | 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday | 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the weekday Mass schedule box and the 9:00am intentions of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary Prayer Group"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "Wednesday | 6:30pm - Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 1,
+          "said": "Wednesday | 6:30pm - Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 1,
+          "said": "Wednesday | 6:30pm - Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 2,
+          "said": "The Rosary Group meets each Wednesday from 6:30pm to 7:00pm in the Church"
+        }
+      ],
+      "rationale": "R24: the Wednesday line in the weekday Mass box is the Rosary Prayer Group (page 2, and the intentions say 'Rosary Prayer Group'), not a Mass; there is no Wednesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "ADORATION Fridays | 9:30Am - 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 1,
+          "said": "ADORATION Fridays | 9:30Am - 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 1,
+          "said": "ADORATION Fridays | 9:30Am - 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 2,
+          "said": "Friday mornings. Please come and join us for prayer and adoration weekly from 9:30am - 10:am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 2,
+          "said": "Friday mornings. Please come and join us for prayer and adoration weekly from 9:30am - 10:am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 2,
+          "said": "Friday mornings. Please come and join us for prayer and adoration weekly from 9:30am - 10:am."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Fridays | 9:30Am - 10:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and parish information of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Healing Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 3,
+          "said": "FRIDAY ... 9:00am | (intention) 9:30am to 10am Adoration & Healing Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 3,
+          "said": "FRIDAY ... 9:00am | (intention) 9:30am to 10am Adoration & Healing Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 3,
+          "said": "FRIDAY ... 9:00am | (intention) 9:30am to 10am Adoration & Healing Mass"
+        }
+      ],
+      "rationale": "R24: the intentions line times the weekly Adoration (9:30-10) that follows the 9:00 Friday Mass; the schedule box gives Friday Mass only at 9:00 and Adoration 9:30-10:00, so 'Healing Mass' gives no separate Mass start time. The Friday 9:00 Mass and Adoration are recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 2,
+          "said": "Masses will take place on: Vigil - 5:30 pm on December 7, 2026"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Vigil - 5:30 pm on December 7, 2026”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day vigil at a time outside the weekly schedule, dated after as_of (POLICY, Weekly or dated, rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 2,
+          "said": "Holy Day at 9 am and 12pm on December 8"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Holy Day at 9 am and 12pm on December 8”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule. The 9 am Mass that day is the weekly Tuesday 9:00 Mass, so it gets no dated slot (POLICY, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-stratford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "Confession Saturday | 3:00pm - 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 1,
+          "said": "Confession Saturday | 3:00pm - 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 1,
+          "said": "Confession Saturday | 3:00pm - 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 2,
+          "said": "The Sacrament of Penance is celebrated each Saturday from 3:00pm - 3:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 2,
+          "said": "The Sacrament of Penance is celebrated each Saturday from 3:00pm - 3:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 2,
+          "said": "The Sacrament of Penance is celebrated each Saturday from 3:00pm - 3:45pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 3:00pm - 3:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and parish information of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 1,
+          "said": "Confession ... Other | By Appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-stratford",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Perpetual Adoration, St. Mark Parish",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3bc4c14c",
+          "page": 3,
+          "said": "For the Stratford Catholic Community, Perpetual Adoration is held at St. Mark Parish."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e791f68b",
+          "page": 3,
+          "said": "For the Stratford Catholic Community, Perpetual Adoration is held at St. Mark Parish."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d7193a28",
+          "page": 3,
+          "said": "For the Stratford Catholic Community, Perpetual Adoration is held at St. Mark Parish."
+        }
+      ],
+      "rationale": "R22: held at St. Mark, Stratford, another parish's listed church (seed church: st-mark-stratford); its events belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "a3e33aa4beb33cc80668a4f7e6aad1f9",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-02T19:48:04.819662+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3bc4c14c69ef1bc5a6997a605002f76ce5cff52d938e2ad0449ee83e2491e35f",
+        "fetched_at": "2026-11-29T17:15:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e791f68b57daf91c07425f87ef8b5ff114eac2b899efb3839e80db987ca7961d",
+        "fetched_at": "2026-11-24T00:15:05Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "d7193a284466fdf52d7a9bbaa65aef9ceedf70fd09b643820f17a10de9c7b3d7",
+        "fetched_at": "2026-11-15T16:31:43Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004008,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday | 9:00am & 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday | 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday | 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday | 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 3:00pm - 3:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 3:00pm - 3:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday | 3:00pm - 3:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Fridays | 9:30Am - 10:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Fridays | 9:30Am - 10:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Fridays | 9:30am - 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Vigil - 5:30 pm on December 7, 2026"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-grace-stratford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Holy Day at 9 am and 12pm on December 8"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "f0a055868472aae4bd9b692765ea46068270cc638322780343891c51324a6036",
+    "differences": []
+  }
+}
