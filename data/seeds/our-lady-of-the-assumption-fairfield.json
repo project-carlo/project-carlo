@@ -1,0 +1,2032 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-the-assumption-fairfield",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:15:22Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:14:30Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, daily (Mon-Sat 7:30 AM, Monday 5:30 PM), Saturday confession and First Friday overnight Adoration agree in the p1 box of all three issues (Nov 15-29); weekly Monday 6-8 PM Adoration was reintroduced Nov 30. Dated: Immaculate Conception Masses Dec 8 12:10 and 5:30 PM (the 12/7 5:30 PM vigil is the weekly Monday Mass), and the Dec 12 Advent Holy Hour and confessions. Open: a one-off 9:00 AM Mass on Friday Dec 4 mentioned only in the Adoration notice.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+      "fetched_at": "2026-11-29T17:15:22Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b6669a7cda08c980fe3475f4c2dd1a6cdeb59ca1c8ceae35eac8905f8e7588c5",
+      "fetched_at": "2026-11-24T00:15:11Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0cc7ac804dae6394b00c079dc82dee3d86fb3aae93f592c84b0b33011bf30c77",
+      "fetched_at": "2026-11-15T16:31:54Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+      "bulletins": [
+        "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+        "b6669a7cda08c980fe3475f4c2dd1a6cdeb59ca1c8ceae35eac8905f8e7588c5",
+        "0cc7ac804dae6394b00c079dc82dee3d86fb3aae93f592c84b0b33011bf30c77"
+      ],
+      "cached": false,
+      "cost_usd": 0.010686,
+      "at": "2026-12-03T03:17:24.169434+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Saturday Vigil Mass: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 3,
+          "said": "Saturday, December 5th 4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass: 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the p3 intentions list the same four Sunday Masses each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the p3 intentions list the same four Sunday Masses each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the p3 intentions list the same four Sunday Masses each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the p3 intentions list the same four Sunday Masses each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 3,
+          "said": "Mon. 11/30 ... Sat. 12/5 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Morning Daily Mass: (Mon.-Sat.) 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions give 7:30 a.m. every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 3,
+          "said": "Mon. 11/30 ... Sat. 12/5 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Morning Daily Mass: (Mon.-Sat.) 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions give 7:30 a.m. every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 3,
+          "said": "Mon. 11/30 ... Sat. 12/5 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Morning Daily Mass: (Mon.-Sat.) 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions give 7:30 a.m. every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 3,
+          "said": "Mon. 11/30 ... Sat. 12/5 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Morning Daily Mass: (Mon.-Sat.) 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions give 7:30 a.m. every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 3,
+          "said": "Mon. 11/30 ... Sat. 12/5 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Morning Daily Mass: (Mon.-Sat.) 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions give 7:30 a.m. every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 3,
+          "said": "Mon. 11/30 ... Sat. 12/5 7:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Morning Daily Mass: (Mon.-Sat.) 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions give 7:30 a.m. every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Evening Mass: (Mondays only) 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Evening Mass: (Mondays only) 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Evening Mass: (Mondays only) 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 3,
+          "said": "Mon. 11/30 ... 5:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Evening Mass: (Mondays only) 5:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 3:00–3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 3:00–3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 3:00–3:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:00–3:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "07:15",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 1,
+          "said": "First Friday Adoration of the Blessed Sacrament First Friday of each month 8:00 AM Friday to 7:15 AM Saturday."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 1,
+          "said": "First Friday Adoration of the Blessed Sacrament First Friday of each month 8:00 AM Friday to 7:15 AM Saturday."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 1,
+          "said": "First Friday Adoration of the Blessed Sacrament First Friday of each month 8:00 AM Friday to 7:15 AM Saturday."
+        },
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 4,
+          "said": "Will take place on First Friday, December 4th, following the 7:30 AM Mass and will conclude on First Saturday, December 5th, prior to the 7:30 AM Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday of each month 8:00 AM Friday to 7:15 AM Saturday. Abbreviated Adoration hours will be posted in our bulletin.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Friday service with clock times in the p1 box of all three issues; it runs overnight, so the end (07:15) is on Saturday morning, written as an end before the start as in other seeds. The Dec 4 notice that the Sacrament is reposed 8:45-10:00 AM for a 9:00 AM Mass is a one-date interruption the format can't record as a partial cancellation; left in this rationale.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 4,
+          "said": "starting with Monday, November 30th we are reintroducing our Monday Evening Adoration of the Blessed Sacrament. The ADROATION, each Monday from 6 PM to 8 PM ... will conclude with a BENEDICTION at 8 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 4,
+          "said": "starting with Monday, November 30th we are reintroducing our Monday Evening Adoration of the Blessed Sacrament. The ADROATION, each Monday from 6 PM to 8 PM ... will conclude with a BENEDICTION at 8 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0cc7ac80",
+          "page": 4,
+          "said": "The ADROATION, each Monday from 6 PM to 8 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “starting with Monday, November 30th we are reintroducing our Monday Evening Adoration of the Blessed Sacrament. The ADROATION, each Monday from 6 PM to 8 PM will take a simple form of Exposition of the Blessed Sacrament at about 6 PM – right after our Monday evening Mass and will conclude with a BENEDICTION at 8 PM.”"
+        }
+      ],
+      "rationale": "R1: announced as a standing weekly service ('each Monday from 6 PM to 8 PM') starting Nov 30, before as_of's week ends; printed in all three issues. Not yet in the p1 box, but the notice is explicit and current.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 4,
+          "said": "Tuesday, December 8th is a Holy Day of Obligation. Masses will be celebrated on: 5:30 PM Vigil (12/7) 7:30 AM 12:10 PM 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 4,
+          "said": "12:10 PM 5:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday, December 8th is a Holy Day of Obligation. Masses will be celebrated on: 5:30 PM Vigil (12/7) 7:30 AM 12:10 PM 5:30 PM”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rules 6-7: holy-day Masses at times outside the weekly schedule are dated. The 7:30 AM (weekly Tuesday Mass) and the 5:30 PM Vigil on Monday 12/7 (the weekly Monday 5:30 PM Mass) are not duplicated. In line with precedent st-mark-stratford s37 (the bulletin names Dec 8 and prints the times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 4,
+          "said": "Tuesday, December 8th is a Holy Day of Obligation. Masses will be celebrated on: 5:30 PM Vigil (12/7) 7:30 AM 12:10 PM 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b6669a7c",
+          "page": 4,
+          "said": "12:10 PM 5:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday, December 8th is a Holy Day of Obligation. Masses will be celebrated on: 5:30 PM Vigil (12/7) 7:30 AM 12:10 PM 5:30 PM”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rules 6-7: holy-day Masses at times outside the weekly schedule are dated. The 7:30 AM (weekly Tuesday Mass) and the 5:30 PM Vigil on Monday 12/7 (the weekly Monday 5:30 PM Mass) are not duplicated. In line with precedent st-mark-stratford s37 (the bulletin names Dec 8 and prints the times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Day of Recollection Holy Hour"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 4,
+          "said": "We will offer a Holy Hour at 10 AM in our church, with the exposition of Blessed Sacrament"
+        }
+      ],
+      "rationale": "R1, R16: a dated Holy Hour with exposition in the church on Saturday, December 12; a Holy Hour is one hour (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confessions"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 4,
+          "said": "Advent confessions ... will be available also from 3 to 4 PM, and our visiting priest will offer Vigil Mass at 4PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Advent confessions – a great opportunity to prepare spiritually for Christmas will be available also from 3 to 4 PM”"
+        }
+      ],
+      "rationale": "R1, R16, R40: a dated confession window on Dec 12 differing from the weekly Saturday 3:00-3:45; the weekly slot stays (R17), and the 4 PM Vigil is the weekly one.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 4,
+          "said": "During the Holy Hour, after the talk, priests will be available for confessions."
+        }
+      ],
+      "rationale": "R26, POLICY Final source checks: confessions during the Dec 12 Holy Hour, after the talk, have no definite start time of their own; the 3-4 PM Advent confessions are recorded separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 4,
+          "said": "Due to Mass on Friday at 9:00 AM the Blessed Sacrament will be reposed from 8:45 to 10:00 AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "57988a96",
+          "page": 3,
+          "said": "Fri. 12/4 7:30 a.m. Poreo family & Joseph Falzetta"
+        }
+      ],
+      "rationale": "R30: the Dec 4 First Friday Adoration notice mentions a 9:00 AM Mass that day, in passing; the intentions list only the weekly 7:30 a.m. It may be the parish school's First Friday Mass (Assumption Catholic School), which the bulletin neither names nor limits. POLICY says a Mass is open unless the bulletin limits it, so leaning include as a dated Mass; the weekly 7:30 AM stays (R17).",
+      "question": "Add the one-off 9:00 AM Mass on First Friday, December 4?",
+      "options": [
+        {
+          "label": "Dec 4 9:00 AM",
+          "entry": {
+            "church_slug": "our-lady-of-the-assumption-fairfield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "998f3f85180c851a897adf9caed06134",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T03:17:24.169434+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "57988a96c10e5930bd398de882d776d95bdce6fad043d555b96b06d728fc1fab",
+        "fetched_at": "2026-11-29T17:15:22Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "b6669a7cda08c980fe3475f4c2dd1a6cdeb59ca1c8ceae35eac8905f8e7588c5",
+        "fetched_at": "2026-11-24T00:15:11Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "0cc7ac804dae6394b00c079dc82dee3d86fb3aae93f592c84b0b33011bf30c77",
+        "fetched_at": "2026-11-15T16:31:54Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.010686,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Masses: 7:30 AM, 9:00 AM, 10:30 AM and 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Morning Daily Mass: (Mon.-Sat.) 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Evening Mass: (Mondays only) 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Evening Mass: (Mondays only) 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Evening Mass: (Mondays only) 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:00–3:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:00–3:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 3:00–3:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "starting with Monday, November 30th we are reintroducing our Monday Evening Adoration of the Blessed Sacrament. The ADROATION, each Monday from 6 PM to 8 PM will take a simple form of Exposition of the Blessed Sacrament at about 6 PM – right after our Monday evening Mass and will conclude with a BENEDICTION at 8 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "starting with Monday, November 30th we are reintroducing our Monday Evening Adoration of the Blessed Sacrament. The ADROATION, each Monday from 6 PM to 8 PM will take a simple form of Exposition of the Blessed Sacrament at about 6 PM – right after our Monday evening Mass and will conclude with a BENEDICTION at 8 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "starting with Monday, November 30th we are reintroducing our Monday Evening Adoration of the Blessed Sacrament. The ADROATION, each Monday from 6 PM to 8 PM will take a simple form of Exposition of the Blessed Sacrament at about 6 PM – right after our Monday evening Mass and will conclude with a BENEDICTION at 8 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday of each month 8:00 AM Friday to 7:15 AM Saturday. Abbreviated Adoration hours will be posted in our bulletin."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday of each month 8:00 AM Friday to 7:15 AM Saturday. Abbreviated Adoration hours will be posted in our bulletin."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday of each month 8:00 AM Friday to 7:15 AM Saturday. Abbreviated Adoration hours will be posted in our bulletin."
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Will take place on First Friday, December 4th, following the 7:30 AM Mass and will conclude on First Saturday, December 5th, prior to the 7:30 AM Mass. Due to Mass on Friday at 9:00 AM the Blessed Sacrament will be reposed from 8:45 to 10:00 AM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Will take place on First Friday, December 4th, following the 7:30 AM Mass and will conclude on First Saturday, December 5th, prior to the 7:30 AM Mass. Due to Mass on Friday at 9:00 AM the Blessed Sacrament will be reposed from 8:45 to 10:00 AM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Will take place on First Friday, December 4th, following the 7:30 AM Mass and will conclude on First Saturday, December 5th, prior to the 7:30 AM Mass. Due to Mass on Friday at 9:00 AM the Blessed Sacrament will be reposed from 8:45 to 10:00 AM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "07:15",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday of each month 8:00 AM Friday to 7:15 AM Saturday. Abbreviated Adoration hours will be posted in our bulletin."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday of each month 8:00 AM Friday to 7:15 AM Saturday. Abbreviated Adoration hours will be posted in our bulletin."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday of each month 8:00 AM Friday to 7:15 AM Saturday. Abbreviated Adoration hours will be posted in our bulletin."
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Will take place on First Friday, December 4th, following the 7:30 AM Mass and will conclude on First Saturday, December 5th, prior to the 7:30 AM Mass."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Will take place on First Friday, December 4th, following the 7:30 AM Mass and will conclude on First Saturday, December 5th, prior to the 7:30 AM Mass."
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Will take place on First Friday, December 4th, following the 7:30 AM Mass and will conclude on First Saturday, December 5th, prior to the 7:30 AM Mass."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday, December 8th is a Holy Day of Obligation. Masses will be celebrated on: 5:30 PM Vigil (12/7) 7:30 AM 12:10 PM 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Tuesday, December 8th is a Holy Day of Obligation. Masses will be celebrated on: 5:30 PM Vigil (12/7) 7:30 AM 12:10 PM 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Tuesday, December 8th is a Holy Day of Obligation. Masses will be celebrated on: 5:30 PM Vigil (12/7) 7:30 AM 12:10 PM 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday, December 8th is a Holy Day of Obligation. Masses will be celebrated on: 5:30 PM Vigil (12/7) 7:30 AM 12:10 PM 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Tuesday, December 8th is a Holy Day of Obligation. Masses will be celebrated on: 5:30 PM Vigil (12/7) 7:30 AM 12:10 PM 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Tuesday, December 8th is a Holy Day of Obligation. Masses will be celebrated on: 5:30 PM Vigil (12/7) 7:30 AM 12:10 PM 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Special retreat homily",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "our visiting priest will offer Vigil Mass at 4PM with a special retreat homily."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "our visiting priest will offer Vigil Mass at 4PM with a special retreat homily."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "our visiting priest will offer Vigil Mass at 4PM with a special retreat homily."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Advent confessions – a great opportunity to prepare spiritually for Christmas will be available also from 3 to 4 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Advent confessions – a great opportunity to prepare spiritually for Christmas will be available also from 3 to 4 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Advent confessions – a great opportunity to prepare spiritually for Christmas will be available also from 3 to 4 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "We will offer a Holy Hour at 10 AM in our church, with the exposition of Blessed Sacrament"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "We will offer a Holy Hour at 10 AM in our church, with the exposition of Blessed Sacrament"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "We will offer a Holy Hour at 10 AM in our church, with the exposition of Blessed Sacrament"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "our-lady-of-the-assumption-fairfield",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "08:45",
+          "end_time": "10:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Blessed Sacrament reposed",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Due to Mass on Friday at 9:00 AM the Blessed Sacrament will be reposed from 8:45 to 10:00 AM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Due to Mass on Friday at 9:00 AM the Blessed Sacrament will be reposed from 8:45 to 10:00 AM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Due to Mass on Friday at 9:00 AM the Blessed Sacrament will be reposed from 8:45 to 10:00 AM."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b8188cf8ca30b7b9035ec52f500d535255476c463110eda7d4a4aa2af3ad6521",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o21"
+        ],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "adoration 2026-12-12 10:00 @our-lady-of-the-assumption-fairfield",
+        "seed_said": "adoration 2026-12-12 10:00-11:00 @our-lady-of-the-assumption-fairfield",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "57988a96",
+              "page": 4,
+              "said": "We will offer a Holy Hour at 10 AM in our church, with the exposition of Blessed Sacrament"
+            }
+          ],
+          "why": "POLICY Times (end_time when the bulletin gives a duration): a Holy Hour is a one-hour period by name, so 10 AM gives 10:00-11:00; the same notice has confessions 'during the Holy Hour, after the talk', which fits a bounded hour.",
+          "at": "2026-12-03T03:17:34Z"
+        }
+      }
+    ]
+  }
+}
