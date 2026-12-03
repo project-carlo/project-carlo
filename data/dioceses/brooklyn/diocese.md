@@ -222,6 +222,15 @@ Proposals are in `scratch/brooklyn-map-1/survey.json` for survey-review.
 - Mass finder place pages can fold two same-named churches into one entry (St. Teresa joins Classon Ave and Woodside): check the pin and the times before linking. A pin outside the diocese goes on an other-jurisdiction exclusion that carries the finder entry, citing GCatholic's 'Jurisdiction:' line. (map batch `b5-prospect-heights-bedstuy`, 2026-11-07)
 - Read GCatholic's 'Jurisdiction:' line on every Eastern-rite church page before excluding it as other-jurisdiction: Coptic Catholic churches in the US give the Latin diocese ('Jurisdiction: Diocese of Brooklyn'), not an eparchy, so the Eastern Catholic rule above does not settle them; their treatment awaits the owner. (map batch `eastern-catholic`, 2026-11-12)
 
+## Seeding precedents
+
+Seed questions `seed-review` settled that no rule covered: the situation, the choice and the parishes. Later reviews in this diocese follow them; only the owner turns one into a rule.
+
+- Add the Guadalupe novena's 7 PM Masses in the Lower Church, Dec 3, 5-7 and 9-10? → Include each night 7 PM. 44b5095d p5 (image): the novena box 'Comienza el Jueves 3 de Diciembre hasta el Viernes 10 de Diciembre 7:00 PM Lugar: Iglesia de Abajo' is followed by 'Santa Misa con reflexión del mensaje de la Virgen, Santo Rosario y exposición del Santísimo Sacramento'. That reads as each night's program. It also fits Dec 8, where the novena hour has a 7:00 PM 'Santa Misa en Español' (p2). This was hard: the banner sits between the novena box and the Dec 11 box, the p3 intentions list no 7 PM Mass Dec 3-6 (though they also leave out the Dec 5 retreat Mass), and the Thursday 7 PM charismatic prayer group meets in the same Lower Church on Dec 3 and 10. Included with the lean; 'Viernes 10' is a misprint for Thursday Dec 10. (st-matthias-ridgewood s31; 003-seed-review, 2026-12-03)
+- Add a 7 PM novena Mass on First Friday Dec 4, besides the 7:30 PM Spanish First Friday Mass? → Leave out. 44b5095d p1 and the p3 intentions give Dec 4 a 7:30 PM Spanish Mass in the Iglesia de Abajo, the novena's own church, and the intentions list 6:30 and 7:30 PM only. A separate 7 PM Mass 30 minutes before it in the same church is unlikely; the novena night most likely joins the 7:30 Mass, as Dec 8's does the 7 PM holy-day Mass. Left out with the lean, consistent with s31. (st-matthias-ridgewood s38; 003-seed-review, 2026-12-03)
+- Add the Friday Dec 11 7 PM Guadalupe Mass in the Upper Church? → Include. 44b5095d p5: 'Viernes 11 de Diciembre 7:00 PM Lugar: Iglesia de Arriba', the novena's closing night on the eve of the feast, directly under the 'Santa Misa' banner. Included with the lean. (st-matthias-ridgewood s39; 003-seed-review, 2026-12-03)
+
+
 ## Log
 
 - 2026-11-12: Reconcile. Coverage: directory 172/172, deaneries 175/175, massfinder 173/173,
