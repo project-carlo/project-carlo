@@ -1,0 +1,3996 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-nicholas-of-tolentine-jamaica",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:58:11Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T20:02:34Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, weekday, first-Wednesday Mass and Confession times agree in the schedule box of all three issues. Dated: Guadalupe novena 7:30 PM Masses Dec 3-11, the Dec 12 7 PM feast Mass, and Simbang Gabi 7 PM Masses Dec 15-23. Open: first-Friday Adoration time (box 'after 12:05 Mass' vs events page 1:30-6:30 PM). No Dec 8 or Christmas schedule printed yet.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+      "fetched_at": "2026-11-29T17:58:11Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c7c95110b12da266fd2a5244f33a187242a03a2ed43f8485243d0fd7fca5ed96",
+      "fetched_at": "2026-11-24T00:18:23Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "81e6258b958dd749ef362ad7767b3336ac8f346edd10088fb62a85b466ab814f",
+      "fetched_at": "2026-11-15T16:57:31Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+      "bulletins": [
+        "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+        "c7c95110b12da266fd2a5244f33a187242a03a2ed43f8485243d0fd7fca5ed96",
+        "81e6258b958dd749ef362ad7767b3336ac8f346edd10088fb62a85b466ab814f"
+      ],
+      "cached": false,
+      "cost_usd": 0.004936,
+      "at": "2026-12-03T20:06:18.449430+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "SUNDAY MASSES Saturday 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "SUNDAY MASSES Saturday 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "SUNDAY MASSES Saturday 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 5:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list Sat 5:00p.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "SUNDAY MASSES Sunday 8:00AM ... 11:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "SUNDAY MASSES Sunday 8:00AM ... 11:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "SUNDAY MASSES Sunday 8:00AM ... 11:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "SUNDAY MASSES Sunday 8:00AM ... 11:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "SUNDAY MASSES Sunday 8:00AM ... 11:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "SUNDAY MASSES Sunday 8:00AM ... 11:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "Sunday 9:30AM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "Sunday 9:30AM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "Sunday 9:30AM Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30AM Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 7:45AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 12:05PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 7:45AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 12:05PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 7:45AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 12:05PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 7:45AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 12:05PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 7:45AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 12:05PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 7:45AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday 7:45AM 12:05PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Monday, November 30 7:45 ... 12:05p"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 12:05PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the weekly intentions. The box's 'Civic Holidays only one Mass at 9:30AM' prints no holiday on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Perpetual Help Novena and Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "1st Wednesday of the Month - 7:00PM: Our Lady of Perpetual Help Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "1st Wednesday of the Month - 7:00PM: Our Lady of Perpetual Help Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "1st Wednesday of the Month - 7:00PM: Our Lady of Perpetual Help Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 8,
+          "said": "Our Mother of Perpetual Help Novena and Mass, every first Wednesday 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 2,
+          "said": "Wednesday, December 2 ... 7:00p Souls in Purgatory"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Wednesday Mass in the box of all three issues; the Dec 2 intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday 11:45AM – 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday 11:45AM – 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday 11:45AM – 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday 11:45AM – 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday 11:45AM – 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "CONFESSIONS Monday - Saturday 11:45AM - 12:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday 11:45AM – 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "CONFESSIONS Saturday: 4:00PM - 4:45PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "CONFESSIONS Saturday: 4:00PM - 4:45PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "CONFESSIONS Saturday: 4:00PM - 4:45PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00PM – 4:45PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "13:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction at 6:30 PM"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 8,
+          "said": "EUCHARISTIC ADORATION 1ST FRIDAYS & 3RD FRIDAYS 1:30 PM - 6:30 PM Benediction at 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 8,
+          "said": "1ST FRIDAYS 3RD FRIDAYS 1:30 PM - 6:30 PM BENEDICTION AT 6:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “1ST FRIDAYS & 3RD FRIDAYS 1:30 PM – 6:30 PM; Benediction at 6:30 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the Upcoming Events page of the newest and the Nov 15 issue names third Fridays with clock times; at the parish church (the page is headed St. Nicholas of Tolentine Catholic Church and names no other place).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 1,
+          "said": "ADORATION First Friday after 12:05PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 1,
+          "said": "ADORATION First Friday after 12:05PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 1,
+          "said": "ADORATION First Friday after 12:05PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 8,
+          "said": "EUCHARISTIC ADORATION 1ST FRIDAYS & 3RD FRIDAYS 1:30 PM - 6:30 PM Benediction at 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "81e6258b",
+          "page": 8,
+          "said": "1ST FRIDAYS 3RD FRIDAYS 1:30 PM - 6:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “First Friday after 12:05PM Mass”"
+        }
+      ],
+      "rationale": "R28/C8: the schedule box gives first-Friday Adoration 'after 12:05PM Mass' (12:35 PM by R10), the events page 1:30-6:30 PM for first and third Fridays. Leaning to the events page's clock times (POLICY, Times: a stated clock time wins) and its pairing with the third Friday; Adoration may in fact begin after the Mass, which option 3 offers.",
+      "question": "First-Friday Adoration: 1:30-6:30 PM (events page) or after the 12:05 PM Mass (schedule box)?",
+      "options": [
+        {
+          "label": "First Fridays 1:30-6:30 PM",
+          "entry": {
+            "church_slug": "st-nicholas-of-tolentine-jamaica",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "13:30",
+            "end_time": "18:30",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction at 6:30 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Fridays 12:35 PM, no end",
+          "entry": {
+            "church_slug": "st-nicholas-of-tolentine-jamaica",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:35",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 12:05 PM Mass"
+          }
+        },
+        {
+          "label": "First Fridays 12:35-6:30 PM",
+          "entry": {
+            "church_slug": "st-nicholas-of-tolentine-jamaica",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:35",
+            "end_time": "18:30",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 12:05 PM Mass; Benediction at 6:30 PM"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Guadalupe flyer (newest and Nov 22 issues) prints a 7:30 PM Mass for each night Dec 3-11 at the church. Unlike our-lady-of-lourdes-queens-village s36, the flyer names the Mass with its time for the whole range (as in st-matthias-ridgewood s31). The newest intentions (p2) list no 7:30 PM Mass Dec 3-5, but a missing intention proves nothing (POLICY, Final source checks; R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Guadalupe flyer (newest and Nov 22 issues) prints a 7:30 PM Mass for each night Dec 3-11 at the church. Unlike our-lady-of-lourdes-queens-village s36, the flyer names the Mass with its time for the whole range (as in st-matthias-ridgewood s31). The newest intentions (p2) list no 7:30 PM Mass Dec 3-5, but a missing intention proves nothing (POLICY, Final source checks; R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Guadalupe flyer (newest and Nov 22 issues) prints a 7:30 PM Mass for each night Dec 3-11 at the church. Unlike our-lady-of-lourdes-queens-village s36, the flyer names the Mass with its time for the whole range (as in st-matthias-ridgewood s31). The newest intentions (p2) list no 7:30 PM Mass Dec 3-5, but a missing intention proves nothing (POLICY, Final source checks; R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Guadalupe flyer (newest and Nov 22 issues) prints a 7:30 PM Mass for each night Dec 3-11 at the church. Unlike our-lady-of-lourdes-queens-village s36, the flyer names the Mass with its time for the whole range (as in st-matthias-ridgewood s31). The newest intentions (p2) list no 7:30 PM Mass Dec 3-5, but a missing intention proves nothing (POLICY, Final source checks; R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Guadalupe flyer (newest and Nov 22 issues) prints a 7:30 PM Mass for each night Dec 3-11 at the church. Unlike our-lady-of-lourdes-queens-village s36, the flyer names the Mass with its time for the whole range (as in st-matthias-ridgewood s31). The newest intentions (p2) list no 7:30 PM Mass Dec 3-5, but a missing intention proves nothing (POLICY, Final source checks; R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Guadalupe flyer (newest and Nov 22 issues) prints a 7:30 PM Mass for each night Dec 3-11 at the church. Unlike our-lady-of-lourdes-queens-village s36, the flyer names the Mass with its time for the whole range (as in st-matthias-ridgewood s31). The newest intentions (p2) list no 7:30 PM Mass Dec 3-5, but a missing intention proves nothing (POLICY, Final source checks; R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Guadalupe flyer (newest and Nov 22 issues) prints a 7:30 PM Mass for each night Dec 3-11 at the church. Unlike our-lady-of-lourdes-queens-village s36, the flyer names the Mass with its time for the whole range (as in st-matthias-ridgewood s31). The newest intentions (p2) list no 7:30 PM Mass Dec 3-5, but a missing intention proves nothing (POLICY, Final source checks; R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Guadalupe flyer (newest and Nov 22 issues) prints a 7:30 PM Mass for each night Dec 3-11 at the church. Unlike our-lady-of-lourdes-queens-village s36, the flyer names the Mass with its time for the whole range (as in st-matthias-ridgewood s31). The newest intentions (p2) list no 7:30 PM Mass Dec 3-5, but a missing intention proves nothing (POLICY, Final source checks; R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 9,
+          "said": "Our Lady of Guadalupe ... Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the parish's Guadalupe flyer (newest and Nov 22 issues) prints a 7:30 PM Mass for each night Dec 3-11 at the church. Unlike our-lady-of-lourdes-queens-village s36, the flyer names the Mass with its time for the whole range (as in st-matthias-ridgewood s31). The newest intentions (p2) list no 7:30 PM Mass Dec 3-5, but a missing intention proves nothing (POLICY, Final source checks; R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Rosary, Novena & Benediction December 3 - December 11 7:00 PM Rosary 7:30 PM Mass"
+        }
+      ],
+      "rationale": "R24, R26: the novena's Benediction has no time of its own, and the Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Feast Day"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Feast Day Celebration ... December 12 - 7:00 PM Procession after Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c95110",
+          "page": 9,
+          "said": "Feast Day Celebration ... December 12 - 7:00 PM Procession after Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Main Celebration: Bishop Alfonso Cabezas / December 12 • 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated feast-day Mass outside the weekly schedule, printed in the newest and Nov 22 issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Simbang Gabi A 9-Day Novena of Rosary and Mass December 15 - December 23, 2026 Mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's flyer prints a 7:00 PM Mass each night Dec 15-23 at St. Nicholas of Tolentine Church, open to everyone ('Inviting Everyone').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Simbang Gabi A 9-Day Novena of Rosary and Mass December 15 - December 23, 2026 Mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's flyer prints a 7:00 PM Mass each night Dec 15-23 at St. Nicholas of Tolentine Church, open to everyone ('Inviting Everyone').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Simbang Gabi A 9-Day Novena of Rosary and Mass December 15 - December 23, 2026 Mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's flyer prints a 7:00 PM Mass each night Dec 15-23 at St. Nicholas of Tolentine Church, open to everyone ('Inviting Everyone').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-18",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Simbang Gabi A 9-Day Novena of Rosary and Mass December 15 - December 23, 2026 Mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's flyer prints a 7:00 PM Mass each night Dec 15-23 at St. Nicholas of Tolentine Church, open to everyone ('Inviting Everyone').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s42",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Simbang Gabi A 9-Day Novena of Rosary and Mass December 15 - December 23, 2026 Mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's flyer prints a 7:00 PM Mass each night Dec 15-23 at St. Nicholas of Tolentine Church, open to everyone ('Inviting Everyone').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s43",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-20",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Simbang Gabi A 9-Day Novena of Rosary and Mass December 15 - December 23, 2026 Mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's flyer prints a 7:00 PM Mass each night Dec 15-23 at St. Nicholas of Tolentine Church, open to everyone ('Inviting Everyone').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s44",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Simbang Gabi A 9-Day Novena of Rosary and Mass December 15 - December 23, 2026 Mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's flyer prints a 7:00 PM Mass each night Dec 15-23 at St. Nicholas of Tolentine Church, open to everyone ('Inviting Everyone').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s45",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-22",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Simbang Gabi A 9-Day Novena of Rosary and Mass December 15 - December 23, 2026 Mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's flyer prints a 7:00 PM Mass each night Dec 15-23 at St. Nicholas of Tolentine Church, open to everyone ('Inviting Everyone').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s46",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 9,
+          "said": "Simbang Gabi A 9-Day Novena of Rosary and Mass December 15 - December 23, 2026 Mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue's flyer prints a 7:00 PM Mass each night Dec 15-23 at St. Nicholas of Tolentine Church, open to everyone ('Inviting Everyone').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s47",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-of-tolentine-jamaica",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "AHFI Communion of Reparation Vigil, Seton Chapel (Religious Education Center)"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a33760dd",
+          "page": 8,
+          "said": "AHFI ... COMMUNION OF REPARATION VIGILS FIRST FRIDAY - FIRST SATURDAY 7:30 PM - 2:30 AM Seton Chapel (Religious Education Center)"
+        }
+      ],
+      "rationale": "R24, R22: an overnight prayer vigil the bulletin does not call Mass or Adoration, held in the Seton Chapel of the Religious Education Center (150-85 Goethals Ave), a separate building not on the church list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "d489c12b5d9768fef0c24f4c640a13d8",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T20:06:18.449430+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a33760ddd407339f5a593b871c2b782fc18e7d3d036099f31ae56b03ae53f9fc",
+        "fetched_at": "2026-11-29T17:58:11Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c7c95110b12da266fd2a5244f33a187242a03a2ed43f8485243d0fd7fca5ed96",
+        "fetched_at": "2026-11-24T00:18:23Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "81e6258b958dd749ef362ad7767b3336ac8f346edd10088fb62a85b466ab814f",
+        "fetched_at": "2026-11-15T16:57:31Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004936,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30AM Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30AM Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30AM Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 7:45AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 12:05PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday 11:45AM – 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00PM – 4:45PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00PM – 4:45PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00PM – 4:45PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "13:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday after 12:05PM Mass"
+          },
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "1ST FRIDAYS & 3RD FRIDAYS 1:30 PM – 6:30 PM; Benediction at 6:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday after 12:05PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday after 12:05PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "1ST FRIDAYS 3RD FRIDAYS 1:30 PM – 6:30 PM; BENEDICTION AT 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "13:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "1ST FRIDAYS & 3RD FRIDAYS 1:30 PM – 6:30 PM; Benediction at 6:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "1ST FRIDAYS 3RD FRIDAYS 1:30 PM – 6:30 PM; BENEDICTION AT 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-06",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-10",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "December 3 – December 11 / 7:00 PM Rosary / 7:30 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe feast celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Main Celebration: Bishop Alfonso Cabezas / December 12 • 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Main Celebration: Bishop Alfonso Cabezas / December 12 • 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Main Celebration: Bishop Alfonso Cabezas / December 12 • 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-15",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o39",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-18",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o40",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-19",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o41",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-20",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o42",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o43",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-22",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o44",
+        "entry": {
+          "church_slug": "st-nicholas-of-tolentine-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-23",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi; Bishop James Massa celebrant",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "A 9-Day Novena of Rosary and Mass / December 15-23, 2026 / Mass at 7:00 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Bishop James Massa will be the Main Celebrant on Wednesday, December 23, 2026"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4603ad41c5cfde0dc18604d71ffe8938f599c01430fa6274a162314223983166",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Wed 19:00 @st-nicholas-of-tolentine-jamaica first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "a33760dd",
+              "page": 1,
+              "said": "1st Wednesday of the Month - 7:00PM: Our Lady of Perpetual Help Mass"
+            }
+          ],
+          "why": "R1, POLICY Weekly or dated rule 2: the schedule box of all three issues names a first-Wednesday 7 PM Mass; the newest p8 events page repeats 'Novena and Mass, every first Wednesday 7:00 PM', and the Dec 2 intentions (p2) list '7:00p Souls in Purgatory'.",
+          "at": "2026-12-03T20:06:43Z"
+        }
+      }
+    ]
+  }
+}
