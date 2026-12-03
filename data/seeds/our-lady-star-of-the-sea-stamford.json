@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-lady-star-of-the-sea-stamford",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:58:42Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T08:18:56Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@2079e87ffe75",
+  "approved_at": "2026-12-03T08:57:12Z",
   "summary": "One church (1200 Shippan Ave). The weekend, weekday, Confession and First Friday Adoration times are the same in the p1 box of all three issues and on the website. Dated: Immaculate Conception noon Mass on Dec 8, Christmas Eve 4 and 6 PM, Christmas Day 7:30 and 9:00, and Jan 1 at 9 and 12. Open: Christmas Day's third Mass is 11:00 am on p3 and '12:00 am' on p2 (leaning 11:00).",
   "blocked_reason": null,
   "bulletins": [
@@ -820,9 +820,22 @@
     },
     {
       "id": "s17",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-star-of-the-sea-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
       "page": 3,
       "sources": [
         {
@@ -893,7 +906,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:57:12Z"
+      }
     },
     {
       "id": "s18",

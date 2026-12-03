@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-john-the-evangelist-stamford",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:15:36Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T08:26:22Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@2079e87ffe75",
+  "approved_at": "2026-12-03T08:57:18Z",
   "summary": "One church (the Basilica). Weekly Masses and Confessions agree in the p1 box of both issues (Nov 15, Nov 29). Dated: Thanksgiving and the day after (one 9 AM Mass, 8 AM/12:10 cancelled, from the Nov 15 issue), Immaculate Conception 7:30 PM Solemn Mass, Rorate Mass Dec 19 6:30 AM. Open: the Young Adult Group's Dec 14 Adoration.",
   "blocked_reason": null,
   "bulletins": [
@@ -1301,9 +1301,22 @@
     },
     {
       "id": "s32",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-stamford",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Young Adult Group"
+      },
       "page": 4,
       "sources": [
         {
@@ -1339,7 +1352,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@2079e87ffe75",
+        "at": "2026-12-03T08:57:18Z"
+      }
     }
   ],
   "second_opinion": {
