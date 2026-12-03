@@ -1,0 +1,2316 @@
+{
+  "schema_version": 1,
+  "parish_slug": "sts-cyril-methodius-bridgeport",
+  "status": "needs_review",
+  "as_of": "2026-11-23T23:55:45Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:07:43Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (ICK oratory, Latin Mass). Sunday 8:30/10:15, Mon-Fri 7:45, Sat 8:30 and First Saturday Benediction agree in both bulletins (Nov 8, Nov 22); Dec 4's morning Mass is cancelled. Open: the season of the First Friday 6 PM Mass and Benediction ('except summer months', months not named) and the end time of daily confession ('ends approximately 7 minutes before Mass').",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+      "fetched_at": "2026-11-23T23:55:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "bc6e684e99b6bcad083c191f37aa49c3b2fcba8c637b2308ae6d7d9defb3a288",
+      "fetched_at": "2026-11-15T15:57:13Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+      "bulletins": [
+        "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+        "bc6e684e99b6bcad083c191f37aa49c3b2fcba8c637b2308ae6d7d9defb3a288"
+      ],
+      "cached": false,
+      "cost_usd": 0.003193,
+      "at": "2026-12-03T03:09:50.267106+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Mass Times Sunday: 8:30 a.m. Low Mass 10:15 a.m. High Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Mass Times Sunday: 8:30 a.m. Low Mass 10:15 a.m. High Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "Sunday, November 29th 8:30 a.m. ... 10:15 a.m. - Pro Populo"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 a.m. Low Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins read and in both weeks' Masses this Week lists.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Mass Times Sunday: 8:30 a.m. Low Mass 10:15 a.m. High Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Mass Times Sunday: 8:30 a.m. Low Mass 10:15 a.m. High Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "Sunday, November 29th 8:30 a.m. ... 10:15 a.m. - Pro Populo"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:15 a.m. High Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins read and in both weeks' Masses this Week lists.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Monday-Friday: 7:45 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Monday-Friday: 7:45 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "7:45 a.m. (Masses this Week, every weekday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 2,
+          "said": "7:45 a.m. (Masses this Week, every weekday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:45 a.m. Low Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins and on every weekday of both Masses this Week lists. The Friday Mass stays weekly: only Dec 4 is said to have no morning Mass (R40, own cancellation slot); the standing box does not say First Friday replaces it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Monday-Friday: 7:45 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Monday-Friday: 7:45 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "7:45 a.m. (Masses this Week, every weekday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 2,
+          "said": "7:45 a.m. (Masses this Week, every weekday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:45 a.m. Low Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins and on every weekday of both Masses this Week lists. The Friday Mass stays weekly: only Dec 4 is said to have no morning Mass (R40, own cancellation slot); the standing box does not say First Friday replaces it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Monday-Friday: 7:45 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Monday-Friday: 7:45 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "7:45 a.m. (Masses this Week, every weekday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 2,
+          "said": "7:45 a.m. (Masses this Week, every weekday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:45 a.m. Low Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins and on every weekday of both Masses this Week lists. The Friday Mass stays weekly: only Dec 4 is said to have no morning Mass (R40, own cancellation slot); the standing box does not say First Friday replaces it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Monday-Friday: 7:45 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Monday-Friday: 7:45 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "7:45 a.m. (Masses this Week, every weekday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 2,
+          "said": "7:45 a.m. (Masses this Week, every weekday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:45 a.m. Low Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins and on every weekday of both Masses this Week lists. The Friday Mass stays weekly: only Dec 4 is said to have no morning Mass (R40, own cancellation slot); the standing box does not say First Friday replaces it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Monday-Friday: 7:45 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Monday-Friday: 7:45 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "7:45 a.m. (Masses this Week, every weekday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 2,
+          "said": "7:45 a.m. (Masses this Week, every weekday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 7:45 a.m. Low Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins and on every weekday of both Masses this Week lists. The Friday Mass stays weekly: only Dec 4 is said to have no morning Mass (R40, own cancellation slot); the standing box does not say First Friday replaces it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Saturday: 8:30 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Saturday: 8:30 a.m. Low Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "Saturday, November 28th 8:30 a.m. - Price Family Intentions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:30 a.m. Low Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of both bulletins and both weeks' lists.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Friday; Mass at 6:00 PM instead"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "Friday, December 4th {FIRST FRIDAY} Novena devotions & Benediction after Mass at 6:00 p.m. (no morning Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Novena devotions & Benediction after Mass at 6:00 p.m. (no morning Mass)”"
+        }
+      ],
+      "rationale": "R1, R16, R40: the newest bulletin says there is no morning Mass on Dec 4, after as_of. The 7:15 confession before it is not stated as cancelled, so it is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "First Friday: Mass at 6:00 p.m., followed by Devotions & Benediction of the Blessed Sacrament {except summer months}"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "First Friday: Mass at 6:00 p.m., followed by Devotions & Benediction of the Blessed Sacrament {except summer months}"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "Friday, December 4th {FIRST FRIDAY} Novena devotions & Benediction after Mass at 6:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “First Friday: Mass at 6:00 p.m., followed by Devotions & Benediction of the Blessed Sacrament {except summer months}”"
+        }
+      ],
+      "rationale": "R30: a named first-Friday slot (POLICY rule 2), printed in both bulletins and confirmed for Dec 4. The braces may qualify the whole line or only the devotions, and the summer months are not named, so POLICY (season: the months it gives) gives no season; leaning no season, since update mode reads the summer bulletins. R11: neither bulletin's week holds a first Friday.",
+      "question": "First Friday 6:00 PM Mass and Benediction are marked '{except summer months}' with no months given. How to record the season?",
+      "options": [
+        {
+          "label": "Every first Friday, no season",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Fridays September-May only",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 5,
+              "end_day": null
+            },
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "firstfri"
+    },
+    {
+      "id": "s11",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "First Friday: Mass at 6:00 p.m., followed by Devotions & Benediction of the Blessed Sacrament {except summer months}"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "First Friday: Mass at 6:00 p.m., followed by Devotions & Benediction of the Blessed Sacrament {except summer months}"
+        }
+      ],
+      "rationale": "R30, R10: Benediction after the weekday 6:00 PM Mass is 6:30 PM (POLICY, Times; Benediction is Adoration). Same season question as the Mass; leaning no season since no months are named.",
+      "question": "First Friday 6:00 PM Mass and Benediction are marked '{except summer months}' with no months given. How to record the season?",
+      "options": [
+        {
+          "label": "Every first Friday, no season",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "18:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction; after the 6:00 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Fridays September-May only",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "18:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 5,
+              "end_day": null
+            },
+            "note": "Benediction; after the 6:00 PM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "firstfri"
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sts-cyril-methodius-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "First Saturday: After Mass, Adoration with Holy Rosary, 15-minute meditation & Benediction of the Blessed Sacrament"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "First Saturday: After Mass, Adoration with Holy Rosary, 15-minute meditation & Benediction of the Blessed Sacrament"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 2,
+          "said": "Saturday, December 5th {FIRST SATURDAY} Novena devotions & Benediction after Mass at 8:30 a.m."
+        }
+      ],
+      "rationale": "R10, R12: a named first-Saturday service in the Regular Devotions of both bulletins; neither week holds a first Saturday. After the Saturday-morning 8:30 Mass (a weekday Mass, not a vigil or Sunday) is 9:00 AM under POLICY, Times; no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 minutes before Mass every day”"
+        }
+      ],
+      "rationale": "R30, R10: start is 30 minutes before each regular Mass. POLICY ends 'N minutes before Mass' at the Mass, but gives an end time when the bulletin gives one; p4 gives an approximate one. Leaning the printed end (7 min before).",
+      "question": "Confession '30 minutes before Mass every day', which the welcome page says ends 'approximately 7 minutes before Mass begins': what end time?",
+      "options": [
+        {
+          "label": "Ends 7 min before Mass",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "08:23",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Ends at Mass start",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "conf"
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 minutes before Mass every day”"
+        }
+      ],
+      "rationale": "R30, R10: before the 10:15 AM Sunday Mass. Same question as the other confession slots.",
+      "question": "Confession '30 minutes before Mass every day', which the welcome page says ends 'approximately 7 minutes before Mass begins': what end time?",
+      "options": [
+        {
+          "label": "Ends 7 min before Mass",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "09:45",
+            "end_time": "10:08",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Ends at Mass start",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "09:45",
+            "end_time": "10:15",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "conf"
+    },
+    {
+      "id": "s15",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 minutes before Mass every day”"
+        }
+      ],
+      "rationale": "R30, R10: before the 7:45 AM weekday Mass. Same question as the other confession slots.",
+      "question": "Confession '30 minutes before Mass every day', which the welcome page says ends 'approximately 7 minutes before Mass begins': what end time?",
+      "options": [
+        {
+          "label": "Ends 7 min before Mass",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "07:15",
+            "end_time": "07:38",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Ends at Mass start",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "07:15",
+            "end_time": "07:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "conf"
+    },
+    {
+      "id": "s16",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 minutes before Mass every day”"
+        }
+      ],
+      "rationale": "R30, R10: before the 7:45 AM weekday Mass. Same question as the other confession slots.",
+      "question": "Confession '30 minutes before Mass every day', which the welcome page says ends 'approximately 7 minutes before Mass begins': what end time?",
+      "options": [
+        {
+          "label": "Ends 7 min before Mass",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "07:15",
+            "end_time": "07:38",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Ends at Mass start",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "07:15",
+            "end_time": "07:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "conf"
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 minutes before Mass every day”"
+        }
+      ],
+      "rationale": "R30, R10: before the 7:45 AM weekday Mass. Same question as the other confession slots.",
+      "question": "Confession '30 minutes before Mass every day', which the welcome page says ends 'approximately 7 minutes before Mass begins': what end time?",
+      "options": [
+        {
+          "label": "Ends 7 min before Mass",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "07:15",
+            "end_time": "07:38",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Ends at Mass start",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "07:15",
+            "end_time": "07:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "conf"
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 minutes before Mass every day”"
+        }
+      ],
+      "rationale": "R30, R10: before the 7:45 AM weekday Mass. Same question as the other confession slots.",
+      "question": "Confession '30 minutes before Mass every day', which the welcome page says ends 'approximately 7 minutes before Mass begins': what end time?",
+      "options": [
+        {
+          "label": "Ends 7 min before Mass",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "07:15",
+            "end_time": "07:38",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Ends at Mass start",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "07:15",
+            "end_time": "07:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "conf"
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 minutes before Mass every day”"
+        }
+      ],
+      "rationale": "R30, R10: before the 7:45 AM weekday Mass. Same question as the other confession slots.",
+      "question": "Confession '30 minutes before Mass every day', which the welcome page says ends 'approximately 7 minutes before Mass begins': what end time?",
+      "options": [
+        {
+          "label": "Ends 7 min before Mass",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "07:15",
+            "end_time": "07:38",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Ends at Mass start",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "07:15",
+            "end_time": "07:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "conf"
+    },
+    {
+      "id": "s20",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 4,
+          "said": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “30 minutes before Mass every day”"
+        }
+      ],
+      "rationale": "R30, R10: before the 8:30 AM Saturday Mass. Same question as the other confession slots.",
+      "question": "Confession '30 minutes before Mass every day', which the welcome page says ends 'approximately 7 minutes before Mass begins': what end time?",
+      "options": [
+        {
+          "label": "Ends 7 min before Mass",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "08:23",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Ends at Mass start",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "conf"
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day; First Friday: Mass at 6:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "Confessions 30 minutes before Mass every day; First Friday: Mass at 6:00 p.m."
+        }
+      ],
+      "rationale": "R30: POLICY, Times says a general 'before Mass' line covers the regular weekly Masses, not a once-a-month Mass, unless that Mass gets its own confession time. This one does not, and it is printed under Regular Devotions, not Mass Times, so I lean toward leaving it out. But 'every day' is broad, and the second opinion read it as included. If you include it, the end time follows the conf group's answer (5:53 if confession ends about 7 minutes before Mass).",
+      "question": "Does 'Confessions 30 minutes before Mass every day' cover the First Friday 6:00 PM Mass (listed under Regular Devotions, not Mass Times)?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "First Fridays 5:30-5:53 PM",
+          "entry": {
+            "church_slug": "sts-cyril-methodius-bridgeport",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "17:30",
+            "end_time": "17:53",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "{Thursday Holy Hour temporarily suspended}"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bc6e684e",
+          "page": 1,
+          "said": "{Thursday Holy Hour temporarily suspended}"
+        }
+      ],
+      "rationale": "R26, R24: suspended and printed with no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc5a39de",
+          "page": 1,
+          "said": "Holy Days: please consult the bulletin"
+        }
+      ],
+      "rationale": "R26: no holy-day times printed; the Immaculate Conception (Dec 8) Novena is named on p2 but no Mass times are given, so the st-mark-stratford s37 precedent (times printed) does not apply.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "2db9d6113d2dfb17a43ee2d43ea00112",
+    "today": "2026-11-23",
+    "revealed_at": "2026-12-03T03:09:50.267106+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "bc5a39de645f0d344ec5fe7c7c11c818cedc0cf7a20beb565e4a951a32b8e55e",
+        "fetched_at": "2026-11-23T23:55:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "bc6e684e99b6bcad083c191f37aa49c3b2fcba8c637b2308ae6d7d9defb3a288",
+        "fetched_at": "2026-11-15T15:57:13Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003193,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m. Low Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m. Low Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:15 a.m. High Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:15 a.m. High Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:45 a.m. Low Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:45 a.m. Low Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:45 a.m. Low Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:45 a.m. Low Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:45 a.m. Low Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:45 a.m. Low Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:45 a.m. Low Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:45 a.m. Low Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 7:45 a.m. Low Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 7:45 a.m. Low Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:30 a.m. Low Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:30 a.m. Low Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday: Mass at 6:00 p.m., followed by Devotions & Benediction of the Blessed Sacrament {except summer months}"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday: Mass at 6:00 p.m., followed by Devotions & Benediction of the Blessed Sacrament {except summer months}"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:23",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:45",
+          "end_time": "10:08",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": "07:38",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": "07:38",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": "07:38",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": "07:38",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:15",
+          "end_time": "07:38",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:23",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "17:53",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday: Mass at 6:00 p.m., followed by Devotions & Benediction of the Blessed Sacrament {except summer months}"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "30 minutes before Mass every day"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday: Mass at 6:00 p.m., followed by Devotions & Benediction of the Blessed Sacrament {except summer months}"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The sacrament of confession is available every day 30 minutes before the start of Mass (ending approximately 7 minutes before Mass begins)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "sts-cyril-methodius-bridgeport",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Novena devotions & Benediction after Mass at 6:00 p.m. (no morning Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Novena devotions & Benediction after Mass at 6:00 p.m. (no morning Mass)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c47520d3f3ac4503a51802c5bf3872df1b055992f5910a26be8f581bc9ae410c",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o18"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "confession Fri 17:30-17:53 @sts-cyril-methodius-bridgeport first",
+        "seed_said": "confession Fri 17:30 @sts-cyril-methodius-bridgeport first",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Sat 09:00 @sts-cyril-methodius-bridgeport first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "bc5a39de",
+              "page": 1,
+              "said": "First Saturday: After Mass, Adoration with Holy Rosary, 15-minute meditation & Benediction of the Blessed Sacrament"
+            }
+          ],
+          "why": "R10, R12: Regular Devotions box (re-read on the rendered page) names First Saturday Adoration after Mass; the only Saturday Mass is 8:30 a.m., so POLICY Times puts it 30 minutes later at 9:00 AM. Dec 5 (p2) confirms Benediction after the 8:30 Mass.",
+          "at": "2026-12-03T03:10:21Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o18"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "confession Fri 17:30-17:53 @sts-cyril-methodius-bridgeport first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
