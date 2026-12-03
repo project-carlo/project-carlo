@@ -1,0 +1,2547 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-queen-of-martyrs-forest-hills",
+  "status": "ready",
+  "as_of": "2026-11-29T17:57:05Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T19:24:52Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The Masses and Sacraments box (identical in the Nov 22 and Nov 29 issues, and on the website) gives the weekday, Saturday and Sunday Masses and Tue/Thu/Sat confessions. Thursday Adoration is the winter short period after the 12:05 PM Mass (evening Benediction suspended until Feb 11, 2027), so it starts 12:35 with no end. Dated: Dec 8 7:30 PM holy-day Mass, Dec 21-23 Christmas confessions, the Dec 24 confession cancellation, Christmas Eve 4 PM and Christmas Day Masses; the Mass at Night has no printed time. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+      "fetched_at": "2026-11-29T17:57:05Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6f7a4c4e54fb50c30c006b21041738a37b88dd96f5a1f02ac7f6edfe6c5ec8e5",
+      "fetched_at": "2026-11-24T00:16:25Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "fad425c41b0e4ab0ee17df5de287297d4345a8254dc1a7fd23a2ea9214054520",
+      "fetched_at": "2026-11-15T16:56:06Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+      "bulletins": [
+        "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+        "6f7a4c4e54fb50c30c006b21041738a37b88dd96f5a1f02ac7f6edfe6c5ec8e5",
+        "fad425c41b0e4ab0ee17df5de287297d4345a8254dc1a7fd23a2ea9214054520"
+      ],
+      "cached": false,
+      "cost_usd": 0.00501,
+      "at": "2026-12-03T19:27:54.237557+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday–Friday: 8:05 a.m. and 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read, and in the newest issue's Masses for the Week (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday–Friday: 8:05 a.m. and 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read, and in the newest issue's Masses for the Week (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday–Friday: 8:05 a.m. and 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read, and in the newest issue's Masses for the Week (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday–Friday: 8:05 a.m. and 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read, and in the newest issue's Masses for the Week (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday–Friday: 8:05 a.m. and 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read, and in the newest issue's Masses for the Week (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday–Friday: 8:05 a.m. and 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read, and in the newest issue's Masses for the Week (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday–Friday: 8:05 a.m. and 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read, and in the newest issue's Masses for the Week (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday–Friday: 8:05 a.m. and 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read, and in the newest issue's Masses for the Week (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday–Friday: 8:05 a.m. and 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read, and in the newest issue's Masses for the Week (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Daily Masses Monday-Friday: 8:05 a.m. and 12:05 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday–Friday: 8:05 a.m. and 12:05 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read, and in the newest issue's Masses for the Week (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Saturday: 12:05 p.m. and 5 p.m. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Saturday: 12:05 p.m. and 5 p.m. (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday: 12:05 p.m. and 5 p.m. (Vigil)”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read; the newest p2 lists Sat Dec 5 12:05 p.m. and 5 p.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Saturday: 12:05 p.m. and 5 p.m. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Saturday: 12:05 p.m. and 5 p.m. (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday: 12:05 p.m. and 5 p.m. (Vigil)”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read; the newest p2 lists Sat Dec 5 12:05 p.m. and 5 p.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Sunday Masses: 9 a.m., 11:15 a.m., 1 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Sunday Masses: 9 a.m., 11:15 a.m., 1 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “9 a.m., 11:15 a.m., 1 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Sunday Masses: 9 a.m., 11:15 a.m., 1 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Sunday Masses: 9 a.m., 11:15 a.m., 1 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “9 a.m., 11:15 a.m., 1 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Sunday Masses: 9 a.m., 11:15 a.m., 1 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Sunday Masses: 9 a.m., 11:15 a.m., 1 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “9 a.m., 11:15 a.m., 1 p.m.”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Masses and Sacraments box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Confessions Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Confessions Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 2,
+          "said": "Tuesday, December 1 11:30 a.m. church: Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; no end time is given, so none is recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Confessions Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Confessions Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 2,
+          "said": "Tuesday, December 1 11:30 a.m. church: Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; no end time is given, so none is recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Confessions Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 4,
+          "said": "Confessions Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 2,
+          "said": "Saturday, December 5 12:45 p.m. church: Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:35",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 19,
+          "end_month": 2,
+          "end_day": 4
+        },
+        "note": "Brief Adoration with Benediction after the 12:05 PM Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Adoration of the Blessed Sacrament Thursdays after 12:05 p.m. Mass Benediction at 7:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 2,
+          "said": "Thursday, December 3 After 12:05 p.m. Mass Exposition and Benediction of the Blessed Sacrament (Evening Benediction resumes on February 11, 2027)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fad425c4",
+          "page": 2,
+          "said": "After 12:05 p.m. Mass Exposition and Benediction of the Blessed Sacrament (Evening Benediction returns on Thursday, February 11, 2027)"
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyqueenofmartyrs.org/mass-schedule/",
+          "said": "During the winter months (Thanksgiving to the start of Lent), we observe a brief period of Adoration after 12:05PM Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fad425c4",
+          "page": 5,
+          "said": "THURSDAY DEVOTIONS Winter Schedule Takes Effect November 19. Beginning this week through February 4, Thursday Adoration and Benediction will take place immediately after the 12:05 p.m. Mass. ... Regular 7:30 p.m. Benediction will resume on Thursday, February 11, 2027"
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “After 12:05 p.m. Mass church: Exposition and Benediction of the Blessed Sacrament (Evening Benediction resumes on February 11, 2027)”"
+        }
+      ],
+      "rationale": "R10, R20; POLICY, Weekly qualifiers (season): Thursday Exposition after the weekday 12:05 PM Mass starts 30 minutes after it (12:35), with no end time. The Nov 15 issue (p5) limits this winter schedule to Nov 19 through Feb 4, so it carries that season; the box's 7:30 PM Benediction is suspended until Feb 11, 2027 (newest p2). The return of the evening hours is a future change that update mode will read, so it is not drafted.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "Immaculate Conception: Tuesday, December 8 Holy Day of Obligation. Masses at 8:05 a.m., 12:05 p.m. & 7:30 p.m. (There is no Vigil Mass on 12/7.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 5,
+          "said": "Immaculate Conception|Tuesday, Dec 8 | Holy Day of Obligation. Masses at 8:05 a.m., 12:05 p.m. & 7:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Immaculate Conception: Tuesday, December 8 | Holy Day of Obligation. Masses at 8:05 a.m., 12:05 p.m. & 7:30 p.m. (There is no Vigil Mass on 12/7.)”"
+        }
+      ],
+      "rationale": "R1, R16; POLICY, Weekly or dated rules 6-7: the 8:05 and 12:05 Masses are the weekly Tuesday slots; only the 7:30 PM holy-day Mass is dated. 'No Vigil Mass on 12/7' cancels nothing weekly (Monday has no evening Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "Reconciliation Monday: December 21 Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 5,
+          "said": "Reconciliation Monday | Dec 21|Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Reconciliation Monday: December 21 Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas confessions after as_of, printed in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "Reconciliation Monday: December 21 Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 5,
+          "said": "Reconciliation Monday | Dec 21|Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Reconciliation Monday: December 21 Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas confessions after as_of, printed in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "Reconciliation Monday: December 21 Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6f7a4c4e",
+          "page": 5,
+          "said": "Reconciliation Monday | Dec 21|Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Reconciliation Monday: December 21 Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas confessions after as_of, printed in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-22",
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas confessions"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "Christmas Confessions: Tuesday & Wednesday, December 22 & 23 at 11:15 a.m. Last chance."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Confessions: Tuesday & Wednesday, December 22 & 23 at 11:15 a.m. Last chance. There are no confession boxes at Christmas Eve.”"
+        }
+      ],
+      "rationale": "R1, R16, R17: dated confessions after as_of; the weekly Tuesday 11:30 slot is left alone, since the bulletin does not say it is cancelled.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas confessions"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "Christmas Confessions: Tuesday & Wednesday, December 22 & 23 at 11:15 a.m. Last chance."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Confessions: Tuesday & Wednesday, December 22 & 23 at 11:15 a.m. Last chance. There are no confession boxes at Christmas Eve.”"
+        }
+      ],
+      "rationale": "R1, R16, R17: dated confessions after as_of; the weekly Tuesday 11:30 slot is left alone, since the bulletin does not say it is cancelled.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "No confessions on Christmas Eve"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "There are no confession hours on Christmas Eve."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: Christmas Eve (Thursday Dec 24) has no confession hours, which cancels that date's weekly Thursday 11:30 AM confession.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Vigil Mass with Children's Pageant"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "Christmas Eve Masses: Thursday, December 24 8:05 a.m. & 12:05 p.m. followed by procession to outdoor crèche; 4 p.m. Christmas Vigil Mass with Children's Pageant"
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Eve Masses: Thursday, December 24 8:05 a.m. & 12:05 p.m., followed by procession to outdoor crib; 4 p.m. Christmas Vigil Mass with Children's Pageant 9 p.m. Christmas carols followed by Christmas Mass at Night.”"
+        }
+      ],
+      "rationale": "R1, R16; POLICY, Weekly or dated rule 6-7: the 8:05 and 12:05 Masses are the weekly Thursday slots; the 4 PM Vigil is dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "9 p.m. Christmas carols followed by Christmas Mass at Night."
+        }
+      ],
+      "rationale": "R26; POLICY, What to extract: the Mass at Night has no printed start time (it follows 9 PM carols), so no time is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "Christmas Day Masses: Friday, December 25 9 a.m., 11:15 a.m. (Choir) & 1 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Day Masses: Friday, December 25 9 a.m., 11:15 a.m. (Choir) & 1 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses. The weekly Friday 8:05/12:05 slots are left alone (R17: no cancellation stated).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "Christmas Day Masses: Friday, December 25 9 a.m., 11:15 a.m. (Choir) & 1 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Day Masses: Friday, December 25 9 a.m., 11:15 a.m. (Choir) & 1 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses. The weekly Friday 8:05/12:05 slots are left alone (R17: no cancellation stated).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day, with choir"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 5,
+          "said": "Christmas Day Masses: Friday, December 25 9 a.m., 11:15 a.m. (Choir) & 1 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Christmas Day Masses: Friday, December 25 9 a.m., 11:15 a.m. (Choir) & 1 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "691cae3a",
+          "page": 4,
+          "said": "Rosary and Chaplet of Divine Mercy Monday-Saturday after 12:05 p.m. Mass; Miraculous Medal Novena Mondays after 8:05 a.m. and 12:05 p.m. Mass"
+        }
+      ],
+      "rationale": "R24: devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f98e12e2cb5d90c8e1cddb253ed6b301",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T19:27:54.237557+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "691cae3a8a3d3c766cbeb90303aa9f7fcebcc448e6f76c1f4c7e13ec08bf12b5",
+        "fetched_at": "2026-11-29T17:57:05Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "6f7a4c4e54fb50c30c006b21041738a37b88dd96f5a1f02ac7f6edfe6c5ec8e5",
+        "fetched_at": "2026-11-24T00:16:25Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "fad425c41b0e4ab0ee17df5de287297d4345a8254dc1a7fd23a2ea9214054520",
+        "fetched_at": "2026-11-15T16:56:06Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00501,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday–Friday: 8:05 a.m. and 12:05 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday: 12:05 p.m. and 5 p.m. (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday: 12:05 p.m. and 5 p.m. (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday: 12:05 p.m. and 5 p.m. (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday: 12:05 p.m. and 5 p.m. (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday: 12:05 p.m. and 5 p.m. (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday: 12:05 p.m. and 5 p.m. (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9 a.m., 11:15 a.m., 1 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "9 a.m., 11:15 a.m., 1 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "9 a.m., 11:15 a.m., 1 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9 a.m., 11:15 a.m., 1 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "9 a.m., 11:15 a.m., 1 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "9 a.m., 11:15 a.m., 1 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9 a.m., 11:15 a.m., 1 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "9 a.m., 11:15 a.m., 1 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "9 a.m., 11:15 a.m., 1 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:35",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 11,
+            "start_day": 19,
+            "end_month": 2,
+            "end_day": 4
+          },
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "After 12:05 p.m. Mass church: Exposition and Benediction of the Blessed Sacrament (Evening Benediction resumes on February 11, 2027)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Thursdays after 12:05 p.m. Mass Benediction at 7:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Thursdays after 12:05 p.m. Mass Benediction at 7:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Thursdays after 12:05 p.m. Mass Benediction at 7:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Beginning this week through February 4, Thursday Adoration and Benediction will take place immediately after the 12:05 p.m. Mass. There will be no devotions on Thanksgiving Day (November 26). Regular 7:30 p.m. Benediction will resume on Thursday, February 11, 2027 (the day after Ash Wednesday)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Immaculate Conception: Tuesday, December 8 | Holy Day of Obligation. Masses at 8:05 a.m., 12:05 p.m. & 7:30 p.m. (There is no Vigil Mass on 12/7.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Immaculate Conception |Tuesday, Dec 8 | Holy Day of Obligation. Masses at 8:05 a.m., 12:05 p.m. & 7:30 p.m. (There is no Vigil Mass on 12/7.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Eve Masses: Thursday, December 24 8:05 a.m. & 12:05 p.m., followed by procession to outdoor crib; 4 p.m. Christmas Vigil Mass with Children's Pageant 9 p.m. Christmas carols followed by Christmas Mass at Night."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Day Masses: Friday, December 25 9 a.m., 11:15 a.m. (Choir) & 1 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Day Masses: Friday, December 25 9 a.m., 11:15 a.m. (Choir) & 1 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Day Masses: Friday, December 25 9 a.m., 11:15 a.m. (Choir) & 1 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Reconciliation Monday: December 21 Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Reconciliation Monday | Dec 21 | Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Reconciliation Monday: December 21 Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Reconciliation Monday | Dec 21 | Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Reconciliation Monday: December 21 Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Reconciliation Monday | Dec 21 | Christmas confessions at 11:15 a.m., 4 p.m. & 7 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-22",
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Confessions: Tuesday & Wednesday, December 22 & 23 at 11:15 a.m. Last chance. There are no confession boxes at Christmas Eve."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-23",
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas confessions",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Confessions: Tuesday & Wednesday, December 22 & 23 at 11:15 a.m. Last chance. There are no confession boxes at Christmas Eve."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "our-lady-queen-of-martyrs-forest-hills",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday and Thursday: 11:30 a.m.; Saturday: 12:45 p.m."
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "There are no confession boxes at Christmas Eve."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "1b8064eef5377cd10263100e71bac7b440aedd8b23cb4e386fd3dd66b522b5c7",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o19"
+        ],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "adoration Thu 12:35 @our-lady-queen-of-martyrs-forest-hills season=11-2",
+        "seed_said": "adoration Thu 12:35 @our-lady-queen-of-martyrs-forest-hills",
+        "resolution": {
+          "how": "changed"
+        }
+      }
+    ]
+  }
+}
