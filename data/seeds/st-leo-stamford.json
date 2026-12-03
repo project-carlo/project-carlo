@@ -1,0 +1,2287 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-leo-stamford",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:19:41Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T09:13:41Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (St. Leo, Stamford). Both issues (Nov 15, Nov 22) print the same Mass, Confession and Adoration box, matching the website; Thanksgiving moves Nov 26 Mass to 9am and cancels that day's Confessions and Adoration. Open: Advent Sunday 9:30 AM Confessions (dated, leaning include) and a website-only First Friday Adoration 9:00-10:15 AM (leaning include). No holy-day or Christmas times are printed.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+      "fetched_at": "2026-11-24T00:19:41Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6909e6d477ba60f2690e9cef3d3bcdc485010dd2a26d03e999165c796bd303e9",
+      "fetched_at": "2026-11-15T16:58:35Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+      "bulletins": [
+        "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+        "6909e6d477ba60f2690e9cef3d3bcdc485010dd2a26d03e999165c796bd303e9"
+      ],
+      "cached": false,
+      "cost_usd": 0.003024,
+      "at": "2026-12-03T09:16:20.782376+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "MASS SCHEDULE: WEEKENDS: Saturday: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "MASS SCHEDULE: WEEKENDS: Saturday: 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKENDS: Saturday: 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:00, 11 :30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:00, 11 :30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKENDS: Sunday: 8:00, 10:00, 11 :30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p2) list the same Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:00, 11 :30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:00, 11 :30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKENDS: Sunday: 8:00, 10:00, 11 :30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p2) list the same Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:00, 11 :30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "Sunday: 8:00, 10:00, 11 :30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKENDS: Sunday: 8:00, 10:00, 11 :30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions (p2) list the same Sunday times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: Monday -Saturday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions list 8:30 AM daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: Monday -Saturday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions list 8:30 AM daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: Monday -Saturday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions list 8:30 AM daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: Monday -Saturday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions list 8:30 AM daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: Monday -Saturday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions list 8:30 AM daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: Monday -Saturday: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of both issues; the intentions list 8:30 AM daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "08:25",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "CONFESSIONS: Monday -Friday 8:00 - 8:25 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "CONFESSIONS: Monday -Friday 8:00 - 8:25 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday -Friday 8:00 - 8:25 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "08:25",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "CONFESSIONS: Monday -Friday 8:00 - 8:25 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "CONFESSIONS: Monday -Friday 8:00 - 8:25 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday -Friday 8:00 - 8:25 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "08:25",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "CONFESSIONS: Monday -Friday 8:00 - 8:25 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "CONFESSIONS: Monday -Friday 8:00 - 8:25 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday -Friday 8:00 - 8:25 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "08:25",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "CONFESSIONS: Monday -Friday 8:00 - 8:25 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "CONFESSIONS: Monday -Friday 8:00 - 8:25 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday -Friday 8:00 - 8:25 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "08:25",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "CONFESSIONS: Monday -Friday 8:00 - 8:25 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "CONFESSIONS: Monday -Friday 8:00 - 8:25 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday -Friday 8:00 - 8:25 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "Thursday 6:30 - 8:00 PM (During Adoration)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "Thursday 6:30 - 8:00 PM (During Adoration)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday 6:30 - 8:00 PM (During Adoration)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues; POLICY, Times: Confession during Adoration takes its hours.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "Saturdays: 9:00 - 9:30 AM 4:00 - 4:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "Saturdays: 9:00 - 9:30 AM 4:00 - 4:50 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays: 9:00 - 9:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "Saturdays: 9:00 - 9:30 AM 4:00 - 4:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "Saturdays: 9:00 - 9:30 AM 4:00 - 4:50 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays: 4:00 - 4:50 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "ADORATION: Thursday 6:30 - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "ADORATION: Thursday 6:30 - 8:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday 6:30 - 8:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 1,
+          "said": "ADORATION: 2nd Wednesday of the month 11 :30 AM - 12:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 1,
+          "said": "ADORATION: 2nd Wednesday of the month 11 :30 AM - 12:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stleostamford.org/4047-2/",
+          "said": "The Blessed Sacrament will be exposed from 11:30 am to 12:30 pm on the second Wednesday of each month."
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “2nd Wednesday of the month 11 :30 AM - 12:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of both issues (POLICY rule 2: a named week is weekly with weeks_of_month); the website's Eucharistic Holy Hour page says the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 3,
+          "said": "Mass on Thursday November 26 - Thanksgiving Day - is at 9am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 2,
+          "said": "THUR. (Nov. 26) 9:00 AM Lucille Dente"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “THUR. (Nov. 26) 9:00 AM Lucille Dente”"
+        }
+      ],
+      "rationale": "R1, R16: a stated Thanksgiving change, dated after as_of (Nov 24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 3,
+          "said": "Thanksgiving Week Changes ... Mass on Thursday November 26 - Thanksgiving Day - is at 9am."
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: Monday -Saturday: 8:30 AM”"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated: a moved event is a cancellation of the original time plus a single event; the notice under 'Thanksgiving Week Changes' moves that day's Mass to 9am, and the intentions list no 8:30 that day. R16: after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "18:30",
+        "end_time": "20:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 3,
+          "said": "There will be no Adoration or Confessions on Thursday November 26."
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “There will be no Adoration or Confessions on Thursday November 26.”"
+        }
+      ],
+      "rationale": "R18, R16: a stated cancellation of the weekly Thursday Adoration, dated after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "18:30",
+        "end_time": "20:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 3,
+          "said": "There will be no Adoration or Confessions on Thursday November 26."
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “There will be no Adoration or Confessions on Thursday November 26.”"
+        }
+      ],
+      "rationale": "R18, R16: a stated cancellation of the weekly Thursday evening Confession, dated after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-stamford",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:00",
+        "end_time": "08:25",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 3,
+          "said": "There will be no Adoration or Confessions on Thursday November 26."
+        },
+        {
+          "source": "c1",
+          "bulletin": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “There will be no Adoration or Confessions on Thursday November 26.”"
+        }
+      ],
+      "rationale": "R18, R16: 'no ... Confessions on Thursday November 26' covers the weekday 8:00-8:25 Confession too (that day's Mass moves to 9am); dated after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 3,
+          "said": "During Advent Confessions are available at 9:30am on Sundays prior to the 10am Mass."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stleostamford.org/",
+          "said": "Sunday: 9:30 am (during Lent and Advent)"
+        }
+      ],
+      "rationale": "R30: the bulletin gives 'Sundays in Advent', not dates, and POLICY forbids projecting dates; a weekly season can't express 'Lent and Advent' (R33). Advent 2026 runs Nov 29-Dec 24, so the dates follow from the named season as Christmas fixes its date (leaning per precedent st-elizabeth-seton-ridgefield s22). POLICY, Times: start 9:30, no end, before the 10 AM Mass.",
+      "question": "Add Advent Sunday Confession at 9:30 AM (before the 10 AM Mass) on the remaining Advent Sundays, Nov 29, Dec 6, 13 and 20?",
+      "options": [
+        {
+          "label": "Dated Advent Sundays",
+          "entry": {
+            "church_slug": "st-leo-stamford",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-29",
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent; before the 10:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-confession"
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 3,
+          "said": "During Advent Confessions are available at 9:30am on Sundays prior to the 10am Mass."
+        }
+      ],
+      "rationale": "See the group's first slot: R30, dates from the named season.",
+      "question": "Add Advent Sunday Confession at 9:30 AM (before the 10 AM Mass) on the remaining Advent Sundays, Nov 29, Dec 6, 13 and 20?",
+      "options": [
+        {
+          "label": "Dated Advent Sundays",
+          "entry": {
+            "church_slug": "st-leo-stamford",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-06",
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent; before the 10:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-confession"
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 3,
+          "said": "During Advent Confessions are available at 9:30am on Sundays prior to the 10am Mass."
+        }
+      ],
+      "rationale": "See the group's first slot: R30, dates from the named season.",
+      "question": "Add Advent Sunday Confession at 9:30 AM (before the 10 AM Mass) on the remaining Advent Sundays, Nov 29, Dec 6, 13 and 20?",
+      "options": [
+        {
+          "label": "Dated Advent Sundays",
+          "entry": {
+            "church_slug": "st-leo-stamford",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-13",
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent; before the 10:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-confession"
+    },
+    {
+      "id": "s29",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 3,
+          "said": "During Advent Confessions are available at 9:30am on Sundays prior to the 10am Mass."
+        }
+      ],
+      "rationale": "See the group's first slot: R30, dates from the named season.",
+      "question": "Add Advent Sunday Confession at 9:30 AM (before the 10 AM Mass) on the remaining Advent Sundays, Nov 29, Dec 6, 13 and 20?",
+      "options": [
+        {
+          "label": "Dated Advent Sundays",
+          "entry": {
+            "church_slug": "st-leo-stamford",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-20",
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent; before the 10:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-confession"
+    },
+    {
+      "id": "s30",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stleostamford.org/4047-2/",
+          "said": "we also have Eucharistic exposition and Benediction every First Friday, following the 8:30 am mass."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stleostamford.org/events/first-friday-adoration-17/",
+          "said": "First Friday Adoration ... Date(s) - 12/04/2026 9:00 am - 10:15 am"
+        }
+      ],
+      "rationale": "R6/R29: only the website gives it. Neither bulletin's week (Nov 15-29) holds a first Friday, so their silence is no conflict (R11), and the same page's 2nd-Wednesday Holy Hour and the homepage's Mass and Confession times match both bulletins. The dated Dec 4, 2026 event shows it is current, and 9:00 is 30 min after the weekday 8:30 Mass (R10). Hard because no bulletin backs it (cf. st-mary-stamford s33, left out); unlike there, a current 2026 dated event backs it (cf. st-joseph-danbury s20).",
+      "question": "Add First Friday Adoration and Benediction, 9:00-10:15 AM after the 8:30 AM Mass, from the website?",
+      "options": [
+        {
+          "label": "First Fridays 9:00-10:15 AM",
+          "entry": {
+            "church_slug": "st-leo-stamford",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "10:15",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction; after the 8:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58ceb033",
+          "page": 4,
+          "said": "Women's Morning of Prayer, Reflection and Music Saturday, December 5th Begins at 8:30am with Mass. ... Confession will be available. The morning will conclude with meditation and Eucharistic Adoration and end at noon. ... Admission is $10 payable at the door."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6909e6d4",
+          "page": 4,
+          "said": "Women's Morning of Prayer, Reflection and Music Saturday, December 5th Begins at 8:30am with Mass. ... Confession will be available. The morning will conclude with meditation and Eucharistic Adoration and end at noon. ... Admission is $10 payable at the door."
+        }
+      ],
+      "rationale": "POLICY, Final source checks; R24, R26: the Adoration and Confession are parts of a ticketed women's morning with no start time of their own; noon is when the morning ends, not when Adoration begins. The 8:30am Mass is the weekly Saturday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "22fa0097b1a8d8f9565ac86f104e15d1",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-03T09:16:20.782376+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "58ceb03386924b0f1b512ffc68ee17668849f9cc293bcee32e18133fed6b4f28",
+        "fetched_at": "2026-11-24T00:19:41Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "6909e6d477ba60f2690e9cef3d3bcdc485010dd2a26d03e999165c796bd303e9",
+        "fetched_at": "2026-11-15T16:58:35Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003024,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKENDS: Saturday: 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKENDS: Saturday: 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKENDS: Sunday: 8:00, 10:00, 11 :30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKENDS: Sunday: 8:00, 10:00, 11 :30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKENDS: Sunday: 8:00, 10:00, 11 :30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKENDS: Sunday: 8:00, 10:00, 11 :30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKENDS: Sunday: 8:00, 10:00, 11 :30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKENDS: Sunday: 8:00, 10:00, 11 :30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:25",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday -Friday 8:00 - 8:25 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday -Friday 8:00 - 8:25 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:25",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday -Friday 8:00 - 8:25 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday -Friday 8:00 - 8:25 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:25",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday -Friday 8:00 - 8:25 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday -Friday 8:00 - 8:25 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:25",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday -Friday 8:00 - 8:25 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday -Friday 8:00 - 8:25 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:25",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday -Friday 8:00 - 8:25 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday -Friday 8:00 - 8:25 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday 6:30 - 8:00 PM (During Adoration)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday 6:30 - 8:00 PM (During Adoration)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays: 9:00 - 9:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays: 9:00 - 9:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays: 4:00 - 4:50 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays: 4:00 - 4:50 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday 6:30 - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday 6:30 - 8:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "12:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "second"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "2nd Wednesday of the month 11 :30 AM - 12:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "2nd Wednesday of the month 11 :30 AM - 12:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THUR. (Nov. 26) 9:00 AM Lucille Dente"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Mass on Thursday November 26 - Thanksgiving Day - is at 9am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The morning will conclude with meditation and Eucharistic Adoration at noon."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The morning will conclude with meditation and Eucharistic Adoration at noon."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: Monday -Saturday: 8:30 AM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Mass on Thursday November 26 - Thanksgiving Day - is at 9am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:00",
+          "end_time": "08:25",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "There will be no Adoration or Confessions on Thursday November 26."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "18:30",
+          "end_time": "20:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "There will be no Adoration or Confessions on Thursday November 26."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-leo-stamford",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "18:30",
+          "end_time": "20:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "There will be no Adoration or Confessions on Thursday November 26."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "3ba697277f954ac34dbbcfd0dac81eb45729e06950e21a036e5deb5bb825a5e5",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o22"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-12-05 12:00 @st-leo-stamford",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "58ceb033",
+              "page": 4,
+              "said": "The morning will conclude with meditation and Eucharistic Adoration and end at noon."
+            }
+          ],
+          "why": "POLICY, Final source checks; R26: the flyer (an image) says the Women's Morning ends at noon, not that Adoration begins then. Its Adoration is a component of the $10 event with no start time of its own, so it is left out; recorded as an excluded slot.",
+          "at": "2026-12-03T09:17:10Z"
+        }
+      }
+    ]
+  }
+}
