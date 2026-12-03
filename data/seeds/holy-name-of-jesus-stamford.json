@@ -1,0 +1,1273 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-name-of-jesus-stamford",
+  "status": "ready",
+  "as_of": "2026-11-24T00:33:12Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T08:16:18Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (Holy Name of Jesus, Stamford; Polish and English). The p1 schedule box is identical in both bulletins: Mon/Tue/Thu/Fri 7 PM, Wed noon, Sat 8 AM and 5 PM, Sun 8:30/10/11:30, Friday Adoration 6-7 PM, Confession Fri 6-6:45 and Sat 4-4:45. Added the dated Thanksgiving 9 AM Mass (Nov 26). No open questions. Note: the older bulletin's pp2-4 have no readable text or render (missing fonts); only its p1 and p5 could be read.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+      "fetched_at": "2026-11-24T00:33:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f0b49e8122d4cb048fcb3b7f94b896bf024255b1c34b5020b9136687b985ab32",
+      "fetched_at": "2026-11-15T16:26:27Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+      "bulletins": [
+        "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+        "f0b49e8122d4cb048fcb3b7f94b896bf024255b1c34b5020b9136687b985ab32"
+      ],
+      "cached": false,
+      "cost_usd": 0.004338,
+      "at": "2026-12-03T08:18:41.948967+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Mass Schedule Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Mass Schedule Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "MONDAY 11/23/2026 7:00 PM; TUESDAY 11/24/2026 7:00 PM; FRIDAY 11/27/2026 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both bulletins; the intentions list the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Mass Schedule Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Mass Schedule Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "MONDAY 11/23/2026 7:00 PM; TUESDAY 11/24/2026 7:00 PM; FRIDAY 11/27/2026 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both bulletins; the intentions list the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Mass Schedule Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Mass Schedule Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "MONDAY 11/23/2026 7:00 PM; TUESDAY 11/24/2026 7:00 PM; FRIDAY 11/27/2026 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both bulletins; the intentions list the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Mass Schedule Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Mass Schedule Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "MONDAY 11/23/2026 7:00 PM; TUESDAY 11/24/2026 7:00 PM; FRIDAY 11/27/2026 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both bulletins; the intentions list the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Wednesday: 12:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Wednesday: 12:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "WEDNESDAY 11/25/2026 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday: 12:00 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Saturday: 8:00 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Saturday: 8:00 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "SATURDAY 11/28/2026 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:00 AM (Polish) & 5:00 PM Vigil Mass (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Saturday: ... 5:00 PM Vigil Mass (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Saturday: ... 5:00 PM Vigil Mass (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "SATURDAY 11/28/2026 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:00 AM (Polish) & 5:00 PM Vigil Mass (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "SUNDAY 11/29/2026 8:30 AM, 10:00, 11:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "SUNDAY 11/29/2026 8:30 AM, 10:00, 11:30"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of both bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Fridays: 6:00 - 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Fridays: 6:00 - 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Fridays: 6:00 - 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of both bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Confession Schedule Fridays: 6:00 - 6:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Confession Schedule Fridays: 6:00 - 6:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Fridays: 6:00 - 6:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of both bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Saturdays: 4:00 - 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f0b49e81",
+          "page": 1,
+          "said": "Saturdays: 4:00 - 4:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays: 4:00 - 4:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of both bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "THURSDAY 11/26/2026 9:00 AM Thanksgiving Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 4,
+          "said": "We wish you all Happy Thanksgiving and invite you to 9:00 AM Mass in the Church on Thanksgiving Day."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11/26/2026 9:00 AM Thanksgiving Mass”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass on or after as_of (2026-11-24). R17: no cancellation of the weekly Thursday 7:00 PM is stated, so the weekly slot stays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 1,
+          "said": "Confession ... or by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "ROSARY SOCIETY PRAYER GATHERING: Every First Saturday of the Month at 6:00 PM."
+        }
+      ],
+      "rationale": "R24: a Rosary gathering is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b36dcc1f",
+          "page": 2,
+          "said": "FATIMA ROSARY CANDLELIGHT PROCESSION: 13th of each month following 7:00PM Mass (May through October)"
+        }
+      ],
+      "rationale": "R24: a Rosary procession, not Mass, Confession or Adoration; the 7:00 PM Mass itself is the weekly slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "cf459b9115cc9bcc12226de3564efe9c",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-03T08:18:41.948967+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "b36dcc1f270e664ba6b8496ace4f67733e06087053c0927561a56a221fef9385",
+        "fetched_at": "2026-11-24T00:33:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f0b49e8122d4cb048fcb3b7f94b896bf024255b1c34b5020b9136687b985ab32",
+        "fetched_at": "2026-11-15T16:26:27Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004338,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Tuesday, Thursday & Friday: 7:00 PM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday: 12:00 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday: 12:00 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:00 AM (Polish) & 5:00 PM Vigil Mass (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:00 AM (Polish) & 5:00 PM Vigil Mass (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:00 AM (Polish) & 5:00 PM Vigil Mass (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:00 AM (Polish) & 5:00 PM Vigil Mass (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 (Polish), 10:00 (English) & 11:30 AM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Fridays: 6:00 - 6:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Fridays: 6:00 - 6:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays: 4:00 - 4:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays: 4:00 - 4:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Fridays: 6:00 - 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Fridays: 6:00 - 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11/26/2026 9:00 AM Thanksgiving Mass"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "We wish you all Happy Thanksgiving and invite you to 9:00 AM Mass in the Church on Thanksgiving Day."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "81c42d352cd5af473fea58e60320fe8d1b1626e6ed3d069d8e3be6940eb2e5e4",
+    "differences": []
+  }
+}
