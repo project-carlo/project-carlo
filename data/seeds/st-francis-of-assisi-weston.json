@@ -1,0 +1,1787 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-francis-of-assisi-weston",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:58:51Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:30:50Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (St. Francis of Assisi, Weston). Weekend, weekday and Saturday confession times agree in the p1 box of all three image-only issues (Nov 15, 22, 29); a dated Dec 16 Adoration with Confession comes from the Advent calendar. Open: the 24/7 Adoration Chapel's location, website-only Wednesday and Saturday Adoration, and website-only Dec 8 holy-day Masses.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+      "fetched_at": "2026-11-29T17:58:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9a904b78229e624e1d5b3e5520fda18322c5a3d363c14533e8984f7a8847dd2e",
+      "fetched_at": "2026-11-24T00:19:30Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "40ea9b96f0ddcd10f7629f64c65133a066ca8b9c3a9a412bf7b75347ffa60e7e",
+      "fetched_at": "2026-11-15T16:58:22Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+      "bulletins": [
+        "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+        "9a904b78229e624e1d5b3e5520fda18322c5a3d363c14533e8984f7a8847dd2e",
+        "40ea9b96f0ddcd10f7629f64c65133a066ca8b9c3a9a412bf7b75347ffa60e7e"
+      ],
+      "cached": false,
+      "cost_usd": 0.005195,
+      "at": "2026-12-03T03:35:09.379707+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday Vigil: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday Vigil: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday Vigil: 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 3,
+          "said": "Saturday, November 28: 5pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil: 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues read, and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 3,
+          "said": "Sunday, November 29: 8:00am / 9:30am / 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM, 9:30 AM and 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues read and in each week's intentions. The Dec 6 Children's Mass (p5, p7) is the regular 9:30 (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 3,
+          "said": "Sunday, November 29: 8:00am / 9:30am / 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM, 9:30 AM and 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues read and in each week's intentions. The Dec 6 Children's Mass (p5, p7) is the regular 9:30 (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 3,
+          "said": "Sunday, November 29: 8:00am / 9:30am / 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM, 9:30 AM and 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues read and in each week's intentions. The Dec 6 Children's Mass (p5, p7) is the regular 9:30 (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 3,
+          "said": "Tuesday, December 01 … Friday, December 04: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday – Friday: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Tuesday–Friday 7:30 AM in the p1 box of all three issues; the intentions agree. No Monday Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 3,
+          "said": "Tuesday, December 01 … Friday, December 04: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday – Friday: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Tuesday–Friday 7:30 AM in the p1 box of all three issues; the intentions agree. No Monday Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 3,
+          "said": "Tuesday, December 01 … Friday, December 04: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday – Friday: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Tuesday–Friday 7:30 AM in the p1 box of all three issues; the intentions agree. No Monday Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 1,
+          "said": "Daily Mass: Tuesday – Friday: 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 3,
+          "said": "Tuesday, December 01 … Friday, December 04: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday – Friday: 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: Daily Mass Tuesday–Friday 7:30 AM in the p1 box of all three issues; the intentions agree. No Monday Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "Saturday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 1,
+          "said": "Saturday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 1,
+          "said": "Saturday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 3,
+          "said": "Saturday, December 05: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues and in the intentions; p7 Dec 19 '9am Mass' is the same weekly Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturdays: 4:00 pm - 4:45 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturdays: 4:00 pm - 4:45 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturdays: 4:00 pm - 4:45 pm or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays: 4:00 pm - 4:45 pm or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues; the website's Confession Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 1,
+          "said": "or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "19:15",
+        "end_time": "20:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent evening: talk, Adoration and Reconciliation"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 7,
+          "said": "Wed 16 Talk, Adoration and Reconciliation 6:30pm Fr Justin will talk … 7:15-8:30pm Adoration and Confession in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 7,
+          "said": "Wed 16 Talk, Adoration and Reconciliation 6:30pm Fr Justin will talk … 7:15-8:30pm Adoration and Confession in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 7,
+          "said": "Wed 16 Talk, Adoration and Reconciliation 6:30pm Fr Justin will talk … 7:15-8:30pm Adoration and Confession in Church"
+        }
+      ],
+      "rationale": "R1, R16: a dated special in the Advent calendar of all three issues, after as_of. The website's event listing says 7:00-8:00 PM, but all three bulletins print 7:15-8:30, which wins (POLICY: a clock time stated in the bulletin).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-weston",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "19:15",
+        "end_time": "20:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 7,
+          "said": "7:15-8:30pm Adoration and Confession in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 7,
+          "said": "7:15-8:30pm Adoration and Confession in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 7,
+          "said": "7:15-8:30pm Adoration and Confession in Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Wed 16 — Talk, Adoration and Reconciliation; 7:15-8:30pm Adoration and Confession in Church”"
+        }
+      ],
+      "rationale": "R1, R10: Confession is offered with the Dec 16 Adoration in church, timed together 7:15-8:30 PM; POLICY gives Confession during Adoration the Adoration's times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 4,
+          "said": "ADORATION CHAPEL Open 24 Hours a day and 7 days a week. Come, pray and spend time before the Blessed Sacrament"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 4,
+          "said": "ADORATION CHAPEL Open 24 Hours a day and 7 days a week. Come, pray and spend time before the Blessed Sacrament"
+        },
+        {
+          "source": "agent",
+          "bulletin": "40ea9b96",
+          "page": 4,
+          "said": "ADORATION CHAPEL Open 24 Hours a day and 7 days a week. Come, pray and spend time before the Blessed Sacrament"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 4,
+          "said": "CHAPLET OF DIVINE MERCY Every Wednesday at 2:30pm in the Adoration Chapel."
+        }
+      ],
+      "rationale": "R46/R32: all three issues print a 24/7 Adoration Chapel, but no issue or website page says where it is. The parish has one church and lists the chapel among its own devotions with no other address, so I lean that it is at the church (R46, access not stated). Asking because POLICY leaves out a chapel whose location is unclear.",
+      "question": "Record the Adoration Chapel (open 24 hours, 7 days) as continuous Adoration at St. Francis of Assisi church?",
+      "options": [
+        {
+          "label": "Yes, 24h chapel at the church",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-weston",
+            "event_type": "adoration",
+            "event_kind": "continuous",
+            "day_of_week": null,
+            "date": null,
+            "start_time": null,
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel",
+            "access": "not_stated",
+            "open_from": null,
+            "open_until": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stfrancisweston.org/mass-times",
+          "said": "Adoration Times Wed : 12:30 PM to 3:00 PM - Divine Mercy Chaplet 2:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 4,
+          "said": "CHAPLET OF DIVINE MERCY Every Wednesday at 2:30pm in the Adoration Chapel."
+        }
+      ],
+      "rationale": "R29/R6: no bulletin prints a weekly exposition time; only the website's schedule widget does. It fits the bulletins' Wednesday 2:30 Chaplet in the Adoration Chapel, so I lean include, but the site's /adoration page still carries Advent 2021 text (Wednesday Adoration 3:00-7:00 PM, dates in Dec 2021), so its currency is doubtful.",
+      "question": "Add the website's Wednesday 12:30-3:00 PM Adoration?",
+      "options": [
+        {
+          "label": "Wednesdays 12:30-3:00 PM",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-weston",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "12:30",
+            "end_time": "15:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Divine Mercy Chaplet 2:30 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stfrancisweston.org/mass-times",
+          "said": "Sat : 9:00 AM to 10:00 AM Respect for Life - Third Saturday of each Month 9:30 AM"
+        }
+      ],
+      "rationale": "R29: only the website lists it; it overlaps the bulletins' Saturday 9:00 AM Mass, and the 'Third Saturday' Respect for Life line beside it leaves unclear whether it is weekly or monthly. The site's adoration page holds stale 2021 text. Lean leave out.",
+      "question": "Add the website's Saturday 9:00-10:00 AM Adoration?",
+      "options": [
+        {
+          "label": "Saturdays 9:00-10:00 AM",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-weston",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "10:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stfrancisweston.org/mass-times",
+          "said": "Upcoming Holy Days Immaculate Conception December 8 : 7:30 AM 12:00 PM 7:00 PM"
+        }
+      ],
+      "rationale": "R6/R29: none of the three bulletins names Dec 8 or prints holy-day times; only the website's undated 'Upcoming Holy Days' widget does (its 7:30 AM is the weekly Tuesday Mass). Leaning leave out as st-joseph-shelton s18 did when no issue named Dec 8 (unlike st-mark-stratford s37, where the bulletin printed the date and times); the site's /adoration page shows 2021 content, so its currency is uncertain.",
+      "question": "Add Immaculate Conception (Tue Dec 8) Masses at 12:00 PM and 7:00 PM from the website?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-weston",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "dec8"
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stfrancisweston.org/mass-times",
+          "said": "Upcoming Holy Days Immaculate Conception December 8 : 7:30 AM 12:00 PM 7:00 PM"
+        }
+      ],
+      "rationale": "R6/R29: none of the three bulletins names Dec 8 or prints holy-day times; only the website's undated 'Upcoming Holy Days' widget does (its 7:30 AM is the weekly Tuesday Mass). Leaning leave out as st-joseph-shelton s18 did when no issue named Dec 8 (unlike st-mark-stratford s37, where the bulletin printed the date and times); the site's /adoration page shows 2021 content, so its currency is uncertain.",
+      "question": "Add Immaculate Conception (Tue Dec 8) Masses at 12:00 PM and 7:00 PM from the website?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-weston",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "dec8"
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 4,
+          "said": "First Saturday of each month … We will pray the rosary after the 9am Mass."
+        }
+      ],
+      "rationale": "R24: First Saturday devotion is a Rosary, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a0e1c26",
+          "page": 6,
+          "said": "Taizé Prayer Service Wednesday Dec 9, 7-8pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9a904b78",
+          "page": 6,
+          "said": "Taizé Prayer Service Wednesday Dec 9, 7-8pm"
+        }
+      ],
+      "rationale": "R24: a Taizé prayer service is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "5e29c61057968c3c62a586c4c103c835",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T03:35:09.379707+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3a0e1c26ac369b0caba2b864ee3e608f9deacf9031d9456ccd390915746b0f54",
+        "fetched_at": "2026-11-29T17:58:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "9a904b78229e624e1d5b3e5520fda18322c5a3d363c14533e8984f7a8847dd2e",
+        "fetched_at": "2026-11-24T00:19:30Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "40ea9b96f0ddcd10f7629f64c65133a066ca8b9c3a9a412bf7b75347ffa60e7e",
+        "fetched_at": "2026-11-15T16:58:22Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005195,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil: 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil: 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil: 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM | 9:30 AM | 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM | 9:30 AM | 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 9:30 AM and 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM | 9:30 AM | 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday – Friday: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday – Friday: 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesdays – Fridays: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday – Friday: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday – Friday: 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesdays – Fridays: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday – Friday: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday – Friday: 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesdays – Fridays: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday – Friday: 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday – Friday: 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesdays – Fridays: 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays: 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays: 4:00 pm - 4:45 pm or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays: 4:00 pm - 4:45 pm or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays: 4:00 pm - 4:45 pm or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Open 24 Hours a day and 7 days a week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-weston",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "19:15",
+          "end_time": "20:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Wed 16 — Talk, Adoration and Reconciliation; 7:15-8:30pm Adoration and Confession in Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Wed 16 — Talk, Adoration and Reconciliation; 7:15-8:30pm Adoration and Confession in Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Wed 16 — Talk, Adoration and Reconciliation; 7:15-8:30pm Adoration and Confession in Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "2bcd3eea6eb4546f346e43a7cdf1cbd06dce74f3af149382d154de2d0e86c0af",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o11",
+          "o12",
+          "o13",
+          "o14",
+          "o15",
+          "o16",
+          "o17"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Mon,Tue,Wed,Thu,Fri,Sat,Sun 00:00-23:59 @st-francis-of-assisi-weston",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "3a0e1c26",
+              "page": 4,
+              "said": "ADORATION CHAPEL Open 24 Hours a day and 7 days a week."
+            }
+          ],
+          "why": "R46: a chapel open 24 hours is one 'adoration 24h' slot, never seven 00:00-23:59 weekly slots; it is already asked in s14 (its location is not printed, R32), with the 24h chapel as the leaning option.",
+          "at": "2026-12-03T03:35:31Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration 2026-12-16 19:15-20:30 @st-francis-of-assisi-weston",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "3a0e1c26",
+              "page": 7,
+              "said": "Wed 16 Talk, Adoration and Reconciliation … 7:15-8:30pm Adoration and Confession in Church"
+            }
+          ],
+          "why": "R1, R16: the Advent calendar of all three issues prints dated Adoration in church on Wed Dec 16, 7:15-8:30 PM, after as_of; luna kept only the Confession from the same line.",
+          "at": "2026-12-03T03:35:35Z"
+        }
+      }
+    ]
+  }
+}
