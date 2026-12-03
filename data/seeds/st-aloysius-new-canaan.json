@@ -1,0 +1,2074 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-aloysius-new-canaan",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:19:27Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T09:01:44Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The newest fetch (feaa6b0b, Nov 24) is only a Catholic Charities flyer, so the weekly schedule rests on the Nov 15 bulletin's box (8c717cfc p1) and the parish's current Mass Times page, which agree (R6). Dated Advent confessions, a Dec 21 family Holy Hour and the Christmas Eve 4 PM Mass come from the website. Open: Friday Adoration's season, and two Holy Hours for teens / young adults.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "feaa6b0be31e542859d60aeaaea454afc8273c846ce1bda2e3832ab0e5331f63",
+      "fetched_at": "2026-11-24T00:19:27Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+      "fetched_at": "2026-11-15T16:58:22Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "feaa6b0be31e542859d60aeaaea454afc8273c846ce1bda2e3832ab0e5331f63",
+      "bulletins": [
+        "feaa6b0be31e542859d60aeaaea454afc8273c846ce1bda2e3832ab0e5331f63",
+        "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42"
+      ],
+      "cached": false,
+      "cost_usd": 0.001613,
+      "at": "2026-12-03T09:05:02.324417+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "SUNDAY MASSES Saturday: Vigil for Sunday 5:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Saturday: Vigil for Sunday 5:00 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Saturday: Vigil for Sunday 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a 2-page Catholic Charities flyer with no schedule; the Nov 15 bulletin's schedule box and the parish's current Mass Times page give the same time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Sunday: 7:00 a.m., 8:30 a.m. 10:00 a.m., 11:30 a.m. and 5:00 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box (8c717cfc p1), its Sunday intentions (p2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Sunday: 7:00 a.m., 8:30 a.m. 10:00 a.m., 11:30 a.m. and 5:00 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box (8c717cfc p1), its Sunday intentions (p2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Sunday: 7:00 a.m., 8:30 a.m. 10:00 a.m., 11:30 a.m. and 5:00 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box (8c717cfc p1), its Sunday intentions (p2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Sunday: 7:00 a.m., 8:30 a.m. 10:00 a.m., 11:30 a.m. and 5:00 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box (8c717cfc p1), its Sunday intentions (p2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Sunday: 7:00 a.m., 8:30 a.m. 10:00 a.m., 11:30 a.m. and 5:00 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box (8c717cfc p1), its Sunday intentions (p2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Friday: 7:00 a.m. and 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 2,
+          "said": "Monday - November 16, 2026 7:00 a.m. ... 5:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday-Friday: 7:00 a.m. and 5:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Monday - Friday: 7:00 a.m. and 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box and intentions (8c717cfc p1-2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Friday: 7:00 a.m. and 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 2,
+          "said": "Monday - November 16, 2026 7:00 a.m. ... 5:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday-Friday: 7:00 a.m. and 5:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Monday - Friday: 7:00 a.m. and 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box and intentions (8c717cfc p1-2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Friday: 7:00 a.m. and 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 2,
+          "said": "Monday - November 16, 2026 7:00 a.m. ... 5:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday-Friday: 7:00 a.m. and 5:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Monday - Friday: 7:00 a.m. and 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box and intentions (8c717cfc p1-2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Friday: 7:00 a.m. and 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 2,
+          "said": "Monday - November 16, 2026 7:00 a.m. ... 5:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday-Friday: 7:00 a.m. and 5:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Monday - Friday: 7:00 a.m. and 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box and intentions (8c717cfc p1-2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Friday: 7:00 a.m. and 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 2,
+          "said": "Monday - November 16, 2026 7:00 a.m. ... 5:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday-Friday: 7:00 a.m. and 5:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Monday - Friday: 7:00 a.m. and 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box and intentions (8c717cfc p1-2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Friday: 7:00 a.m. and 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 2,
+          "said": "Monday - November 16, 2026 7:00 a.m. ... 5:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday-Friday: 7:00 a.m. and 5:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Monday - Friday: 7:00 a.m. and 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box and intentions (8c717cfc p1-2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Friday: 7:00 a.m. and 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 2,
+          "said": "Monday - November 16, 2026 7:00 a.m. ... 5:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday-Friday: 7:00 a.m. and 5:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Monday - Friday: 7:00 a.m. and 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box and intentions (8c717cfc p1-2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Friday: 7:00 a.m. and 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 2,
+          "said": "Monday - November 16, 2026 7:00 a.m. ... 5:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday-Friday: 7:00 a.m. and 5:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Monday - Friday: 7:00 a.m. and 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box and intentions (8c717cfc p1-2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Friday: 7:00 a.m. and 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 2,
+          "said": "Monday - November 16, 2026 7:00 a.m. ... 5:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday-Friday: 7:00 a.m. and 5:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Monday - Friday: 7:00 a.m. and 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box and intentions (8c717cfc p1-2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Friday: 7:00 a.m. and 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 2,
+          "said": "Monday - November 16, 2026 7:00 a.m. ... 5:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday-Friday: 7:00 a.m. and 5:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Monday - Friday: 7:00 a.m. and 5:30 p.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box and intentions (8c717cfc p1-2) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "Saturday: 7:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Saturday: 7:00 a.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “Saturday: 7:00 a.m.”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a Catholic Charities flyer with no schedule; the Nov 15 bulletin's box (8c717cfc p1) and the current Mass Times page agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "RECONCILIATION Saturdays 4:00 p.m. - 4:45 p.m. - Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Saturday, December 5th — 4pm – 4:45pm in the Chapel",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B2 p1 “RECONCILIATION Saturdays 4:00 p.m. - 4:45 p.m. - Chapel”"
+        }
+      ],
+      "rationale": "R6: the newest fetch (feaa6b0b) is a flyer with no schedule; the Nov 15 bulletin's box and the website's Advent list (Dec 5, 12, 19 at 4-4:45 in the Chapel) agree. The dated Saturdays are this weekly slot (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION Friday's 7:30 a.m. - 5:15 p.m. in the Chapel."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8c717cfc",
+          "page": 3,
+          "said": "Eucharistic Adoration Fridays from 7:30 AM -5:15 PM in the Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "It will begin with Exposition at 7:30 following the 7:00am mass and conclude with benediction at 5:15 followed by the 5:30 mass."
+        },
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Fridays from 7:30 a.m. – 5:15 p.m. (September - June)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p1 “EUCHARISTIC ADORATION Friday’s 7:30 a.m. - 5:15 p.m. in the Chapel.”"
+        }
+      ],
+      "rationale": "R28/C8: the Nov 15 bulletin (p1 box, p3 ad) and the website's current block (with the dated Advent confessions) give no months. A second block on the same page adds '(September - June)', next to a third, clearly stale block (Thursday Adoration 4:00-5:15). Leaning no season, as sts-cyril-methodius-bridgeport s10 did: the months ahead are right either way, and update mode reads the summer issues. Benediction at 5:15 is stated on the website.",
+      "question": "Friday Adoration 7:30 AM-5:15 PM in the Chapel: every Friday, or September-June only?",
+      "options": [
+        {
+          "label": "Every Friday, no season",
+          "entry": {
+            "church_slug": "st-aloysius-new-canaan",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": "17:15",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "In the Chapel; Benediction"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Fridays, September-June",
+          "entry": {
+            "church_slug": "st-aloysius-new-canaan",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "07:30",
+            "end_time": "17:15",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 6,
+              "end_day": null
+            },
+            "note": "In the Chapel; Benediction"
+          }
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Family Holy Hour in the Church"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday, December 21th — 6pm – 8pm Family Holy Hour in the Church with Confessions",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's current Advent list gives a dated family Holy Hour (Adoration, POLICY) open to all families, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Monday, December 21th — 6pm – 8pm Family Holy Hour in the Church with Confessions",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        }
+      ],
+      "rationale": "R6, R10: Confession during the Dec 21 Holy Hour takes its hours (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "09:00",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Wednesday, December 23rd — 9am – 11 am Reconciliation in the Chapel 3pm – 5pm Reconciliation in the Chapel",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's current Advent confession list dates both sessions, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "15:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Wednesday, December 23rd — 9am – 11 am Reconciliation in the Chapel 3pm – 5pm Reconciliation in the Chapel",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "The massschedule page lists Advent 2026 confessions dated Sat Dec 5 to Wed Dec 23, read 2026-12-03; the homepage carries posts dated December 1, 2026.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's current Advent confession list dates both sessions, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; Christmas Pageant"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://starcc.com/bulletin_board/saint-aloysius-parish-christmas-pageant-2/",
+          "said": "November 19, 2026 ... the Christmas Pageant on Christmas Eve at the 4:00 p.m. Mass.",
+          "schedule_check": {
+            "checked_at": "2026-12-03T09:04:28Z",
+            "current_because": "Bulletin-board post dated November 19, 2026, still on the homepage on 2026-12-03.",
+            "bulletin": "feaa6b0b",
+            "fits_because": "The newest fetch (feaa6b0b) is only a Catholic Charities flyer with no schedule; the website times match the Nov 15 bulletin 8c717cfc p1 box exactly."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own post dated this year names a 4:00 PM Christmas Eve Mass; nothing limits it (cf. st-thomas-aquinas-fairfield s26). No other Christmas times are published yet.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Tuesday, December 15th — 7pm Holy Hour for Teens with Confessions"
+        }
+      ],
+      "rationale": "R30: website only (R6), and it is offered for teens; POLICY leaves out services limited to a group. Leaning leave out, as st-john-the-evangelist-stamford s32 left out a young-adult group's Adoration; no end time is given.",
+      "question": "Add the Tue Dec 15 7 PM 'Holy Hour for Teens with Confessions'?",
+      "options": [
+        {
+          "label": "Dec 15 7:00 PM",
+          "entry": {
+            "church_slug": "st-aloysius-new-canaan",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-15",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour for Teens"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "teens"
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Tuesday, December 15th — 7pm Holy Hour for Teens with Confessions"
+        }
+      ],
+      "rationale": "R30: as the Adoration slot of this group; Confession during it takes its start (POLICY, Times).",
+      "question": "Add the Tue Dec 15 7 PM 'Holy Hour for Teens with Confessions'?",
+      "options": [
+        {
+          "label": "Dec 15 7:00 PM",
+          "entry": {
+            "church_slug": "st-aloysius-new-canaan",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-15",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Adoration"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "teens"
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Saturday, December 19th — ... 7pm – 8pm Holy Hour for Young Adults with Confessions"
+        }
+      ],
+      "rationale": "R30: website only (R6), offered for young adults; POLICY leaves out services limited to a group. Leaning leave out, as st-john-the-evangelist-stamford s32; st-mary-norwalk s38 included a young-adult Mass where nothing barred others, so the owner may differ.",
+      "question": "Add the Sat Dec 19 7-8 PM 'Holy Hour for Young Adults with Confessions'?",
+      "options": [
+        {
+          "label": "Dec 19 7-8 PM",
+          "entry": {
+            "church_slug": "st-aloysius-new-canaan",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-19",
+            "start_time": "19:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour for Young Adults"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "young-adults"
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://starcc.com/massschedule/",
+          "said": "Saturday, December 19th — ... 7pm – 8pm Holy Hour for Young Adults with Confessions"
+        }
+      ],
+      "rationale": "R30: as the Adoration slot of this group; Confession during it takes its hours (POLICY, Times).",
+      "question": "Add the Sat Dec 19 7-8 PM 'Holy Hour for Young Adults with Confessions'?",
+      "options": [
+        {
+          "label": "Dec 19 7-8 PM",
+          "entry": {
+            "church_slug": "st-aloysius-new-canaan",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-19",
+            "start_time": "19:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Adoration"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "young-adults"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b278abbb0823aa5c95adf8ce8028e815",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-03T09:05:02.324417+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "feaa6b0be31e542859d60aeaaea454afc8273c846ce1bda2e3832ab0e5331f63",
+        "fetched_at": "2026-11-24T00:19:27Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "8c717cfc56e670fb9a8f1c799f443d02348f2d275b3ad1a6786f4a683f073e42",
+        "fetched_at": "2026-11-15T16:58:22Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001613,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": null,
+        "wrong_bulletin": true
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: Vigil for Sunday 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 7:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 a.m., 8:30 a.m., 10:00 a.m., 11:30 a.m. and 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 7:00 a.m. and 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 7:00 a.m. and 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 7:00 a.m. and 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 7:00 a.m. and 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 7:00 a.m. and 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 7:00 a.m. and 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 7:00 a.m. and 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 7:00 a.m. and 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 7:00 a.m. and 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 7:00 a.m. and 5:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "RECONCILIATION Saturdays 4:00 p.m. - 4:45 p.m. - Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-aloysius-new-canaan",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": "17:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "EUCHARISTIC ADORATION Friday’s 7:30 a.m. - 5:15 p.m. in the Chapel."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Eucharistic Adoration Fridays from 7:30 AM -5:15 PM in the Chapel"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "e22f2b61f7811fdc5882d31bc1864b1150166f46d4df5d07e9d04c42ced20d8f",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration 2026-12-21 18:00-20:00 @st-aloysius-new-canaan",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-21 18:00-20:00 @st-aloysius-new-canaan",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-23 09:00-11:00 @st-aloysius-new-canaan",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-23 15:00-17:00 @st-aloysius-new-canaan",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:00 @st-aloysius-new-canaan",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
