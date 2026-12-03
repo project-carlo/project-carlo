@@ -1,0 +1,2178 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-elizabeth-seton-ridgefield",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:58:48Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T04:52:05Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, weekday, Saturday Confession and First Friday Adoration (Sept-June) agree in all three issues' p1 box and the website (bulletins are image-only). Open: whether the standing Christmas box counts as this year's Christmas Masses; Immaculate Conception left out (no bulletin mention).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+      "fetched_at": "2026-11-29T17:58:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5245cf6aeca8f1c4f5e3b80fd2ec13fc1e06cbdcdd69d4cbbf0799251d1044ab",
+      "fetched_at": "2026-11-24T00:19:29Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5d24f5e822bd3fe1e65a37bc1bae91946db4d5ca6207109df95cbdcc518d97a8",
+      "fetched_at": "2026-11-15T16:58:18Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+      "bulletins": [
+        "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+        "5245cf6aeca8f1c4f5e3b80fd2ec13fc1e06cbdcdd69d4cbbf0799251d1044ab",
+        "5d24f5e822bd3fe1e65a37bc1bae91946db4d5ca6207109df95cbdcc518d97a8"
+      ],
+      "cached": false,
+      "cost_usd": 0.006143,
+      "at": "2026-12-03T04:55:58.011140+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Saturday Vigil Mass - 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Saturday Vigil Mass - 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Saturday Vigil Mass - 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 2,
+          "said": "Saturday—November 28th 5:00 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass - 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 MASS SCHEDULE box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 MASS SCHEDULE box of all three issues; the p2 intentions list the same three times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 MASS SCHEDULE box of all three issues; the p2 intentions list the same three times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 MASS SCHEDULE box of all three issues; the p2 intentions list the same three times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Mon - Fri - 8:30 am in the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday - Friday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 MASS SCHEDULE box of all three issues; the intentions list 8:30 A.M. each weekday. The website places it in the Chapel (note only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Mon - Fri - 8:30 am in the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday - Friday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 MASS SCHEDULE box of all three issues; the intentions list 8:30 A.M. each weekday. The website places it in the Chapel (note only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Mon - Fri - 8:30 am in the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday - Friday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 MASS SCHEDULE box of all three issues; the intentions list 8:30 A.M. each weekday. The website places it in the Chapel (note only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Mon - Fri - 8:30 am in the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday - Friday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 MASS SCHEDULE box of all three issues; the intentions list 8:30 A.M. each weekday. The website places it in the Chapel (note only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Daily Mass: Monday - Friday 8:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Mon - Fri - 8:30 am in the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: Monday - Friday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 MASS SCHEDULE box of all three issues; the intentions list 8:30 A.M. each weekday. The website places it in the Chapel (note only).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Saturday: Confessions - 3:30 p.m. - 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Saturday: Confessions - 3:30 p.m. - 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Saturday: Confessions - 3:30 p.m. - 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 7,
+          "said": "offered every Saturday afternoon from 3:30-4:30pm in our Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: Confessions 3:30 p.m. - 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 MASS SCHEDULE box of all three issues and the p7 Sacraments text.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": "Benediction; in the chapel, after the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Eucharistic Adoration: First Friday of the Month in the Chapel 8:30 a.m. - 3:30 p.m. September - June"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Eucharistic Adoration: First Friday of the Month in the Chapel 8:30 a.m. - 3:30 p.m. September - June"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Eucharistic Adoration: First Friday of the Month in the Chapel 8:30 a.m. - 3:30 p.m. September - June"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 4,
+          "said": "Eucharistic Adoration is Friday, December 4TH and will take place in the chapel. It will begin immediately following the 8:30 a.m. Mass and conclude with Vespers and Benediction at 3:30 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/",
+          "said": "Every First Friday - Exposition of the Blessed Sacrament begins at the conclusion of the 8:30 AM morning Mass, and concludes at 4:00 PM with Benediction."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Eucharistic Adoration: First Friday of the Month in the Chapel 8:30 a.m. - 3:30 p.m. September - June”"
+        }
+      ],
+      "rationale": "R1, POLICY Times (a stated clock time wins) and Weekly qualifiers (season from the months given): the p1 box of all three issues prints 8:30 a.m. - 3:30 p.m., September - June; the newest p4 confirms Dec 4 ending 3:30 with Benediction. The website's 4:00 PM end is older/looser; the bulletin's earlier end is the safe one. The Dec 4 date is not added separately (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-brookfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 7,
+          "said": "Tuesday evenings from 7:00-8:30pm at St. Joseph's in Brookfield"
+        }
+      ],
+      "rationale": "R22: St. Joseph, Brookfield is another parish's church (seed church st-joseph-brookfield); its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 7,
+          "said": "Monday through Friday 11:30-12pm and Wednesday 6-7pm at St. Mary Church in Ridgefield"
+        }
+      ],
+      "rationale": "R22: St. Mary, Ridgefield is another parish's church (seed church st-mary-ridgefield); its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 7,
+          "said": "Monday through Friday 11:30-12pm and Wednesday 6-7pm at St. Mary Church in Ridgefield"
+        }
+      ],
+      "rationale": "R22: St. Mary, Ridgefield is another parish's church (seed church st-mary-ridgefield); its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 7,
+          "said": "Monday through Friday 11:30-12pm and Wednesday 6-7pm at St. Mary Church in Ridgefield"
+        }
+      ],
+      "rationale": "R22: St. Mary, Ridgefield is another parish's church (seed church st-mary-ridgefield); its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 7,
+          "said": "Monday through Friday 11:30-12pm and Wednesday 6-7pm at St. Mary Church in Ridgefield"
+        }
+      ],
+      "rationale": "R22: St. Mary, Ridgefield is another parish's church (seed church st-mary-ridgefield); its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 7,
+          "said": "Monday through Friday 11:30-12pm and Wednesday 6-7pm at St. Mary Church in Ridgefield"
+        }
+      ],
+      "rationale": "R22: St. Mary, Ridgefield is another parish's church (seed church st-mary-ridgefield); its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 7,
+          "said": "Monday through Friday 11:30-12pm and Wednesday 6-7pm at St. Mary Church in Ridgefield"
+        }
+      ],
+      "rationale": "R22: St. Mary, Ridgefield is another parish's church (seed church st-mary-ridgefield); its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Filosa Nursing Home"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 3,
+          "said": "Sunday, 11:00 AM Filosa Nursing Home"
+        }
+      ],
+      "rationale": "R22, POLICY (closed Mass): the volunteers list's Sunday 11:00 AM ministers serve at Filosa Nursing Home, not a listed church; a nursing-home Mass for residents is not public.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Easter Mass Schedule ... Easter Vigil 7:30 p.m. Easter Sunday Masses 8:00 a.m. 9:15 a.m. 11:00 a.m. & 12:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Easter Mass Schedule ... Easter Vigil 7:30 p.m. Easter Sunday Masses 8:00 a.m. 9:15 a.m. 11:00 a.m. & 12:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Easter Mass Schedule ... Easter Vigil 7:30 p.m. Easter Sunday Masses 8:00 a.m. 9:15 a.m. 11:00 a.m. & 12:30 p.m."
+        }
+      ],
+      "rationale": "POLICY Dates, R16: a standing Easter box with no year or date; Easter 2026 has passed and Easter 2027's date is not printed. Update mode reads the Lent issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-seton-ridgefield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Check the bulletin for Holy Days of Obligation ... Holy Days Vigil - 7:30 pm Day - 8:30 am, 12:00 noon, & 7:30 pm"
+        }
+      ],
+      "rationale": "POLICY Dates: none of the three bulletins mentions Dec 8 or holy-day times; only the website's generic Holy Days line, which itself defers to the bulletin. Same as precedents st-francis-of-assisi-weston s17 and st-joseph-shelton s18. Update mode reads the Dec 6 issue.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Christmas Eve - Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. - Concert at 9:00pm Day - 8:00, 9:30, 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m.”"
+        }
+      ],
+      "rationale": "R30: 'Christmas' pins the dates and the newest (Advent) issue prints the times, but the box sits beside an Easter box that is plainly a year-round template, and no issue names 2026. The website gives the same times. Leaning include: the times come from the current bulletin and the date is fixed (cf. st-mark-stratford s37, a standing holy-day box with a pinned date).",
+      "question": "Record the standing 'Christmas Mass Schedule' box as this year's Christmas Masses (Thu Dec 24 4:00, 6:00, 7:30, 9:30 PM; Fri Dec 25 8:00, 9:30, 11:30 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-elizabeth-seton-ridgefield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "christmas"
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Christmas Eve - Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. - Concert at 9:00pm Day - 8:00, 9:30, 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m.”"
+        }
+      ],
+      "rationale": "R30: 'Christmas' pins the dates and the newest (Advent) issue prints the times, but the box sits beside an Easter box that is plainly a year-round template, and no issue names 2026. The website gives the same times. Leaning include: the times come from the current bulletin and the date is fixed (cf. st-mark-stratford s37, a standing holy-day box with a pinned date).",
+      "question": "Record the standing 'Christmas Mass Schedule' box as this year's Christmas Masses (Thu Dec 24 4:00, 6:00, 7:30, 9:30 PM; Fri Dec 25 8:00, 9:30, 11:30 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-elizabeth-seton-ridgefield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "christmas"
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Christmas Eve - Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. - Concert at 9:00pm Day - 8:00, 9:30, 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m.”"
+        }
+      ],
+      "rationale": "R30: 'Christmas' pins the dates and the newest (Advent) issue prints the times, but the box sits beside an Easter box that is plainly a year-round template, and no issue names 2026. The website gives the same times. Leaning include: the times come from the current bulletin and the date is fixed (cf. st-mark-stratford s37, a standing holy-day box with a pinned date).",
+      "question": "Record the standing 'Christmas Mass Schedule' box as this year's Christmas Masses (Thu Dec 24 4:00, 6:00, 7:30, 9:30 PM; Fri Dec 25 8:00, 9:30, 11:30 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-elizabeth-seton-ridgefield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "christmas"
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Christmas Eve - Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. - Concert at 9:00pm Day - 8:00, 9:30, 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m.”"
+        }
+      ],
+      "rationale": "R30: 'Christmas' pins the dates and the newest (Advent) issue prints the times, but the box sits beside an Easter box that is plainly a year-round template, and no issue names 2026. The website gives the same times. Leaning include: the times come from the current bulletin and the date is fixed (cf. st-mark-stratford s37, a standing holy-day box with a pinned date).",
+      "question": "Record the standing 'Christmas Mass Schedule' box as this year's Christmas Masses (Thu Dec 24 4:00, 6:00, 7:30, 9:30 PM; Fri Dec 25 8:00, 9:30, 11:30 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-elizabeth-seton-ridgefield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "21:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "christmas"
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Christmas Eve - Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. - Concert at 9:00pm Day - 8:00, 9:30, 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Christmas Day: 8:00, 9:30, 11:30 a.m.”"
+        }
+      ],
+      "rationale": "R30: 'Christmas' pins the dates and the newest (Advent) issue prints the times, but the box sits beside an Easter box that is plainly a year-round template, and no issue names 2026. The website gives the same times. Leaning include: the times come from the current bulletin and the date is fixed (cf. st-mark-stratford s37, a standing holy-day box with a pinned date).",
+      "question": "Record the standing 'Christmas Mass Schedule' box as this year's Christmas Masses (Thu Dec 24 4:00, 6:00, 7:30, 9:30 PM; Fri Dec 25 8:00, 9:30, 11:30 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-elizabeth-seton-ridgefield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "christmas"
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Christmas Eve - Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. - Concert at 9:00pm Day - 8:00, 9:30, 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Christmas Day: 8:00, 9:30, 11:30 a.m.”"
+        }
+      ],
+      "rationale": "R30: 'Christmas' pins the dates and the newest (Advent) issue prints the times, but the box sits beside an Easter box that is plainly a year-round template, and no issue names 2026. The website gives the same times. Leaning include: the times come from the current bulletin and the date is fixed (cf. st-mark-stratford s37, a standing holy-day box with a pinned date).",
+      "question": "Record the standing 'Christmas Mass Schedule' box as this year's Christmas Masses (Thu Dec 24 4:00, 6:00, 7:30, 9:30 PM; Fri Dec 25 8:00, 9:30, 11:30 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-elizabeth-seton-ridgefield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "christmas"
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c3eabfb",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5245cf6a",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5d24f5e8",
+          "page": 1,
+          "said": "Christmas Mass Schedule Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. Christmas Day: 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.sesparish.org/mass-schedule",
+          "said": "Christmas Eve - Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m. - Concert at 9:00pm Day - 8:00, 9:30, 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Christmas Day: 8:00, 9:30, 11:30 a.m.”"
+        }
+      ],
+      "rationale": "R30: 'Christmas' pins the dates and the newest (Advent) issue prints the times, but the box sits beside an Easter box that is plainly a year-round template, and no issue names 2026. The website gives the same times. Leaning include: the times come from the current bulletin and the date is fixed (cf. st-mark-stratford s37, a standing holy-day box with a pinned date).",
+      "question": "Record the standing 'Christmas Mass Schedule' box as this year's Christmas Masses (Thu Dec 24 4:00, 6:00, 7:30, 9:30 PM; Fri Dec 25 8:00, 9:30, 11:30 AM)?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-elizabeth-seton-ridgefield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "11:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "christmas"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0f6fece362bae131c160f96cd82e925e",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T04:55:58.011140+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "6c3eabfbaad819c66e00910fe4e0073e5e48d2884327c7380745ab8f1c438e21",
+        "fetched_at": "2026-11-29T17:58:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5245cf6aeca8f1c4f5e3b80fd2ec13fc1e06cbdcdd69d4cbbf0799251d1044ab",
+        "fetched_at": "2026-11-24T00:19:29Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "5d24f5e822bd3fe1e65a37bc1bae91946db4d5ca6207109df95cbdcc518d97a8",
+        "fetched_at": "2026-11-15T16:58:18Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006143,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: Monday - Friday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass - 5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass - 5:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil Mass - 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass - 8:00 a.m., 9:30 a.m. & 11:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: Confessions 3:30 p.m. - 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: Confessions 3:30 p.m. - 4:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: Confessions 3:30 p.m. - 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": "In the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration: First Friday of the Month in the Chapel 8:30 a.m. - 3:30 p.m. September - June"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration: First Friday of the Month in the Chapel 8:30 a.m. - 3:30 p.m. September - June"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Eucharistic Adoration: First Friday of the Month in the Chapel 8:30 a.m. - 3:30 p.m. September - June"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "21:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Christmas Eve: 4:00, 6:00, 7:30, 9:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Day: 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Christmas Day: 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Christmas Day: 8:00, 9:30, 11:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Day: 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Christmas Day: 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Christmas Day: 8:00, 9:30, 11:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-elizabeth-seton-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christmas Day: 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Christmas Day: 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Christmas Day: 8:00, 9:30, 11:30 a.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c285489190e7de0c2bf9461b22a84cfb2f1630046f5d7818802c722b71e72da9",
+    "differences": []
+  }
+}
