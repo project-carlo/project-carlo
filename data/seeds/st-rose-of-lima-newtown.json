@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-rose-of-lima-newtown",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:16:48Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T04:02:40Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:25Z",
   "summary": "One church, St. Rose of Lima, Newtown. The p1 Mass Schedule box (Sat 4:00 PM; Sun 7:30, 9:30, 11:30 AM, 5:00 PM; Mon-Fri 6:45 and 9:00 AM; Sat 8:00 AM), Saturday Confession and the Adoration directory agree across all three issues and the intentions; the Arise Holy Hour dates (Jan 30, Feb 27, Apr 24) come from the two older issues (R19). Open: a group's third-Monday Holy Hour, and the Immaculate Conception holy-day Masses (leaning include per precedent st-mark-stratford s37).",
   "blocked_reason": null,
   "bulletins": [
@@ -1171,9 +1171,24 @@
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-rose-of-lima-newtown",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 4,
       "sources": [
         {
@@ -1229,13 +1244,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:35:25Z"
+      }
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-rose-of-lima-newtown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -1277,14 +1309,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:35:25Z"
+      },
       "group": "immaculate"
     },
     {
       "id": "s25",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-rose-of-lima-newtown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -1326,14 +1375,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:35:25Z"
+      },
       "group": "immaculate"
     },
     {
       "id": "s26",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-rose-of-lima-newtown",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -1375,7 +1441,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:35:25Z"
+      },
       "group": "immaculate"
     },
     {

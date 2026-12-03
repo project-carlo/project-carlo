@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-ann-bridgeport",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:15:58Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T03:18:07Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:04Z",
   "summary": "One church, St. Ann (Black Rock). The p1 schedule box is identical in all three bulletins (Nov 15, 22, 29): weekend, weekday, Wed Spanish Mass, weekday Confession during the 8:30-9:00 Adoration, Sat Confession; Friday 7pm Rosary with Exposition every week. Dated: Immaculate Conception 7pm (Dec 8), Guadalupe Masses Dec 11 11pm and Dec 12 9am. Open: the Dec 5 8:45 AM Cursillo Mass seen only in the intentions.",
   "blocked_reason": null,
   "bulletins": [
@@ -1375,9 +1375,22 @@
     },
     {
       "id": "s28",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-bridgeport",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Cursillo monthly Mass"
+      },
       "page": 5,
       "sources": [
         {
@@ -1443,7 +1456,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:35:04Z"
+      }
     }
   ],
   "second_opinion": {

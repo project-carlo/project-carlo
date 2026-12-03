@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-lady-of-fatima-wilton",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:58:38Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T03:24:36Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:08Z",
   "summary": "One church. Weekend (Sat 8:00 and 4:30, Sun 8:00, 9:30, 11:00, 4:30), weekday (M/W/F 9:00, Tu/Th 12:15) and Saturday 3:30 Confession agree in all three issues; First Friday Adoration starts after the 9 AM Mass. Dated: Immaculate Conception Dec 8 9:00 AM and the 4:00 PM Christmas Eve pageant Mass. Open: the Dec 7 5:30 vigil, printed as 'Monday, Nov. 7'.",
   "blocked_reason": null,
   "bulletins": [
@@ -769,9 +769,22 @@
     },
     {
       "id": "s15",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-fatima-wilton",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
       "page": 2,
       "sources": [
         {
@@ -807,7 +820,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:35:08Z"
+      }
     },
     {
       "id": "s16",

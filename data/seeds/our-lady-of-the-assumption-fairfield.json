@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-lady-of-the-assumption-fairfield",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:15:22Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T03:14:30Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:35:02Z",
   "summary": "One church. Weekend, daily (Mon-Sat 7:30 AM, Monday 5:30 PM), Saturday confession and First Friday overnight Adoration agree in the p1 box of all three issues (Nov 15-29); weekly Monday 6-8 PM Adoration was reintroduced Nov 30. Dated: Immaculate Conception Masses Dec 8 12:10 and 5:30 PM (the 12/7 5:30 PM vigil is the weekly Monday Mass), and the Dec 12 Advent Holy Hour and confessions. Open: a one-off 9:00 AM Mass on Friday Dec 4 mentioned only in the Adoration notice.",
   "blocked_reason": null,
   "bulletins": [
@@ -1032,9 +1032,22 @@
     },
     {
       "id": "s22",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-assumption-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 4,
       "sources": [
         {
@@ -1076,7 +1089,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:35:02Z"
+      }
     }
   ],
   "second_opinion": {

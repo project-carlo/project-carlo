@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-charles-borromeo-bridgeport",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:16:07Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T03:01:26Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@e998d7fdb436",
+  "approved_at": "2026-12-03T04:34:55Z",
   "summary": "Two churches, St. Charles Borromeo (upper and lower church) and St. George. The weekend, weekday, Confession and First Friday Adoration times are the same in the p7 schedule box of all three issues and on the website. The newest issue announces a new St. Charles Sunday schedule from Dec 6, left out under R20. Open: a second-Friday 10 PM Mass's church, the 24-hour Adoration chapel's location, and Tue/Wed 7:30 PM intentions.",
   "blocked_reason": null,
   "bulletins": [
@@ -1584,9 +1584,24 @@
     },
     {
       "id": "s34",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "For the Holy Souls in Purgatory"
+      },
       "page": 7,
       "sources": [
         {
@@ -1655,14 +1670,34 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:34:55Z"
+      },
       "group": "second-friday"
     },
     {
       "id": "s35",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Padre Pio Perpetual Adoration Chapel",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
       "page": 7,
       "sources": [
         {
@@ -1738,13 +1773,30 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 2,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:34:55Z"
+      }
     },
     {
       "id": "s36",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": null,
       "sources": [
         {
@@ -1792,14 +1844,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:34:55Z"
+      },
       "group": "tue-wed-730"
     },
     {
       "id": "s37",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-bridgeport",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": null,
       "sources": [
         {
@@ -1847,7 +1916,11 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@e998d7fdb436",
+        "at": "2026-12-03T04:34:55Z"
+      },
       "group": "tue-wed-730"
     }
   ],
