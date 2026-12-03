@@ -1,0 +1,2680 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-catherine-of-siena-trumbull",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:15:21Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:59:20Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, weekday, first-Saturday and Tuesday 6-8 PM Confession/Adoration agree in both issues (Nov 15, Nov 29). Dated holy-day, Christmas and Thanksgiving-week entries included. Open: Advent Tuesday 6-9 PM evenings, a possible Dec 8 Tuesday cancellation, First Friday Adoration's time (bulletin 10-3 vs website update 12-3) and its Jan 1 cancellation, and the Christmas Eve Family Center Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+      "fetched_at": "2026-11-24T00:15:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f47f7705798c8119fb2ed08d118226a544f2e2f50aa17cec13ce25f3cda715dd",
+      "fetched_at": "2026-11-15T16:32:23Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+      "bulletins": [
+        "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+        "f47f7705798c8119fb2ed08d118226a544f2e2f50aa17cec13ce25f3cda715dd"
+      ],
+      "cached": false,
+      "cost_usd": 0.004062,
+      "at": "2026-12-03T04:02:28.209543+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "saT vigil: 4pm, 7:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "SAT at 4pm & 7:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Sunday Mass: 4pm, 7:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “saT vigil: 4pm, 7:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read and in the newest issue's Advent page.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "saT vigil: 4pm, 7:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "SAT at 4pm & 7:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Sunday Mass: 4pm, 7:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “saT vigil: 4pm, 7:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read and in the newest issue's Advent page.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "sun Mass: 7:30am, 9am, 11am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "SUN at 7:30am, 9am, 11am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Sun maSS: 7:30am, 9am, 11am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “sun Mass: 7:30am, 9am, 11am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "sun Mass: 7:30am, 9am, 11am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "SUN at 7:30am, 9am, 11am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Sun maSS: 7:30am, 9am, 11am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “sun Mass: 7:30am, 9am, 11am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "sun Mass: 7:30am, 9am, 11am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "SUN at 7:30am, 9am, 11am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Sun maSS: 7:30am, 9am, 11am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “sun Mass: 7:30am, 9am, 11am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "Daily Mass: Mon-Thu: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "MON-THU: 7:30am, followed by Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Daily Mass: mOn-Thu: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon-Thu: 7:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the intentions list 7:30am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "Daily Mass: Mon-Thu: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "MON-THU: 7:30am, followed by Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Daily Mass: mOn-Thu: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon-Thu: 7:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the intentions list 7:30am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "Daily Mass: Mon-Thu: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "MON-THU: 7:30am, followed by Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Daily Mass: mOn-Thu: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon-Thu: 7:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the intentions list 7:30am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "Daily Mass: Mon-Thu: 7:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "MON-THU: 7:30am, followed by Rosary"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Daily Mass: mOn-Thu: 7:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon-Thu: 7:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the intentions list 7:30am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "Fri: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "FRI: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Fri: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Fri: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "FirsT saT: 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "FirST SaT: 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “FirsT saT: 8am”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 2: a named first-Saturday Mass in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Jingle Bell Run"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 2,
+          "said": "Sat, Dec. 5: FIRST SATURDAY 8:00am NO Mass. Jingle Bell Run"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sat, Dec. 5: FIRST SATURDAY 8:00am NO Mass. Jingle Bell Run”"
+        }
+      ],
+      "rationale": "R1, R16: the newest issue cancels the first-Saturday 8:00 AM Mass on Dec 5.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "CiviC holidays: 9am"
+        }
+      ],
+      "rationale": "R26, POLICY Dates: no civic holiday is named or dated, so there is no day to attach it to (Thanksgiving Nov 26 has no Mass at all, f47f7705 p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "Rosary: Mon-Thu: 8am"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "Sacrament of Reconciliation (Confession) with Adoration of the Blessed Sacrament: Tue: 6pm - 8pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 6,
+          "said": "TUE: St. Catherine's, 6-8pm; with Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Tue: 6pm - 8pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 2,
+          "said": "Tue, Nov. 17 6:00pm-8:00pm Confession & Adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tue: 6pm - 8pm”"
+        }
+      ],
+      "rationale": "R1, R35: the standing Tuesday 6-8 PM Adoration in both issues' schedule boxes. The Advent 6-9 PM evenings are a separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 1,
+          "said": "Sacrament of Reconciliation (Confession) with Adoration of the Blessed Sacrament: Tue: 6pm - 8pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 6,
+          "said": "TUE: St. Catherine's, 6-8pm; with Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 1,
+          "said": "Tue: 6pm - 8pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “TUE: St. Catherine’s, 6-8pm; with Adoration”"
+        }
+      ],
+      "rationale": "R1, R35: the standing Tuesday 6-8 PM Confession with Adoration in both issues' schedule boxes.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "adoraTion TUE, DEC 1, 15, 22: 6-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 2,
+          "said": "Tue, Dec. 1 6:00pm-9:00pm Adoration and Confession"
+        },
+        {
+          "source": "website",
+          "url": "https://stcathtrumbull.com/",
+          "said": "ADVENT CONFESSION AND ADORATION: Tue: 6:00-9:00pm"
+        }
+      ],
+      "rationale": "R40/R30: the same issue's p1 box and p6 list say Tue 6-8pm, while the Advent page and Dec 1 intentions give 6-9pm on three dates. Leaning to record the dated longer evenings alongside the weekly 6-8 slot (R40: a dated exception changes that occurrence); the format can't extend one occurrence of a weekly slot.",
+      "question": "Record the Advent Tuesday Adoration and Confession as 6-9 PM on Dec 1, 15 and 22?",
+      "options": [
+        {
+          "label": "Dated 6-9 PM on Dec 1, 15, 22",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-01",
+            "start_time": "18:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (weekly 6-8 PM stands)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-tue"
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "adoraTion TUE, DEC 1, 15, 22: 6-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 2,
+          "said": "Tue, Dec. 1 6:00pm-9:00pm Adoration and Confession"
+        },
+        {
+          "source": "website",
+          "url": "https://stcathtrumbull.com/",
+          "said": "ADVENT CONFESSION AND ADORATION: Tue: 6:00-9:00pm"
+        }
+      ],
+      "rationale": "R40/R30: the same issue's p1 box and p6 list say Tue 6-8pm, while the Advent page and Dec 1 intentions give 6-9pm on three dates. Leaning to record the dated longer evenings alongside the weekly 6-8 slot (R40: a dated exception changes that occurrence); the format can't extend one occurrence of a weekly slot.",
+      "question": "Record the Advent Tuesday Adoration and Confession as 6-9 PM on Dec 1, 15 and 22?",
+      "options": [
+        {
+          "label": "Dated 6-9 PM on Dec 1, 15, 22",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-15",
+            "start_time": "18:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (weekly 6-8 PM stands)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-tue"
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "adoraTion TUE, DEC 1, 15, 22: 6-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 2,
+          "said": "Tue, Dec. 1 6:00pm-9:00pm Adoration and Confession"
+        },
+        {
+          "source": "website",
+          "url": "https://stcathtrumbull.com/",
+          "said": "ADVENT CONFESSION AND ADORATION: Tue: 6:00-9:00pm"
+        }
+      ],
+      "rationale": "R40/R30: the same issue's p1 box and p6 list say Tue 6-8pm, while the Advent page and Dec 1 intentions give 6-9pm on three dates. Leaning to record the dated longer evenings alongside the weekly 6-8 slot (R40: a dated exception changes that occurrence); the format can't extend one occurrence of a weekly slot.",
+      "question": "Record the Advent Tuesday Adoration and Confession as 6-9 PM on Dec 1, 15 and 22?",
+      "options": [
+        {
+          "label": "Dated 6-9 PM on Dec 1, 15, 22",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-22",
+            "start_time": "18:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (weekly 6-8 PM stands)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-tue"
+    },
+    {
+      "id": "s20",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "ConFession TUE, DEC 1, 15, 22: 6-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 2,
+          "said": "Tue, Dec. 1 6:00pm-9:00pm Adoration and Confession"
+        }
+      ],
+      "rationale": "R40/R30: as the Adoration question; the Advent page gives Confession 6-9pm on these dates.",
+      "question": "Record the Advent Tuesday Adoration and Confession as 6-9 PM on Dec 1, 15 and 22?",
+      "options": [
+        {
+          "label": "Dated 6-9 PM on Dec 1, 15, 22",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-01",
+            "start_time": "18:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Adoration"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (weekly 6-8 PM stands)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-tue"
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "ConFession TUE, DEC 1, 15, 22: 6-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 2,
+          "said": "Tue, Dec. 1 6:00pm-9:00pm Adoration and Confession"
+        }
+      ],
+      "rationale": "R40/R30: as the Adoration question; the Advent page gives Confession 6-9pm on these dates.",
+      "question": "Record the Advent Tuesday Adoration and Confession as 6-9 PM on Dec 1, 15 and 22?",
+      "options": [
+        {
+          "label": "Dated 6-9 PM on Dec 1, 15, 22",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-15",
+            "start_time": "18:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Adoration"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (weekly 6-8 PM stands)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-tue"
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "ConFession TUE, DEC 1, 15, 22: 6-9pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 2,
+          "said": "Tue, Dec. 1 6:00pm-9:00pm Adoration and Confession"
+        }
+      ],
+      "rationale": "R40/R30: as the Adoration question; the Advent page gives Confession 6-9pm on these dates.",
+      "question": "Record the Advent Tuesday Adoration and Confession as 6-9 PM on Dec 1, 15 and 22?",
+      "options": [
+        {
+          "label": "Dated 6-9 PM on Dec 1, 15, 22",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-22",
+            "start_time": "18:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Adoration"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (weekly 6-8 PM stands)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "advent-tue"
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "adoraTion TUE, DEC 1, 15, 22: 6-9pm; TUE, DEC 8: Mass at 7pm"
+        }
+      ],
+      "rationale": "R17: no cancellation is stated, though the Advent list skips Dec 8 and the Nov 24 evening was cancelled for a 7 PM Mass (f47f7705 p2). Leaning per R17 to leave the weekly slot alone.",
+      "question": "Cancel the Tuesday 6-8 PM Adoration and Confession on Dec 8 (Immaculate Conception, 7 PM Mass)?",
+      "options": [
+        {
+          "label": "Leave as is (no cancellation stated)",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Cancel Dec 8",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "18:00",
+            "end_time": "20:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        }
+      ],
+      "answer": null,
+      "group": "dec8-tue"
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "ConFession TUE, DEC 1, 15, 22: 6-9pm; TUE, DEC 8: Mass at 7pm"
+        }
+      ],
+      "rationale": "R17: no cancellation is stated, though the Advent list skips Dec 8 and the Nov 24 evening was cancelled for a 7 PM Mass (f47f7705 p2). Leaning per R17 to leave the weekly slot alone.",
+      "question": "Cancel the Tuesday 6-8 PM Adoration and Confession on Dec 8 (Immaculate Conception, 7 PM Mass)?",
+      "options": [
+        {
+          "label": "Leave as is (no cancellation stated)",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Cancel Dec 8",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "18:00",
+            "end_time": "20:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        }
+      ],
+      "answer": null,
+      "group": "dec8-tue"
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 2,
+          "said": "Fri, Dec. 4: FIRST FRIDAY 10:00am-3:00pm Adoration of the Blessed Sacrament"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "FRI, DEC 4: 10am-3pm"
+        },
+        {
+          "source": "website",
+          "url": "https://stcathtrumbull.com/",
+          "said": "First Friday Adoration The First Friday of every month **SCHEDULE UPDATE** Next Adoration: December 4, 12pm-3pm"
+        }
+      ],
+      "rationale": "R6, R12, C8: the website makes it a First Friday of every month service (dates through June); the newest bulletin prints 10am-3pm for Dec 4 but the website, read later, marks 12pm-3pm as a SCHEDULE UPDATE. Leaning to the newer update; the regular start time is genuinely unclear.",
+      "question": "First Friday Adoration: which time?",
+      "options": [
+        {
+          "label": "First Fridays 12-3 PM (website update)",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "15:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Fridays 10 AM-3 PM (bulletin)",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "10:00",
+            "end_time": "15:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "firstfri"
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stcathtrumbull.com/",
+          "said": "No Adoration on Jan 1"
+        }
+      ],
+      "rationale": "R16, R6: the parish website cancels the Jan 1 First Friday Adoration; its time follows the First Friday question's leaning.",
+      "question": "Record the website's 'No Adoration on Jan 1' (First Friday) as a cancellation?",
+      "options": [
+        {
+          "label": "Cancel Jan 1, 2027 12-3 PM",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2027-01-01",
+            "start_time": "12:00",
+            "end_time": "15:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "New Year's Day"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "TUE, DEC 8: Mass at 7pm Mass is also celebrated at 7:30am & 12:10pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “TUE, DEC 8: Mass at 7pm. Mass is also celebrated at 7:30am & 12:10pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 7: holy-day Masses outside the weekly schedule are dated; the 7:30 AM is the weekly Tuesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 4,
+          "said": "TUE, DEC 8: Mass at 7pm Mass is also celebrated at 7:30am & 12:10pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “TUE, DEC 8: Mass at 7pm. Mass is also celebrated at 7:30am & 12:10pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 7: holy-day Masses outside the weekly schedule are dated; the 7:30 AM is the weekly Tuesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 5,
+          "said": "Christmas Eve THU, DEC 24 4pm (Family Center)"
+        },
+        {
+          "source": "website",
+          "url": "https://stcathtrumbull.com/",
+          "said": "Mass at 4pm in the Family Center"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 5,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p5 “Christmas Eve l THU, DEC 24 4pm (Family Center)”"
+        }
+      ],
+      "rationale": "R32: the Family Center is not on the church list; it is very likely the parish's own building at 220 Shelton Road, but neither source says where it is. Leaning include as a room of the parish church.",
+      "question": "Record the Christmas Eve 4 PM Mass in the Family Center at St. Catherine's?",
+      "options": [
+        {
+          "label": "Include (Family Center)",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-trumbull",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve, Family Center"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 5,
+          "said": "The Midnight Mass of Christmas *12:00 Midnight. Music begins at 11:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “The Midnight Mass of Christmas *12:00 Midnight.”"
+        }
+      ],
+      "rationale": "R1: Christmas Eve's Midnight Mass, the first minute of Dec 25.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 5,
+          "said": "FRI, DEC 25 l 9am, 11am (NO 7:30am)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “FRI, DEC 25 l 9am, 11am (NO 7:30am)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 7: Christmas Day 11 AM is outside the weekly schedule; 9 AM is the weekly Friday Mass. 'NO 7:30am' cancels nothing, since Friday has no 7:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of Mary, Mother of God"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 5,
+          "said": "Vigil Mass: THU, DEC 31, 5pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Vigil Mass: THU, DEC 31, 5pm”"
+        }
+      ],
+      "rationale": "R1: dated holy-day vigil Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mary, Mother of God"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 5,
+          "said": "FRI, JAN 1, 2027 (New Year's Day) Mass: 9am, 11am (NO 7:30am)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “FRI, JAN 1, 2027 (New Year’s Day) Mass: 9am, 11am (NO 7:30am)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly rule 7: the 11 AM is outside the weekly schedule; 9 AM is the weekly Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Parish Mass of Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 2,
+          "said": "PariSh maSS OF ThanKSgiving: Tue, nOv 24 aT 7Pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f47f7705798c8119fb2ed08d118226a544f2e2f50aa17cec13ce25f3cda715dd",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “PariSh maSS OF ThanKSgiving: Tue, nOv 24 aT 7Pm”"
+        }
+      ],
+      "rationale": "R19, R16: announced in the Nov 15 issue for a date on as_of's date; nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-24",
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 2,
+          "said": "Adoration & Confession will NOT take place on Tue, Nov 24, due to the Parish Mass of Thanksgiving."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f47f7705798c8119fb2ed08d118226a544f2e2f50aa17cec13ce25f3cda715dd",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “Adoration & Confession will NOT take place on Tue, Nov 24, due to the Parish Mass of Thanksgiving.”"
+        }
+      ],
+      "rationale": "R19, R16: stated cancellation of the weekly Tuesday evening, dated on as_of's date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-24",
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 2,
+          "said": "Adoration & Confession will NOT take place on Tue, Nov 24, due to the Parish Mass of Thanksgiving."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f47f7705798c8119fb2ed08d118226a544f2e2f50aa17cec13ce25f3cda715dd",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “Adoration & Confession will NOT take place on Tue, Nov 24, due to the Parish Mass of Thanksgiving.”"
+        }
+      ],
+      "rationale": "R19, R16: stated cancellation of the weekly Tuesday evening, dated on as_of's date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 2,
+          "said": "Mass will not take place on Nov 26 or 27."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f47f7705798c8119fb2ed08d118226a544f2e2f50aa17cec13ce25f3cda715dd",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “Mass will not take place on Nov 26 or 27.”"
+        }
+      ],
+      "rationale": "R19, R16: stated cancellation of the weekly Thursday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-trumbull",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-27",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f47f7705",
+          "page": 2,
+          "said": "Mass will not take place on Nov 26 or 27."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f47f7705798c8119fb2ed08d118226a544f2e2f50aa17cec13ce25f3cda715dd",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “Mass will not take place on Nov 26 or 27.”"
+        }
+      ],
+      "rationale": "R19, R16: stated cancellation of the weekly Friday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a5cf0bc1",
+          "page": 6,
+          "said": "Confessions: MON: Christ the King, 7-8pm; WED: St. Pius X, Fairfield; THU/FRI: St. Theresa; SAT/SUN: St. Lawrence, St. Mark, St. Stephen, Christ the King, St. Pius X, St. Theresa"
+        }
+      ],
+      "rationale": "R22: the deanery Confession list's other times are at other parishes' churches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "7b42da5078b383565cccc13431e8bb68",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-03T04:02:28.209543+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a5cf0bc1d77632660baf2b68199e681d70e79f7fa86736c7e49fc836ea23b708",
+        "fetched_at": "2026-11-24T00:15:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f47f7705798c8119fb2ed08d118226a544f2e2f50aa17cec13ce25f3cda715dd",
+        "fetched_at": "2026-11-15T16:32:23Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004062,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon-Thu: 7:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "mOn-Thu: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon-Thu: 7:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "mOn-Thu: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon-Thu: 7:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "mOn-Thu: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon-Thu: 7:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "mOn-Thu: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Fri: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Fri: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "FirsT saT: 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "FirST SaT: 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "saT vigil: 4pm, 7:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SaT vigil: 4pm, 7:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "saT vigil: 4pm, 7:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SaT vigil: 4pm, 7:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "sun Mass: 7:30am, 9am, 11am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sun maSS: 7:30am, 9am, 11am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "sun Mass: 7:30am, 9am, 11am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sun maSS: 7:30am, 9am, 11am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "sun Mass: 7:30am, 9am, 11am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sun maSS: 7:30am, 9am, 11am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "TUE: St. Catherine’s, 6-8pm; with Adoration"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "TUE: St. Catherine’s, 6-8pm; with Adoration"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tue: 6pm - 8pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "6:00pm-8:00pm Confession & Adoration"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "15:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Fri, Dec. 4: FIRST FRIDAY ... 10:00am-3:00pm Adoration of the Blessed Sacrament"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "FRI, DEC 4: 10am-3pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Parish Mass of Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "PariSh maSS OF ThanKSgiving: Tue, nOv 24 aT 7Pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "TUE, DEC 8: Mass at 7pm. Mass is also celebrated at 7:30am & 12:10pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "TUE, DEC 8: Mass at 7pm. Mass is also celebrated at 7:30am & 12:10pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve; Family Center",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Christmas Eve l THU, DEC 24 4pm (Family Center)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Midnight Mass of Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "The Midnight Mass of Christmas *12:00 Midnight."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "FRI, DEC 25 l 9am, 11am (NO 7:30am)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vigil of the Solemnity of Mary, the Holy Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Vigil Mass: THU, DEC 31, 5pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, the Holy Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "FRI, JAN 1, 2027 (New Year’s Day) Mass: 9am, 11am (NO 7:30am)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mass will not take place on Nov 26 or 27."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thu, Nov. 19: 7:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-27",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mass will not take place on Nov 26 or 27."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Fri: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sat, Dec. 5: FIRST SATURDAY 8:00am NO Mass. Jingle Bell Run"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-24",
+          "start_time": "18:00",
+          "end_time": "20:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Adoration & Confession will NOT take place on Tue, Nov 24, due to the Parish Mass of Thanksgiving."
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "TUE: St. Catherine’s, 6-8pm; with Adoration"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-trumbull",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-24",
+          "start_time": "18:00",
+          "end_time": "20:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Adoration & Confession will NOT take place on Tue, Nov 24, due to the Parish Mass of Thanksgiving."
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tue: 6pm - 8pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7f126f0bda45bfb500491bfe3fd56217e99607d7471fbbe2b22f18a4f0c0167d",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [
+          "s25"
+        ],
+        "opinion_said": "adoration Fri 10:00-15:00 @st-catherine-of-siena-trumbull first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
