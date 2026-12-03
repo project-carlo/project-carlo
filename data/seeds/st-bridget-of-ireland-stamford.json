@@ -1,0 +1,1258 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-bridget-of-ireland-stamford",
+  "status": "ready",
+  "as_of": "2026-11-29T17:16:03Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T08:22:30Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The p1 Mass and Reconciliation schedule box is identical in all three issues (Nov 15, 22, 29) and the intentions agree. The newest issue adds the monthly First Friday Devotion (Adoration and Confession 3-4 PM, Mass 4 PM), recorded as first-Friday weekly slots. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+      "fetched_at": "2026-11-29T17:16:03Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "04ca8c8fc2054cf3c0b722c8d625f68c6685eefbc99271364e5e52fe02888df1",
+      "fetched_at": "2026-11-24T00:15:19Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "fc5b5482e4b054d514fa0891164e2518264cc511b8ecfa0fff840096e15778d7",
+      "fetched_at": "2026-11-15T16:32:19Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+      "bulletins": [
+        "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+        "04ca8c8fc2054cf3c0b722c8d625f68c6685eefbc99271364e5e52fe02888df1",
+        "fc5b5482e4b054d514fa0891164e2518264cc511b8ecfa0fff840096e15778d7"
+      ],
+      "cached": false,
+      "cost_usd": 0.002048,
+      "at": "2026-12-03T08:23:56.811229+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "Monday, Wednesday &Thursday - 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 1,
+          "said": "Monday, Wednesday &Thursday - 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc5b5482",
+          "page": 1,
+          "said": "Monday, Wednesday &Thursday - 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday &Thursday - 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "Monday, Wednesday &Thursday - 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 1,
+          "said": "Monday, Wednesday &Thursday - 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc5b5482",
+          "page": 1,
+          "said": "Monday, Wednesday &Thursday - 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday &Thursday - 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "Monday, Wednesday &Thursday - 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 1,
+          "said": "Monday, Wednesday &Thursday - 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc5b5482",
+          "page": 1,
+          "said": "Monday, Wednesday &Thursday - 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday &Thursday - 7:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "Tuesday, Friday & Saturday - 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 1,
+          "said": "Tuesday, Friday & Saturday - 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc5b5482",
+          "page": 1,
+          "said": "Tuesday, Friday & Saturday - 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Friday & Saturday - 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "Tuesday, Friday & Saturday - 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 1,
+          "said": "Tuesday, Friday & Saturday - 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc5b5482",
+          "page": 1,
+          "said": "Tuesday, Friday & Saturday - 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Friday & Saturday - 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "Tuesday, Friday & Saturday - 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 1,
+          "said": "Tuesday, Friday & Saturday - 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc5b5482",
+          "page": 1,
+          "said": "Tuesday, Friday & Saturday - 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Friday & Saturday - 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "Saturday Vigil Mass 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 1,
+          "said": "Saturday Vigil Mass 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc5b5482",
+          "page": 1,
+          "said": "Saturday Vigil Mass 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "Sunday - 8:30 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 1,
+          "said": "Sunday - 8:30 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc5b5482",
+          "page": 1,
+          "said": "Sunday - 8:30 AM & 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:30 AM & 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "Sunday - 8:30 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 1,
+          "said": "Sunday - 8:30 AM & 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc5b5482",
+          "page": 1,
+          "said": "Sunday - 8:30 AM & 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:30 AM & 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday : 3:00 - 3:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday : 3:00 - 3:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fc5b5482",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday : 3:00 - 3:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday : 3:00 - 3:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 1,
+          "said": "or by appointment Please call the Rectory"
+        }
+      ],
+      "rationale": "R26: Confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 2,
+          "said": "Join us on Friday, December 4, for our monthly First Friday Devotion. Following Adoration and Confessions from 3:00-4:00 PM, a special First Friday Mass will be celebrated at 4:00 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Join us on Friday, December 4, for our monthly First Friday Devotion.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named monthly First Friday service is weekly with weeks_of_month first, though the bulletin also gives this month's date. R11: only the newest issue's week holds a first Friday (the older two cover Nov 15-28), so its absence there says nothing. The weekly Friday 8:00 AM Mass stays (intentions p2 list both on Dec 4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 2,
+          "said": "monthly First Friday Devotion. Following Adoration and Confessions from 3:00-4:00 PM, a special First Friday Mass will be celebrated at 4:00 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Join us on Friday, December 4, for our monthly First Friday Devotion.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the monthly First Friday Devotion gives Adoration 3:00-4:00 PM. R11: only the newest issue's week holds a first Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34f4437b",
+          "page": 2,
+          "said": "monthly First Friday Devotion. Following Adoration and Confessions from 3:00-4:00 PM, a special First Friday Mass will be celebrated at 4:00 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Join us on Friday, December 4, for our monthly First Friday Devotion.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the monthly First Friday Devotion gives Confessions 3:00-4:00 PM, a clock time of its own. R11: only the newest issue's week holds a first Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bridget-of-ireland-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "04ca8c8f",
+          "page": 2,
+          "said": "Thanksgiving Family Mass Thursday, November 26, 9:00 AM"
+        }
+      ],
+      "rationale": "R16: a dated Mass before as_of (Nov 29) is out of seed scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "9d07781743d9aaac2b2a9b818e80fff7",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T08:23:56.811229+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "34f4437b7769376495b11660e6ea5b15951ef52116d489eb81fce4d00d83caa7",
+        "fetched_at": "2026-11-29T17:16:03Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "04ca8c8fc2054cf3c0b722c8d625f68c6685eefbc99271364e5e52fe02888df1",
+        "fetched_at": "2026-11-24T00:15:19Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "fc5b5482e4b054d514fa0891164e2518264cc511b8ecfa0fff840096e15778d7",
+        "fetched_at": "2026-11-15T16:32:19Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002048,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday &Thursday - 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday &Thursday - 7:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Wednesday &Thursday - 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Friday & Saturday - 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Friday & Saturday - 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Friday & Saturday - 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday &Thursday - 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday &Thursday - 7:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Wednesday &Thursday - 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday &Thursday - 7:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday &Thursday - 7:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Wednesday &Thursday - 7:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Friday & Saturday - 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Friday & Saturday - 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Friday & Saturday - 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Friday & Saturday - 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Friday & Saturday - 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Friday & Saturday - 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:30 AM & 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:30 AM & 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:30 AM & 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:30 AM & 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:30 AM & 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:30 AM & 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Join us on Friday, December 4, for our monthly First Friday Devotion."
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Following Adoration and Confessions from 3:00-4:00 PM, a special First Friday Mass will be celebrated at 4:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday : 3:00 - 3:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday : 3:00 - 3:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday : 3:00 - 3:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Join us on Friday, December 4, for our monthly First Friday Devotion."
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Following Adoration and Confessions from 3:00-4:00 PM, a special First Friday Mass will be celebrated at 4:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-bridget-of-ireland-stamford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Join us on Friday, December 4, for our monthly First Friday Devotion."
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Following Adoration and Confessions from 3:00-4:00 PM, a special First Friday Mass will be celebrated at 4:00 PM."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "951982d8909be769b6d85c62e25b9d35d41e7cf0d3b1d864715608929ef58275",
+    "differences": []
+  }
+}
