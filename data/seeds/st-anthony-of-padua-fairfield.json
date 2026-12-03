@@ -1,0 +1,1071 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-anthony-of-padua-fairfield",
+  "status": "ready",
+  "as_of": "2026-11-29T17:16:00Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:28:53Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two listed churches: St. Anthony of Padua (Sat 5:00 PM, Sun 8:00/10:00/11:30, first-Saturday Confession 4:15) and Egan Chapel at Fairfield University (Mon-Fri 12:30 PM Mass). The schedule box is identical in all three bulletins (Nov 15, 22, 29). One dated special Mass Thu Dec 3 11:00 AM. No Adoration printed; no holy-day times printed, so none recorded. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+      "fetched_at": "2026-11-29T17:16:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "99f095448e01f977d1a7f771fa5308526f6c9e83e0191dff012c8009bb16cb90",
+      "fetched_at": "2026-11-24T00:15:17Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f1ef1156ad8de7900f4b516087ad9e5bc55ba907c37ac878c36984bee5d5d57b",
+      "fetched_at": "2026-11-15T16:32:12Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+      "bulletins": [
+        "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+        "99f095448e01f977d1a7f771fa5308526f6c9e83e0191dff012c8009bb16cb90",
+        "f1ef1156ad8de7900f4b516087ad9e5bc55ba907c37ac878c36984bee5d5d57b"
+      ],
+      "cached": false,
+      "cost_usd": 0.00191,
+      "at": "2026-12-03T03:30:25.076690+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Schedule of Masses ... Saturday Vigil ~~ 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "99f09544",
+          "page": 1,
+          "said": "Schedule of Masses ... Saturday Vigil ~~ 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1ef1156",
+          "page": 1,
+          "said": "Schedule of Masses ... Saturday Vigil ~~ 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil ~~ 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Schedule of Masses box of all three bulletins read; the intentions list Saturday 5:00 p.m. too.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "99f09544",
+          "page": 1,
+          "said": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1ef1156",
+          "page": 1,
+          "said": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Schedule of Masses box of all three bulletins read, and the newest issue's intentions (p2) list 8:00, 10:00 and 11:30 for Nov 29 and Dec 6. An item in the Nov 15 issue mentions '8:30 and 10:00 Masses on Sunday, November 15', which reads as a slip: every schedule box and intentions list gives 8:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "99f09544",
+          "page": 1,
+          "said": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1ef1156",
+          "page": 1,
+          "said": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Schedule of Masses box of all three bulletins read, and the newest issue's intentions (p2) list 8:00, 10:00 and 11:30 for Nov 29 and Dec 6. An item in the Nov 15 issue mentions '8:30 and 10:00 Masses on Sunday, November 15', which reads as a slip: every schedule box and intentions list gives 8:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "99f09544",
+          "page": 1,
+          "said": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1ef1156",
+          "page": 1,
+          "said": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Schedule of Masses box of all three bulletins read, and the newest issue's intentions (p2) list 8:00, 10:00 and 11:30 for Nov 29 and Dec 6. An item in the Nov 15 issue mentions '8:30 and 10:00 Masses on Sunday, November 15', which reads as a slip: every schedule box and intentions list gives 8:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "egan-chapel-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "99f09544",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1ef1156",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Schedule of Masses box of all three bulletins read, at Egan Chapel, which is one of the parish's listed churches (egan-chapel-fairfield).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "egan-chapel-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "99f09544",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1ef1156",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Schedule of Masses box of all three bulletins read, at Egan Chapel, which is one of the parish's listed churches (egan-chapel-fairfield).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "egan-chapel-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "99f09544",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1ef1156",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Schedule of Masses box of all three bulletins read, at Egan Chapel, which is one of the parish's listed churches (egan-chapel-fairfield).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "egan-chapel-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "99f09544",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1ef1156",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Schedule of Masses box of all three bulletins read, at Egan Chapel, which is one of the parish's listed churches (egan-chapel-fairfield).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "egan-chapel-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "99f09544",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1ef1156",
+          "page": 1,
+          "said": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Schedule of Masses box of all three bulletins read, at Egan Chapel, which is one of the parish's listed churches (egan-chapel-fairfield).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-fairfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 5:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Sacrament of Reconciliation First Saturdays at 4:15 (prior to the 5 pm Mass) and by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "99f09544",
+          "page": 1,
+          "said": "Sacrament of Reconciliation First Saturdays at 4:15 (prior to the 5 pm Mass) and by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f1ef1156",
+          "page": 1,
+          "said": "Sacrament of Reconciliation First Saturdays at 4:15 (prior to the 5 pm Mass) and by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Saturdays at 4:15 (prior to the 5 pm Mass) and by appointment.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2 and Times: a named first-Saturday slot with a clock start and no end, so no end_time; the newest bulletin's week holds a first Saturday (Dec 5). Printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 1,
+          "said": "Sacrament of Reconciliation ... and by appointment."
+        }
+      ],
+      "rationale": "R26: Confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Special Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "afe98583",
+          "page": 3,
+          "said": "SPECIAL MASS—Thursday, December 3 at 11 am. NBC News will be filming Fr. Ernie saying Mass here at St. Anthony's. Please come to help celebrate and support our new pastor."
+        },
+        {
+          "source": "c1",
+          "bulletin": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SPECIAL MASS—Thursday, December 3 at 11 am. NBC News will be filming Fr. Ernie saying Mass here at St. Anthony’s.”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: a dated special Mass outside the weekly schedule, on or after as_of, open to all ('Please come'), at St. Anthony's ('here'). The weekly 12:30 Egan Chapel Mass is not stated cancelled (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "17d1df1136c33a65039f4e73c62d7e04",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T03:30:25.076690+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "afe9858378edd8e41d8c6946537e1376bb23ea7dec151a2c5d932995701a7ff5",
+        "fetched_at": "2026-11-29T17:16:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "99f095448e01f977d1a7f771fa5308526f6c9e83e0191dff012c8009bb16cb90",
+        "fetched_at": "2026-11-24T00:15:17Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "f1ef1156ad8de7900f4b516087ad9e5bc55ba907c37ac878c36984bee5d5d57b",
+        "fetched_at": "2026-11-15T16:32:12Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00191,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "egan-chapel-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "egan-chapel-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "egan-chapel-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "egan-chapel-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "egan-chapel-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily (M-F) ~ 12:30 pm (Egan Chapel, Fairfield University)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil ~~ 5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil ~~ 5:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil ~~ 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday ~ 8:00a.m., 10:00a.m., 11:30a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-fairfield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Saturdays at 4:15 (prior to the 5 pm Mass) and by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Saturdays at 4:15 (prior to the 5 pm Mass) and by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Saturdays at 4:15 (prior to the 5 pm Mass) and by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "NBC News filming",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SPECIAL MASS—Thursday, December 3 at 11 am. NBC News will be filming Fr. Ernie saying Mass here at St. Anthony’s."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7b9374843aeda6ab0fbab231d8c2bec055c675d8db91268b1759303d1ef32a01",
+    "differences": []
+  }
+}
