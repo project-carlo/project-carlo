@@ -1,0 +1,1427 @@
+{
+  "schema_version": 1,
+  "parish_slug": "american-martyrs-bayside",
+  "status": "ready",
+  "as_of": "2026-11-29T17:33:29Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T14:22:09Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, American Martyrs, Bayside, sharing a pastor with Holy Family, Fresh Meadows. Weekend, weekday (Mon-Sat 8:30), Saturday Confession and Wednesday/First Friday Adoration agree in all three bulletins (Nov 15-29). Holy Family's times in the combined schedule are excluded as another parish's. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+      "fetched_at": "2026-11-29T17:33:29Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d6ea25e7786c01cb22658b1d1348b632bd2104d10ce195e07398c0c9077fe77f",
+      "fetched_at": "2026-11-24T00:31:32Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9cd8c8afe0db27ba42d6ace1c158a391f8cba5ea8522871c5cef3f88f039a92c",
+      "fetched_at": "2026-11-15T16:25:33Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+      "bulletins": [
+        "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+        "d6ea25e7786c01cb22658b1d1348b632bd2104d10ce195e07398c0c9077fe77f",
+        "9cd8c8afe0db27ba42d6ace1c158a391f8cba5ea8522871c5cef3f88f039a92c"
+      ],
+      "cached": false,
+      "cost_usd": 0.00292,
+      "at": "2026-12-03T14:24:34.032361+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "Vigil: Saturday 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "Vigil: Saturday 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "Vigil: Saturday 4:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 4,
+          "said": "American Martyrs 3:00 pm Confessions followed by 4:00 pm Vigil Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Vigil: Saturday 4:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the p4 combined schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 4,
+          "said": "American Martyrs: 9:00 am Mass ... American Martyrs: 11:30 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00am & 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the p4 combined schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "Sunday: 9:00am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 4,
+          "said": "American Martyrs: 9:00 am Mass ... American Martyrs: 11:30 am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00am & 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the p4 combined schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 2,
+          "said": "intentions list an 8:30am Mass each day Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins prints it, and each week's intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 2,
+          "said": "intentions list an 8:30am Mass each day Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins prints it, and each week's intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 2,
+          "said": "intentions list an 8:30am Mass each day Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins prints it, and each week's intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 2,
+          "said": "intentions list an 8:30am Mass each day Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins prints it, and each week's intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 2,
+          "said": "intentions list an 8:30am Mass each day Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins prints it, and each week's intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 2,
+          "said": "intentions list an 8:30am Mass each day Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins prints it, and each week's intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturday: 3:00pm – 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturday: 3:00pm – 3:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturday: 3:00pm – 3:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:00pm – 3:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "(For appointment, please call rectory)"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION Wednesdays & First Fridays following the 8:30am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION Wednesdays & First Fridays following the 8:30am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION Wednesdays & First Fridays following the 8:30am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesdays & First Fridays following the 8:30am Mass”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all three bulletins; after a weekday Mass starts 30 minutes after it (9:00); no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "american-martyrs-bayside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION Wednesdays & First Fridays following the 8:30am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6ea25e7",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION Wednesdays & First Fridays following the 8:30am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cd8c8af",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION Wednesdays & First Fridays following the 8:30am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesdays & First Fridays following the 8:30am Mass”"
+        }
+      ],
+      "rationale": "R1, R10: named First Friday slot printed in all three bulletins (the newest week holds first Friday Dec 4); 30 minutes after the weekday Mass; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-fresh-meadows",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 4,
+          "said": "Holy Family 4:00 pm Confessions followed by 5:00 pm Vigil Mass"
+        }
+      ],
+      "rationale": "R22: the combined schedule's Holy Family times belong to Holy Family parish, Fresh Meadows, another parish's listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-fresh-meadows",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 4,
+          "said": "Holy Family 4:00 pm Confessions"
+        }
+      ],
+      "rationale": "R22: the combined schedule's Holy Family times belong to Holy Family parish, Fresh Meadows, another parish's listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-fresh-meadows",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 4,
+          "said": "Holy Family: 7:30 am Mass ... 10:30 am Mass ... 12:00 Noon Mass ... 5:00 pm Mass."
+        }
+      ],
+      "rationale": "R22: the combined schedule's Holy Family times belong to Holy Family parish, Fresh Meadows, another parish's listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-fresh-meadows",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 4,
+          "said": "Holy Family: 7:30 am Mass ... 10:30 am Mass ... 12:00 Noon Mass ... 5:00 pm Mass."
+        }
+      ],
+      "rationale": "R22: the combined schedule's Holy Family times belong to Holy Family parish, Fresh Meadows, another parish's listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-fresh-meadows",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 4,
+          "said": "Holy Family: 7:30 am Mass ... 10:30 am Mass ... 12:00 Noon Mass ... 5:00 pm Mass."
+        }
+      ],
+      "rationale": "R22: the combined schedule's Holy Family times belong to Holy Family parish, Fresh Meadows, another parish's listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-fresh-meadows",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bfd72920",
+          "page": 4,
+          "said": "Holy Family: 7:30 am Mass ... 10:30 am Mass ... 12:00 Noon Mass ... 5:00 pm Mass."
+        }
+      ],
+      "rationale": "R22: the combined schedule's Holy Family times belong to Holy Family parish, Fresh Meadows, another parish's listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "3feb6444df1187027d66c95f053a2619",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T14:24:34.032361+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "bfd72920617aea0f2361c23eb27e54a2a16eb5ea9898e802562c6a692ea19564",
+        "fetched_at": "2026-11-29T17:33:29Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d6ea25e7786c01cb22658b1d1348b632bd2104d10ce195e07398c0c9077fe77f",
+        "fetched_at": "2026-11-24T00:31:32Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "9cd8c8afe0db27ba42d6ace1c158a391f8cba5ea8522871c5cef3f88f039a92c",
+        "fetched_at": "2026-11-15T16:25:33Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00292,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Vigil: Saturday 4:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Vigil: Saturday 4:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Vigil: Saturday 4:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00am & 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:00pm – 3:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:00pm – 3:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 3:00pm – 3:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesdays & First Fridays following the 8:30am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesdays & First Fridays following the 8:30am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesdays & First Fridays following the 8:30am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "american-martyrs-bayside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesdays & First Fridays following the 8:30am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesdays & First Fridays following the 8:30am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesdays & First Fridays following the 8:30am Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "067e23e12f4f5779beb7348a246275d4a729d606476481c4a0356dd154ca5fe7",
+    "differences": []
+  }
+}
