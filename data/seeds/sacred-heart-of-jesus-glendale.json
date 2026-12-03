@@ -1,0 +1,1580 @@
+{
+  "schema_version": 1,
+  "parish_slug": "sacred-heart-of-jesus-glendale",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:13:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T19:17:26Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend (Sat 5 PM; Sun 8, 9:30, 11:30), weekday 8:30 AM Mon-Sat, Saturday confession 3:30-4:30 and First Friday Adoration 9-10 AM match in all three issues read (Nov 15-29). The Saturday-after-First-Friday Exposition can't be written as a pattern (R33), so only Dec 5 is dated. Open: a Dec 3 9:00 AM Mass in the intentions that looks carried over from Thanksgiving week.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+      "fetched_at": "2026-11-29T17:13:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "aabfd932657b4af18b73fa83d8dec7c19646ad54d2d34ce6f4df2ebe2863d25f",
+      "fetched_at": "2026-11-24T00:13:41Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "97043ec293d989cb008533f6e0e4dad96dbf450b89923dc07abba95a4cc8908b",
+      "fetched_at": "2026-11-15T16:28:34Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+      "bulletins": [
+        "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+        "aabfd932657b4af18b73fa83d8dec7c19646ad54d2d34ce6f4df2ebe2863d25f",
+        "97043ec293d989cb008533f6e0e4dad96dbf450b89923dc07abba95a4cc8908b"
+      ],
+      "cached": false,
+      "cost_usd": 0.004096,
+      "at": "2026-12-03T19:20:14.164622+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "SUNDAY MASSES Saturday 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "SUNDAY MASSES Saturday 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "SUNDAY MASSES Saturday 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 5:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins read; the intentions list a 5:00 PM Saturday Mass each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "Sunday 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "Sunday 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "Sunday 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 8:00, 9:30, 11:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins read, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "Sunday 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "Sunday 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "Sunday 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 8:00, 9:30, 11:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins read, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "Sunday 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "Sunday 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "Sunday 8:00, 9:30, 11:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 8:00, 9:30, 11:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins read, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins read; the intentions list 8:30 AM on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins read; the intentions list 8:30 AM on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins read; the intentions list 8:30 AM on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins read; the intentions list 8:30 AM on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins read; the intentions list 8:30 AM on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "WEEKDAYS Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins read; the intentions list 8:30 AM on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 3:30 p.m. to 4:30 p.m. and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 3:30 p.m. to 4:30 p.m. and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 3:30 p.m. to 4:30 p.m. and by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 3:30 p.m. to 4:30 p.m. and by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "Saturday 3:30 p.m. to 4:30 p.m. and by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 3,
+          "said": "On Friday, December 4th Sacred Heart Parish will have a Holy Hour after the 8:30 a.m. Mass ... Exposition of The Blessed Sacrament from 9:00 to 10:00 a.m. concluding with Benediction. All are invited to honor the Sacred Heart of Jesus every 1st Friday."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "First Friday of the month in honor of The Sacred Heart of Jesus - after the 8:30 a.m. Mass until 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "First Friday of the month in honor of The Sacred Heart of Jesus - after the 8:30 a.m. Mass until 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "First Friday of the month in honor of The Sacred Heart of Jesus - after the 8:30 a.m. Mass until 10:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Friday of the month in honor of The Sacred Heart of Jesus - after the 8:30 a.m. Mass until 10:00 a.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the schedule box names it First Friday in all three issues; the newest (its week holds the first Friday) gives the clock time 9:00-10:00, which also matches POLICY's 30 minutes after a weekday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "Saturday following the First Friday of the month in honor of The Immaculate Heart of Mary - 7:00 a.m. to 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 2,
+          "said": "Saturday following the First Friday of the month in honor of The Immaculate Heart of Mary - 7:00 a.m. to 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 2,
+          "said": "Saturday following the First Friday of the month in honor of The Immaculate Heart of Mary - 7:00 a.m. to 8:00 a.m."
+        }
+      ],
+      "rationale": "R33: 'Saturday following the First Friday' is not always the first Saturday (a month beginning on Saturday has its first Friday on the 7th), so the recurring slot can't be written; the printed Dec 5 occurrence is recorded as a dated slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "07:00",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Saturday after First Friday"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 3,
+          "said": "On Saturday, December 5th following 1st Friday, there will be Exposition of The Blessed Sacrament from 7:00-8:00 a.m. in honor of The Immaculate Heart of Mary."
+        }
+      ],
+      "rationale": "R33, R14, R16: the dated occurrence the newest bulletin prints, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Evening of Recollection"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 7,
+          "said": "Wednesday, December 2, 2026 7:00 p.m. in the Church ... evening of prayer and reflection"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 4,
+          "said": "This Tuesday, December 2 ... Advent Evening of Recollection in the church at 7:00 PM ... There will be Exposition and Benediction of the Blessed Sacrament."
+        }
+      ],
+      "rationale": "POLICY, Final source checks (former C6): the 7 PM start is the evening of recollection's; the Exposition within it has no time of its own, so no Adoration slot can be timed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 4,
+          "said": "Reconciliation Monday will be on Monday, December 21 in parishes across the Brooklyn Diocese"
+        }
+      ],
+      "rationale": "R26: no time is given for confession at this church on Reconciliation Monday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception (Eve)"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "HOLY DAYS OF OBLIGATION 7:00 p.m. (Eve) & 8:30 a.m.(Day)"
+        }
+      ],
+      "rationale": "POLICY, Dates: the generic holy-day line pins no date and no issue read names the Immaculate Conception; dates are not projected. The Day Mass at 8:30 AM is the weekly Tuesday Mass anyway. Update mode will read the issue that announces it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent confession, Faith Formation Grades 3-8"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 9,
+          "said": "Saturday, December 5th at 1 PM - Advent confession Faith Formation Grades 3-8"
+        }
+      ],
+      "rationale": "R24, POLICY What to extract: limited to the Faith Formation grades, not open to the public.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 2,
+          "said": "ROSARY & CHAPLET OF DIVINE MERCY Monday - Saturday at 8:00 a.m.; MIRACULOUS MEDAL NOVENA ... Mondays after 8:30 a.m. Mass"
+        }
+      ],
+      "rationale": "R24: devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5e91fd53",
+          "page": 3,
+          "said": "THURSDAY, December 3rd --St. Francis Xavier, Priest 9:00 AM Eve Alcindor (Birthday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aabfd932",
+          "page": 3,
+          "said": "THURSDAY, November 26th 9:00 AM (Thanksgiving Day)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "97043ec2",
+          "page": 3,
+          "said": "THURSDAY, November 19th 8:30 AM"
+        }
+      ],
+      "rationale": "R39, R40, R17: the schedule box says Mon-Sat 8:30 and nothing announces a time change for Dec 3; the previous issue's Thursday line was 9:00 AM for Thanksgiving, so this 9:00 looks carried over from that template. No cancellation of 8:30 is stated. Leaning to leave it out, since a wrong time is worse than a missing one.",
+      "question": "Add a one-day 9:00 AM Mass on Thursday Dec 3 (the intentions list 9:00 AM, not the usual 8:30)?",
+      "options": [
+        {
+          "label": "Leave out (keep the weekly 8:30 AM)",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Add Dec 3 9:00 AM Mass",
+          "entry": {
+            "church_slug": "sacred-heart-of-jesus-glendale",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c41af7bed58e29dc8e26c359536eaeed",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T19:20:14.164622+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5e91fd536b1fde33b77f20679acdd7cb25e58d52e2896d57900d8ba5ac6e8131",
+        "fetched_at": "2026-11-29T17:13:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "aabfd932657b4af18b73fa83d8dec7c19646ad54d2d34ce6f4df2ebe2863d25f",
+        "fetched_at": "2026-11-24T00:13:41Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "97043ec293d989cb008533f6e0e4dad96dbf450b89923dc07abba95a4cc8908b",
+        "fetched_at": "2026-11-15T16:28:34Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004096,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 5:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday 8:00, 9:30, 11:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday 8:00, 9:30, 11:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 8:00, 9:30, 11:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday 8:00, 9:30, 11:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 3:30 p.m. to 4:30 p.m. and by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 3:30 p.m. to 4:30 p.m. and by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday 3:30 p.m. to 4:30 p.m. and by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Friday of the month in honor of The Sacred Heart of Jesus - after the 8:30 a.m. Mass until 10:00 a.m."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "There will be Exposition of The Blessed Sacrament from 9:00 to 10:00 a.m. concluding with Benediction."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "First Friday of the month in honor of The Sacred Heart of Jesus - after the 8:30 a.m. Mass until 10:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "First Friday of the month in honor of The Sacred Heart of Jesus - after the 8:30 a.m. Mass until 10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In honor of the Immaculate Heart of Mary",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday following the First Friday of the month in honor of The Immaculate Heart of Mary - 7:00 a.m. to 8:00 a.m."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "On Saturday, December 5th following 1st Friday, there will be Exposition of The Blessed Sacrament from 7:00-8:00 a.m. in honor of The Immaculate Heart of Mary."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday following the First Friday of the month in honor of The Immaculate Heart of Mary - 7:00 a.m. to 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday following the First Friday of the month in honor of The Immaculate Heart of Mary - 7:00 a.m. to 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-glendale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "THURSDAY, December 3rd ... 9:00 AM Eve Alcindor (Birthday)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "409b645145ddcc9065537db58ca94542dc80b8403f2e8eae6ecc7f49a04a4517",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "adoration Sat 07:00-08:00 @sacred-heart-of-jesus-glendale first",
+        "seed_said": "adoration Sat 07:00-08:00 @sacred-heart-of-jesus-glendale first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "5e91fd53",
+              "page": 2,
+              "said": "Saturday following the First Friday of the month in honor of The Immaculate Heart of Mary - 7:00 a.m. to 8:00 a.m."
+            }
+          ],
+          "why": "R33: 'Saturday following the First Friday' is not always the first Saturday. When a month begins on a Saturday, its first Friday is the 7th and the Saturday after it is the 8th, the second Saturday. A 'first' Saturday slot would be a false weekly pattern, so it stays excluded. The printed occurrence, Sat Dec 5, 7:00-8:00 AM (p3), is recorded as dated slot s15.",
+          "at": "2026-12-03T19:20:25Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "mass 2026-12-03 09:00 @sacred-heart-of-jesus-glendale",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
