@@ -1,0 +1,1228 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-maurice-stamford",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:16:28Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T08:35:53Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, St. Maurice (Glenbrook, Stamford). The Liturgical Schedule box (p2) is identical in all three issues: Sat 4 PM, Sun 8 and 10 AM, Sun 12 PM Spanish, Mon-Thu 12:10 PM, Tue 11 AM Adoration and Benediction, Sat 3-3:30 PM Confession. Dated: the Guadalupe flyer's Dec 11 11 PM and Dec 12 7:30 PM Spanish Masses. Open: the Dec 8 7:00 PM 'Novena, Rosario y Misa'. The Thanksgiving 9 AM Mass (Nov 26) is before as_of; there is no weekly Friday Mass, so 'Friday NO MASS' cancels nothing.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+      "fetched_at": "2026-11-29T17:16:28Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8cea2c927d797d993a2ef9cbee61212246950886951fce1c8f09b24af863338d",
+      "fetched_at": "2026-11-24T00:15:59Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e4d967339be309623feeb57d6dbd5b0b6f0dae2dfd95f29342ba90fdc4d3c9d7",
+      "fetched_at": "2026-11-15T16:33:46Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+      "bulletins": [
+        "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+        "8cea2c927d797d993a2ef9cbee61212246950886951fce1c8f09b24af863338d",
+        "e4d967339be309623feeb57d6dbd5b0b6f0dae2dfd95f29342ba90fdc4d3c9d7"
+      ],
+      "cached": false,
+      "cost_usd": 0.007653,
+      "at": "2026-12-03T08:38:57.899396+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Weekend Masses ....Sat, 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8cea2c92",
+          "page": 2,
+          "said": "Weekend Masses ....Sat, 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 2,
+          "said": "Weekend Masses ....Sat, 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sat, 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all three issues; the intentions list it each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Sun, 8:00 AM and 10:00 AM in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8cea2c92",
+          "page": 2,
+          "said": "Sun, 8:00 AM and 10:00 AM in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 2,
+          "said": "Sun, 8:00 AM and 10:00 AM in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sun, 8:00 AM and 10:00 AM in English”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all three issues; the intentions list both each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Sun, 8:00 AM and 10:00 AM in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8cea2c92",
+          "page": 2,
+          "said": "Sun, 8:00 AM and 10:00 AM in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 2,
+          "said": "Sun, 8:00 AM and 10:00 AM in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sun, 8:00 AM and 10:00 AM in English”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all three issues; the intentions list both each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Sun, 12:00 PM in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8cea2c92",
+          "page": 2,
+          "said": "Sun, 12:00 PM in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 2,
+          "said": "Sun, 12:00 PM in Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sun, 12:00 PM in Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all three issues; the intentions list it each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8cea2c92",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Mon–Thu, 12:10 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all three issues; the intentions give 12:10 PM Mon-Thu each week (except Thanksgiving Day, Nov 26, a past date).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8cea2c92",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Mon–Thu, 12:10 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all three issues; the intentions give 12:10 PM Mon-Thu each week (except Thanksgiving Day, Nov 26, a past date).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8cea2c92",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Mon–Thu, 12:10 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all three issues; the intentions give 12:10 PM Mon-Thu each week (except Thanksgiving Day, Nov 26, a past date).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8cea2c92",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 2,
+          "said": "Weekday Masses ....Mon–Thu, 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Mon–Thu, 12:10 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all three issues; the intentions give 12:10 PM Mon-Thu each week (except Thanksgiving Day, Nov 26, a past date).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Eucharistic Adoration & Benediction ....Tue, 11:00 AM (for one hour, preceding the Tuesday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8cea2c92",
+          "page": 2,
+          "said": "Eucharistic Adoration & Benediction ....Tue, 11:00 AM (for one hour, preceding the Tuesday Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 2,
+          "said": "Eucharistic Adoration & Benediction ....Tue, 11:00 AM (for one hour, preceding the Tuesday Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tue, 11:00 AM (for one hour, preceding the Tuesday Mass)”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: the box gives 11:00 AM for one hour, so it ends at 12:00 PM; Benediction is noted.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Reconciliation ....Sat, 3:00-3:30 PM (or by appointment)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8cea2c92",
+          "page": 2,
+          "said": "Reconciliation ....Sat, 3:00-3:30 PM (or by appointment)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 2,
+          "said": "Reconciliation ....Sat, 3:00-3:30 PM (or by appointment)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sat, 3:00-3:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgical Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 2,
+          "said": "Reconciliation ... (or by appointment)"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Our Lady of Guadalupe"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 3,
+          "said": "Iglesia San Mauricio ... Festividades en honor de Santa María de Guadalupe 2026 ... 11 de Diciembre 2026 10:30 PM Novena y Rosario 11:00 PM Eucaristía"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “11 DE DICIEMBRE 2026\n10:30 PM Novena y Rosario\n11:00 PM Eucaristía”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 3/7: a dated feast Mass outside the weekly schedule at the parish's own church (flyer gives its address), open to the community; on or after as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-maurice-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Our Lady of Guadalupe"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 3,
+          "said": "12 de Diciembre 2026 7:30 PM Eucaristía"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “12 DE DICIEMBRE 2026\n7:30 PM Eucaristía”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 3/7: a dated feast Mass outside the weekly schedule (Sat Dec 12; the weekly 4:00 PM vigil stays, R17); on or after as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d18ce9c3",
+          "page": 3,
+          "said": "8 de Diciembre 2026 7:00 PM Novena, Rosario y Misa Solemnidad de la Inmaculada Concepción de María"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “8 DE DICIEMBRE 2026\n7:00 PM Novena, Rosario y Misa\nSolemnidad de la Inmaculada Concepción de María”"
+        }
+      ],
+      "rationale": "R30: the flyer times the combined service at 7:00 PM with the Mass after the Novena and Rosary, so the Mass's own start is not printed (POLICY: definite start time). Leaning per precedent st-thomas-aquinas-fairfield s26 ('4:00pm Christmas Pageant followed by Mass' recorded as 4:00 PM: the time to arrive). The weekly Tue 12:10 PM Mass also falls on Dec 8; no other holy-day times are printed.",
+      "question": "Record the Dec 8 '7:00 PM Novena, Rosario y Misa' (Immaculate Conception) as a 7:00 PM Spanish Mass?",
+      "options": [
+        {
+          "label": "Dec 8 7:00 PM Mass",
+          "entry": {
+            "church_slug": "st-maurice-stamford",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish; Immaculate Conception; Novena and Rosary first"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4d96733",
+          "page": 6,
+          "said": "Comunidad de Alianza, Adoremos Al que Vive ... Todos los martes de 7:00PM-9:30PM Hora Santa cada 1er martes de mes"
+        }
+      ],
+      "rationale": "R24/R26: a group's weekly meeting (7:00-9:30 PM) with a Holy Hour on first Tuesdays, but no start or end for the Holy Hour itself (POLICY, Final source checks: the meeting's hours don't time its components). Printed only in the Nov 15 issue; the Nov 29 issue, whose week holds the first Tuesday (Dec 1), doesn't print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "338d8f219f0179aeca79cbac18c23694",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T08:38:57.899396+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "d18ce9c364e56cd043afa2fd534e52be5d1c4b1d581f14491af9941b9c4822f7",
+        "fetched_at": "2026-11-29T17:16:28Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "8cea2c927d797d993a2ef9cbee61212246950886951fce1c8f09b24af863338d",
+        "fetched_at": "2026-11-24T00:15:59Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "e4d967339be309623feeb57d6dbd5b0b6f0dae2dfd95f29342ba90fdc4d3c9d7",
+        "fetched_at": "2026-11-15T16:33:46Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007653,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sat, 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sat, 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sat, 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sun, 8:00 AM and 10:00 AM in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sun, 8:00 AM and 10:00 AM in English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sun, 8:00 AM and 10:00 AM in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sun, 8:00 AM and 10:00 AM in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sun, 8:00 AM and 10:00 AM in English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sun, 8:00 AM and 10:00 AM in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sun, 12:00 PM in Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sun, 12:00 PM in Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sun, 12:00 PM in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Mon–Thu, 12:10 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sat, 3:00-3:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sat, 3:00-3:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sat, 3:00-3:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tue, 11:00 AM (for one hour, preceding the Tuesday Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tue, 11:00 AM (for one hour, preceding the Tuesday Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tue, 11:00 AM (for one hour, preceding the Tuesday Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "8 DE DICIEMBRE 2026\n7:00 PM Novena, Rosario y Misa\nSolemnidad de la Inmaculada Concepción de María"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "23:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "11 DE DICIEMBRE 2026\n10:30 PM Novena y Rosario\n11:00 PM Eucaristía"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-maurice-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "12 DE DICIEMBRE 2026\n7:30 PM Eucaristía"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7cd7b2047e6df926ecec7b27d2bef4f39eb39069987ad4dd5aade6657a812ba9",
+    "differences": []
+  }
+}
