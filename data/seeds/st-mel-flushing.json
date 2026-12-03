@@ -1,0 +1,2407 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mel-flushing",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:58:08Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T10:49:18Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The Mass, Confession and First Friday Adoration schedule on page 1 is identical in all three bulletins (Nov 15-29). Added the Dec 8 holy-day 12 PM and 7 PM Masses. Open: the summer 8 AM weekday Mass (season ends at Labor Day) and the months of Monday Adoration after the 9 AM Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+      "fetched_at": "2026-11-29T17:58:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f774c0aa3e30155253502e029e9fa75b4e7addc270f5c9084f3541c19639776c",
+      "fetched_at": "2026-11-24T00:18:15Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c031ef934f4b8baae7b3f4091a7484dced6f8e4b7d93caaf89e8573a8aba846f",
+      "fetched_at": "2026-11-15T16:57:27Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+      "bulletins": [
+        "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+        "f774c0aa3e30155253502e029e9fa75b4e7addc270f5c9084f3541c19639776c",
+        "c031ef934f4b8baae7b3f4091a7484dced6f8e4b7d93caaf89e8573a8aba846f"
+      ],
+      "cached": false,
+      "cost_usd": 0.003806,
+      "at": "2026-12-03T10:52:59.888701+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "SCHEDULE OF MASSES Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "SCHEDULE OF MASSES Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "SCHEDULE OF MASSES Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 9:00 A.M., 5:00 P.M. (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule on page 1 of all three bulletins; the intentions list both times each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "SCHEDULE OF MASSES Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "SCHEDULE OF MASSES Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "SCHEDULE OF MASSES Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 9:00 A.M., 5:00 P.M. (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule on page 1 of all three bulletins; the intentions list both times each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule on page 1 of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule on page 1 of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule on page 1 of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 5,
+          "said": "Monday, November 30 7:00 ... 9:00 ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the schedule box limits these to September - June, kept as the season; the intentions of the two newest issues list 7:00 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 5,
+          "said": "Monday, November 30 7:00 ... 9:00 ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the schedule box limits these to September - June, kept as the season; the intentions of the two newest issues list 7:00 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 5,
+          "said": "Monday, November 30 7:00 ... 9:00 ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the schedule box limits these to September - June, kept as the season; the intentions of the two newest issues list 7:00 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 5,
+          "said": "Monday, November 30 7:00 ... 9:00 ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the schedule box limits these to September - June, kept as the season; the intentions of the two newest issues list 7:00 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 5,
+          "said": "Monday, November 30 7:00 ... 9:00 ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the schedule box limits these to September - June, kept as the season; the intentions of the two newest issues list 7:00 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 5,
+          "said": "Monday, November 30 7:00 ... 9:00 ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the schedule box limits these to September - June, kept as the season; the intentions of the two newest issues list 7:00 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 5,
+          "said": "Monday, November 30 7:00 ... 9:00 ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the schedule box limits these to September - June, kept as the season; the intentions of the two newest issues list 7:00 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 5,
+          "said": "Monday, November 30 7:00 ... 9:00 ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the schedule box limits these to September - June, kept as the season; the intentions of the two newest issues list 7:00 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 5,
+          "said": "Monday, November 30 7:00 ... 9:00 ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the schedule box limits these to September - June, kept as the season; the intentions of the two newest issues list 7:00 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 5,
+          "said": "Monday, November 30 7:00 ... 9:00 ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the schedule box limits these to September - June, kept as the season; the intentions of the two newest issues list 7:00 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        }
+      ],
+      "rationale": "R33/R30: the season ends at Labor Day, a movable date the file cannot express; July-August is the closest season and Labor Day week falls under the September - June 7 and 9 AM slots. Leaning to include as July-August rather than drop a real summer schedule.",
+      "question": "Add the summer weekday 8 AM Mass (July - Labor Day) as a July-August season?",
+      "options": [
+        {
+          "label": "Mon-Fri 8 AM, July-August",
+          "entry": {
+            "church_slug": "st-mel-flushing",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 7,
+              "start_day": null,
+              "end_month": 8,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "s16"
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        }
+      ],
+      "rationale": "R33/R30: the season ends at Labor Day, a movable date the file cannot express; July-August is the closest season and Labor Day week falls under the September - June 7 and 9 AM slots. Leaning to include as July-August rather than drop a real summer schedule.",
+      "question": "Add the summer weekday 8 AM Mass (July - Labor Day) as a July-August season?",
+      "options": [
+        {
+          "label": "Mon-Fri 8 AM, July-August",
+          "entry": {
+            "church_slug": "st-mel-flushing",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 7,
+              "start_day": null,
+              "end_month": 8,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "s16"
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        }
+      ],
+      "rationale": "R33/R30: the season ends at Labor Day, a movable date the file cannot express; July-August is the closest season and Labor Day week falls under the September - June 7 and 9 AM slots. Leaning to include as July-August rather than drop a real summer schedule.",
+      "question": "Add the summer weekday 8 AM Mass (July - Labor Day) as a July-August season?",
+      "options": [
+        {
+          "label": "Mon-Fri 8 AM, July-August",
+          "entry": {
+            "church_slug": "st-mel-flushing",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 7,
+              "start_day": null,
+              "end_month": 8,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "s16"
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        }
+      ],
+      "rationale": "R33/R30: the season ends at Labor Day, a movable date the file cannot express; July-August is the closest season and Labor Day week falls under the September - June 7 and 9 AM slots. Leaning to include as July-August rather than drop a real summer schedule.",
+      "question": "Add the summer weekday 8 AM Mass (July - Labor Day) as a July-August season?",
+      "options": [
+        {
+          "label": "Mon-Fri 8 AM, July-August",
+          "entry": {
+            "church_slug": "st-mel-flushing",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 7,
+              "start_day": null,
+              "end_month": 8,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "s16"
+    },
+    {
+      "id": "s20",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "July - Labor Day Monday - Friday: 8:00 A.M."
+        }
+      ],
+      "rationale": "R33/R30: the season ends at Labor Day, a movable date the file cannot express; July-August is the closest season and Labor Day week falls under the September - June 7 and 9 AM slots. Leaning to include as July-August rather than drop a real summer schedule.",
+      "question": "Add the summer weekday 8 AM Mass (July - Labor Day) as a July-August season?",
+      "options": [
+        {
+          "label": "Mon-Fri 8 AM, July-August",
+          "entry": {
+            "church_slug": "st-mel-flushing",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 7,
+              "start_day": null,
+              "end_month": 8,
+              "end_day": null
+            },
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "s16"
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "CONFESSION Saturday 11:00 - 12:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "CONFESSION Saturday 11:00 - 12:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "CONFESSION Saturday 11:00 - 12:00 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSION Saturday 11:00 - 12:00 P.M.”"
+        }
+      ],
+      "rationale": "R1: printed on page 1 of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "and by appointment at the Rectory."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION & NOVENA Each Monday after the 9:00 A.M. Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION & NOVENA Each Monday after the 9:00 A.M. Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION & NOVENA Each Monday after the 9:00 A.M. Mass."
+        }
+      ],
+      "rationale": "R10 gives 9:30 AM (30 minutes after a weekday Mass), no end time. R30: the 9:00 AM weekday Mass runs only September - June (summer is a single 8:00 AM), so the anchor is missing in summer; leaning to limit it to the 9 AM Mass's season.",
+      "question": "Add Monday Eucharistic Adoration after the 9 AM Mass at 9:30 AM, and for which months?",
+      "options": [
+        {
+          "label": "Mondays 9:30 AM, September-June",
+          "entry": {
+            "church_slug": "st-mel-flushing",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 9,
+              "start_day": null,
+              "end_month": 6,
+              "end_day": null
+            },
+            "note": "After the 9:00 AM Mass, with Novena"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Mondays 9:30 AM, all year",
+          "entry": {
+            "church_slug": "st-mel-flushing",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 9:00 AM Mass, with Novena"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "Blessed Sacrament Devotions: First Friday Adoration 9:30 A.M. to 12:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "Blessed Sacrament Devotions: First Friday Adoration 9:30 A.M. to 12:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "Blessed Sacrament Devotions: First Friday Adoration 9:30 A.M. to 12:00 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Blessed Sacrament Devotions: First Friday Adoration 9:30 A.M. to 12:00 P.M.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Friday slot; the newest bulletin's week holds first Friday Dec 4.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Holy Day of Obligation"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 4,
+          "said": "Holy Day of Obligation The Immaculate Conception Tuesday, December 8 Mass Times 7:00 AM 9:00 AM 12:00 PM 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “The Immaculate Conception Tuesday, December 8 Mass Times 7:00 AM 9:00 AM 12:00 PM 7:00 PM Please join us for Mass.”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: holy-day Masses outside the weekly schedule are dated; the 7:00 and 9:00 AM are the regular Tuesday Masses and are not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Holy Day of Obligation"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 4,
+          "said": "Holy Day of Obligation The Immaculate Conception Tuesday, December 8 Mass Times 7:00 AM 9:00 AM 12:00 PM 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “The Immaculate Conception Tuesday, December 8 Mass Times 7:00 AM 9:00 AM 12:00 PM 7:00 PM Please join us for Mass.”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: holy-day Masses outside the weekly schedule are dated; the 7:00 and 9:00 AM are the regular Tuesday Masses and are not duplicated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mel-flushing",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Cenacles of Life rosary"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 7,
+          "said": "Cenacles of Life ... every Thursday at 11:00 AM. We pray the Rosary and specific prayers"
+        }
+      ],
+      "rationale": "R24: a Rosary and prayer group, not Adoration; no exposition stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5f344e7c",
+          "page": 1,
+          "said": "Daily Recitation of the Rosary: 8:30 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f774c0aa",
+          "page": 1,
+          "said": "Daily Recitation of the Rosary: 8:30 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c031ef93",
+          "page": 1,
+          "said": "Daily Recitation of the Rosary: 8:30 A.M."
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "2aaab845af66577986e378519d987d3f",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T10:52:59.888701+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5f344e7c7964bda80ff80168f676e38b73f99f3f5e183b14e1c846c9dccd1abc",
+        "fetched_at": "2026-11-29T17:58:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f774c0aa3e30155253502e029e9fa75b4e7addc270f5c9084f3541c19639776c",
+        "fetched_at": "2026-11-24T00:18:15Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "c031ef934f4b8baae7b3f4091a7484dced6f8e4b7d93caaf89e8573a8aba846f",
+        "fetched_at": "2026-11-15T16:57:27Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003806,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday - 9:00 A.M., 5:00 P.M. (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:00 A.M. (Bilingual), 10:00 A.M., 12:00 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES September - June Monday - Friday: 7:00 A.M., 9:00 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSION Saturday 11:00 - 12:00 P.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSION Saturday 11:00 - 12:00 P.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSION Saturday 11:00 - 12:00 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "EUCHARISTIC ADORATION & NOVENA Each Monday after the 9:00 A.M. Mass."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "EUCHARISTIC ADORATION & NOVENA Each Monday after the 9:00 A.M. Mass."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "EUCHARISTIC ADORATION & NOVENA Each Monday after the 9:00 A.M. Mass."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Blessed Sacrament Devotions: First Friday Adoration 9:30 A.M. to 12:00 P.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Blessed Sacrament Devotions: First Friday Adoration 9:30 A.M. to 12:00 P.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Blessed Sacrament Devotions: First Friday Adoration 9:30 A.M. to 12:00 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The Immaculate Conception Tuesday, December 8 Mass Times 7:00 AM 9:00 AM 12:00 PM 7:00 PM Please join us for Mass."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mel-flushing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The Immaculate Conception Tuesday, December 8 Mass Times 7:00 AM 9:00 AM 12:00 PM 7:00 PM Please join us for Mass."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "85f4d0c219abdecb47ae4fcc510b6137f31d229ecad8bc7fb1056965edd31853",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "adoration Mon 09:30 @st-mel-flushing",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
