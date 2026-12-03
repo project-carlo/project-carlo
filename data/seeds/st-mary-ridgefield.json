@@ -1,0 +1,3350 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-ridgefield",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:59:05Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T05:04:48Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The weekend, weekday, Confession and 24/7 Adoration Chapel times agree in all three issues (Nov 15, 22, 29). Christmas and the Dec 9 Bishop's Mass are recorded as dated; the town recreation center Masses are left out. Open: whether the School Hall (St. Mary School, 183 High Ridge Ave) counts as the church, for the Sunday 10:30 AM and Christmas Eve 4:30 PM Masses. No issue or website page gives Immaculate Conception times ('Holy days: check website'), so none are recorded.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+      "fetched_at": "2026-11-29T17:59:05Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0381f8fced0e0cb6dc89ddc44d6c109285a6639de3a3940888981a652658d744",
+      "fetched_at": "2026-11-24T00:19:47Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4a96f36af8492a9138b46c563d8ebcd991c14e5c27a39dceaacb218719abd735",
+      "fetched_at": "2026-11-15T16:58:45Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+      "bulletins": [
+        "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+        "0381f8fced0e0cb6dc89ddc44d6c109285a6639de3a3940888981a652658d744",
+        "4a96f36af8492a9138b46c563d8ebcd991c14e5c27a39dceaacb218719abd735"
+      ],
+      "cached": false,
+      "cost_usd": 0.003974,
+      "at": "2026-12-03T05:08:48.291938+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "SUNDAY, DECEMBER 6TH 7:30 am ... 9:00 am ... 12:00 pm ... 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 7:30AM, 9AM, 12PM, 5PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "SUNDAY, DECEMBER 6TH 7:30 am ... 9:00 am ... 12:00 pm ... 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 7:30AM, 9AM, 12PM, 5PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "SUNDAY, DECEMBER 6TH 7:30 am ... 9:00 am ... 12:00 pm ... 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 7:30AM, 9AM, 12PM, 5PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "MASS SCHEDULE SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "SUNDAY, DECEMBER 6TH 7:30 am ... 9:00 am ... 12:00 pm ... 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 7:30AM, 9AM, 12PM, 5PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "SATURDAY 8:00 AM, 4:30 PM VIGIL (the flame image covers part of '4:30 PM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "SATURDAY 8:00 AM, 4:30 PM VIGIL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "SATURDAY 8:00 AM, 4:30 PM VIGIL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "SATURDAY, DECEMBER 5TH 8:00 am ... 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY 8:00 AM, 4:30 PM VIGIL”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest box's '4:30' is partly behind the candle flame, and its own intentions and the older boxes read 4:30 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "SATURDAY 8:00 AM, 4:30 PM VIGIL (the flame image covers part of '4:30 PM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "SATURDAY 8:00 AM, 4:30 PM VIGIL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "SATURDAY 8:00 AM, 4:30 PM VIGIL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "SATURDAY, DECEMBER 5TH 8:00 am ... 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY 8:00 AM, 4:30 PM VIGIL”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest box's '4:30' is partly behind the candle flame, and its own intentions and the older boxes read 4:30 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH 7:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest intentions list both each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH 7:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest intentions list both each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH 7:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest intentions list both each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH 7:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest intentions list both each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH 7:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest intentions list both each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH 7:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest intentions list both each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH 7:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest intentions list both each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH 7:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest intentions list both each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH 7:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest intentions list both each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "WEEKDAY MONDAY- FRIDAY 7:00 AM & NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH 7:00 am ... 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the newest intentions list both each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.smcr.org/",
+          "said": "Mon Fri 11:30 AM to 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS M-F 11:30 AM”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock start that runs until the noon Mass, with no end of its own, so no end_time and a note naming the Mass. The website's 11:30-12:00 agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.smcr.org/",
+          "said": "Mon Fri 11:30 AM to 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS M-F 11:30 AM”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock start that runs until the noon Mass, with no end of its own, so no end_time and a note naming the Mass. The website's 11:30-12:00 agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.smcr.org/",
+          "said": "Mon Fri 11:30 AM to 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS M-F 11:30 AM”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock start that runs until the noon Mass, with no end of its own, so no end_time and a note naming the Mass. The website's 11:30-12:00 agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.smcr.org/",
+          "said": "Mon Fri 11:30 AM to 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS M-F 11:30 AM”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock start that runs until the noon Mass, with no end of its own, so no end_time and a note naming the Mass. The website's 11:30-12:00 agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 12:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "CONFESSIONS M-F 11:30 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.smcr.org/",
+          "said": "Mon Fri 11:30 AM to 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS M-F 11:30 AM”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock start that runs until the noon Mass, with no end of its own, so no end_time and a note naming the Mass. The website's 11:30-12:00 agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "CONFESSIONS WEDNESDAY 6-7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "CONFESSIONS WEDNESDAY 6-7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "CONFESSIONS WEDNESDAY 6-7 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEDNESDAY 6-7 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "CONFESSIONS SATURDAY 3-4 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "CONFESSIONS SATURDAY 3-4 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "CONFESSIONS SATURDAY 3-4 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY 3-4 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, in the church building",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "ADORATION CHAPEL OPEN 24 / 7"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "ADORATION CHAPEL OPEN 24 / 7"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "ADORATION CHAPEL OPEN 24 / 7"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 8,
+          "said": "Perpetual Adoration Chapel ... in our chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://www.smcr.org/adoration",
+          "said": "The Chapel is located in the church building. Use the back entrance of the church."
+        }
+      ],
+      "rationale": "R46: a standing chapel open around the clock; the website places it in the church building (one church). No source states access conditions, so not-stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 1,
+          "said": "SUNDAY ... 10:30 AM (HALL)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 1,
+          "said": "SUNDAY ... 10:30 AM (HALL)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a96f36a",
+          "page": 1,
+          "said": "SUNDAY ... 10:30 AM (HALL)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 3,
+          "said": "SUNDAY, DECEMBER 6TH ... 10:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://www.smcr.org/mass-schedule-1",
+          "said": "10:30 AM English English EN in School Hall"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “10:30 AM (HALL)”"
+        }
+      ],
+      "rationale": "R32/R30: a weekly parish Mass every issue prints, but the website puts it 'in School Hall', and St. Mary School's address is 183 High Ridge Ave, not the church's 55 Catoonah St. POLICY puts a church hall at the church but leaves out a school hall at another address. Leaning include: the school is the parish's own and both addresses are on the same parish block, so it is very likely on the church grounds.",
+      "question": "Is the 'Hall' / 'School Hall' where St. Mary holds Masses part of the church (55 Catoonah St)?",
+      "options": [
+        {
+          "label": "Include at St. Mary, in the School Hall",
+          "entry": {
+            "church_slug": "st-mary-ridgefield",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "10:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "In the School Hall"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "school-hall"
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 7,
+          "said": "Christmas Eve Masses REGISTRATION REQUIRED ... 4:30 pm - School Hall"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 7,
+          "said": "NO REGISTRATION REQUIRED ... 4:30 pm - School Hall"
+        }
+      ],
+      "rationale": "R32/R30: same question as the Sunday 10:30 hall Mass. Registration is open to anyone (Mass registration opens Dec 5 on the website), so not a closed Mass. The older issue listed it as no registration; the newest moved it under registration required.",
+      "question": "Is the 'Hall' / 'School Hall' where St. Mary holds Masses part of the church (55 Catoonah St)?",
+      "options": [
+        {
+          "label": "Include at St. Mary, in the School Hall",
+          "entry": {
+            "church_slug": "st-mary-ridgefield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve, in the School Hall; registration required"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "school-hall"
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; registration required"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 7,
+          "said": "Christmas Eve Masses REGISTRATION REQUIRED 4:15 pm - Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 7,
+          "said": "REGISTRATION REQUIRED 4:15 pm - Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Christmas Eve Masses REGISTRATION REQUIRED 4:15 pm - Church”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: a dated Christmas Eve Mass in the church. Registration is open to all (opens Dec 5 via the website), so it is not limited to a group.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 7,
+          "said": "NO REGISTRATION REQUIRED ... 7:00 pm - Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 7,
+          "said": "NO REGISTRATION REQUIRED ... 7:00 pm - Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “7:00 pm - Church”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Eve Mass in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Midnight Mass; Christmas carols at 11:30 PM"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 7,
+          "said": "Midnight Mass 12 am - Church with Christmas Carols at 11:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 7,
+          "said": "Midnight Mass 12 am - Church with Christmas Carols at 11:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Midnight Mass 12 am - Church”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Midnight Mass in the church (00:00 on Dec 25).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 7,
+          "said": "Christmas Day Masses 7:30 am & 9:00 am - Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 7,
+          "said": "Christmas Day Masses 7:30 am & 9:00 am - Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Christmas Day Masses 7:30 am & 9:00 am - Church”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Day Masses in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 7,
+          "said": "Christmas Day Masses 7:30 am & 9:00 am - Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 7,
+          "said": "Christmas Day Masses 7:30 am & 9:00 am - Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Christmas Day Masses 7:30 am & 9:00 am - Church”"
+        }
+      ],
+      "rationale": "R1: dated Christmas Day Masses in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Nancy Bossidy Recreation Center"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 7,
+          "said": "3:00 pm - Nancy Bossidy Recreation Center; 5:30 pm - Nancy Bossidy Recreation Center"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 7,
+          "said": "3:00 pm - Nancy Bossidy Recreation Center; 5:30 pm - Nancy Bossidy Recreation Center"
+        }
+      ],
+      "rationale": "R22: the town recreation center is not a church on the list; POLICY leaves out events held elsewhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Nancy Bossidy Recreation Center"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 7,
+          "said": "3:00 pm - Nancy Bossidy Recreation Center; 5:30 pm - Nancy Bossidy Recreation Center"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 7,
+          "said": "3:00 pm - Nancy Bossidy Recreation Center; 5:30 pm - Nancy Bossidy Recreation Center"
+        }
+      ],
+      "rationale": "R22: the town recreation center is not a church on the list; POLICY leaves out events held elsewhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Nancy Bossidy Recreation Center"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 7,
+          "said": "Christmas Day Masses ... 12 Noon - Nancy Bossidy Recreation Center"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0381f8fc",
+          "page": 7,
+          "said": "Christmas Day Masses ... 12 Noon - Nancy Bossidy Recreation Center"
+        }
+      ],
+      "rationale": "R22: the town recreation center is not a church on the list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-ridgefield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bishop's Mass for Blessed Fulton Sheen's first feast day"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd3c7cb8",
+          "page": 8,
+          "said": "Please Mark Your Calendars and Join BISHOP CAGGIANO for MASS to celebrate BLESSED FULTON SHEEN'S FIRST FEAST DAY ... WEDNESDAY, DECEMBER 9, 2026 at 7:00 PM ST. MARY PARISH Ridgefield, CT"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “BISHOP CAGGIANO for MASS to celebrate BLESSED FULTON SHEEN’S FIRST FEAST DAY since his beatification. WEDNESDAY, DECEMBER 9, 2026 at 7:00 PM ST. MARY PARISH Ridgefield, CT”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: a dated special Mass at the church, open to all ('Please join us').",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "6eb915cbe4e428a184acc04ddabf3bb4",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T05:08:48.291938+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "fd3c7cb8f60135eca56378e342f2bb77b646e776168f9a04c412a1a153394d19",
+        "fetched_at": "2026-11-29T17:59:05Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "0381f8fced0e0cb6dc89ddc44d6c109285a6639de3a3940888981a652658d744",
+        "fetched_at": "2026-11-24T00:19:47Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "4a96f36af8492a9138b46c563d8ebcd991c14e5c27a39dceaacb218719abd735",
+        "fetched_at": "2026-11-15T16:58:45Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003974,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 7:30 AM, 9 AM, 12 PM, 5 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY 7:30 AM, 9 AM, 12 PM, 5 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 7:30 AM, 9 AM, 12 PM, 5 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY 7:30 AM, 9 AM, 12 PM, 5 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Hall",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30 AM (HALL)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30 AM (HALL)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:30 AM (HALL)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 7:30 AM, 9 AM, 12 PM, 5 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY 7:30 AM, 9 AM, 12 PM, 5 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 7:30AM, 9AM, 12PM, 5PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 7:30 AM, 9 AM, 12 PM, 5 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY 7:30 AM, 9 AM, 12 PM, 5 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY 8:00 AM, 4:30 PM VIGIL"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY 8:00 AM, 4:30 PM VIGIL"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY 8:00 AM, 4:30 PM VIGIL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY 8:00 AM, 4:30 PM VIGIL"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY 8:00 AM, 4:30 PM VIGIL"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY 8:00 AM, 4:30 PM VIGIL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MONDAY - FRIDAY 7:00 AM & NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS M-F 11:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEDNESDAY 6-7 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEDNESDAY 6-7 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEDNESDAY 6-7 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY 3-4 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY 3-4 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY 3-4 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "ADORATION CHAPEL OPEN 24 / 7"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Mass for Blessed Fulton Sheen’s first feast day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "BISHOP CAGGIANO for MASS to celebrate BLESSED FULTON SHEEN’S FIRST FEAST DAY since his beatification. WEDNESDAY, DECEMBER 9, 2026 at 7:00 PM ST. MARY PARISH Ridgefield, CT"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve; registration required",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Christmas Eve Masses REGISTRATION REQUIRED 4:15 pm - Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Christmas Eve Masses REGISTRATION REQUIRED 4:15 pm - Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "7:00 pm - Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "7:00 pm - Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Midnight Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Midnight Mass 12 am - Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Midnight Mass 12 am - Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Christmas Day Masses 7:30 am & 9:00 am - Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Christmas Day Masses 7:30 am & 9:00 am - Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "st-mary-ridgefield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Christmas Day Masses 7:30 am & 9:00 am - Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Christmas Day Masses 7:30 am & 9:00 am - Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "aadf7525aaa4e3c51231c9066c930349ab94ea302c634c2610e68813d733a90f",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o25",
+          "o26",
+          "o27",
+          "o28",
+          "o29",
+          "o30",
+          "o31"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Mon,Tue,Wed,Thu,Fri,Sat,Sun 00:00-23:59 @st-mary-ridgefield",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "fd3c7cb8",
+              "page": 1,
+              "said": "ADORATION CHAPEL OPEN 24 / 7"
+            }
+          ],
+          "why": "R46: a chapel open every day around the clock is one 'adoration 24h' continuous slot (s24), never seven 00:00-23:59 weekly slots; the same p1 line is printed in all three issues, and the website places the chapel in the church building.",
+          "at": "2026-12-03T05:08:59Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration None None @st-mary-ridgefield",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "fd3c7cb8",
+              "page": 1,
+              "said": "ADORATION CHAPEL OPEN 24 / 7"
+            }
+          ],
+          "why": "R46: a chapel open every day around the clock is one 'adoration 24h' continuous slot (s24), never seven 00:00-23:59 weekly slots; the same p1 line is printed in all three issues, and the website places the chapel in the church building.",
+          "at": "2026-12-03T05:09:03Z"
+        }
+      }
+    ]
+  }
+}
