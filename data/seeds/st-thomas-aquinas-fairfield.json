@@ -1,0 +1,2180 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-thomas-aquinas-fairfield",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:16:24Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T03:45:27Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The Mass & Prayer Schedule box is identical in both issues read (Nov 15 and Nov 29): Sat 5 PM vigil, Sun 8/10/12 and 5 PM, weekdays Mon-Fri 12:10, Confession Wed 11:30-12 and Sat 4-4:45, Adoration Wed 8-12. Dated: Thanksgiving 9 AM, Advent Wednesday confessions 11-12, Immaculate Conception vigil Dec 7, a Dec 15 Holy Hour, Christmas Eve/Day. Open: the Christmas Eve 4 PM pageant-then-Mass time and a Spanish Mass Dec 5 whose venue says only 'Fairfield'.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+      "fetched_at": "2026-11-24T00:16:24Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "13d6d364e036581d225e71f15be1b31a8155c765cba36e70b3a8c6133a3b18e5",
+      "fetched_at": "2026-11-15T16:34:28Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+      "bulletins": [
+        "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+        "13d6d364e036581d225e71f15be1b31a8155c765cba36e70b3a8c6133a3b18e5"
+      ],
+      "cached": false,
+      "cost_usd": 0.002642,
+      "at": "2026-12-03T03:49:45.586453+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "SATURDAY VIGIL MASS 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "SATURDAY VIGIL MASS 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 3,
+          "said": "SAT 5:00 PM (Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 3,
+          "said": "SAT 5:00 PM (Mass intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SATURDAY VIGIL MASS 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass & Prayer Schedule box of both issues read; the intentions list it each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "SUNDAY MASSES 8:00 am 10:00 am 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "SUNDAY MASSES 8:00 am 10:00 am 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 3,
+          "said": "SUN 8:00 AM 10:00 AM 12:00 PM (Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 3,
+          "said": "SUN 8:00 AM 10:00 AM 12:00 PM (Mass intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SUNDAY MASSES 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass & Prayer Schedule box of both issues read and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "SUNDAY MASSES 8:00 am 10:00 am 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "SUNDAY MASSES 8:00 am 10:00 am 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 3,
+          "said": "SUN 8:00 AM 10:00 AM 12:00 PM (Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 3,
+          "said": "SUN 8:00 AM 10:00 AM 12:00 PM (Mass intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SUNDAY MASSES 10:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass & Prayer Schedule box of both issues read and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "SUNDAY MASSES 8:00 am 10:00 am 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "SUNDAY MASSES 8:00 am 10:00 am 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 3,
+          "said": "SUN 8:00 AM 10:00 AM 12:00 PM (Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 3,
+          "said": "SUN 8:00 AM 10:00 AM 12:00 PM (Mass intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SUNDAY MASSES 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass & Prayer Schedule box of both issues read and in both weeks' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "New! BEGINNING SEPTEMBER 2026 5:00 pm SUNDAY MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "New! BEGINNING SEPTEMBER 2026 5:00 pm SUNDAY MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 3,
+          "said": "SUN 5:00 PM (Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 3,
+          "said": "SUN 5:00 PM (Mass intentions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “New! BEGINNING SEPTEMBER 2026 5:00 pm SUNDAY MASS”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues prints the Sunday 5:00 pm Mass, begun September 2026 (already in effect); both weeks' intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "WEEKDAY MASSES 12:10 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "WEEKDAY MASSES 12:10 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 3,
+          "said": "MON NOV 30 ... FRI DEC 4 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 3,
+          "said": "MON NOV 16 ... FRI NOV 20 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEEKDAY MASSES 12:10 pm”"
+        }
+      ],
+      "rationale": "R1: the schedule box gives weekday Masses at 12:10 pm; both weeks' intentions list 12:10 PM Monday to Friday only (Saturday has only the 5:00 PM), so the weekday Mass is Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "WEEKDAY MASSES 12:10 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "WEEKDAY MASSES 12:10 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 3,
+          "said": "MON NOV 30 ... FRI DEC 4 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 3,
+          "said": "MON NOV 16 ... FRI NOV 20 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEEKDAY MASSES 12:10 pm”"
+        }
+      ],
+      "rationale": "R1: the schedule box gives weekday Masses at 12:10 pm; both weeks' intentions list 12:10 PM Monday to Friday only (Saturday has only the 5:00 PM), so the weekday Mass is Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "WEEKDAY MASSES 12:10 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "WEEKDAY MASSES 12:10 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 3,
+          "said": "MON NOV 30 ... FRI DEC 4 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 3,
+          "said": "MON NOV 16 ... FRI NOV 20 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEEKDAY MASSES 12:10 pm”"
+        }
+      ],
+      "rationale": "R1: the schedule box gives weekday Masses at 12:10 pm; both weeks' intentions list 12:10 PM Monday to Friday only (Saturday has only the 5:00 PM), so the weekday Mass is Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "WEEKDAY MASSES 12:10 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "WEEKDAY MASSES 12:10 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 3,
+          "said": "MON NOV 30 ... FRI DEC 4 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 3,
+          "said": "MON NOV 16 ... FRI NOV 20 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEEKDAY MASSES 12:10 pm”"
+        }
+      ],
+      "rationale": "R1: the schedule box gives weekday Masses at 12:10 pm; both weeks' intentions list 12:10 PM Monday to Friday only (Saturday has only the 5:00 PM), so the weekday Mass is Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "WEEKDAY MASSES 12:10 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "WEEKDAY MASSES 12:10 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 3,
+          "said": "MON NOV 30 ... FRI DEC 4 12:10 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 3,
+          "said": "MON NOV 16 ... FRI NOV 20 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WEEKDAY MASSES 12:10 pm”"
+        }
+      ],
+      "rationale": "R1: the schedule box gives weekday Masses at 12:10 pm; both weeks' intentions list 12:10 PM Monday to Friday only (Saturday has only the 5:00 PM), so the weekday Mass is Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "CONFESSION Wednesday 11:30 am - 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "CONFESSION Wednesday 11:30 am - 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday 11:30 am – 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "CONFESSION Saturday 4:00 pm - 4:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "CONFESSION Saturday 4:00 pm - 4:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Dec. 5 (Sat) Reconciliation in the Church Confessional 4:00pm - 4:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 4:00 pm – 4:45 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Advent list's Saturday times match it, so they need no dated entries (POLICY, Weekly or dated 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Wednesday 8:00 am - 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Wednesday 8:00 am - 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday 8:00 am – 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent; in the church confessional"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Dec. 2 (Wed) / Dec. 9 (Wed) / Dec. 16 (Wed) / Dec. 23 (Wed) Reconciliation in the Church Confessional 11:00am - 12:00pm"
+        }
+      ],
+      "rationale": "R40, R16: the Advent & Christmas Events list gives the Wednesdays in Advent at 11:00-12:00, earlier than the standing 11:30; a dated exception for those dates, which keeps the weekly slot. All dates are after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent; in the church confessional"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Dec. 2 (Wed) / Dec. 9 (Wed) / Dec. 16 (Wed) / Dec. 23 (Wed) Reconciliation in the Church Confessional 11:00am - 12:00pm"
+        }
+      ],
+      "rationale": "R40, R16: the Advent & Christmas Events list gives the Wednesdays in Advent at 11:00-12:00, earlier than the standing 11:30; a dated exception for those dates, which keeps the weekly slot. All dates are after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent; in the church confessional"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Dec. 2 (Wed) / Dec. 9 (Wed) / Dec. 16 (Wed) / Dec. 23 (Wed) Reconciliation in the Church Confessional 11:00am - 12:00pm"
+        }
+      ],
+      "rationale": "R40, R16: the Advent & Christmas Events list gives the Wednesdays in Advent at 11:00-12:00, earlier than the standing 11:30; a dated exception for those dates, which keeps the weekly slot. All dates are after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent; in the church confessional"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Dec. 2 (Wed) / Dec. 9 (Wed) / Dec. 16 (Wed) / Dec. 23 (Wed) Reconciliation in the Church Confessional 11:00am - 12:00pm"
+        }
+      ],
+      "rationale": "R40, R16: the Advent & Christmas Events list gives the Wednesdays in Advent at 11:00-12:00, earlier than the standing 11:30; a dated exception for those dates, which keeps the weekly slot. All dates are after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day; Blessing of the Food"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "13d6d364",
+          "page": 6,
+          "said": "THANKSGIVING DAY Mass 9:00 AM Blessing of the Food"
+        },
+        {
+          "source": "c1",
+          "bulletin": "13d6d364e036581d225e71f15be1b31a8155c765cba36e70b3a8c6133a3b18e5",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B2 p6 “THANKSGIVING DAY Mass 9:00 AM”"
+        }
+      ],
+      "rationale": "R19, R16: the Nov 15 issue announces the Thanksgiving Day (Thu Nov 26, 2026) Mass, after as_of (Nov 24); the newest issue (Nov 29) covers later dates and does not contradict it. No cancellation of the Thursday 12:10 is stated (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "The Solemnity of the Immaculate Conception of the Virgin Mary Dec. 7 (Mon) Vigil Mass at 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Dec. 7 (Mon) Vigil Mass at 5:00pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 7: a holy-day vigil outside the weekly schedule, dated. The Dec. 8 (Tue) Mass at 12:10pm is the weekly Tuesday Mass and gets no separate entry.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Praise and Worship Holy Hour"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Praise & Worship Holy Hour Dec. 15 (Tue) Praise and Worship Adoration with Confessions 6:30pm - 7:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Dec. 15 (Tue) Praise and Worship Adoration with Confessions 6:30pm – 7:30pm”"
+        }
+      ],
+      "rationale": "R1, POLICY What to extract: a dated Holy Hour with its own times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Dec. 15 (Tue) Praise and Worship Adoration with Confessions 6:30pm - 7:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Dec. 15 (Tue) Praise and Worship Adoration with Confessions 6:30pm – 7:30pm”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: Confession offered during Adoration takes the Adoration's hours.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Christmas Eve Masses THURSDAY, DECEMBER 24 10:00pm Mass followed by procession to the Town Creche"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Christmas Eve Masses — Thursday, December 24 — 10:00pm Mass followed by procession to the Town Creche”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 7: a Christmas Eve Mass outside the weekly schedule, dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Christmas Day Masses FRIDAY, DECEMBER 25 8:00am 10:00am 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Christmas Day Masses — Friday, December 25 — 8:00am, 10:00am, 12:00pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 7: Christmas Day Masses, dated. No cancellation of the Friday 12:10 is stated, so the weekly slot is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Christmas Day Masses FRIDAY, DECEMBER 25 8:00am 10:00am 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Christmas Day Masses — Friday, December 25 — 8:00am, 10:00am, 12:00pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 7: Christmas Day Masses, dated. No cancellation of the Friday 12:10 is stated, so the weekly slot is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Christmas Day Masses FRIDAY, DECEMBER 25 8:00am 10:00am 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Christmas Day Masses — Friday, December 25 — 8:00am, 10:00am, 12:00pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated 7: Christmas Day Masses, dated. No cancellation of the Friday 12:10 is stated, so the weekly slot is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Christmas Eve Masses THURSDAY, DECEMBER 24 4:00pm Christmas Pageant followed by Mass"
+        }
+      ],
+      "rationale": "R30: the 4:00pm line is listed under Christmas Eve Masses, but the time is the pageant's start and the Mass follows it, so the Mass itself begins later. Leaning include at 4:00 PM with the note, since the bulletin lists it as one of the Christmas Eve Masses at that time.",
+      "question": "Record the Christmas Eve 4:00 PM 'Christmas Pageant followed by Mass' as a 4:00 PM Mass?",
+      "options": [
+        {
+          "label": "Dec 24 4:00 PM Mass",
+          "entry": {
+            "church_slug": "st-thomas-aquinas-fairfield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve; Christmas Pageant followed by Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 9,
+          "said": "La Comunidad Latina de Saint Thomas Aquinas te invita a nuestra misa para prepararnos para el Nacimiento del niño Jesús Sábado 5 Diciembre 7:00PM Fairfield"
+        },
+        {
+          "source": "c1",
+          "bulletin": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+          "page": 9,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p9 “SÁBADO 5 DICIEMBRE 7:00PM; te invita a nuestra misa para prepararnos para el nacimiento del niño Jesús”"
+        }
+      ],
+      "rationale": "R32/R30: the flyer names only 'Fairfield', not the church, and adds a dinner and carols, so the venue is not stated. Leaning include: it is the parish's own community inviting everyone to 'nuestra misa', and the parish has one church in Fairfield.",
+      "question": "Add the Latino community's Spanish Mass on Saturday, December 5 at 7:00 PM at St. Thomas Aquinas?",
+      "options": [
+        {
+          "label": "Dec 5 7:00 PM Spanish Mass",
+          "entry": {
+            "church_slug": "st-thomas-aquinas-fairfield",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish; Mass to prepare for Christmas"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "21:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Carols in the church"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "9:30pm Christmas Carols in the church"
+        }
+      ],
+      "rationale": "R24: carols before the 10:00 PM Mass are not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Stations of the Cross for Women"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 7,
+          "said": "Dec. 1 (Tue) Advent Stations of the Cross for Women in the church at 6:30pm"
+        }
+      ],
+      "rationale": "R24: Stations of the Cross is a devotion, not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-fairfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Peace in the Storm, church chapel"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "573df7d4",
+          "page": 10,
+          "said": "MONTHLY IN THE St. Thomas Aquinas Church Chapel 3RD TUESDAY OF EACH MONTH at 6pm"
+        }
+      ],
+      "rationale": "R24: a monthly prayer and fellowship hour for those with chronic illness; not called Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "7d3ee7fdf6e3455cce0e8ebbc18de117",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-03T03:49:45.586453+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "573df7d4237f374f0df9c54ab7275a7baa72072379bc5777fc34e77da4e629f0",
+        "fetched_at": "2026-11-24T00:16:24Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "13d6d364e036581d225e71f15be1b31a8155c765cba36e70b3a8c6133a3b18e5",
+        "fetched_at": "2026-11-15T16:34:28Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002642,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEEKDAY MASSES 12:10 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES 12:10 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEEKDAY MASSES 12:10 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES 12:10 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEEKDAY MASSES 12:10 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES 12:10 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEEKDAY MASSES 12:10 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES 12:10 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WEEKDAY MASSES 12:10 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES 12:10 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAY VIGIL MASS 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SATURDAY VIGIL MASS 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SUNDAY MASSES 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SUNDAY MASSES 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SUNDAY MASSES 10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SUNDAY MASSES 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SUNDAY MASSES 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SUNDAY MASSES 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "New! BEGINNING SEPTEMBER 2026 5:00 pm SUNDAY MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "New! BEGINNING SEPTEMBER 2026 5:00 pm SUNDAY MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday 11:30 am – 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday 11:30 am – 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 4:00 pm – 4:45 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 4:00 pm – 4:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday 8:00 am – 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday 8:00 am – 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "THANKSGIVING DAY Mass 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "SÁBADO 5 DICIEMBRE 7:00PM; te invita a nuestra misa para prepararnos para el nacimiento del niño Jesús"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Dec. 7 (Mon) Vigil Mass at 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Christmas Eve Masses — Thursday, December 24 — 10:00pm Mass followed by procession to the Town Creche"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Christmas Day Masses — Friday, December 25 — 8:00am, 10:00am, 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Christmas Day Masses — Friday, December 25 — 8:00am, 10:00am, 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Christmas Day Masses — Friday, December 25 — 8:00am, 10:00am, 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-15",
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Dec. 15 (Tue) Praise and Worship Adoration with Confessions 6:30pm – 7:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-thomas-aquinas-fairfield",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-15",
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Dec. 15 (Tue) Praise and Worship Adoration with Confessions 6:30pm – 7:30pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "61639e78c959d021dd01e429b8878e2da1b45d66b3b88adf80d207ec999ef6c1",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-02 11:00-12:00 @st-thomas-aquinas-fairfield",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "573df7d4",
+              "page": 7,
+              "said": "Dec. 2 (Wed) Reconciliation in the Church Confessional 11:00am - 12:00pm"
+            }
+          ],
+          "why": "R40, R16: the Advent & Christmas Events list prints this Wednesday's Confession at 11:00am-12:00pm, earlier than the standing Wednesday 11:30-12:00; it is a dated exception kept alongside the weekly slot, and the date is after as_of.",
+          "at": "2026-12-03T03:50:01Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-09 11:00-12:00 @st-thomas-aquinas-fairfield",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "573df7d4",
+              "page": 7,
+              "said": "Dec. 9 (Wed) Reconciliation in the Church Confessional 11:00am - 12:00pm"
+            }
+          ],
+          "why": "R40, R16: the Advent & Christmas Events list prints this Wednesday's Confession at 11:00am-12:00pm, earlier than the standing Wednesday 11:30-12:00; it is a dated exception kept alongside the weekly slot, and the date is after as_of.",
+          "at": "2026-12-03T03:50:04Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s16"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-16 11:00-12:00 @st-thomas-aquinas-fairfield",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "573df7d4",
+              "page": 7,
+              "said": "Dec. 16 (Wed) Reconciliation in the Church Confessional 11:00am - 12:00pm"
+            }
+          ],
+          "why": "R40, R16: the Advent & Christmas Events list prints this Wednesday's Confession at 11:00am-12:00pm, earlier than the standing Wednesday 11:30-12:00; it is a dated exception kept alongside the weekly slot, and the date is after as_of.",
+          "at": "2026-12-03T03:50:08Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s17"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-23 11:00-12:00 @st-thomas-aquinas-fairfield",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "573df7d4",
+              "page": 7,
+              "said": "Dec. 23 (Wed) Reconciliation in the Church Confessional 11:00am - 12:00pm"
+            }
+          ],
+          "why": "R40, R16: the Advent & Christmas Events list prints this Wednesday's Confession at 11:00am-12:00pm, earlier than the standing Wednesday 11:30-12:00; it is a dated exception kept alongside the weekly slot, and the date is after as_of.",
+          "at": "2026-12-03T03:50:12Z"
+        }
+      }
+    ]
+  }
+}
