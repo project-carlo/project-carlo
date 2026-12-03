@@ -1,0 +1,1620 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-john-darien",
+  "status": "ready",
+  "as_of": "2026-11-29T17:16:08Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T05:13:34Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. All three issues (Nov 15, 22, 29) print the same p3 schedule box: Sat 4:30 PM, Sun 8, 10, 11:30 AM and 5 PM, Mon-Fri 8 AM, first Friday 4 PM, Sat 8:30 AM, Friday Adoration 3-4 PM, Saturday Confession 3-4 PM. Dated: the Immaculate Conception vigil Dec 7 5 PM and Dec 8 12:15 and 6 PM. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+      "fetched_at": "2026-11-29T17:16:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6eee70c677a8c151b10d9a4266df6ad520d60dfd2c34bfad21af6de6e0f92c02",
+      "fetched_at": "2026-11-24T00:15:33Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8ff8e7eb3a8815d34bd08e9a477401239fca34c4f0755890a96c6f7079a9663e",
+      "fetched_at": "2026-11-15T16:32:43Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+      "bulletins": [
+        "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+        "6eee70c677a8c151b10d9a4266df6ad520d60dfd2c34bfad21af6de6e0f92c02",
+        "8ff8e7eb3a8815d34bd08e9a477401239fca34c4f0755890a96c6f7079a9663e"
+      ],
+      "cached": false,
+      "cost_usd": 0.006595,
+      "at": "2026-12-03T05:15:17.374055+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "SUNDAY MASS SAT: 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "SUNDAY MASS SAT: 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "SUNDAY MASS SAT: 4:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SAT: 4:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; intentions list Sat 4:30 PM each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; the intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; the intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; the intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "SUN: 8:00, 10:00, & 11:30 AM 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; the intentions list the same four Sunday Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MON-FRI: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; the p4 intentions list 8:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MON-FRI: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; the p4 intentions list 8:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MON-FRI: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; the p4 intentions list 8:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MON-FRI: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; the p4 intentions list 8:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "DAILY MASS MON-FRI: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MON-FRI: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; the p4 intentions list 8:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "DAILY MASS ... SAT: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "DAILY MASS ... SAT: 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "DAILY MASS ... SAT: 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SAT: 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues; intentions list Sat 8:30 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "DAILY MASS ... 1ST FRI: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "DAILY MASS ... 1ST FRI: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "DAILY MASS ... 1ST FRI: 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “1ST FRI: 4:00 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the schedule box of all three issues names the first Friday. The newest week holds first Friday Dec 4, whose p4 intentions list only the 8:00 AM; R39, a missing intention proves no cancellation, and nothing says it is cancelled.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "EUCHARISTIC ADORATION FRI: 3:00 PM-4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "EUCHARISTIC ADORATION FRI: 3:00 PM-4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "EUCHARISTIC ADORATION FRI: 3:00 PM-4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “FRI: 3:00 PM–4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "RECONCILIATION SAT: 3:00 PM-4:00 PM OR BY APPOINTMENT"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 3,
+          "said": "RECONCILIATION SAT: 3:00 PM-4:00 PM OR BY APPOINTMENT"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8ff8e7eb",
+          "page": 3,
+          "said": "RECONCILIATION SAT: 3:00 PM-4:00 PM OR BY APPOINTMENT"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SAT: 3:00 PM–4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p3 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 3,
+          "said": "RECONCILIATION ... OR BY APPOINTMENT"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 2,
+          "said": "Monday, December 7 — 5 PM Vigil Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 2,
+          "said": "Monday, December 7 5:00 PM Vigil Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, December 7 — 5 PM Vigil Mass”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day schedule printed with its date in the newest issue (and the previous one); on or after as_of; outside the weekly schedule, so dated (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 2,
+          "said": "Tuesday, December 8 — 8 AM, 12:15 PM, and 6 PM Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 2,
+          "said": "Tuesday, December 8 8:00 AM, 12:15 PM, and 6:00 PM Masses"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, December 8 — 8 AM, 12:15 PM, and 6 PM Masses”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses outside the weekly schedule. The 8 AM is the weekly Tuesday Mass and is not duplicated (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "499dde03",
+          "page": 2,
+          "said": "Tuesday, December 8 — 8 AM, 12:15 PM, and 6 PM Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 2,
+          "said": "Tuesday, December 8 8:00 AM, 12:15 PM, and 6:00 PM Masses"
+        },
+        {
+          "source": "c1",
+          "bulletin": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, December 8 — 8 AM, 12:15 PM, and 6 PM Masses”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Masses outside the weekly schedule. The 8 AM is the weekly Tuesday Mass and is not duplicated (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-darien",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6eee70c6",
+          "page": 2,
+          "said": "Mass at Saint John Church on Thanksgiving Day, November 26, 2026, will be offered at 9:00 AM ... there will be no 8:00 AM Mass"
+        }
+      ],
+      "rationale": "R16: the Thanksgiving 9:00 AM Mass and the 8:00 AM cancellation are dated Nov 26, before as_of (Nov 29), so out of the seed's scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "80ae5db8664bf277739bb15bf1bd0787",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T05:15:17.374055+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "499dde0352a946e5de52347619b5e66ef5a655c3a1f1ef6cce66905b11de4841",
+        "fetched_at": "2026-11-29T17:16:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "6eee70c677a8c151b10d9a4266df6ad520d60dfd2c34bfad21af6de6e0f92c02",
+        "fetched_at": "2026-11-24T00:15:33Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "8ff8e7eb3a8815d34bd08e9a477401239fca34c4f0755890a96c6f7079a9663e",
+        "fetched_at": "2026-11-15T16:32:43Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006595,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SAT: 4:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SAT: 4:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "SAT: 4:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SAT: 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SAT: 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "SAT: 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "SUN: 8:00, 10:00, & 11:30 AM\n5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "MON-FRI: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "1ST FRI: 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "1ST FRI: 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "1ST FRI: 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SAT: 3:00 PM–4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "SAT: 3:00 PM–4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "SAT: 3:00 PM–4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "FRI: 3:00 PM–4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "FRI: 3:00 PM–4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "FRI: 3:00 PM–4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, December 7 — 5 PM Vigil Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, December 7\n5:00 PM Vigil Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, December 8 — 8 AM, 12:15 PM, and 6 PM Masses"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, December 8\n8:00 AM, 12:15 PM, and 6:00 PM Masses"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-john-darien",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, December 8 — 8 AM, 12:15 PM, and 6 PM Masses"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, December 8\n8:00 AM, 12:15 PM, and 6:00 PM Masses"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "993283acf37cc502b247499b94d3575a10aac4dc0dac72887f6f2fdc5d52b812",
+    "differences": []
+  }
+}
