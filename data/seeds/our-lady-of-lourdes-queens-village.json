@@ -1,0 +1,4067 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-lourdes-queens-village",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:56:54Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T19:33:11Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (Our Lady of Lourdes, 92-96 220th St). Weekend, weekday, Confession and 1st/3rd Friday and 2nd/4th Thursday Adoration times agree in the p1 box of all three bulletins and the website; Advent dated Masses (Guadalupe opening Dec 3, Simbang Gabi Dec 15-23) included. Open: whether the parish 'Chapel' (Bethsaida Center, 92-70 220th St) counts as the church (Filipino, Haitian, 2nd-Saturday Exposition, Dec 7-8 evening Masses); the other Guadalupe novena nights; Reconciliation Monday's misprinted date; the website-only Thursday 7 PM Spanish Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+      "fetched_at": "2026-11-29T17:56:54Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7c2dff3066ea1f9f4cec795e58da1c581b050f7343ca63ddcb22ceb60a9825ff",
+      "fetched_at": "2026-11-24T00:15:56Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "14910ed86dacc1f897c09951abab5b2a73036bfa5662b5bede1363e18396d405",
+      "fetched_at": "2026-11-15T16:55:53Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+      "bulletins": [
+        "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+        "7c2dff3066ea1f9f4cec795e58da1c581b050f7343ca63ddcb22ceb60a9825ff",
+        "14910ed86dacc1f897c09951abab5b2a73036bfa5662b5bede1363e18396d405"
+      ],
+      "cached": false,
+      "cost_usd": 0.013463,
+      "at": "2026-12-03T19:38:21.487223+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Sunday Masses Main Church Saturday - 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Sunday Masses Main Church Saturday - 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Sunday Masses Main Church Saturday - 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5 ... 5:00 p.m. Purgatorial Society"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday – 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Sunday - 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Sunday - 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Sunday - 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday – 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Sunday - 9:00 AM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Sunday - 9:00 AM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Sunday - 9:00 AM Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 AM Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Sunday - 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Sunday - 11:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Sunday - 11:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “SUNDAY 9:00 A.M. IN SPANISH AND 11:30 A.M. IN ENGLISH.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "7:30 a.m. intentions Mon Nov 30 - Fri Dec 4"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "7:30 a.m. intentions Mon Nov 30 - Fri Dec 4"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "7:30 a.m. intentions Mon Nov 30 - Fri Dec 4"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "7:30 a.m. intentions Mon Nov 30 - Fri Dec 4"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "7:30 a.m. intentions Mon Nov 30 - Fri Dec 4"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "9:00 a.m. intentions Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "9:00 a.m. intentions Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "9:00 a.m. intentions Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "9:00 a.m. intentions Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "9:00 a.m. intentions Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "9:00 a.m. intentions Mon Nov 30 - Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "last"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Portuguese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Portuguese Mass - Last Saturday of the Month at 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Portuguese Mass - Last Saturday of the Month at 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Portuguese Mass - Last Saturday of the Month at 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 2,
+          "said": "SATURDAY, NOVEMBER 28 ... 7:00 p.m. Portuguese Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Portuguese Mass – Last Saturday of the Month at 7:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; no chapel is named for it, and the Nov 28 intentions list it without '(Chapel)'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Sacred Heart Mass and Novena"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 5,
+          "said": "On Friday, December 4, and every First Friday there will be Eucharistic Adoration after the 9:00 A.M. Mass until 7:00 P.M. There will be a Mass and Novena at 7:30 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 5,
+          "said": "FIRST FRIDAY DEVOTION ... Mass and Novena at 7:30 P.M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “On Friday, December 4, and every First Friday there will be Eucharistic Adoration after the 9:00 A.M. Mass until 7:00 P.M. There will be a Mass and Novena at 7:30 P.M.”"
+        }
+      ],
+      "rationale": "R1; POLICY Weekly or dated rule 2: 'every First Friday' makes it a first-week weekly slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first",
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "ADORATION 1st & 3rd Friday after the 9:00 AM Mass until 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "ADORATION 1st & 3rd Friday after the 9:00 AM Mass until 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "ADORATION 1st & 3rd Friday after the 9:00 AM Mass until 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 9,
+          "said": "Exposición del Santísimo Sacramento el primer y tercer viernes y el segundo y cuarto jueves después de la Misa de las 9 en la Iglesia"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladyoflourdesqvny.org/divine-worship/",
+          "said": "1st and 3rd Friday of the month from 9:30AM to 7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1st & 3rd Friday after the 9:00 AM Mass until 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R10: after a weekday 9:00 AM Mass starts 9:30; the website prints 9:30AM to 7:00PM. In the church (p9 'en la Iglesia').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "fourth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "2nd & 4th Thursday after the 9:00 AM Mass until 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "2nd & 4th Thursday after the 9:00 AM Mass until 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "2nd & 4th Thursday after the 9:00 AM Mass until 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 9,
+          "said": "el segundo y cuarto jueves después de la Misa de las 9 en la Iglesia"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “2nd & 4th Thursday after the 9:00 AM Mass until 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R10: after a weekday 9:00 AM Mass starts 9:30. The website lists only the Fridays; a missing mention is no conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday 3:30PM - 4:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "The Sacrament of Reconciliation will be held every Saturday in December from 3:30 to 4:30"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladyoflourdesqvny.org/sacrament-schedule/",
+          "said": "3:30 to 4:30 PM – Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 3:30PM - 4:30PM”"
+        }
+      ],
+      "rationale": "R1: Sacraments box p1, Advent notice p8 and the website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "08:55",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "CONFESSIONS: Tuesday and Thursday 8:30AM - 8:55AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladyoflourdesqvny.org/sacrament-schedule/",
+          "said": "8:30 to 8:55 AM – Tuesday and Thursday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday and Thursday 8:30AM – 8:55AM”"
+        }
+      ],
+      "rationale": "R1: Sacraments box p1; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "08:55",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "CONFESSIONS: Tuesday and Thursday 8:30AM - 8:55AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.ourladyoflourdesqvny.org/sacrament-schedule/",
+          "said": "8:30 to 8:55 AM – Tuesday and Thursday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday and Thursday 8:30AM – 8:55AM”"
+        }
+      ],
+      "rationale": "R1: Sacraments box p1; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena and Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "THURSDAY, DECEMBER 3, 2026 ... 7:00 p.m. Our Lady of Guadalupe Novena and Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "There will be a Novena each night at 7PM in the Church from December 3 through December 11"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “7:00 p.m. Our Lady of Guadalupe Novena and Mass”"
+        }
+      ],
+      "rationale": "R1, R16: the intentions call the Dec 3 opening a Mass; in the church (p8).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, with Rosary"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "there will be Rosary and Adoration on December 12 at 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 9,
+          "said": "habrá Rosario y Adoración el 12 de diciembre a las 7 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “and there will be Rosary and Adoration on December 12 at 7pm”"
+        }
+      ],
+      "rationale": "R1, R16: dated Adoration on the feast, in the church (the notice places the novena 'in the Church'); no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a novena the bulletin calls Masses, each night at 7:00 PM in the Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a novena the bulletin calls Masses, each night at 7:00 PM in the Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a novena the bulletin calls Masses, each night at 7:00 PM in the Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-18",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a novena the bulletin calls Masses, each night at 7:00 PM in the Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a novena the bulletin calls Masses, each night at 7:00 PM in the Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-20",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a novena the bulletin calls Masses, each night at 7:00 PM in the Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a novena the bulletin calls Masses, each night at 7:00 PM in the Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-22",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a novena the bulletin calls Masses, each night at 7:00 PM in the Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Simbang Gabi"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a novena the bulletin calls Masses, each night at 7:00 PM in the Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "Novena each night at 7PM in the Church from December 3 through December 11"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 5,
+          "said": "On Friday, December 4, and every First Friday ... a Mass and Novena at 7:30 P.M."
+        }
+      ],
+      "rationale": "POLICY What to extract (a novena not called a Mass), as precedent st-matthias-ridgewood s38: Dec 4 already has the 7:30 PM First Friday Mass in the church; a separate 7 PM Mass half an hour before it is unlikely.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-lourdes-queens-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Novena"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "Novena each night at 7PM in the Church from December 3 through December 11"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Tuesday, 7:30 a.m., 9:00 a.m. in the Church and 7:30 p.m. in the Chapel"
+        }
+      ],
+      "rationale": "POLICY What to extract (a novena not called a Mass); the holy day's evening Mass is 7:30 PM, so a 7 PM novena Mass is not printed (as precedent st-matthias-ridgewood s38 for a novena night beside another evening Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "There will be a Novena each night at 7PM in the Church from December 3 through December 11"
+        }
+      ],
+      "rationale": "R30: only the Dec 3 intentions say 'Novena and Mass'; p8/p9 call the other nights a Novena, which POLICY leaves out unless called a Mass. Precedent st-matthias-ridgewood s31 included each night, but there the program box named 'Santa Misa' for every night; nothing here does. Leaning leave out; the Dec 5 intentions list only the 7 PM Filipino Mass (Chapel).",
+      "question": "Add a 7 PM Mass on each remaining Guadalupe novena night (Dec 5-7, 9-11)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe Novena"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "guadalupe"
+    },
+    {
+      "id": "s37",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "There will be a Novena each night at 7PM in the Church from December 3 through December 11"
+        }
+      ],
+      "rationale": "R30: only the Dec 3 intentions say 'Novena and Mass'; p8/p9 call the other nights a Novena, which POLICY leaves out unless called a Mass. Precedent st-matthias-ridgewood s31 included each night, but there the program box named 'Santa Misa' for every night; nothing here does.",
+      "question": "Add a 7 PM Mass on each remaining Guadalupe novena night (Dec 5-7, 9-11)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-06",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe Novena"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "guadalupe"
+    },
+    {
+      "id": "s38",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "There will be a Novena each night at 7PM in the Church from December 3 through December 11"
+        }
+      ],
+      "rationale": "R30: only the Dec 3 intentions say 'Novena and Mass'; the other nights are called a Novena. Dec 7 also has the 7:30 PM holy-day vigil Mass in the Chapel.",
+      "question": "Add a 7 PM Mass on each remaining Guadalupe novena night (Dec 5-7, 9-11)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe Novena"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "guadalupe"
+    },
+    {
+      "id": "s39",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "There will be a Novena each night at 7PM in the Church from December 3 through December 11"
+        }
+      ],
+      "rationale": "R30: only the Dec 3 intentions say 'Novena and Mass'; the other nights are called a Novena, which POLICY leaves out unless called a Mass.",
+      "question": "Add a 7 PM Mass on each remaining Guadalupe novena night (Dec 5-7, 9-11)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-09",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe Novena"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "guadalupe"
+    },
+    {
+      "id": "s40",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "There will be a Novena each night at 7PM in the Church from December 3 through December 11"
+        }
+      ],
+      "rationale": "R30: only the Dec 3 intentions say 'Novena and Mass'; the other nights are called a Novena, which POLICY leaves out unless called a Mass.",
+      "question": "Add a 7 PM Mass on each remaining Guadalupe novena night (Dec 5-7, 9-11)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-10",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe Novena"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "guadalupe"
+    },
+    {
+      "id": "s41",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "There will be a Novena each night at 7PM in the Church from December 3 through December 11"
+        }
+      ],
+      "rationale": "R30: only the Dec 3 intentions say 'Novena and Mass'; the other nights are called a Novena. Precedent st-matthias-ridgewood s39 included its closing-night Mass because its box named 'Santa Misa'; nothing names one here.",
+      "question": "Add a 7 PM Mass on each remaining Guadalupe novena night (Dec 5-7, 9-11)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-11",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe Novena"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "guadalupe"
+    },
+    {
+      "id": "s42",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Filipino Mass - 1st Saturday of the Month at 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Filipino Mass - 1st Saturday of the Month at 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Filipino Mass - 1st Saturday of the Month at 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5 ... 7:00 p.m. Filipino Mass (Chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Filipino Mass – 1st Saturday of the Month at 7:00PM”"
+        }
+      ],
+      "rationale": "R32/R30: the intentions put the Filipino Mass in 'the Chapel'; the only chapel named is the Bethsaida Chapel (p5), and Bethsaida Center is at 92-70 220th St (p9, p8 image), a separate address on the church's block. Leaning include: the parish's own campus a few doors away, and the flyer (p8 image) gives the parish address 92-96 220th Street.",
+      "question": "Count the parish 'Chapel' (Bethsaida Chapel, Bethsaida Center at 92-70 220th St, same block as the church at 92-96) as part of Our Lady of Lourdes?",
+      "options": [
+        {
+          "label": "Include at the church, noting the chapel",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Filipino Mass, Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s43",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Haitian Mass - 3rd Sunday of the Month at 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Haitian Mass - 3rd Sunday of the Month at 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Haitian Mass - 3rd Sunday of the Month at 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 5,
+          "said": "Monthly Mass ... celebrated in French Creole on November 15 and every third Sunday of the month at 5:00pm in the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Haitian Mass – 3rd Sunday of the Month at 5:00PM”"
+        }
+      ],
+      "rationale": "R32/R30: the Haitian Mass is 'in the Chapel'; same chapel question as the Filipino Mass. Leaning include.",
+      "question": "Count the parish 'Chapel' (Bethsaida Chapel, Bethsaida Center at 92-70 220th St, same block as the church at 92-96) as part of Our Lady of Lourdes?",
+      "options": [
+        {
+          "label": "Include at the church, noting the chapel",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "third"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Haitian Mass in French Creole, Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s44",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 5,
+          "said": "Every second Saturday of the month there will be Exposition of the Blessed Sacrament in the Bethsaida Chapel from 6:00 p.m. - 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 5,
+          "said": "Exposition of the Blessed Sacrament in the Bethsaida Chapel from 6:00 p.m. - 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 5,
+          "said": "Exposition of the Blessed Sacrament in the Bethsaida Chapel from 6:00 p.m. - 7:00 p.m."
+        }
+      ],
+      "rationale": "R32/R30: same chapel question; printed in all three bulletins. Leaning include.",
+      "question": "Count the parish 'Chapel' (Bethsaida Chapel, Bethsaida Center at 92-70 220th St, same block as the church at 92-96) as part of Our Lady of Lourdes?",
+      "options": [
+        {
+          "label": "Include at the church, noting the chapel",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "second"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Bethsaida Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s45",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "The Mass schedule in our parish is: Monday, 7:30 Vigil Mass in the Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 10,
+          "said": "lunes, Misa de Vigilia a las 7:30 en la Capilla"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p6 “The Mass schedule in our parish is: Monday, 7:30 Vigil Mass in the Chapel, Tuesday, 7:30 a.m., 9:00 a.m. in the Church and 7:30 p.m. in the Chapel.”"
+        }
+      ],
+      "rationale": "R32/R30: same chapel question; dated holy-day vigil (PM: a vigil, and the website's 'Evening before at 7:30 PM'). Leaning include.",
+      "question": "Count the parish 'Chapel' (Bethsaida Chapel, Bethsaida Center at 92-70 220th St, same block as the church at 92-96) as part of Our Lady of Lourdes?",
+      "options": [
+        {
+          "label": "Include at the church, noting the chapel",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil, Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s46",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 6,
+          "said": "Tuesday, 7:30 a.m., 9:00 a.m. in the Church and 7:30 p.m. in the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p6 “The Mass schedule in our parish is: Monday, 7:30 Vigil Mass in the Chapel, Tuesday, 7:30 a.m., 9:00 a.m. in the Church and 7:30 p.m. in the Chapel.”"
+        }
+      ],
+      "rationale": "R32/R30: same chapel question. The 7:30 and 9:00 AM holy-day Masses are the weekly Tuesday Masses (POLICY rule 7). Leaning include.",
+      "question": "Count the parish 'Chapel' (Bethsaida Chapel, Bethsaida Center at 92-70 220th St, same block as the church at 92-96) as part of Our Lady of Lourdes?",
+      "options": [
+        {
+          "label": "Include at the church, noting the chapel",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s47",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "Advent Reconciliation Monday will be celebrated on Monday, December 16 from 2 p.m. to 4 p.m. and 6 p.m. to 8 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 8,
+          "said": "Monday, December 16 from 2 p.m. to 4 p.m. and 6 p.m. to 8 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 8,
+          "said": "Monday, December 16 from 2 p.m. to 4 p.m. and 6 p.m. to 8 p.m."
+        }
+      ],
+      "rationale": "R31/R28: the weekday and date disagree in all three issues (Dec 16 was a Monday in 2024; text looks carried over; Lessons and Carols is also given as 'Sunday, December 14th', a Monday in 2026). Leaning leave out: a wrong date is worse than none.",
+      "question": "Advent Reconciliation Monday is printed as 'Monday, December 16' (Dec 16, 2026 is a Wednesday). Add it?",
+      "options": [
+        {
+          "label": "Monday Dec 14",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-14",
+            "start_time": "14:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Reconciliation Monday"
+          }
+        },
+        {
+          "label": "Wednesday Dec 16",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-16",
+            "start_time": "14:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Reconciliation Monday"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "reconmonday"
+    },
+    {
+      "id": "s48",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 8,
+          "said": "Advent Reconciliation Monday will be celebrated on Monday, December 16 from 2 p.m. to 4 p.m. and 6 p.m. to 8 p.m."
+        }
+      ],
+      "rationale": "R31/R28: the weekday and date disagree; the evening session of the same notice.",
+      "question": "Advent Reconciliation Monday is printed as 'Monday, December 16' (Dec 16, 2026 is a Wednesday). Add it?",
+      "options": [
+        {
+          "label": "Monday Dec 14",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-14",
+            "start_time": "18:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Reconciliation Monday"
+          }
+        },
+        {
+          "label": "Wednesday Dec 16",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-16",
+            "start_time": "18:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Reconciliation Monday"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "reconmonday"
+    },
+    {
+      "id": "s49",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.ourladyoflourdesqvny.org/divine-worship/",
+          "said": "7:00 PM – Thursdays (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM, Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7c2dff30",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM, Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 1,
+          "said": "Weekday Masses Monday through Friday 7:30 AM, Monday - Saturday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "14910ed8",
+          "page": 2,
+          "said": "THURSDAY, NOVEMBER 19 ... 7:30 a.m. ... 9:00 a.m. (no 7 PM)"
+        }
+      ],
+      "rationale": "R6/R28: the website lists a Thursday 7 PM Spanish Mass; the bulletin's schedule box of all three issues omits it and the Nov 19 intentions list no evening Mass. The Dec 3 7 PM is the Guadalupe novena opening. Leaning leave out: the site looks stale (it names a former religious-education director).",
+      "question": "Add the website's Thursday 7 PM Spanish Mass?",
+      "options": [
+        {
+          "label": "Thursdays 7 PM",
+          "entry": {
+            "church_slug": "our-lady-of-lourdes-queens-village",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s50",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "aab39e74",
+          "page": 10,
+          "said": "La Novena de misas de Navidad comienza el sabado 26 de diciembre"
+        }
+      ],
+      "rationale": "R26: no time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "church_list_issues": [
+    {
+      "church": "Bethsaida Chapel, Bethsaida Center, 92-70 220th Street, Queens Village",
+      "said": "Every second Saturday of the month there will be Exposition of the Blessed Sacrament in the Bethsaida Chapel from 6:00 p.m. - 7:00 p.m.",
+      "bulletin": "aab39e74",
+      "page": 5
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "6964ec8cb2eab43ceae35e7298499f57",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T19:38:21.487223+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "aab39e74f0e45814cace43a0db2b51129fb146b6a62b10769f1e45b728cafc9a",
+        "fetched_at": "2026-11-29T17:56:54Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "7c2dff3066ea1f9f4cec795e58da1c581b050f7343ca63ddcb22ceb60a9825ff",
+        "fetched_at": "2026-11-24T00:15:56Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "14910ed86dacc1f897c09951abab5b2a73036bfa5662b5bede1363e18396d405",
+        "fetched_at": "2026-11-15T16:55:53Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.013463,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday – 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday – 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday – 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 AM Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 AM Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 AM Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "SUNDAY 9:00 A.M. IN SPANISH AND 11:30 A.M. IN ENGLISH."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "SUNDAY 9:00 A.M. IN SPANISH AND 11:30 A.M. IN ENGLISH."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "SUNDAY 9:00 A.M. IN SPANISH AND 11:30 A.M. IN ENGLISH."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday – 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday – 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday – 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Filipino; Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Filipino Mass – 1st Saturday of the Month at 7:00PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "7:00 p.m. Filipino Mass (Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Filipino Mass – 1st Saturday of the Month at 7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Filipino Mass – 1st Saturday of the Month at 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "French Creole; Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Haitian Mass – 3rd Sunday of the Month at 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Haitian Mass – 3rd Sunday of the Month at 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Haitian Mass – 3rd Sunday of the Month at 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "This mass will be celebrated in French Creole on November 15 and every third Sunday of the month at 5:00pm in the Chapel."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "last"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Portuguese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Portuguese Mass – Last Saturday of the Month at 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Portuguese Mass – Last Saturday of the Month at 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "7:00 p.m. Portuguese Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Portuguese Mass – Last Saturday of the Month at 7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "On Friday, December 4, and every First Friday there will be Eucharistic Adoration after the 9:00 A.M. Mass until 7:00 P.M. There will be a Mass and Novena at 7:30 P.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "On Friday, December 4, and every First Friday there will be Eucharistic Adoration after the 9:00 A.M. Mass until 7:00 P.M. There will be a Mass and Novena at 7:30 P.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 3:30PM - 4:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 3:30PM - 4:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 3:30PM - 4:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "08:55",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday and Thursday 8:30AM – 8:55AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday and Thursday 8:30AM – 8:55AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday and Thursday 8:30AM – 8:55AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "08:55",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday and Thursday 8:30AM – 8:55AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday and Thursday 8:30AM – 8:55AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday and Thursday 8:30AM – 8:55AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first",
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1st & 3rd Friday after the 9:00 AM Mass until 7:00 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "On Friday, December 4, and every First Friday there will be Eucharistic Adoration after the 9:00 A.M. Mass until 7:00 P.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1st & 3rd Friday after the 9:00 AM Mass until 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "On Friday, December 4, and every First Friday there will be Eucharistic Adoration after the 9:00 A.M. Mass until 7:00 P.M."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1st & 3rd Friday after the 9:00 AM Mass until 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "fourth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "2nd & 4th Thursday after the 9:00 AM Mass until 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "2nd & 4th Thursday after the 9:00 AM Mass until 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "2nd & 4th Thursday after the 9:00 AM Mass until 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "7:00 p.m. Our Lady of Guadalupe Novena and Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception vigil; Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "The Mass schedule in our parish is: Monday, 7:30 Vigil Mass in the Chapel, Tuesday, 7:30 a.m., 9:00 a.m. in the Church and 7:30 p.m. in the Chapel."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "The Mass schedule in our parish is: Monday, 7:30 Vigil Mass in the Chapel, Tuesday, 7:30 a.m., 9:00 a.m. in the Church and 7:30 p.m. in the Chapel."
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "The Mass schedule in our parish is: Monday, 7:30 Vigil Mass in the Chapel, Tuesday, 7:30 a.m., 9:00 a.m. in the Church and 7:30 p.m. in the Chapel."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "The Mass schedule in our parish is: Monday, 7:30 Vigil Mass in the Chapel, Tuesday, 7:30 a.m., 9:00 a.m. in the Church and 7:30 p.m. in the Chapel."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "The Mass schedule in our parish is: Monday, 7:30 Vigil Mass in the Chapel, Tuesday, 7:30 a.m., 9:00 a.m. in the Church and 7:30 p.m. in the Chapel."
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "The Mass schedule in our parish is: Monday, 7:30 Vigil Mass in the Chapel, Tuesday, 7:30 a.m., 9:00 a.m. in the Church and 7:30 p.m. in the Chapel."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-15",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) December 15 through December 23 at 7:00 p.m. in the Main Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) December 15 through December 23 at 7:00 p.m. in the Main Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) December 15 through December 23 at 7:00 p.m. in the Main Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-18",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) December 15 through December 23 at 7:00 p.m. in the Main Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-19",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) December 15 through December 23 at 7:00 p.m. in the Main Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-20",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) December 15 through December 23 at 7:00 p.m. in the Main Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) December 15 through December 23 at 7:00 p.m. in the Main Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-22",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) December 15 through December 23 at 7:00 p.m. in the Main Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-23",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Simbang Gabi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) beginning December 15 through December 23 at 7:00 p.m. in the Main Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Please join us for the traditional Novena of Masses for Advent (Simbang Gabi) December 15 through December 23 at 7:00 p.m. in the Main Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Advent Reconciliation Monday will be celebrated on Monday, December 16 from 2 p.m. to 4 p.m. and 6 p.m. to 8 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Advent Reconciliation Monday will be celebrated on Monday, December 16 from 2 p.m. to 4 p.m. and 6 p.m. to 8 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Advent Reconciliation Monday will be celebrated on Monday, December 16 from 2 p.m. to 4 p.m. and 6 p.m. to 8 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "18:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Advent Reconciliation Monday will be celebrated on Monday, December 16 from 2 p.m. to 4 p.m. and 6 p.m. to 8 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Advent Reconciliation Monday will be celebrated on Monday, December 16 from 2 p.m. to 4 p.m. and 6 p.m. to 8 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 8,
+            "quote": "Advent Reconciliation Monday will be celebrated on Monday, December 16 from 2 p.m. to 4 p.m. and 6 p.m. to 8 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o39",
+        "entry": {
+          "church_slug": "our-lady-of-lourdes-queens-village",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "With Rosary",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "and there will be Rosary and Adoration on December 12 at 7pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "y habrá Rosario y Adoración el 12 de diciembre a las 7 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 9,
+            "quote": "y habrá Rosario y Adoración el 12 de diciembre a las 7 PM."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "ca73219153adce8fde568026d9524b051f3b411eba63cf5f5b54d8bb8f18a5b6",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o37"
+        ],
+        "slots": [
+          "s47"
+        ],
+        "opinion_said": "confession 2026-12-16 14:00-16:00 @our-lady-of-lourdes-queens-village",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o38"
+        ],
+        "slots": [
+          "s48"
+        ],
+        "opinion_said": "confession 2026-12-16 18:00-20:00 @our-lady-of-lourdes-queens-village",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
