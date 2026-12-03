@@ -1,0 +1,1829 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joseph-danbury",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:58:59Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T04:40:18Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, weekday, Saturday Confession and Monday Holy Hour with Confession agree in all three issues (p1, image-only PDFs); First Friday Adoration 12:30-8 PM from the newest. Open: the Immaculate Conception Masses, which the bulletin announces without times and the parish's website calendar times.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+      "fetched_at": "2026-11-29T17:58:59Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "34397c2cca1c2513e17cc860462ee04d71a9a8dc3868a3f0ac312d53cb6dce11",
+      "fetched_at": "2026-11-24T00:19:39Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "62cb8d293c8980d76b0237c72bc2e0add8199166ef4682ebc6fceaf44b33f6c7",
+      "fetched_at": "2026-11-15T16:58:33Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+      "bulletins": [
+        "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+        "34397c2cca1c2513e17cc860462ee04d71a9a8dc3868a3f0ac312d53cb6dce11",
+        "62cb8d293c8980d76b0237c72bc2e0add8199166ef4682ebc6fceaf44b33f6c7"
+      ],
+      "cached": false,
+      "cost_usd": 0.00291,
+      "at": "2026-12-03T04:43:45.980591+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "SATURDAY ANTICIPATORY MASS – 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "SATURDAY ANTICIPATORY MASS – 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "SATURDAY ANTICIPATORY MASS – 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY ANTICIPATORY MASS – 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues; the intentions list Sat 4:00 PM each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues; the intentions list the same four Sunday Masses each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues; the intentions list the same four Sunday Masses each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues; the intentions list the same four Sunday Masses each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues; the intentions list the same four Sunday Masses each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 2,
+          "said": "Monday, November 30: 12:05 PM ... Friday, December 4: 12:05 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY WEEKDAY – 12:05 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues; the intentions list 12:05 PM Monday to Friday and Saturday at 8:00 AM, so weekday means Mon-Fri (the website says Monday-Friday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 2,
+          "said": "Monday, November 30: 12:05 PM ... Friday, December 4: 12:05 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY WEEKDAY – 12:05 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues; the intentions list 12:05 PM Monday to Friday and Saturday at 8:00 AM, so weekday means Mon-Fri (the website says Monday-Friday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 2,
+          "said": "Monday, November 30: 12:05 PM ... Friday, December 4: 12:05 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY WEEKDAY – 12:05 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues; the intentions list 12:05 PM Monday to Friday and Saturday at 8:00 AM, so weekday means Mon-Fri (the website says Monday-Friday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 2,
+          "said": "Monday, November 30: 12:05 PM ... Friday, December 4: 12:05 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY WEEKDAY – 12:05 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues; the intentions list 12:05 PM Monday to Friday and Saturday at 8:00 AM, so weekday means Mon-Fri (the website says Monday-Friday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:05",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "DAILY WEEKDAY – 12:05 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 2,
+          "said": "Monday, November 30: 12:05 PM ... Friday, December 4: 12:05 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY WEEKDAY – 12:05 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues; the intentions list 12:05 PM Monday to Friday and Saturday at 8:00 AM, so weekday means Mon-Fri (the website says Monday-Friday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "SATURDAY– 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "SATURDAY– 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "SATURDAY– 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY– 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Masses box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Reconciliation box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Reconciliation box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "HOLY HOUR and CONFESSIONS Monday evening 7:00pm—8:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "HOLY HOUR and CONFESSIONS Monday evening 7:00pm—8:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "HOLY HOUR and CONFESSIONS Monday evening 7:00pm—8:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 4,
+          "said": "HOLY HOUR & CONFESSIONS Monday, November 30 7:00-8:00 PM Weekly Monday Holy Hour"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “HOLY HOUR & CONFESSIONS\nMonday, November 30 7:00-8:00 PM\nWeekly Monday Holy Hour”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all three issues and as 'Weekly Monday Holy Hour' on p4; POLICY counts a Holy Hour as Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 1,
+          "said": "HOLY HOUR and CONFESSIONS Monday evening 7:00pm—8:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 1,
+          "said": "HOLY HOUR and CONFESSIONS Monday evening 7:00pm—8:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "62cb8d29",
+          "page": 1,
+          "said": "HOLY HOUR and CONFESSIONS Monday evening 7:00pm—8:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “HOLY HOUR & CONFESSIONS\nMonday, November 30 7:00-8:00 PM\nWeekly Monday Holy Hour”"
+        }
+      ],
+      "rationale": "R1, R10: Confession is offered during the weekly Monday Holy Hour, so it takes the Holy Hour's times with the note During Adoration (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 4,
+          "said": "EUCHARISTIC ADORATION Friday, December 4 12:30-8:00 PM Eucharistic Adoration is held on the First Friday of each month, immediately following the 12:05 PM Mass and ending at 8:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Eucharistic Adoration is held on the First Friday of each month, immediately following the 12:05 PM Mass and ending at 8:00 PM.”"
+        }
+      ],
+      "rationale": "R1: POLICY rule 2, a named first-Friday slot with a clock start of 12:30. R11: the two older issues (weeks of Nov 15 and Nov 22) hold no first Friday, so their silence says nothing. The website calendar's '1pm' on Dec 4 is weaker than the bulletin's printed 12:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Face Devotion"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 4,
+          "said": "HOLY FACE DEVOTION Tuesday, December 1 7:00-8:00 PM Praying the Holy Face Devotion the First Tuesday of each month."
+        }
+      ],
+      "rationale": "R24: a devotion the bulletin does not call Adoration or a Holy Hour.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 2,
+          "said": "For Communion, Confession, and/or Anointing homebound visit, please call the Parish Office"
+        }
+      ],
+      "rationale": "R26: homebound Confession on request has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-danbury",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "34397c2c",
+          "page": 4,
+          "said": "THANKSGIVING DAY MASS Thursday, November 26 9:00 AM"
+        }
+      ],
+      "rationale": "R16: a dated Mass before as_of (Nov 29) is out of seed scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 5,
+          "said": "Please join us on Tuesday, December 8, for the Holy Mass for the Feast of the Immaculate Conception."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjosephdanbury.org/calendar",
+          "said": "7 ... 4pm Immaculate Conception Vigil Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-03T04:43:10Z",
+            "current_because": "The calendar page (read 2026-12-02) lists this week's Dec 2026 days with the bulletin's exact weekly times, the Dec 1 Holy Face Devotion and the Dec 4 Adoration.",
+            "bulletin": "d5f3ee52",
+            "fits_because": "d5f3ee52 p5 names the Dec 8 Immaculate Conception Mass without a time; the calendar gives the times and keeps the usual Monday Holy Hour and 12:05 Mass."
+          }
+        }
+      ],
+      "rationale": "R6/R30: the newest bulletin announces the Dec 8 Mass but prints no time; only the parish's own calendar gives times. Leaning include: unlike st-francis-of-assisi-weston s17 (leave out: no bulletin mention, widget year unknown), here the bulletin names the Mass and the calendar is plainly the current December 2026. Cf. st-mark-stratford s37 (holy-day Masses included, vigil date implied). The calendar's Dec 8 12:05 PM is the weekly Tuesday Mass (POLICY rule 6), so no slot.",
+      "question": "Add the Immaculate Conception Masses (Mon Dec 7 4:00 PM vigil; Tue Dec 8 9:00 AM, 4:15 PM, 7:30 PM) from the website calendar?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-joseph-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "immaculate"
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 5,
+          "said": "Please join us on Tuesday, December 8, for the Holy Mass for the Feast of the Immaculate Conception."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjosephdanbury.org/calendar",
+          "said": "8 9am Immaculate Conception Mass 12:05pm Immaculate Conception Mass 4:15pm Immaculate Conception Mass 7:30pm Immaculate Conception Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-03T04:43:10Z",
+            "current_because": "The calendar page (read 2026-12-02) lists this week's Dec 2026 days with the bulletin's exact weekly times, the Dec 1 Holy Face Devotion and the Dec 4 Adoration.",
+            "bulletin": "d5f3ee52",
+            "fits_because": "d5f3ee52 p5 names the Dec 8 Immaculate Conception Mass without a time; the calendar gives the times and keeps the usual Monday Holy Hour and 12:05 Mass."
+          }
+        }
+      ],
+      "rationale": "R6/R30: the newest bulletin announces the Dec 8 Mass but prints no time; only the parish's own calendar gives times. Leaning include: unlike st-francis-of-assisi-weston s17 (leave out: no bulletin mention, widget year unknown), here the bulletin names the Mass and the calendar is plainly the current December 2026. Cf. st-mark-stratford s37. The calendar's Dec 8 12:05 PM is the weekly Tuesday Mass (POLICY rule 6), so no slot.",
+      "question": "Add the Immaculate Conception Masses (Mon Dec 7 4:00 PM vigil; Tue Dec 8 9:00 AM, 4:15 PM, 7:30 PM) from the website calendar?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-joseph-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "immaculate"
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 5,
+          "said": "Please join us on Tuesday, December 8, for the Holy Mass for the Feast of the Immaculate Conception."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjosephdanbury.org/calendar",
+          "said": "8 9am Immaculate Conception Mass 12:05pm Immaculate Conception Mass 4:15pm Immaculate Conception Mass 7:30pm Immaculate Conception Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-03T04:43:10Z",
+            "current_because": "The calendar page (read 2026-12-02) lists this week's Dec 2026 days with the bulletin's exact weekly times, the Dec 1 Holy Face Devotion and the Dec 4 Adoration.",
+            "bulletin": "d5f3ee52",
+            "fits_because": "d5f3ee52 p5 names the Dec 8 Immaculate Conception Mass without a time; the calendar gives the times and keeps the usual Monday Holy Hour and 12:05 Mass."
+          }
+        }
+      ],
+      "rationale": "R6/R30: the newest bulletin announces the Dec 8 Mass but prints no time; only the parish's own calendar gives times. Leaning include: unlike st-francis-of-assisi-weston s17 (leave out: no bulletin mention, widget year unknown), here the bulletin names the Mass and the calendar is plainly the current December 2026. Cf. st-mark-stratford s37. The calendar's Dec 8 12:05 PM is the weekly Tuesday Mass (POLICY rule 6), so no slot.",
+      "question": "Add the Immaculate Conception Masses (Mon Dec 7 4:00 PM vigil; Tue Dec 8 9:00 AM, 4:15 PM, 7:30 PM) from the website calendar?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-joseph-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "16:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "immaculate"
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d5f3ee52",
+          "page": 5,
+          "said": "Please join us on Tuesday, December 8, for the Holy Mass for the Feast of the Immaculate Conception."
+        },
+        {
+          "source": "website",
+          "url": "https://www.stjosephdanbury.org/calendar",
+          "said": "8 9am Immaculate Conception Mass 12:05pm Immaculate Conception Mass 4:15pm Immaculate Conception Mass 7:30pm Immaculate Conception Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-03T04:43:10Z",
+            "current_because": "The calendar page (read 2026-12-02) lists this week's Dec 2026 days with the bulletin's exact weekly times, the Dec 1 Holy Face Devotion and the Dec 4 Adoration.",
+            "bulletin": "d5f3ee52",
+            "fits_because": "d5f3ee52 p5 names the Dec 8 Immaculate Conception Mass without a time; the calendar gives the times and keeps the usual Monday Holy Hour and 12:05 Mass."
+          }
+        }
+      ],
+      "rationale": "R6/R30: the newest bulletin announces the Dec 8 Mass but prints no time; only the parish's own calendar gives times. Leaning include: unlike st-francis-of-assisi-weston s17 (leave out: no bulletin mention, widget year unknown), here the bulletin names the Mass and the calendar is plainly the current December 2026. Cf. st-mark-stratford s37. The calendar's Dec 8 12:05 PM is the weekly Tuesday Mass (POLICY rule 6), so no slot.",
+      "question": "Add the Immaculate Conception Masses (Mon Dec 7 4:00 PM vigil; Tue Dec 8 9:00 AM, 4:15 PM, 7:30 PM) from the website calendar?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-joseph-danbury",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "immaculate"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "d0d4394d6928be81830371aa594ba9ad",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T04:43:45.980591+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "d5f3ee5211c3cc75e666ab1ac6b532ac4081f5ea9c2268aa196ca58d13a59e94",
+        "fetched_at": "2026-11-29T17:58:59Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "34397c2cca1c2513e17cc860462ee04d71a9a8dc3868a3f0ac312d53cb6dce11",
+        "fetched_at": "2026-11-24T00:19:39Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "62cb8d293c8980d76b0237c72bc2e0add8199166ef4682ebc6fceaf44b33f6c7",
+        "fetched_at": "2026-11-15T16:58:33Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00291,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY ANTICIPATORY MASS – 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY ANTICIPATORY MASS – 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY ANTICIPATORY MASS – 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY–7:30, 9:30, 11:00 AM AND 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:05",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY WEEKDAY – 12:05 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY– 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY– 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY– 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:30 AM - 9:30 AM, 3:00 PM - 3:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "HOLY HOUR & CONFESSIONS\nMonday, November 30 7:00-8:00 PM\nWeekly Monday Holy Hour"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "HOLY HOUR and CONFESSIONS\nMonday evening 7:00pm—8:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "HOLY HOUR and CONFESSIONS\nMonday evening 7:00pm—8:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "HOLY HOUR & CONFESSIONS\nMonday, November 30 7:00-8:00 PM\nWeekly Monday Holy Hour"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "HOLY HOUR and CONFESSIONS\nMonday evening 7:00pm—8:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "HOLY HOUR and CONFESSIONS\nMonday evening 7:00pm—8:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-joseph-danbury",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Eucharistic Adoration is held on the First Friday of each month, immediately following the 12:05 PM Mass and ending at 8:00 PM."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "02c6a4a6091b941d7b8f018ecf141693495991091de651c774d22a9d0d5ebf9e",
+    "differences": []
+  }
+}
