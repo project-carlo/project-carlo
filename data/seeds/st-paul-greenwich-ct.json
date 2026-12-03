@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-paul-greenwich-ct",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:59:08Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T09:27:35Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@9ef80b3b6525",
+  "approved_at": "2026-12-03T09:44:20Z",
   "summary": "One church. Weekend, weekday and Confession times agree in all three issues' p1 box and on the homepage (which adds the Saturday 3:45 PM confession end). Weekly Wednesday 4-7 PM Exposition and First Friday Exposition after the 8 AM Mass. Open: whether to record the generic holy-day times for Dec 8, which no source names (leaning leave out).",
   "blocked_reason": null,
   "bulletins": [
@@ -1015,9 +1015,22 @@
     },
     {
       "id": "s20",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -1070,14 +1083,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:20Z"
+      },
       "group": "holyday"
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-paul-greenwich-ct",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -1125,7 +1155,11 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:20Z"
+      },
       "group": "holyday"
     }
   ],

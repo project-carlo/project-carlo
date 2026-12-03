@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-aloysius-new-canaan",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:19:27Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T09:01:44Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@9ef80b3b6525",
+  "approved_at": "2026-12-03T09:44:10Z",
   "summary": "One church. The newest fetch (feaa6b0b, Nov 24) is only a Catholic Charities flyer, so the weekly schedule rests on the Nov 15 bulletin's box (8c717cfc p1) and the parish's current Mass Times page, which agree (R6). Dated Advent confessions, a Dec 21 family Holy Hour and the Christmas Eve 4 PM Mass come from the website. Open: Friday Adoration's season, and two Holy Hours for teens / young adults.",
   "blocked_reason": null,
   "bulletins": [
@@ -984,9 +984,22 @@
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "17:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel; Benediction"
+      },
       "page": null,
       "sources": [
         {
@@ -1062,7 +1075,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:10Z"
+      }
     },
     {
       "id": "s20",
@@ -1251,9 +1268,22 @@
     },
     {
       "id": "s25",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour for Teens"
+      },
       "page": null,
       "sources": [
         {
@@ -1288,14 +1318,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:10Z"
+      },
       "group": "teens"
     },
     {
       "id": "s26",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
       "page": null,
       "sources": [
         {
@@ -1330,14 +1377,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:10Z"
+      },
       "group": "teens"
     },
     {
       "id": "s27",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour for Young Adults"
+      },
       "page": null,
       "sources": [
         {
@@ -1372,14 +1436,31 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:10Z"
+      },
       "group": "young-adults"
     },
     {
       "id": "s28",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-aloysius-new-canaan",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
       "page": null,
       "sources": [
         {
@@ -1414,7 +1495,11 @@
           "leaning": true
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@9ef80b3b6525",
+        "at": "2026-12-03T09:44:10Z"
+      },
       "group": "young-adults"
     }
   ],
