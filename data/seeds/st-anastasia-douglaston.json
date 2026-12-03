@@ -1,0 +1,1108 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-anastasia-douglaston",
+  "status": "ready",
+  "as_of": "2026-11-29T17:57:31Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T14:43:05Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. All three bulletins (Nov 15-29) print the same Liturgies box: Sat 5 PM vigil, Sun 8/10/12, Mon-Sat 8:30 AM, Saturday Confession 4:00-4:30; the intentions agree. No Adoration is printed; holy-day times are only promised for the Sunday before each feast. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+      "fetched_at": "2026-11-29T17:57:31Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "685c9050a55ba44b2177cf835a6431f08f2753cf339d5b7182a66325802bc768",
+      "fetched_at": "2026-11-24T00:17:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ba7b4b2d392c672febbe97a6437c04a883ed8c2e7611982e840024f828190d82",
+      "fetched_at": "2026-11-15T16:56:36Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+      "bulletins": [
+        "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+        "685c9050a55ba44b2177cf835a6431f08f2753cf339d5b7182a66325802bc768",
+        "ba7b4b2d392c672febbe97a6437c04a883ed8c2e7611982e840024f828190d82"
+      ],
+      "cached": false,
+      "cost_usd": 0.006257,
+      "at": "2026-12-03T14:45:30.065861+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Weekend Masses 5:00 p.m. Vigil Mass on Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Weekend Masses 5:00 p.m. Vigil Mass on Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Weekend Masses 5:00 p.m. Vigil Mass on Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “5:00 p.m. Vigil Mass on Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read; the intentions list the 5:00 p.m. Vigil.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00 AM, 10:00 AM and 12 noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read; the p7 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00 AM, 10:00 AM and 12 noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read; the p7 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:00 AM, 10:00 AM and 12 noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read; the p7 intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday at 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read; the p7 intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday at 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read; the p7 intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday at 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read; the p7 intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday at 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read; the p7 intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday at 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read; the p7 intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Weekday Masses Monday thru Saturday at 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday thru Saturday at 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read; the p7 intentions list 8:30 a.m. each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anastasia-douglaston",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Sacrament of Reconciliation Saturdays from 4:00 - 4:30 PM in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "685c9050",
+          "page": 2,
+          "said": "Sacrament of Reconciliation Saturdays from 4:00 - 4:30 PM in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ba7b4b2d",
+          "page": 2,
+          "said": "Sacrament of Reconciliation Saturdays from 4:00 - 4:30 PM in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturdays from 4:00 - 4:30 PM in the Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Liturgies box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Mass schedules for holy days are printed on Sundays before the feasts and solemnities occur."
+        }
+      ],
+      "rationale": "R26: no holy-day times are printed in any bulletin read; the Dec 8 schedule should appear in the Dec 6 issue, which update mode will read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b43bb41",
+          "page": 2,
+          "said": "Miraculous Medal Novena: Mondays after the 8:30 AM Daily Mass; Rosary: Before the Daily Mass Monday - Saturday."
+        }
+      ],
+      "rationale": "R24: a novena and the Rosary are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "6a9c7024c44522829de9339cac95c6df",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T14:45:30.065861+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "8b43bb41e8239f918edb7bf51c3f0736a1cf0df423567f0d5325d916a8980754",
+        "fetched_at": "2026-11-29T17:57:31Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "685c9050a55ba44b2177cf835a6431f08f2753cf339d5b7182a66325802bc768",
+        "fetched_at": "2026-11-24T00:17:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "ba7b4b2d392c672febbe97a6437c04a883ed8c2e7611982e840024f828190d82",
+        "fetched_at": "2026-11-15T16:56:36Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006257,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "5:00 p.m. Vigil Mass on Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "5:00 p.m. Vigil Mass on Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "5:00 p.m. Vigil Mass on Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM, 10:00 AM and 12 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday thru Saturday at 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-anastasia-douglaston",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays from 4:00 - 4:30 PM in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturdays from 4:00 - 4:30 PM in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturdays from 4:00 - 4:30 PM in the Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "559467401ef834a07457e7b5395f7b10b04da021e7328e86f61f72d81c21207e",
+    "differences": []
+  }
+}
