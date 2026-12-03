@@ -1,0 +1,2819 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-stamford",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:59:05Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T08:28:40Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: St. Mary (Sunday Masses; weekday 9 AM in its St. Joseph's Chapel) and St. Benedict/OLOM (Saturday vigils, weekday 7 PM Spanish, Friday Confession, First Saturday 7 AM, new perpetual Adoration Chapel). The three image-only bulletins agree; Dec 7-10 weekday 7 PM Masses move to St. Mary, plus Immaculate Conception and Guadalupe dated Masses. Open: Wednesday 7:00 vs 7:30 PM (intentions), and website-only Adoration at St. Mary.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+      "fetched_at": "2026-11-29T17:59:05Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "20ed2d89ba2ba282abdf94d795575ece6cf76a8ffd6b81de44235828a83e37a1",
+      "fetched_at": "2026-11-24T00:19:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "af1b8ef55497f05461408c959dfca05fa6097e60bcc1576d4d0d5666ec477018",
+      "fetched_at": "2026-11-15T16:58:46Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+      "bulletins": [
+        "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+        "20ed2d89ba2ba282abdf94d795575ece6cf76a8ffd6b81de44235828a83e37a1",
+        "af1b8ef55497f05461408c959dfca05fa6097e60bcc1576d4d0d5666ec477018"
+      ],
+      "cached": false,
+      "cost_usd": 0.004775,
+      "at": "2026-12-03T08:34:36.860125+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the intentions list it every Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues; the intentions list it every Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Joseph's Chapel; English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "website",
+          "url": "https://stmarystfd.org/mass-times",
+          "said": "St. Joseph Chapel Located at St. Mary Church · 566 Elm Street Weekday Masses · Mon–Fri 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p1 box of all three issues; the chapel is in St. Mary Church ('(St. Mary)', and the website says it is located at St. Mary Church), so it belongs to that church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Joseph's Chapel; English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "website",
+          "url": "https://stmarystfd.org/mass-times",
+          "said": "St. Joseph Chapel Located at St. Mary Church · 566 Elm Street Weekday Masses · Mon–Fri 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p1 box of all three issues; the chapel is in St. Mary Church ('(St. Mary)', and the website says it is located at St. Mary Church), so it belongs to that church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Joseph's Chapel; English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "website",
+          "url": "https://stmarystfd.org/mass-times",
+          "said": "St. Joseph Chapel Located at St. Mary Church · 566 Elm Street Weekday Masses · Mon–Fri 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p1 box of all three issues; the chapel is in St. Mary Church ('(St. Mary)', and the website says it is located at St. Mary Church), so it belongs to that church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Joseph's Chapel; English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "website",
+          "url": "https://stmarystfd.org/mass-times",
+          "said": "St. Joseph Chapel Located at St. Mary Church · 566 Elm Street Weekday Masses · Mon–Fri 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p1 box of all three issues; the chapel is in St. Mary Church ('(St. Mary)', and the website says it is located at St. Mary Church), so it belongs to that church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Joseph's Chapel; English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "DAILY MASSES St. Joseph's Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "website",
+          "url": "https://stmarystfd.org/mass-times",
+          "said": "St. Joseph Chapel Located at St. Mary Church · 566 Elm Street Weekday Masses · Mon–Fri 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p1 box of all three issues; the chapel is in St. Mary Church ('(St. Mary)', and the website says it is located at St. Mary Church), so it belongs to that church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues; the intentions list 7:00pm on these days each week. Wednesday is asked separately (the intentions give 7:30).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues; the intentions list 7:00pm on these days each week. Wednesday is asked separately (the intentions give 7:30).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues; the intentions list 7:00pm on these days each week. Wednesday is asked separately (the intentions give 7:30).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues; the intentions list 7:00pm on these days each week. Wednesday is asked separately (the intentions give 7:30).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "St. Benedict/OLOM Monday –Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 3,
+          "said": "Wednesday December 02, 2026 ... 7:30pm: +Edna Boselet, Int. Familia"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 3,
+          "said": "Wednesday November 25, 2026 ... 7:30pm: +Miguel de Jesús Llamas, Int. Familia"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 3,
+          "said": "Wednesday November 18, 2026 ... 7:30pm: +Rigoberto Chamale, Int. Familia"
+        },
+        {
+          "source": "website",
+          "url": "https://stmarystfd.org/mass-times",
+          "said": "Weekday Masses · Mon–Fri 7:00 PM Monday–Friday Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R28, leaning per C1 and precedent st-charles-borromeo-bridgeport s36: the schedule box (all three issues) and the website say Mon-Fri 7:00 PM, but every issue's intentions put Wednesday's evening Mass at 7:30pm while Mon/Tue/Thu/Fri are 7:00pm. Unlike s36, the 7:30 repeats in three consecutive weeks, so it may be real. Lean 7:00: someone arriving at 7:00 for a 7:30 Mass still attends, the reverse misses it. The dated Dec 9 7:00 PM entries (renovation move) follow the notice's 'weekday masses at 7:00 PM'.",
+      "question": "Wednesday evening Spanish Mass at St. Benedict/OLOM: 7:00 PM (schedule box, website) or 7:30 PM (intentions of all three issues)?",
+      "options": [
+        {
+          "label": "Wed 7:00 PM",
+          "entry": {
+            "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Wed 7:30 PM",
+          "entry": {
+            "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "Sacrament of Confession Fridays: 5:00 PM – 6:30 PM (St. Benedict/OLOM.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 1,
+          "said": "Sacrament of Confession Fridays: 5:00 PM – 6:30 PM (St. Benedict/OLOM.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "af1b8ef5",
+          "page": 1,
+          "said": "Sacrament of Confession Fridays: 5:00 PM – 6:30 PM (St. Benedict/OLOM.)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sacrament of Confession Fridays: 5:00 PM – 6:30 PM (St. Benedict/OLOM.) or anytime by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 box of all three issues; the website matches.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 1,
+          "said": "or anytime by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 6,
+          "said": "PRIMER SÁBADO DE MES FIRST SATURDAY OF THE MONTH ... St. Benedict – Our Lady of Monserrate Church 1 St. Benedict Circle ... 7:00 AM Santa Misa en honor a la Santísima Virgen María"
+        },
+        {
+          "source": "website",
+          "url": "https://stmarystfd.org/mass-times",
+          "said": "7:00 AM Bilingual First Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “PRIMER SÁBADO DE MES / FIRST SATURDAY OF THE MONTH BILINGÜE / BILINGUAL 7:00 AM Santa Misa en honor a la Santísima Virgen María / Holy Mass in honor of the Blessed Virgin Mary”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the newest issue's flyer names the first Saturday of the month and the church; the website's St. Benedict schedule lists the same. The 6:00 AM Rosary before it is not recorded (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Perpetual Adoration Chapel",
+        "access": "not_stated",
+        "open_from": null,
+        "open_until": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 6,
+          "said": "Come Spend Time with Jesus! A New Perpetual Adoration Chapel opens in Stamford ... Our Lady of Montserrat Church 1 Saint Benedict Circle, Stamford ... open day and night for all!"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 4,
+          "said": "Candles for the Blessed Sacrament at the Perpetual Adoration Chapel ... $25 for 7 days"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 7,
+          "said": "A New Perpetual Adoration Chapel opens in Stamford ... open day and night for all!"
+        }
+      ],
+      "rationale": "R46: a standing chapel open day and night at the parish's own St. Benedict/OLOM church (address printed, a listed church). The p4 candle flyer sells candles at the chapel now, so it is open. Nothing about access is said, so not-stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Moved to St. Mary Church (sacristy renovation)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 6,
+          "said": "MISAS DE LAS 7:00 PM WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ... ST. MARY CHURCH 566 Elm Street ... due to renovation work in the Sacristy of St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH”"
+        }
+      ],
+      "rationale": "R1, R40, POLICY Weekly or dated: a stated move is a cancellation of the original occurrences plus single events at the new church; dates are after as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Moved to St. Mary Church (sacristy renovation)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 6,
+          "said": "MISAS DE LAS 7:00 PM WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ... ST. MARY CHURCH 566 Elm Street ... due to renovation work in the Sacristy of St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH”"
+        }
+      ],
+      "rationale": "R1, R40, POLICY Weekly or dated: a stated move is a cancellation of the original occurrences plus single events at the new church; dates are after as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Moved to St. Mary Church (sacristy renovation)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 6,
+          "said": "MISAS DE LAS 7:00 PM WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ... ST. MARY CHURCH 566 Elm Street ... due to renovation work in the Sacristy of St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH”"
+        }
+      ],
+      "rationale": "R1, R40, POLICY Weekly or dated: a stated move is a cancellation of the original occurrences plus single events at the new church; dates are after as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Moved to St. Mary Church (sacristy renovation)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 6,
+          "said": "MISAS DE LAS 7:00 PM WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ... ST. MARY CHURCH 566 Elm Street ... due to renovation work in the Sacristy of St. Benedict Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH”"
+        }
+      ],
+      "rationale": "R1, R40, POLICY Weekly or dated: a stated move is a cancellation of the original occurrences plus single events at the new church; dates are after as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; moved from St. Benedict (sacristy renovation)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 6,
+          "said": "MISAS DE LAS 7:00 PM WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ... ST. MARY CHURCH 566 Elm Street"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 5,
+          "said": "Tuesday December 8th ... St. Mary Church – Stamford ... 7:00 PM Español / Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH”"
+        }
+      ],
+      "rationale": "R1, R40: the moved weekday 7:00 PM Masses, Dec 7-10, at St. Mary Church; the Immaculate Conception flyer also gives Dec 8 7:00 PM Spanish there.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; moved from St. Benedict (sacristy renovation)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 6,
+          "said": "MISAS DE LAS 7:00 PM WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ... ST. MARY CHURCH 566 Elm Street"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 5,
+          "said": "Tuesday December 8th ... St. Mary Church – Stamford ... 7:00 PM Español / Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Martes 8 de Diciembre | Tuesday December 8 Iglesia Santa María – Stamford / St. Mary Church – Stamford 9:00 AM Inglés / English 5:30 PM Inglés / English 7:00 PM Español / Spanish”"
+        }
+      ],
+      "rationale": "R1, R40: the moved weekday 7:00 PM Masses, Dec 7-10, at St. Mary Church; the Immaculate Conception flyer also gives Dec 8 7:00 PM Spanish there.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; moved from St. Benedict (sacristy renovation)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 6,
+          "said": "MISAS DE LAS 7:00 PM WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ... ST. MARY CHURCH 566 Elm Street"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 5,
+          "said": "Tuesday December 8th ... St. Mary Church – Stamford ... 7:00 PM Español / Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH”"
+        }
+      ],
+      "rationale": "R1, R40: the moved weekday 7:00 PM Masses, Dec 7-10, at St. Mary Church; the Immaculate Conception flyer also gives Dec 8 7:00 PM Spanish there.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; moved from St. Benedict (sacristy renovation)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 6,
+          "said": "MISAS DE LAS 7:00 PM WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ... ST. MARY CHURCH 566 Elm Street"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 5,
+          "said": "Tuesday December 8th ... St. Mary Church – Stamford ... 7:00 PM Español / Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH”"
+        }
+      ],
+      "rationale": "R1, R40: the moved weekday 7:00 PM Masses, Dec 7-10, at St. Mary Church; the Immaculate Conception flyer also gives Dec 8 7:00 PM Spanish there.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; English"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 5,
+          "said": "SOLEMNITY of the IMMACULATE CONCEPTION ... Tuesday December 8th St. Mary Church – Stamford 9:00 AM English 5:30 PM English 7:00 PM Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Martes 8 de Diciembre | Tuesday December 8 Iglesia Santa María – Stamford / St. Mary Church – Stamford 9:00 AM Inglés / English 5:30 PM Inglés / English 7:00 PM Español / Spanish”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: holy-day Mass outside the weekly schedule is dated. The 9:00 AM is the weekly Tuesday chapel Mass at St. Mary; the 7:00 PM is the moved weekday Mass recorded above.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe; Mass at 9:00 PM at St. Mary Church"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 5,
+          "said": "Viernes 11 de Diciembre Friday, December 11 ... NO HABRÁ MISA DE 7:00 PM ... THE HOLY MASS AND THE CELEBRATIONS WILL BE AT ST. MARY PARISH. 566 Elm Street"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 5,
+          "said": "Friday, December 11 ... 9:00 PM Santa Misa"
+        }
+      ],
+      "rationale": "R1, R16, R17: the flyer states there will be no 7:00 PM Mass that day (the weekly Friday 7:00 PM is at St. Benedict/OLOM).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-stamford",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "21:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09be2d4b",
+          "page": 5,
+          "said": "Día de la Virgen de Guadalupe ... Friday, December 11 ... 9:00 PM Santa Misa Holy Mass ... THE HOLY MASS AND THE CELEBRATIONS WILL BE AT ST. MARY PARISH. 566 Elm Street, Stamford"
+        },
+        {
+          "source": "agent",
+          "bulletin": "20ed2d89",
+          "page": 5,
+          "said": "Friday, December 11 ... 9:00 PM Santa Misa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Viernes 11 de Diciembre / Friday, December 11 9:00 PM Santa Misa / Holy Mass”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: a feast-day Mass outside the weekly schedule, dated, at St. Mary Church (address printed). The 8:15 PM Rosary and 10:00 PM Mañanitas are not Mass (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmarystfd.org/mass-times",
+          "said": "Eucharistic Adoration Sundays: after the 12:00 PM Mass until 4:30 PM · First Friday: after the 9:00 AM Mass until 10:30 AM, then 8:00 PM until 6:45 AM Saturday"
+        }
+      ],
+      "rationale": "R29, R6, leaning per precedent st-francis-of-assisi-weston s15: website-only. Its Mass and Confession times match the bulletins exactly (incl. First Saturday 7 AM), which supports it; against it, the mass-times page still carries a 'Lent 2026' banner, none of three bulletins mentions this Adoration, and the parish has just opened a perpetual chapel at St. Benedict/OLOM. POLICY Times: after a Sunday Mass is 1 hour after its start (1:00 PM).",
+      "question": "Add the website's Adoration times at St. Mary Church (Sundays after the 12 PM Mass to 4:30 PM; First Friday after the 9 AM Mass to 10:30 AM and 8 PM to 6:45 AM Saturday)? No bulletin mentions them.",
+      "options": [
+        {
+          "label": "Include website times",
+          "entry": {
+            "church_slug": "st-mary-stamford",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "13:00",
+            "end_time": "16:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 12:00 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-adoration"
+    },
+    {
+      "id": "s34",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmarystfd.org/mass-times",
+          "said": "First Friday: after the 9:00 AM Mass until 10:30 AM, then 8:00 PM until 6:45 AM Saturday"
+        }
+      ],
+      "rationale": "R29, R6, leaning per precedent st-francis-of-assisi-weston s15: website-only; see the Sunday slot. POLICY Times: after a weekday Mass is 30 minutes after its start (9:30 AM).",
+      "question": "Add the website's Adoration times at St. Mary Church (Sundays after the 12 PM Mass to 4:30 PM; First Friday after the 9 AM Mass to 10:30 AM and 8 PM to 6:45 AM Saturday)? No bulletin mentions them.",
+      "options": [
+        {
+          "label": "Include website times",
+          "entry": {
+            "church_slug": "st-mary-stamford",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "10:30",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-adoration"
+    },
+    {
+      "id": "s35",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmarystfd.org/mass-times",
+          "said": "First Friday: after the 9:00 AM Mass until 10:30 AM, then 8:00 PM until 6:45 AM Saturday"
+        }
+      ],
+      "rationale": "R29, R6, leaning per precedent st-francis-of-assisi-weston s15: website-only; see the Sunday slot. The overnight part runs past midnight; the entry ends at 11:59 PM with a note, since the Saturday morning hours are not on a first Saturday in every month (R33).",
+      "question": "Add the website's Adoration times at St. Mary Church (Sundays after the 12 PM Mass to 4:30 PM; First Friday after the 9 AM Mass to 10:30 AM and 8 PM to 6:45 AM Saturday)? No bulletin mentions them.",
+      "options": [
+        {
+          "label": "Include website times",
+          "entry": {
+            "church_slug": "st-mary-stamford",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "20:00",
+            "end_time": "23:59",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Overnight until 6:45 AM Saturday"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-adoration"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "546e0daeec2c1c11273a1a0e8f3ef171",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T08:34:36.860125+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "09be2d4b943f649df1ecd4ea8064496b9fdf7ff1144f2c2ab7e9e55ded3b9a1c",
+        "fetched_at": "2026-11-29T17:59:05Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "20ed2d89ba2ba282abdf94d795575ece6cf76a8ffd6b81de44235828a83e37a1",
+        "fetched_at": "2026-11-24T00:19:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "af1b8ef55497f05461408c959dfca05fa6097e60bcc1576d4d0d5666ec477018",
+        "fetched_at": "2026-11-15T16:58:46Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004775,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY VIGIL St. Benedict/OLOM 4:00 PM (English) 6:00PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "PRIMER SÁBADO DE MES / FIRST SATURDAY OF THE MONTH BILINGÜE / BILINGUAL 7:00 AM Santa Misa en honor a la Santísima Virgen María / Holy Mass in honor of the Blessed Virgin Mary"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY MASSES St. Mary Church Sunday: 8:00 AM (Spanish); 10:00 AM (English); 12:00 PM (Spanish); 5:00 PM (English) & 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; St. Joseph's Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; St. Joseph's Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; St. Joseph's Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; St. Joseph's Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; St. Joseph's Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "DAILY MASSES St. Joseph’s Chapel (St. Mary) Monday-Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Benedict/OLOM Monday —Friday 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sacrament of Confession Fridays: 5:00 PM – 6:30 PM (St. Benedict/OLOM.) or anytime by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sacrament of Confession Fridays: 5:00 PM – 6:30 PM (St. Benedict/OLOM.) or anytime by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sacrament of Confession Fridays: 5:00 PM – 6:30 PM (St. Benedict/OLOM.) or anytime by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; moved from St. Benedict/OLM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Martes 8 de Diciembre | Tuesday December 8 Iglesia Santa María – Stamford / St. Mary Church – Stamford 9:00 AM Inglés / English 5:30 PM Inglés / English 7:00 PM Español / Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Immaculate Conception; moved from St. Benedict/OLM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Martes 8 de Diciembre | Tuesday December 8 Iglesia Santa María – Stamford / St. Mary Church – Stamford 9:00 AM Inglés / English 5:30 PM Inglés / English 7:00 PM Español / Spanish"
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; moved from St. Benedict/OLM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-10",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; moved from St. Benedict/OLM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-mary-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "21:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Viernes 11 de Diciembre / Friday, December 11 9:00 PM Santa Misa / Holy Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Viernes 11 de Diciembre / Friday, December 11 9:00 PM Santa Misa / Holy Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Moved to St. Mary Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Moved to St. Mary Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Moved to St. Mary Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-benedict-our-lady-of-montserrat-stamford",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-10",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Moved to St. Mary Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "WEEKDAY MASSES AT 7:00 PM FROM MONDAY, DECEMBER 7 TO THURSDAY, DECEMBER 10 WILL BE CELEBRATED AT ST. MARY CHURCH"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b1e021da62da106bd7513db6f57d98fecebba563ce1788babd81a207447a1486",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration None None @st-benedict-our-lady-of-montserrat-stamford",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "09be2d4b",
+              "page": 6,
+              "said": "A New Perpetual Adoration Chapel opens in Stamford ... Our Lady of Montserrat Church 1 Saint Benedict Circle, Stamford ... open day and night for all!"
+            }
+          ],
+          "why": "R46: a standing chapel open day and night at the parish's listed St. Benedict/OLOM church (address printed); p4 'Candles for the Blessed Sacrament at the Perpetual Adoration Chapel' sells candles there now, so it is open.",
+          "at": "2026-12-03T08:34:54Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-11 19:00 cancelled @st-benedict-our-lady-of-montserrat-stamford",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "09be2d4b",
+              "page": 5,
+              "said": "Viernes 11 de Diciembre Friday, December 11 ... 9:00 PM Santa Misa ... NO HABRÁ MISA DE 7:00 PM"
+            }
+          ],
+          "why": "R1, R16, R17: the Guadalupe flyer states there is no 7:00 PM Mass on Dec 11; the weekly Friday 7:00 PM Mass is at St. Benedict/OLOM (p1), and the feast Mass is at St. Mary at 9:00 PM.",
+          "at": "2026-12-03T08:34:58Z"
+        }
+      }
+    ]
+  }
+}
