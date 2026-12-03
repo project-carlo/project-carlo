@@ -1,0 +1,1192 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-marguerite-bourgeoys-brookfield",
+  "status": "ready",
+  "as_of": "2026-11-29T17:59:03Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T05:00:55Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The p1 schedule box is identical in all three issues (Sat 4:30 PM vigil; Sun 8:30, 11:00, 5:00 PM; Mon-Fri 8:30 AM; Confession Sat 3:30-4:15 PM), and the Mass intentions agree. Dated: Immaculate Conception 6:30 PM on Dec 8, and a Christmas Eve 4:00 PM Children & Families Mass from the Nov 15 raffle flyer. No Adoration is printed. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+      "fetched_at": "2026-11-29T17:59:03Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7bce12e9ac9c067f5b0fb9c5688c0c41f964a5f4c7b134c904dbe01e4d76d781",
+      "fetched_at": "2026-11-24T00:19:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b9c8baca5a9957a19b95ca7abde52ee6351adcd3d5dd30f74439529ce6d41e1c",
+      "fetched_at": "2026-11-15T16:58:37Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+      "bulletins": [
+        "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+        "7bce12e9ac9c067f5b0fb9c5688c0c41f964a5f4c7b134c904dbe01e4d76d781",
+        "b9c8baca5a9957a19b95ca7abde52ee6351adcd3d5dd30f74439529ce6d41e1c"
+      ],
+      "cached": false,
+      "cost_usd": 0.002632,
+      "at": "2026-12-03T05:03:09.531246+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 4:30 pm Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bce12e9",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 4:30 pm Vigil"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday: 4:30 pm Vigil"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:30 pm Vigil”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins; the intentions list Sat 4:30 each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bce12e9",
+          "page": 1,
+          "said": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 1,
+          "said": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 am; 11 am; 5 pm (no music)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bce12e9",
+          "page": 1,
+          "said": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 1,
+          "said": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 am; 11 am; 5 pm (no music)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "No music"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bce12e9",
+          "page": 1,
+          "said": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 1,
+          "said": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 am; 11 am; 5 pm (no music)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bce12e9",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins; each weekday's intention is at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bce12e9",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins; each weekday's intention is at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bce12e9",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins; each weekday's intention is at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bce12e9",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins; each weekday's intention is at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bce12e9",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 1,
+          "said": "Monday-Friday: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins; each weekday's intention is at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "CONFESSION Saturday: 3:30-4:15 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bce12e9",
+          "page": 1,
+          "said": "CONFESSION Saturday: 3:30-4:15 pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 1,
+          "said": "CONFESSION Saturday: 3:30-4:15 pm or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:30-4:15 pm or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins; the newest also lists 'Saturday, December 5 3:30-4:15 pm - Confessions'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "CONFESSION ... or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "The Solemnity of the Immaculate Conception ... is celebrated on Tuesday, December 8. Masses will be at 8:30 am and 6:30 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 2,
+          "said": "Tuesday December 8 8:30 am 6:30 pm Holy Day of Obligation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “The Solemnity of the Immaculate Conception of the Blessed Virgin Mary is celebrated on Tuesday, December 8. Masses will be at 8:30 am and 6:30 pm.”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass at a time outside the weekly schedule (POLICY, Weekly or dated rule 7), dated after as_of. The 8:30 am is the weekly Tuesday Mass and gets no slot of its own (rule 6). No vigil Mass is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "ROSARY Saturdays at 4 pm"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7bb6913c",
+          "page": 1,
+          "said": "CHURCH HOURS 8 am-5 pm"
+        }
+      ],
+      "rationale": "R38: the church being open for prayer does not establish an Adoration schedule; no Adoration is printed in any issue.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-marguerite-bourgeoys-brookfield",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve Children & Families Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b9c8baca",
+          "page": 2,
+          "said": "RAFFLE 2 CHRISTMAS EVE at St. Marguerite Bourgeoys RESERVED FRONT PEW SEATING at the 4:00pm Children & Families Mass Christmas Eve, Dec 24, 2026"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b9c8baca5a9957a19b95ca7abde52ee6351adcd3d5dd30f74439529ce6d41e1c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “CHRISTMAS EVE at St. Marguerite RESERVED FRONT PEW SEATING at the 4:00pm Mass”"
+        }
+      ],
+      "rationale": "R19, R16: the Nov 15 issue's golf-raffle image (p2, a prize of reserved pews) states a 4:00 PM Children & Families Mass at St. Marguerite Bourgeoys on Christmas Eve, Dec 24, 2026, after as_of; nothing newer contradicts it. POLICY treats a Mass 'with' children and families as open. The newer issues print no Christmas schedule yet, and the other Christmas Masses are left to update mode.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "5d76f49f7fa850725ef977c51b6de64c",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T05:03:09.531246+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7bb6913c594ddbe0bb4e651c4458fb7f3b43ae11594eb3dcac69f17e6db97e05",
+        "fetched_at": "2026-11-29T17:59:03Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "7bce12e9ac9c067f5b0fb9c5688c0c41f964a5f4c7b134c904dbe01e4d76d781",
+        "fetched_at": "2026-11-24T00:19:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "b9c8baca5a9957a19b95ca7abde52ee6351adcd3d5dd30f74439529ce6d41e1c",
+        "fetched_at": "2026-11-15T16:58:37Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002632,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:30 pm Vigil"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:30 pm Vigil"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:30 pm Vigil"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 am; 11 am; 5 pm (no music)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday-Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:30-4:15 pm or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:30-4:15 pm or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 3:30-4:15 pm or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "The Solemnity of the Immaculate Conception of the Blessed Virgin Mary is celebrated on Tuesday, December 8. Masses will be at 8:30 am and 6:30 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-marguerite-bourgeoys-brookfield",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "CHRISTMAS EVE at St. Marguerite RESERVED FRONT PEW SEATING at the 4:00pm Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "565c591160a98ef40fa82fcfcbaa0103a6ae75cfeb5c959ec69d61603e151901",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-24 16:00 @st-marguerite-bourgeoys-brookfield",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      }
+    ]
+  }
+}
