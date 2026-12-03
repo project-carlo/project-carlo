@@ -1,0 +1,2292 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-leo-corona",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:57:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T10:38:00Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (St. Leo the Great). Masses, Saturday confession and the first-Friday and second-Wednesday expositions agree in all three bulletins and on the website. The weekly Thursday 5-7 PM exposition is at Our Lady of Mount Carmel Chapel (unlisted, excluded); only Dec 3's is in the church. Open: which Mass the first-Tuesday exposition follows, and whether the December suspension of the Hora Santa 'A los Pies del Maestro' cancels Dec 9's second-Wednesday exposition.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+      "fetched_at": "2026-11-29T17:57:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "117702a3319ba610b25a5372eb7d33eb1b5c98a8a3d0316f2185e42f58051283",
+      "fetched_at": "2026-11-24T00:17:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "876b7f1dc383fa70e338898d6c01adc9d688c58b7315ee90da0349fad25ac28e",
+      "fetched_at": "2026-11-15T16:57:10Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+      "bulletins": [
+        "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+        "117702a3319ba610b25a5372eb7d33eb1b5c98a8a3d0316f2185e42f58051283",
+        "876b7f1dc383fa70e338898d6c01adc9d688c58b7315ee90da0349fad25ac28e"
+      ],
+      "cached": false,
+      "cost_usd": 0.004353,
+      "at": "2026-12-03T10:41:37.731531+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Saturday / Sábado 5:30 PM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Saturday / Sábado 5:30 PM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Saturday / Sábado 5:30 PM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:30 PM - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read; the intentions list it each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Saturday / Sábado 7:30 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Saturday / Sábado 7:30 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Saturday / Sábado 7:30 PM - Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:30 PM - Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 AM - Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30 AM - Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 AM - Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Sunday / Domingo 7:00 AM - Español 8:30 AM - Español 11:30 AM - Español 1:00 PM - Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:00 PM - Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Sunday / Domingo 10:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Sunday / Domingo 10:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Sunday / Domingo 10:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 AM - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: 9:00 AM - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 9:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: 9:00 AM - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 9:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: 9:00 AM - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 9:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: 9:00 AM - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 9:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: 9:00 AM - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 9:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Daily Mass / Misa Cotidiana Mon - Sat: 9:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon - Sat: 9:00 AM - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 9:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Tuesday: 7:30 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Tuesday: 7:30 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Tuesday: 7:30 PM - Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday: 7:30 PM - Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list it each Tuesday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 2,
+          "said": "Reconciliation / Reconciliacion Saturday / Sábado: 12:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 2,
+          "said": "Reconciliation / Reconciliacion Saturday / Sábado: 12:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 2,
+          "said": "Reconciliation / Reconciliacion Saturday / Sábado: 12:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday / Sábado: 12:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the sacramental information of all three bulletins; no end time is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 2,
+          "said": "or if a priest is available at the rectory office"
+        }
+      ],
+      "rationale": "R26: confession when a priest is available has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English; Holy Hour of Reparation, before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "First Friday: 8:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "First Friday: 8:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "First Friday: 8:00 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 7,
+          "said": "This Friday, we will have the Exposition of the Blessed Sacrament & the Holy Hour of Reparation at 8:00 AM for the First Friday devotion to the Sacred Heart. Mass will follow at 9:00 AM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday: 8:00 AM - English”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named First Friday exposition in the box of all three bulletins; it runs until the 9:00 AM Mass with no end of its own (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; before the 7:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Primer Viernes: 6:30 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Primer Viernes: 6:30 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Primer Viernes: 6:30 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 7,
+          "said": "Este viernes, 4 de diciembre, tendremos la exposición del Santísimo Sacramento a las 6:30 PM y en seguida la misa en honor al Sagrado Corazón de Jesús a las 7:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Primer Viernes: 6:30 PM - Español”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named First Friday exposition in the box of all three bulletins; no end time of its own (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; First Friday, Sacred Heart"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 7,
+          "said": "Este viernes, 4 de diciembre, ... la misa en honor al Sagrado Corazón de Jesús a las 7:30 PM en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 6,
+          "said": "Friday, December 4, 2026 ... 7:30 PM – Por el Alma Ignacio González Limón"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Este viernes, 4 de diciembre, tendremos la exposición del Santísimo Sacramento a las 6:30 PM y en seguida la misa en honor al Sagrado Corazón de Jesús a las 7:30 PM en español.”"
+        }
+      ],
+      "rationale": "R13, POLICY Weekly or dated rule 3: printed only with its date; the Mass Times box names no First Friday evening Mass, so it is dated (on or after as_of, R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Segundo Miércoles: 7:00 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Segundo Miércoles: 7:00 PM - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Segundo Miércoles: 7:00 PM - Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Segundo Miércoles: 7:00 PM - Español”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named second-Wednesday exposition in the box of all three bulletins and on the website's Adoration Hours.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Mount Carmel Chapel, 103-56 52nd Ave"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Every Thursday/ 5:00 - 7:00 PM Cada Jueves: Chapel / Capilla ... Our Lady of Mount Carmel Chapel 103-56 52nd Avenue"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Every Thursday/ 5:00 - 7:00 PM Cada Jueves: Chapel / Capilla ... Our Lady of Mount Carmel Chapel 103-56 52nd Avenue"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Every Thursday/ 5:00 - 7:00 PM Cada Jueves: Chapel / Capilla ... Our Lady of Mount Carmel Chapel 103-56 52nd Avenue"
+        },
+        {
+          "source": "website",
+          "url": "https://stleo-queens.org/mass-times",
+          "said": "Every Thursday: 5-7:00 pm – Our Lady of Mount Carmel Chapel (103-56 52nd Ave., Corona, NY 11368)"
+        }
+      ],
+      "rationale": "R23: the weekly Thursday exposition is at Our Lady of Mount Carmel Chapel, a separate address the church list lacks. The Dec 3 exception in the church is its own dated slot (R40).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "17:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the church; before the 7:30 PM Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 7,
+          "said": "Este jueves, 3 de diciembre, tendremos Adoración al Santísimo de 5:00 PM a 7:00 PM en la iglesia, seguida de la Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 7,
+          "said": "Exposition will resume the following Thursday, December 3 from 5:00 to 7:00 PM, in the church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Este jueves, 3 de diciembre, tendremos Adoración al Santísimo de 5:00 PM a 7:00 PM en la iglesia”"
+        }
+      ],
+      "rationale": "R40, R16: a dated exception explicitly in the church, after the Thanksgiving cancellation; announced in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Divine Mercy"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 7,
+          "said": "seguida de la Santa Misa en honor al Señor de la Divina Misericordia a las 7:30 PM en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 6,
+          "said": "Thursday, December 3, 2026 ... 7:30 PM – Por el alma de Rafaella Almanzar Gómez"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Este jueves, 3 de diciembre, tendremos Adoración al Santísimo de 5:00 PM a 7:00 PM en la iglesia, seguida de la Santa Misa en honor al Señor de la Divina Misericordia a las 7:30 PM en español.”"
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 3, R16: printed only for this date; no Thursday evening Mass in the box or in the older intentions (Nov 19, Nov 26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual; Vigil of the Immaculate Conception"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 7,
+          "said": "Next Monday, December 7, our parish will celebrate a Bilingual Vigil Mass for the Solemnity of the Immaculate Conception at 7:30 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Next Monday, December 7, our parish will celebrate a Bilingual Vigil Mass for the Solemnity of the Immaculate Conception at 7:30 PM.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holy-day vigil Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-leo-corona",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Latin; Rorate Caeli"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 7,
+          "said": "We invite you to the Rorate Caeli Mass, in honor of the Blessed Virgin Mary, on Saturday, December 19, at 6:30 AM, celebrated in Latin."
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 7,
+          "said": "on Saturday, December 19, at 6:30 AM, celebrated in Latin"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “We invite you to the Rorate Caeli Mass, in honor of the Blessed Virgin Mary, on Saturday, December 19, at 6:30 AM, celebrated in Latin.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated special Mass outside the weekly schedule, open to all.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 7,
+          "said": "la Novena en honor a Nuestra Señora de Guadalupe dará inicio este viernes, 4 de diciembre, a las 6:30 PM. El programa completo ... disponible en la parte posterior de la iglesia"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not a Mass; its program (which may hold Masses) is not in the bulletin or on the website. The st-matthias-ridgewood precedents concern that parish's printed program and don't apply.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Exposition / Exposición del Santisimo: Primer Martes: Despues de la Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "117702a3",
+          "page": 1,
+          "said": "Exposition / Exposición del Santisimo: Primer Martes: Despues de la Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "876b7f1d",
+          "page": 1,
+          "said": "Exposition / Exposición del Santisimo: Primer Martes: Despues de la Misa"
+        },
+        {
+          "source": "website",
+          "url": "https://stleo-queens.org/mass-times",
+          "said": "First Tuesday: After Mass"
+        }
+      ],
+      "rationale": "R30, R10: Tuesday has two Masses (9:00 AM English, 7:30 PM Spanish) and neither source says which. Leaning 8:00 PM: the line is in Spanish like the Spanish evening expositions beside it (Primer Viernes 6:30 PM, Segundo Miércoles 7:00 PM); 30 minutes after a weekday Mass per POLICY.",
+      "question": "First-Tuesday Exposition 'Después de la Misa': after which Tuesday Mass?",
+      "options": [
+        {
+          "label": "First Tuesdays 8:00 PM, after the 7:30 PM Spanish Mass",
+          "entry": {
+            "church_slug": "st-leo-corona",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "20:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish; after the 7:30 PM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Tuesdays 9:30 AM, after the 9:00 AM Mass",
+          "entry": {
+            "church_slug": "st-leo-corona",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "after the 9:00 AM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 7,
+          "said": "La Hora Santa “A los Pies del Maestro” quedará suspendida durante el mes de diciembre y se reanudará en enero."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b838df0e",
+          "page": 1,
+          "said": "Segundo Miércoles: 7:00 PM - Español"
+        }
+      ],
+      "rationale": "R30: the announcement gives no day or time for this Holy Hour. The only Spanish evening exposition that is a standing monthly Holy Hour falling once in December apart from First Friday (which the same issue confirms for Dec 4) is the second-Wednesday 7 PM; the Thursday one is at the unlisted chapel. A wrong time is worse than a missing one, so leaning to cancel Dec 9.",
+      "question": "The Hora Santa 'A los Pies del Maestro' is suspended for December: does that cancel the second-Wednesday 7 PM Exposition on Dec 9?",
+      "options": [
+        {
+          "label": "No cancellation recorded",
+          "entry": null
+        },
+        {
+          "label": "Cancel Dec 9 7 PM Adoration",
+          "entry": {
+            "church_slug": "st-leo-corona",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-09",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Hora Santa suspended in December"
+          },
+          "leaning": true
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "church_list_issues": [
+    {
+      "church": "Our Lady of Mount Carmel Chapel, 103-56 52nd Avenue, Corona",
+      "said": "Every Thursday/ 5:00 - 7:00 PM Cada Jueves: Chapel / Capilla",
+      "bulletin": "b838df0e",
+      "page": 1
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "25c37e08833c516bdf3106e3c4ad3284",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T10:41:37.731531+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "b838df0e262fe3cb55e7037b94cb390115eec8c4f6d2d54c854b6ec851237775",
+        "fetched_at": "2026-11-29T17:57:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "117702a3319ba610b25a5372eb7d33eb1b5c98a8a3d0316f2185e42f58051283",
+        "fetched_at": "2026-11-24T00:17:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "876b7f1dc383fa70e338898d6c01adc9d688c58b7315ee90da0349fad25ac28e",
+        "fetched_at": "2026-11-15T16:57:10Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004353,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday: 7:30 PM - Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday: 7:30 PM - Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday: 7:30 PM - Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon - Sat: 9:00 AM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:30 PM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:30 PM - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5:30 PM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30 PM - Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30 PM - Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:30 PM - Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 AM - Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 AM - Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00 AM - Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30 AM - Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30 AM - Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30 AM - Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 AM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 AM - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00 AM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 AM - Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 AM - Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:30 AM - Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:00 PM - Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:00 PM - Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1:00 PM - Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday / Sábado: 12:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday / Sábado: 12:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday / Sábado: 12:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday: 8:00 AM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday: 8:00 AM - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday: 8:00 AM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Primer Viernes: 6:30 PM - Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Primer Viernes: 6:30 PM - Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Primer Viernes: 6:30 PM - Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Segundo Miércoles: 7:00 PM - Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Segundo Miércoles: 7:00 PM - Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Segundo Miércoles: 7:00 PM - Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Divine Mercy",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Este jueves, 3 de diciembre, tendremos Adoración al Santísimo de 5:00 PM a 7:00 PM en la iglesia, seguida de la Santa Misa en honor al Señor de la Divina Misericordia a las 7:30 PM en español."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Sacred Heart",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Este viernes, 4 de diciembre, tendremos la exposición del Santísimo Sacramento a las 6:30 PM y en seguida la misa en honor al Sagrado Corazón de Jesús a las 7:30 PM en español."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual; Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Next Monday, December 7, our parish will celebrate a Bilingual Vigil Mass for the Solemnity of the Immaculate Conception at 7:30 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-19",
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rorate Caeli; Latin",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "We invite you to the Rorate Caeli Mass, in honor of the Blessed Virgin Mary, on Saturday, December 19, at 6:30 AM, celebrated in Latin."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-leo-corona",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "17:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Este jueves, 3 de diciembre, tendremos Adoración al Santísimo de 5:00 PM a 7:00 PM en la iglesia"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Exposition will resume the following Thursday, December 3 from 5:00 to 7:00 PM, in the church."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "68f6730b88ac9f15ffffbc2263e70615568017713be7570b4b3ffcbc69d4a31d",
+    "differences": []
+  }
+}
