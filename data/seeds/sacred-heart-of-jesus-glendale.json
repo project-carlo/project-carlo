@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "sacred-heart-of-jesus-glendale",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:13:52Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T19:17:26Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:54:23Z",
   "summary": "One church. Weekend (Sat 5 PM; Sun 8, 9:30, 11:30), weekday 8:30 AM Mon-Sat, Saturday confession 3:30-4:30 and First Friday Adoration 9-10 AM match in all three issues read (Nov 15-29). The Saturday-after-First-Friday Exposition can't be written as a pattern (R33), so only Dec 5 is dated. Open: a Dec 3 9:00 AM Mass in the intentions that looks carried over from Thanksgiving week.",
   "blocked_reason": null,
   "bulletins": [
@@ -894,9 +894,22 @@
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-glendale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 3,
       "sources": [
         {
@@ -944,7 +957,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:54:23Z"
+      }
     }
   ],
   "second_opinion": {

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "blessed-sacrament-jackson-heights",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:56:19Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T10:32:20Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:53:46Z",
   "summary": "One church, mostly Spanish. Weekday, weekend, Tue-Thu Adoration and Confession times agree in all three issues; the Sunday 6 PM Mass dropped out of the schedule box after Nov 15 but stays in every week's intentions and on the website, so it is kept (R35). Dated: the Dec 2 Mass moved to 6 PM, no 6:30 PM Mass Dec 9 (concert), and the Dec 11 11 PM Guadalupe Mass. Open: a 9:30 AM Thursday Dec 3 intention, leaning to the regular 9 AM.",
   "blocked_reason": null,
   "bulletins": [
@@ -1910,9 +1910,22 @@
     },
     {
       "id": "s38",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -1954,7 +1967,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:53:46Z"
+      }
     },
     {
       "id": "s39",

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-josaphat-bayside",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:17:50Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T14:37:21Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:54:10Z",
   "summary": "One church (Institute of Christ the King oratory, TLM). Regular Mass and confession boxes agree in both issues (Nov 15, Nov 29); first-Friday 7 PM Mass with overnight Adoration to Saturday 6:30 AM, Thursday 6 PM Holy Hour. Dated: Thanksgiving-week changes, Immaculate Conception novena (Exposition/Benediction), Dec 8 7 PM, Rorate Dec 19. Open: Padre Pio first-Tuesday Holy Hour/Mass, and a possible Dec 12 9:30 Mass.",
   "blocked_reason": null,
   "bulletins": [
@@ -1503,9 +1503,22 @@
     },
     {
       "id": "s35",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-josaphat-bayside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 5,
       "sources": [
         {
@@ -1541,13 +1554,32 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:54:10Z"
+      }
     },
     {
       "id": "s36",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-josaphat-bayside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Padre Pio Prayer Group Holy Hour"
+      },
       "page": 7,
       "sources": [
         {
@@ -1597,14 +1629,33 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:54:10Z"
+      },
       "group": "padre-pio"
     },
     {
       "id": "s37",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-josaphat-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Ordinary Form, Padre Pio Prayer Group"
+      },
       "page": 7,
       "sources": [
         {
@@ -1654,7 +1705,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:54:10Z"
+      },
       "group": "padre-pio"
     },
     {

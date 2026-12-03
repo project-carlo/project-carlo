@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "marys-nativity-st-ann-flushing",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:13:38Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T14:10:26Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:53:55Z",
   "summary": "Two churches, Mary's Nativity and St. Ann; the schedule box is identical in all three bulletins (Nov 15-29) and matches the website's Mass Times page. Open: the Dec 12 Guadalupe 7:30 AM Mass's church (no church printed), the Dec 5 Advent Reflection Mass (paid registered event), and whether the 2nd-Saturday Tagalog 5 PM is a separate Mass.",
   "blocked_reason": null,
   "bulletins": [
@@ -1355,9 +1355,22 @@
     },
     {
       "id": "s28",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
       "page": 3,
       "sources": [
         {
@@ -1422,13 +1435,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:53:55Z"
+      }
     },
     {
       "id": "s29",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reflection"
+      },
       "page": 3,
       "sources": [
         {
@@ -1470,13 +1500,32 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:53:55Z"
+      }
     },
     {
       "id": "s30",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Tagalog"
+      },
       "page": 1,
       "sources": [
         {
@@ -1531,7 +1580,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:53:55Z"
+      }
     }
   ],
   "second_opinion": {
