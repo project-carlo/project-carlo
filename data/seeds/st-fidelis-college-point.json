@@ -1,0 +1,1968 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-fidelis-college-point",
+  "status": "ready",
+  "as_of": "2026-11-29T17:14:26Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T10:41:52Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend (Sat 5 PM; Sun 8:30, 10 Spanish, 12), Mon-Sat 8:30 AM and Saturday 4-4:45 PM Confession agree in all three bulletins; the Spanish box's stale Sunday 9:00 is excluded. Friday 4-7 PM Adoration is kept under R36 (omitted only in the newest). Dated: Dec 3 9:30 Mass, Immaculate Conception (Dec 7 7:30 PM vigil, Dec 8 noon), Dec 12 8 PM Guadalupe Mass, Dec 21 Advent Reconciliation Monday.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+      "fetched_at": "2026-11-29T17:14:26Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4f70de1d7ba693b1890deaf9e3ab17835612fd8151a254acf4669afeb635b664",
+      "fetched_at": "2026-11-24T00:14:13Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "506e9fce24c462f42ece8021645b414c423edb33bed99fd2f77d2e1681d24f22",
+      "fetched_at": "2026-11-15T16:29:44Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+      "bulletins": [
+        "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+        "4f70de1d7ba693b1890deaf9e3ab17835612fd8151a254acf4669afeb635b664",
+        "506e9fce24c462f42ece8021645b414c423edb33bed99fd2f77d2e1681d24f22"
+      ],
+      "cached": false,
+      "cost_usd": 0.003489,
+      "at": "2026-12-03T10:48:03.503935+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "Saturday: 5 p.m. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "Saturday: 5 p.m. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "Saturday: 5 p.m. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "Sábado: 5:00 p.m. (Vigilia de domingo - en inglés)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 2,
+          "said": "Sábado: 5:00 p.m. (Vigilia de domingo - en inglés)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 2,
+          "said": "Sábado: 5:00 p.m. (Vigilia de domingo - en inglés)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 5 p.m. (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the English and Spanish schedule boxes of all three bulletins, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "SUNDAY ... 8:30 a.m. (intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 2,
+          "said": "SUNDAY ... 8:30 a.m. (intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 2,
+          "said": "SUNDAY ... 8:30 a.m. (intentions)"
+        },
+        {
+          "source": "website",
+          "url": "https://stfidelischurch.org/mass-times",
+          "said": "Sunday: 8:30am, 10:00am (Spanish), 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R40: the English schedule box, the intentions of every Sunday in all three bulletins and the p4 attendance table ('Sunday/Domingo 8:30am') give 8:30. The Spanish box on p2 still says 'Domingo: 9:00 a.m.', a stale template line no other source supports; see the excluded 9:00 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "Domingo: 9:00 a.m., 10:00 a.m. (Español), 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 2,
+          "said": "Domingo: 9:00 a.m., 10:00 a.m. (Español), 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 2,
+          "said": "Domingo: 9:00 a.m., 10:00 a.m. (Español), 12:00 p.m."
+        }
+      ],
+      "rationale": "R40: only the Spanish schedule box prints 9:00; the English box, three weeks of intentions and the attendance table all give the same Mass at 8:30, so 9:00 is an outdated template line.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "Sunday: ... 10:00 a.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "Sunday: ... 10:00 a.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "Sunday: ... 10:00 a.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "Domingo: ... 10:00 a.m. (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in both schedule boxes of all three bulletins and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "Sunday: ... 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "Sunday: ... 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "Sunday: ... 12:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in both schedule boxes of all three bulletins and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "En semana: Lunes a Sábado 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the regular schedule in both boxes of all three bulletins; the intentions list 8:30 a.m. on each weekday (Thursday exceptions on Nov 26 and Dec 3 are dated, see those slots).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "En semana: Lunes a Sábado 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the regular schedule in both boxes of all three bulletins; the intentions list 8:30 a.m. on each weekday (Thursday exceptions on Nov 26 and Dec 3 are dated, see those slots).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "En semana: Lunes a Sábado 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the regular schedule in both boxes of all three bulletins; the intentions list 8:30 a.m. on each weekday (Thursday exceptions on Nov 26 and Dec 3 are dated, see those slots).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "En semana: Lunes a Sábado 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the regular schedule in both boxes of all three bulletins; the intentions list 8:30 a.m. on each weekday (Thursday exceptions on Nov 26 and Dec 3 are dated, see those slots).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "En semana: Lunes a Sábado 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the regular schedule in both boxes of all three bulletins; the intentions list 8:30 a.m. on each weekday (Thursday exceptions on Nov 26 and Dec 3 are dated, see those slots).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "Weekdays: Monday - Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "En semana: Lunes a Sábado 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: Monday - Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: the regular schedule in both boxes of all three bulletins; the intentions list 8:30 a.m. on each weekday (Thursday exceptions on Nov 26 and Dec 3 are dated, see those slots).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 1,
+          "said": "RECONCILIATION / CONFESSION: Saturdays: 4:00 - 4:45p.m. in the Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 1,
+          "said": "RECONCILIATION / CONFESSION: Saturdays: 4:00 - 4:45p.m. in the Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 1,
+          "said": "RECONCILIATION / CONFESSION: Saturdays: 4:00 - 4:45p.m. in the Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays: 4:00 - 4:45p.m. in the Church.”"
+        }
+      ],
+      "rationale": "R1: printed in both schedule boxes of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 2,
+          "said": "THURSDAY, December 3rd 9:30 a.m. † Kelley Baxter"
+        }
+      ],
+      "rationale": "R17, R40: the intentions give Thursday Dec 3 a 9:30 a.m. Mass instead of the usual 8:30. No cancellation of the 8:30 is stated, so the weekly slot stays and only the dated 9:30 is recorded. Nov 19 intentions (506e9fce p2) show Thursday at 8:30; the Nov 26 9:30 was the Thanksgiving schedule (4f70de1d p5), so 9:30 is not yet a weekly pattern.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual Vigil, Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 5,
+          "said": "Monday, December 7th, 2026 ... 7:30p.m. Bilingual Vigil"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Monday, December 7th, 2026 8:30a.m. English Mass 7:30p.m. Bilingual Vigil”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day vigil Mass outside the weekly schedule, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 5,
+          "said": "Tuesday, December 8th, 2026 8:30a.m. English Mass 12:00p.m. English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 5,
+          "said": "Tuesday, December 8th, 2026 ... 12:00p.m. English Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Tuesday, December 8th, 2026 8:30a.m. English Mass 12:00p.m. English Mass”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule; the 8:30 Masses on Dec 7 and 8 are the weekly slot (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 5,
+          "said": "Tuesday, December 8th, 2026 ... 7:00p.m. Spanish Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 5,
+          "said": "Monday, December 7th ... 7:30p.m. Bilingual Vigil; Tuesday, December 8th 8:30a.m., 12:00p.m. (no 7 PM)"
+        }
+      ],
+      "rationale": "R40: the newest bulletin reprints the full holy-day Mass schedule in both languages and replaces the Nov 22 issue's Dec 8 7:00 PM Spanish Mass with a Dec 7 7:30 PM bilingual vigil; the newer, complete schedule corrects the older one.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 4,
+          "said": "Celebración a la Virgen de Guadalupe 2026 ... en la Iglesia San Fidelis ... 12 de Diciembre 7:00 p.m: Procesión 8:00 p.m. : Santa Misa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “El grupo Guadalupano les invita a la última novena y a las mañanitas en la Iglesia San Fidelis. 12 de Diciembre 7:00 p.m: Procesión 8:00 p.m. : Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass at St. Fidelis, printed in the newest and both older bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe novena"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 4,
+          "said": "11 de Diciembre 7 p.m: Novena 8:00 p.m: Catequesis 8:30 p.m: Mañanitas"
+        }
+      ],
+      "rationale": "R24: the Dec 11 program is a novena, catechesis and Mañanitas; the bulletin calls none of it a Mass (unlike the st-matthias novena precedent, where a Mass was printed).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "14:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation Monday"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 3,
+          "said": "Advent Reconciliation Monday is on December 21st and the Sacrament will be available at 2:00-4:00 PM and 6:00-9:00 PM in the Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Advent Reconciliation Monday is on December 21st and the Sacrament will be available at 2:00-4:00 PM and 6:00-9:00 PM in the Church.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Confession on or after as_of, with clock times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "18:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation Monday"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 3,
+          "said": "Advent Reconciliation Monday is on December 21st and the Sacrament will be available at 2:00-4:00 PM and 6:00-9:00 PM in the Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Advent Reconciliation Monday is on December 21st and the Sacrament will be available at 2:00-4:00 PM and 6:00-9:00 PM in the Church.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Confession on or after as_of, with clock times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fidelis-college-point",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4f70de1d",
+          "page": 5,
+          "said": "We have Adoration of the Blessed Sacrament every Friday from 4:00pm to 7:00pm in the church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "506e9fce",
+          "page": 5,
+          "said": "We have Adoration of the Blessed Sacrament every Friday from 4:00pm to 7:00pm in the church"
+        },
+        {
+          "source": "website",
+          "url": "https://stfidelischurch.org/mass-times",
+          "said": "Adoration Hours Friday 4:00pm to 7:00pm (except July and August)",
+          "schedule_check": {
+            "checked_at": "2026-12-03T10:47:13Z",
+            "current_because": "Checked 2026-12-03: the page's weekend, weekday and Confession times match the Nov 29 bulletin exactly, including Sunday 8:30 (not the Spanish box's stale 9:00); no old clergy or dated notices.",
+            "bulletin": "fd787a6d",
+            "fits_because": "The Nov 15 and Nov 22 bulletins (p5) print the same Friday 4-7 PM Adoration in the church; the Nov 29 issue omits the box without cancelling it."
+          }
+        }
+      ],
+      "rationale": "R6, R36: Friday 4-7 PM Adoration is printed in the Nov 15 and Nov 22 issues and on the parish's current Mass times page, which adds 'except July and August' (season Sep-Jun). The newest issue only omits the box; the bulletins carry no issue dates, so R36's weekly_omission evidence can't be recorded and the website settles it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-whitestone",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 4,
+          "said": "HOLY TRINITY UPDATES ... Daily Mass: 8:45 A.M. (Monday– Saturday) Saturday: 5:00 P.M. Vigil Sunday: 9:00 A.M., 11:00 A.M. & 6:00 P.M."
+        }
+      ],
+      "rationale": "R22: Holy Trinity, Whitestone is another parish's church; its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-whitestone",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 4,
+          "said": "HOLY TRINITY UPDATES ... Daily Mass: 8:45 A.M. (Monday– Saturday) Saturday: 5:00 P.M. Vigil Sunday: 9:00 A.M., 11:00 A.M. & 6:00 P.M."
+        }
+      ],
+      "rationale": "R22: Holy Trinity, Whitestone is another parish's church; its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-whitestone",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 4,
+          "said": "HOLY TRINITY UPDATES ... Daily Mass: 8:45 A.M. (Monday– Saturday) Saturday: 5:00 P.M. Vigil Sunday: 9:00 A.M., 11:00 A.M. & 6:00 P.M."
+        }
+      ],
+      "rationale": "R22: Holy Trinity, Whitestone is another parish's church; its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-whitestone",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 4,
+          "said": "HOLY TRINITY UPDATES ... Daily Mass: 8:45 A.M. (Monday– Saturday) Saturday: 5:00 P.M. Vigil Sunday: 9:00 A.M., 11:00 A.M. & 6:00 P.M."
+        }
+      ],
+      "rationale": "R22: Holy Trinity, Whitestone is another parish's church; its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-whitestone",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 4,
+          "said": "HOLY TRINITY UPDATES ... Daily Mass: 8:45 A.M. (Monday– Saturday) Saturday: 5:00 P.M. Vigil Sunday: 9:00 A.M., 11:00 A.M. & 6:00 P.M."
+        }
+      ],
+      "rationale": "R22: Holy Trinity, Whitestone is another parish's church; its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-trinity-whitestone",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fd787a6d",
+          "page": 4,
+          "said": "HOLY TRINITY UPDATES ... Daily Mass: 8:45 A.M. (Monday– Saturday) Saturday: 5:00 P.M. Vigil Sunday: 9:00 A.M., 11:00 A.M. & 6:00 P.M."
+        }
+      ],
+      "rationale": "R22: Holy Trinity, Whitestone is another parish's church; its times belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "883d816c04e53c863912ed67c732d9a1",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T10:48:03.503935+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "fd787a6d42c2bf1bb5769127687097dcaff883711cf921ed0b6071592ef5ae7f",
+        "fetched_at": "2026-11-29T17:14:26Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4f70de1d7ba693b1890deaf9e3ab17835612fd8151a254acf4669afeb635b664",
+        "fetched_at": "2026-11-24T00:14:13Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "506e9fce24c462f42ece8021645b414c423edb33bed99fd2f77d2e1681d24f22",
+        "fetched_at": "2026-11-15T16:29:44Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003489,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 5 p.m. (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 5 p.m. (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 5 p.m. (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 a.m., 10:00 a.m. (Spanish), 12:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: Monday - Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays: 4:00 - 4:45p.m. in the Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays: 4:00 - 4:45p.m. in the Church."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays: 4:00 - 4:45p.m. in the Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "We have Adoration of the Blessed Sacrament every Friday from 4:00pm to 7:00pm in the church. *We will not have adoration of the Blessed Sacrament the Friday after Thanksgiving November 27th."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "We have Adoration of the Blessed Sacrament every Friday from 4:00pm to 7:00pm in the church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Monday, December 7th, 2026 8:30a.m. English Mass 7:30p.m. Bilingual Vigil"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Tuesday, December 8th, 2026 8:30a.m. English Mass 12:00p.m. English Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Tuesday, December 8th, 2026 8:30a.m. English Mass 12:00p.m. English Mass 7:00p.m. Spanish Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "El grupo Guadalupano les invita a la última novena y a las mañanitas en la Iglesia San Fidelis. 12 de Diciembre 7:00 p.m: Procesión 8:00 p.m. : Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "El grupo Guadalupano les invita a la última novena y a las mañanitas en la Iglesia San Fidelis. 12 de Diciembre 7:00 p.m: Procesión 8:00 p.m. : Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Advent Reconciliation Monday is on December 21st and the Sacrament will be available at 2:00-4:00 PM and 6:00-9:00 PM in the Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-fidelis-college-point",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "18:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Advent Reconciliation Monday is on December 21st and the Sacrament will be available at 2:00-4:00 PM and 6:00-9:00 PM in the Church."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "f3399effd34a0a3603a6cc4c5748b6dd3679d58a91f133fc142910ef989a695d",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "adoration Fri 16:00-19:00 @st-fidelis-college-point",
+        "seed_said": "adoration Fri 16:00-19:00 @st-fidelis-college-point season=9-6",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-03 09:30 @st-fidelis-college-point",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "fd787a6d",
+              "page": 2,
+              "said": "THURSDAY, December 3rd 9:30 a.m. † Kelley Baxter"
+            }
+          ],
+          "why": "POLICY, Weekly or dated rule 3; R16, R17: the newest issue's intentions print a dated 9:30 a.m. Mass on Thursday Dec 3, after as_of and outside the weekly 8:30. Its intention differs from the Nov 26 Thanksgiving 9:30 line (4f70de1d p2), so it is not a reused template line. Dated times in the intentions are dated entries.",
+          "at": "2026-12-03T10:48:28Z"
+        }
+      }
+    ]
+  }
+}
