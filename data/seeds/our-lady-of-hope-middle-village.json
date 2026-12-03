@@ -1,0 +1,2944 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-hope-middle-village",
+  "status": "ready",
+  "as_of": "2026-11-29T17:13:45Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T19:12:32Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The weekend, weekday (Mon-Sat 8:30, Wed 7 PM), Confession and Friday Adoration times agree in all three image-only bulletins read (Nov 15, 22, 29). Dated entries cover Advent Forty Hours (Nov 30-Dec 4), the Dec 5 Cancer Survivors' Mass, Immaculate Conception, the Rorate Mass, Reconciliation Monday, and Christmas and New Year Masses. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+      "fetched_at": "2026-11-29T17:13:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "024d23ce563011866a1fc902f8b62b377ea2da6c3743788232fcde0115ac92ee",
+      "fetched_at": "2026-11-24T00:13:27Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e9a8498ca19cb9c598f3fa70608d8d047fe7a2755178fd582af6cd26aa5e4d63",
+      "fetched_at": "2026-11-15T16:28:06Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+      "bulletins": [
+        "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+        "024d23ce563011866a1fc902f8b62b377ea2da6c3743788232fcde0115ac92ee",
+        "e9a8498ca19cb9c598f3fa70608d8d047fe7a2755178fd582af6cd26aa5e4d63"
+      ],
+      "cached": false,
+      "cost_usd": 0.004243,
+      "at": "2026-12-03T19:16:11.509025+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "SATURDAY: 5:00 PM (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "Saturday: 5:00 PM (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "Saturday 5:00 PM (Vigil Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY: 5:00 PM (Vigil Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "Sunday: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "Sunday 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "Sunday: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "Sunday 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "Sunday: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "Sunday 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "Sunday: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "Sunday 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read, and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES: Monday - Saturday 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list 8:30 am every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES: Monday - Saturday 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list 8:30 am every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES: Monday - Saturday 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list 8:30 am every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES: Monday - Saturday 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list 8:30 am every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES: Monday - Saturday 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list 8:30 am every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES: Monday - Saturday 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list 8:30 am every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "Wednesday 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "Wednesday 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "Wednesday 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list a Wednesday 7:00 pm Mass each week. The Rosary Altar Society (1st Wed), Holy Name (2nd Wed) and Padre Pio (3rd Wed) Masses at 7:00 PM are this same Mass, so they get no slots of their own (POLICY, Weekly or dated, rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "CONFESSION: Saturdays | 4:00 - 4:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "Saturdays | 4:00 - 4:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "Saturdays | 4:00 - 4:50 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSION: Saturdays | 4:00 - 4:50 PM”"
+        }
+      ],
+      "rationale": "R1: printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "Sundays | 11:00 - 11:50 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "Sundays | 11:00 - 11:50 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 1,
+          "said": "Sundays | 11:00 - 11:50 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays | 11:00 - 11:50 AM”"
+        }
+      ],
+      "rationale": "R1: printed in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 1,
+          "said": "or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "third",
+          "fourth",
+          "fifth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "EUCHARISTIC ADORATION Every Friday except 1st Friday: Exposition of the Blessed Sacrament after the 8:30 morning Mass with Benediction at 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 4,
+          "said": "Eucharistic Adoration Every 2nd, 3rd, 4th, and (when applicable) 5th Friday of the month from 9:00 AM to 12:00 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 2,
+          "said": "Every 2nd, 3rd, 4th, and (when applicable) 5th Friday of the month from 9:00 AM to 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Every Friday except 1st Friday: Exposition of the Blessed Sacrament after the 8:30 morning Mass with Benediction at 12:00 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the newest p2 prints it every week; the older issues give the clock times 9:00 AM to 12:00 PM (matching 30 minutes after the 8:30 weekday Mass, R10) and the weeks. Except the first is written as the weeks that remain.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "ADORE 1st Friday of the month at 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 3,
+          "said": "Every First Friday of the Month Adore Friday December 4 7:00 PM Monthly Evening of Eucharistic Adoration with music and preaching."
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 2,
+          "said": "ADORE 1st Friday of the month at 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e9a8498c",
+          "page": 2,
+          "said": "ADORE 1st Friday of the month at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “ADORE 1st Friday of the month at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Friday evening of Eucharistic Adoration, printed in all three issues; no end time is given, so none is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-30",
+        "start_time": "12:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Forty Hours"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 5,
+          "said": "Advent 40 Hours Eucharistic Adoration at Our Lady of Hope November 30 through December 4 12:00 PM - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 5,
+          "said": "40 Hours Adoration Schedule: Monday, Nov. 30 - Friday, Dec. 4 | 12:00 PM - 8:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “November 30th - December 4th 12:00 PM - 8:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Forty Hours days on or after as_of, at the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "12:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Forty Hours"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 5,
+          "said": "Advent 40 Hours Eucharistic Adoration at Our Lady of Hope November 30 through December 4 12:00 PM - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 5,
+          "said": "40 Hours Adoration Schedule: Monday, Nov. 30 - Friday, Dec. 4 | 12:00 PM - 8:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “November 30th - December 4th 12:00 PM - 8:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Forty Hours days on or after as_of, at the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "12:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Forty Hours"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 5,
+          "said": "Advent 40 Hours Eucharistic Adoration at Our Lady of Hope November 30 through December 4 12:00 PM - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 5,
+          "said": "40 Hours Adoration Schedule: Monday, Nov. 30 - Friday, Dec. 4 | 12:00 PM - 8:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “November 30th - December 4th 12:00 PM - 8:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Forty Hours days on or after as_of, at the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "12:00",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Forty Hours; concludes before the 7:00 PM Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 5,
+          "said": "Wednesday, Dec. 2nd Adoration concludes at 6:45 PM followed by Mass at 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 5,
+          "said": "Adoration concludes at 6:45 PM on Wednesday 12/2; Mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Wednesday, Dec. 2nd Adoration concludes at 6:45 PM followed by Mass at 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: the Wednesday of Forty Hours ends at 6:45 PM, before the weekly 7:00 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "12:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Forty Hours; concludes with Solemn Benediction at 7:45 PM"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 5,
+          "said": "Friday, Dec. 4th 40 hours concludes with Solemn Benediction at 7:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 5,
+          "said": "40 hours concludes with Solemn Benediction at 7:45 PM on Friday, 12/4"
+        }
+      ],
+      "rationale": "R1, R16: the box gives 12:00 PM - 8:00 PM for every day Nov 30-Dec 4, with Benediction at 7:45 PM on Friday; kept at the printed end. The first-Friday 7:00 PM Adore evening that day falls inside it and keeps its weekly slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Cancer Survivors' Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 3,
+          "said": "Cancer Survivors' Mass Saturday, December 5th 12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "024d23ce",
+          "page": 4,
+          "said": "Cancer Survivors' Mass Saturday, December 5th 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Cancer Survivors’ Mass Saturday, December 5th 12:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass outside the weekly schedule, open to all (it invites all to give thanks and pray).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 3,
+          "said": "DECEMBER 8th Solemnity of the IMMACULATE CONCEPTION Masses 7:30 AM 8:30 AM 12:00 PM 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “DECEMBER 8th Solemnity of the Immaculate Conception Masses 7:30 AM 8:30 AM 12:00 PM 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses outside the weekly schedule are dated; the 8:30 AM is the weekly Tuesday Mass and is not duplicated (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 3,
+          "said": "DECEMBER 8th Solemnity of the IMMACULATE CONCEPTION Masses 7:30 AM 8:30 AM 12:00 PM 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “DECEMBER 8th Solemnity of the Immaculate Conception Masses 7:30 AM 8:30 AM 12:00 PM 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses outside the weekly schedule are dated; the 8:30 AM is the weekly Tuesday Mass and is not duplicated (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 3,
+          "said": "DECEMBER 8th Solemnity of the IMMACULATE CONCEPTION Masses 7:30 AM 8:30 AM 12:00 PM 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “DECEMBER 8th Solemnity of the Immaculate Conception Masses 7:30 AM 8:30 AM 12:00 PM 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Masses outside the weekly schedule are dated; the 8:30 AM is the weekly Tuesday Mass and is not duplicated (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rorate Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "December 19th | Rorate Mass @ 6:30 AM (Breakfast will follow)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “December 19th | Rorate Mass @ 6:30 AM (Breakfast will follow)”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "14:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "December 21st | Reconciliation Monday (2:00 to 4:00 & 6:00 to 9:00 PM)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “December 21st | Reconciliation Monday (2:00 to 4:00 & 6:00 to 9:00 PM)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Confession times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "18:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "December 21st | Reconciliation Monday (2:00 to 4:00 & 6:00 to 9:00 PM)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “December 21st | Reconciliation Monday (2:00 to 4:00 & 6:00 to 9:00 PM)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Confession times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "CHRISTMAS MASS SCHEDULE December 24th | Christmas Eve (Thurs) 5:00 PM & 12 MN"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “December 24th | Christmas Eve (Thurs) 5:00 PM & 12 MN”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Eve Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "December 24th | Christmas Eve (Thurs) 5:00 PM & 12 MN"
+        }
+      ],
+      "rationale": "R1, R16: '12 MN' on Christmas Eve is the Midnight Mass, which begins at 12:00 AM on December 25.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "December 25th | Christmas Day (Friday) 8:00 AM | 10:00 AM | 12:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “December 25th | Christmas Day (Fri) 8:00 AM | 10:00 AM | 12:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses. R17: no cancellation of the weekly Friday 8:30 is recorded, since the bulletin states none.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "December 25th | Christmas Day (Friday) 8:00 AM | 10:00 AM | 12:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “December 25th | Christmas Day (Fri) 8:00 AM | 10:00 AM | 12:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses. R17: no cancellation of the weekly Friday 8:30 is recorded, since the bulletin states none.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "December 25th | Christmas Day (Friday) 8:00 AM | 10:00 AM | 12:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “December 25th | Christmas Day (Fri) 8:00 AM | 10:00 AM | 12:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Day Masses. R17: no cancellation of the weekly Friday 8:30 is recorded, since the bulletin states none.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "NEW YEAR MASS SCHEDULE December 31st | New Year's Eve (Thurs) 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “December 31st | New Year's Eve (Thurs) 5:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated vigil Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-hope-middle-village",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c872da6",
+          "page": 2,
+          "said": "January 1 | New Year's Day (Fri) 8:30 AM | 12:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “January 1st | New Year's Day (Fri) 8:30 AM | 12:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass; the 8:30 AM is the weekly Friday Mass and is not duplicated (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "6d3a48f2a09037f279301baccc0fef15",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T19:16:11.509025+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3c872da62bada43df28f51e96107d4c1ac47f9efecad8bb56f86d63f91fe7e75",
+        "fetched_at": "2026-11-29T17:13:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "024d23ce563011866a1fc902f8b62b377ea2da6c3743788232fcde0115ac92ee",
+        "fetched_at": "2026-11-24T00:13:27Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "e9a8498ca19cb9c598f3fa70608d8d047fe7a2755178fd582af6cd26aa5e4d63",
+        "fetched_at": "2026-11-15T16:28:06Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004243,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY: 5:00 PM (Vigil Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 5:00 PM (Vigil Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 5:00 PM (Vigil Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 AM | 10:00 AM 12:00 PM | 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAY MASSES: Monday - Saturday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSION: Saturdays | 4:00 - 4:50 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "CONFESSION: Saturdays | 4:00 - 4:50 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSION: Saturdays | 4:00 - 4:50 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays | 11:00 - 11:50 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sundays | 11:00 - 11:50 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sundays | 11:00 - 11:50 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "third",
+            "fourth",
+            "fifth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Every Friday except 1st Friday: Exposition of the Blessed Sacrament after the 8:30 morning Mass with Benediction at 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Every Friday except 1st Friday: Exposition of the Blessed Sacrament after the 8:30 morning Mass with Benediction at 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Every 2nd, 3rd, 4th, and (when applicable) 5th Friday of the month from 9:00 AM to 12:00 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Every Friday except 1st Friday: Exposition of the Blessed Sacrament after the 8:30 morning Mass with Benediction at 12:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Every 2nd, 3rd, 4th, and (when applicable) 5th Friday of the month from 9:00 AM to 12:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "ADORE 1st Friday of the month at 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "ADORE 1st Friday of the month at 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "ADORE 1st Friday of the month at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Cancer Survivors' Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Cancer Survivors’ Mass Saturday, December 5th 12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Cancer Survivors’ Mass Saturday, December 5th 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "DECEMBER 8th Solemnity of the Immaculate Conception Masses 7:30 AM 8:30 AM 12:00 PM 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "DECEMBER 8th Solemnity of the Immaculate Conception Masses 7:30 AM 8:30 AM 12:00 PM 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "DECEMBER 8th Solemnity of the Immaculate Conception Masses 7:30 AM 8:30 AM 12:00 PM 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-19",
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rorate Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 19th | Rorate Mass @ 6:30 AM (Breakfast will follow)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 24th | Christmas Eve (Thurs) 5:00 PM & 12 MN"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 24th | Christmas Eve (Thurs) 5:00 PM & 12 MN"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 25th | Christmas Day (Fri) 8:00 AM | 10:00 AM | 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 25th | Christmas Day (Fri) 8:00 AM | 10:00 AM | 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 25th | Christmas Day (Fri) 8:00 AM | 10:00 AM | 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 31st | New Year's Eve (Thurs) 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "January 1st | New Year's Day (Fri) 8:30 AM | 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Reconciliation Monday",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 21st | Reconciliation Monday (2:00 to 4:00 & 6:00 to 9:00 PM)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "18:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Reconciliation Monday",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "December 21st | Reconciliation Monday (2:00 to 4:00 & 6:00 to 9:00 PM)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-30",
+          "start_time": "12:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "November 30th - December 4th 12:00 PM - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Monday, Nov. 30 - Friday, Dec. 4 | 12:00 PM - 8:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "12:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "November 30th - December 4th 12:00 PM - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Monday, Nov. 30 - Friday, Dec. 4 | 12:00 PM - 8:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "12:00",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Wednesday, Dec. 2nd Adoration concludes at 6:45 PM followed by Mass at 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Adoration concludes at 6:45 PM on Wednesday 12/2; Mass at 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "12:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "November 30th - December 4th 12:00 PM - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Monday, Nov. 30 - Friday, Dec. 4 | 12:00 PM - 8:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "our-lady-of-hope-middle-village",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "12:00",
+          "end_time": "19:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Friday, Dec. 4th 40 hours concludes with Solemn Benediction at 7:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "40 hours concludes with Solemn Benediction at 7:45 PM on Friday, 12/4"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9cc3583808f81b92b847ca2a05e6130bc47c9259a904c16eb4d67442be4d0b5f",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o23"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-24 00:00 @our-lady-of-hope-middle-village",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "3c872da6",
+              "page": 2,
+              "said": "December 24th | Christmas Eve (Thurs) 5:00 PM & 12 MN"
+            }
+          ],
+          "why": "R1, POLICY Dates: '12 MN' after the 5:00 PM Christmas Eve Mass is the Midnight Mass at the end of Dec 24, i.e. 00:00 on Dec 25 (slot s31). 00:00 on Dec 24 would be the start of Dec 24, before the 5:00 PM Mass, which the bulletin does not mean.",
+          "at": "2026-12-03T19:16:36Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o35"
+        ],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "adoration 2026-12-04 12:00-19:45 @our-lady-of-hope-middle-village",
+        "seed_said": "adoration 2026-12-04 12:00-20:00 @our-lady-of-hope-middle-village",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "3c872da6",
+              "page": 5,
+              "said": "November 30 through December 4 12:00 PM - 8:00 PM ... Friday, Dec. 4th 40 hours concludes with Solemn Benediction at 7:45 PM"
+            }
+          ],
+          "why": "R1, POLICY Times: the box gives 12:00 PM - 8:00 PM for every day Nov 30-Dec 4, Friday included (024d23ce p5: 'Monday, Nov. 30 - Friday, Dec. 4 | 12:00 PM - 8:00 PM'). The 7:45 PM Benediction is the closing rite inside that window, not an earlier end; only Wednesday is printed with an earlier end (6:45 PM).",
+          "at": "2026-12-03T19:16:44Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 00:00 @our-lady-of-hope-middle-village",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "3c872da6",
+              "page": 2,
+              "said": "December 24th | Christmas Eve (Thurs) 5:00 PM & 12 MN"
+            }
+          ],
+          "why": "R1: the Christmas Midnight Mass printed as '12 MN' on Christmas Eve begins at 00:00 on Dec 25. gpt-6-luna has the same Mass dated Dec 24 (d1), which would put it 17 hours before the 5:00 PM Mass.",
+          "at": "2026-12-03T19:16:40Z"
+        }
+      }
+    ]
+  }
+}
