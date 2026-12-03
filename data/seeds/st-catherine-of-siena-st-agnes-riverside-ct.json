@@ -1,0 +1,2308 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-catherine-of-siena-st-agnes-riverside-ct",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:19:28Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T09:17:53Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches; nearly all Masses at St. Catherine (STC). Weekend, weekday 7 AM, Saturday Confession and Wednesday Adoration agree in both issues and the website. Open: the 5:15 PM weekday 'CHAPEL' Mass location (and its Thanksgiving-week cancellations), the Thanksgiving 9 AM Mass's church, the Nov 29 Spanish Mass in Lucey Parish Hall, the Italian Mass time (11:00 vs 11:30), and Dec 8 holy-day Masses from the website.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+      "fetched_at": "2026-11-24T00:19:28Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "57d2b4e735f7b02739c4b68f5961e8474313ccce048c595ff1b5689b2b8f5fb7",
+      "fetched_at": "2026-11-15T16:58:21Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+      "bulletins": [
+        "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+        "57d2b4e735f7b02739c4b68f5961e8474313ccce048c595ff1b5689b2b8f5fb7"
+      ],
+      "cached": false,
+      "cost_usd": 0.003888,
+      "at": "2026-12-03T09:23:51.666972+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "5:00pm Vigil Mass - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "5:00pm Vigil Mass - STC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:00pm Vigil Mass - STC”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "3:30pm Confesssion - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "3:30pm Confesssion - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 2,
+          "said": "Saturday ... Confessions 3:30 to 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 2,
+          "said": "Saturday ... Confessions 3:30 to 4:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stc-sta.org/sacraments/reconciliation",
+          "said": "Confessions are heard every Saturday in the main church from 3:30pm to 4:30pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “3:30pm Confession - STC”"
+        }
+      ],
+      "rationale": "R1: the p1 box gives the 3:30 start at STC; the intentions of every Saturday in both issues and the website give the 4:30 PM end (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "SUNDAY 7:30am Mass - STC / 9:00am Mass - STC / 10:30am Mass STC / 5:00pm Mass - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "SUNDAY 7:30am Mass - STC / 9:00am Mass - STC / 10:30am Mass STC / 5:00pm Mass - STC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:30am Mass - STC”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues and in both issues' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "SUNDAY 7:30am Mass - STC / 9:00am Mass - STC / 10:30am Mass STC / 5:00pm Mass - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "SUNDAY 7:30am Mass - STC / 9:00am Mass - STC / 10:30am Mass STC / 5:00pm Mass - STC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00am Mass - STC”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues and in both issues' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "SUNDAY 7:30am Mass - STC / 9:00am Mass - STC / 10:30am Mass STC / 5:00pm Mass - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "SUNDAY 7:30am Mass - STC / 9:00am Mass - STC / 10:30am Mass STC / 5:00pm Mass - STC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30am Mass STC”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues and in both issues' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "SUNDAY 7:30am Mass - STC / 9:00am Mass - STC / 10:30am Mass STC / 5:00pm Mass - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "SUNDAY 7:30am Mass - STC / 9:00am Mass - STC / 10:30am Mass STC / 5:00pm Mass - STC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:00pm Mass - STC”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues and in both issues' intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "6:30pm Spanish Mass STC - Every Sunday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "6:30pm Spanish Mass STC - Every Sunday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:30pm Spanish Mass STC - Every Sunday”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box; the website gives 6:30 pm (Spanish) in Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "DAILY Monday through Friday 7:00am Daily Mass - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "DAILY Monday through Friday 7:00am Daily Mass - STC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00am Daily Mass - STC”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box and every weekday of both issues' intentions; the website gives 7:00 am in Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "DAILY Monday through Friday 7:00am Daily Mass - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "DAILY Monday through Friday 7:00am Daily Mass - STC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00am Daily Mass - STC”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box and every weekday of both issues' intentions; the website gives 7:00 am in Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "DAILY Monday through Friday 7:00am Daily Mass - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "DAILY Monday through Friday 7:00am Daily Mass - STC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00am Daily Mass - STC”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box and every weekday of both issues' intentions; the website gives 7:00 am in Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "DAILY Monday through Friday 7:00am Daily Mass - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "DAILY Monday through Friday 7:00am Daily Mass - STC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00am Daily Mass - STC”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box and every weekday of both issues' intentions; the website gives 7:00 am in Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "DAILY Monday through Friday 7:00am Daily Mass - STC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "DAILY Monday through Friday 7:00am Daily Mass - STC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00am Daily Mass - STC”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' box and every weekday of both issues' intentions; the website gives 7:00 am in Main Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Wednesdays 7:30 am - 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament Wednesdays 7:30 am - 4:30 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stc-sta.org/ministries/devotions",
+          "said": "The Blessed Sacrament is exposed for prayer in the main church on Wednesdays from 7:30am to 4:30 pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration of the Blessed Sacrament Wednesdays 7:30 am - 4:30 pm”"
+        }
+      ],
+      "rationale": "R1, R6: both issues' box prints the hours without a church; the parish's devotions page places the same hours in the main church (St. Catherine, 4 Riverside Ave).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "5:15pm Daily Mass - CHAPEL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "5:15pm Daily Mass - CHAPEL"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stc-sta.org/about-us/mass-times",
+          "said": "Weekdays 7:00 am in Main Church 5:15 pm in St. Agnes Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “5:15pm Daily Mass - CHAPEL”"
+        }
+      ],
+      "rationale": "R32: the time is clear in both issues, but not the church. The box marks other Masses STC or STA and this one only CHAPEL, and the website sets 'St. Agnes Chapel' against 'Main Church' (the devotions page likewise says 'in the chapel' vs 'in the main church'), which reads like a chapel on the St. Catherine campus. But St. Agnes Church (247 Stanwich Rd) began as a 'chapel seating 150' (website history), so it may be meant. Leaning St. Catherine.",
+      "question": "Where is the weekday 5:15 PM Mass 'CHAPEL' (website: 'St. Agnes Chapel')?",
+      "options": [
+        {
+          "label": "At St. Catherine, St. Agnes Chapel",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "St. Agnes Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "At St. Agnes, Stanwich Road",
+          "entry": {
+            "church_slug": "st-agnes-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s15",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "5:15pm Daily Mass - CHAPEL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "5:15pm Daily Mass - CHAPEL"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stc-sta.org/about-us/mass-times",
+          "said": "Weekdays 7:00 am in Main Church 5:15 pm in St. Agnes Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “5:15pm Daily Mass - CHAPEL”"
+        }
+      ],
+      "rationale": "R32: the time is clear in both issues, but not the church. The box marks other Masses STC or STA and this one only CHAPEL, and the website sets 'St. Agnes Chapel' against 'Main Church' (the devotions page likewise says 'in the chapel' vs 'in the main church'), which reads like a chapel on the St. Catherine campus. But St. Agnes Church (247 Stanwich Rd) began as a 'chapel seating 150' (website history), so it may be meant. Leaning St. Catherine.",
+      "question": "Where is the weekday 5:15 PM Mass 'CHAPEL' (website: 'St. Agnes Chapel')?",
+      "options": [
+        {
+          "label": "At St. Catherine, St. Agnes Chapel",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "St. Agnes Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "At St. Agnes, Stanwich Road",
+          "entry": {
+            "church_slug": "st-agnes-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s16",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "5:15pm Daily Mass - CHAPEL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "5:15pm Daily Mass - CHAPEL"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stc-sta.org/about-us/mass-times",
+          "said": "Weekdays 7:00 am in Main Church 5:15 pm in St. Agnes Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “5:15pm Daily Mass - CHAPEL”"
+        }
+      ],
+      "rationale": "R32: the time is clear in both issues, but not the church. The box marks other Masses STC or STA and this one only CHAPEL, and the website sets 'St. Agnes Chapel' against 'Main Church' (the devotions page likewise says 'in the chapel' vs 'in the main church'), which reads like a chapel on the St. Catherine campus. But St. Agnes Church (247 Stanwich Rd) began as a 'chapel seating 150' (website history), so it may be meant. Leaning St. Catherine.",
+      "question": "Where is the weekday 5:15 PM Mass 'CHAPEL' (website: 'St. Agnes Chapel')?",
+      "options": [
+        {
+          "label": "At St. Catherine, St. Agnes Chapel",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "St. Agnes Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "At St. Agnes, Stanwich Road",
+          "entry": {
+            "church_slug": "st-agnes-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "5:15pm Daily Mass - CHAPEL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "5:15pm Daily Mass - CHAPEL"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stc-sta.org/about-us/mass-times",
+          "said": "Weekdays 7:00 am in Main Church 5:15 pm in St. Agnes Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “5:15pm Daily Mass - CHAPEL”"
+        }
+      ],
+      "rationale": "R32: the time is clear in both issues, but not the church. The box marks other Masses STC or STA and this one only CHAPEL, and the website sets 'St. Agnes Chapel' against 'Main Church' (the devotions page likewise says 'in the chapel' vs 'in the main church'), which reads like a chapel on the St. Catherine campus. But St. Agnes Church (247 Stanwich Rd) began as a 'chapel seating 150' (website history), so it may be meant. Leaning St. Catherine.",
+      "question": "Where is the weekday 5:15 PM Mass 'CHAPEL' (website: 'St. Agnes Chapel')?",
+      "options": [
+        {
+          "label": "At St. Catherine, St. Agnes Chapel",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "St. Agnes Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "At St. Agnes, Stanwich Road",
+          "entry": {
+            "church_slug": "st-agnes-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "5:15pm Daily Mass - CHAPEL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "5:15pm Daily Mass - CHAPEL"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stc-sta.org/about-us/mass-times",
+          "said": "Weekdays 7:00 am in Main Church 5:15 pm in St. Agnes Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “5:15pm Daily Mass - CHAPEL”"
+        }
+      ],
+      "rationale": "R32: the time is clear in both issues, but not the church. The box marks other Masses STC or STA and this one only CHAPEL, and the website sets 'St. Agnes Chapel' against 'Main Church' (the devotions page likewise says 'in the chapel' vs 'in the main church'), which reads like a chapel on the St. Catherine campus. But St. Agnes Church (247 Stanwich Rd) began as a 'chapel seating 150' (website history), so it may be meant. Leaning St. Catherine.",
+      "question": "Where is the weekday 5:15 PM Mass 'CHAPEL' (website: 'St. Agnes Chapel')?",
+      "options": [
+        {
+          "label": "At St. Catherine, St. Agnes Chapel",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "St. Agnes Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "At St. Agnes, Stanwich Road",
+          "entry": {
+            "church_slug": "st-agnes-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 2,
+          "said": "Thursday, November 26 ... 5:15PM Intention: NO MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Thursday, November 26 — 5:15PM NO MASS”"
+        }
+      ],
+      "rationale": "R16, R17: a stated cancellation on or after as_of; only its church is open, and it follows the chapel question (R32). Asked apart from it so the cancellation isn't lost (R27).",
+      "question": "Record the stated 'NO MASS' at the 5:15 PM chapel Mass on Thu Nov 26 and Fri Nov 27?",
+      "options": [
+        {
+          "label": "Cancel at St. Catherine",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Cancel at St. Agnes",
+          "entry": {
+            "church_slug": "st-agnes-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel-cancel"
+    },
+    {
+      "id": "s20",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 2,
+          "said": "Friday, November 27 ... 5:15PM Intention: NO MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Friday, November 27 — 5:15PM NO MASS”"
+        }
+      ],
+      "rationale": "R16, R17: a stated cancellation on or after as_of; only its church is open, and it follows the chapel question (R32). Asked apart from it so the cancellation isn't lost (R27).",
+      "question": "Record the stated 'NO MASS' at the 5:15 PM chapel Mass on Thu Nov 26 and Fri Nov 27?",
+      "options": [
+        {
+          "label": "Cancel at St. Catherine",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-27",
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Cancel at St. Agnes",
+          "entry": {
+            "church_slug": "st-agnes-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-27",
+            "start_time": "17:15",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel-cancel"
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 2,
+          "said": "Thursday, November 26 9:00AM Intention: All Members of the Parish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 6,
+          "said": "Every Thanksgiving at the 9:00 Mass we are invited to bring nonperishable foods"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Thursday, November 26 — 9:00AM Intention: ALL MEMBERS OF THE PARISH”"
+        }
+      ],
+      "rationale": "R32: no church printed. Leaning per precedent st-peter-danbury s28: every Mass in the box but the chapel and the Italian Mass is at STC. The weekly Thu 7:00 AM stays, as no cancellation of it is stated (R17); the 5:15 is cancelled (chapel-cancel).",
+      "question": "Record the Thanksgiving Mass, Thu Nov 26 9:00 AM, and where?",
+      "options": [
+        {
+          "label": "Nov 26 9:00 AM at St. Catherine",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Nov 26 9:00 AM at St. Agnes",
+          "entry": {
+            "church_slug": "st-agnes-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-29",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish Mass moved to 5:00 PM"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 4,
+          "said": "El domingo 29 de noviembre, la Santa Misa en español se celebrará a las 5:00 p. m. en Lucey Parish Hall"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 4,
+          "said": "El domingo 29 de noviembre, la Santa Misa en español se celebrará a las 5:00 p. m. en Lucey Parish Hall"
+        }
+      ],
+      "rationale": "R16, POLICY (Weekly or dated): a stated move of that Sunday's Spanish Mass is a cancellation of the 6:30 PM; the Nov 29 intentions (latest p2) list no 6:30 PM Spanish Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 4,
+          "said": "la Santa Misa en español se celebrará a las 5:00 p. m. en Lucey Parish Hall"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 2,
+          "said": "Sunday, November 29 5:00PM PARISH HALL Celebrant: Fr. Miguel Bernal"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 6,
+          "said": "Sunday, December 13 at 2:30pm ... A festive reception in Lucey Parish Hall will follow the concert ... 4 Riverside Avenue, Riverside CT"
+        }
+      ],
+      "rationale": "POLICY (Churches): a Mass in a hall belongs to the church only if the hall is at it. No address is printed for Lucey Parish Hall, but the concert at 4 Riverside Ave has its reception there and the tree lighting follows in the Piazza at St. Catherine. Leaning per precedents st-catherine-of-siena-trumbull s29 and st-mary-ridgefield s25.",
+      "question": "Record the Nov 29 Spanish Mass at 5:00 PM in Lucey Parish Hall as at St. Catherine?",
+      "options": [
+        {
+          "label": "Nov 29 5:00 PM at St. Catherine, Lucey Parish Hall",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-29",
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish, in Lucey Parish Hall"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 1,
+          "said": "11:00am Italian Mass STA- Every 3rd Sunday of the month"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 1,
+          "said": "11:00am Italian Mass STA- Every 3rd Sunday of the month"
+        },
+        {
+          "source": "agent",
+          "bulletin": "57d2b4e7",
+          "page": 2,
+          "said": "Sunday, November 15 ... 11:30AM Intention: Salvatore Stimna Celebrant: Fr. Miguel Bernal"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “11:00am Italian Mass STA- Every 3rd Sunday of the month”"
+        }
+      ],
+      "rationale": "R28: the p1 box of both issues says 11:00 at STA, but the only third Sunday shown (Nov 15, 57d2b4e7 p2 intentions) lists 11:30 AM, with no church; the website omits the Italian Mass. Leaning 11:00 per precedent st-mary-stamford s17: the stated schedule, and an early arrival still attends.",
+      "question": "Add the third-Sunday Italian Mass at St. Agnes: 11:00 AM (box) or 11:30 AM (intentions)?",
+      "options": [
+        {
+          "label": "Third Sundays 11:00 AM",
+          "entry": {
+            "church_slug": "st-agnes-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "third"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Italian"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Third Sundays 11:30 AM",
+          "entry": {
+            "church_slug": "st-agnes-greenwich-ct",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "third"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Italian"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stc-sta.org/about-us/mass-times",
+          "said": "Holy Days of Obligation 12:10 pm in Main Church 5 pm in Main Church"
+        }
+      ],
+      "rationale": "R30: neither bulletin mentions Dec 8 or holy-day times, and no read source names the date (the website's calendar page shows no events). Leaning per precedents st-francis-of-assisi-weston s17 and st-joseph-shelton s18; unlike st-joseph-brookfield s19, nothing current names the day.",
+      "question": "Add Immaculate Conception (Tue Dec 8) Masses at 12:10 PM and 5:00 PM from the website's standing Holy Days line?",
+      "options": [
+        {
+          "label": "Dec 8 12:10 PM and 5:00 PM",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "s25"
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stc-sta.org/about-us/mass-times",
+          "said": "Holy Days of Obligation 12:10 pm in Main Church 5 pm in Main Church"
+        }
+      ],
+      "rationale": "R30: neither bulletin mentions Dec 8 or holy-day times, and no read source names the date (the website's calendar page shows no events). Leaning per precedents st-francis-of-assisi-weston s17 and st-joseph-shelton s18; unlike st-joseph-brookfield s19, nothing current names the day.",
+      "question": "Add Immaculate Conception (Tue Dec 8) Masses at 12:10 PM and 5:00 PM from the website's standing Holy Days line?",
+      "options": [
+        {
+          "label": "Dec 8 12:10 PM and 5:00 PM",
+          "entry": {
+            "church_slug": "st-catherine-of-siena-riverside-ct",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null,
+      "group": "s25"
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-catherine-of-siena-riverside-ct",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, bilingual"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c73112d0",
+          "page": 5,
+          "said": "Bilingual Mass in Honor of Our Lady of Guadalupe ... 12/13/2026 10:30 AM St. Catherine of Siena Church"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: a feast celebrated at the regular Sunday 10:30 AM Mass is not recorded separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0411f69767be31bb97b610040cdf911f",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-03T09:23:51.666972+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c73112d002ce0476ab46ec93e0485f7eb770443b4815e51befc4b746cdcea264",
+        "fetched_at": "2026-11-24T00:19:28Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "57d2b4e735f7b02739c4b68f5961e8474313ccce048c595ff1b5689b2b8f5fb7",
+        "fetched_at": "2026-11-15T16:58:21Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003888,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:00pm Vigil Mass - STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:00pm Vigil Mass - STC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30am Mass - STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30am Mass - STC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00am Mass - STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00am Mass - STC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30am Mass STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30am Mass STC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:00pm Mass - STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:00pm Mass - STC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00am Daily Mass - STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00am Daily Mass - STC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00am Daily Mass - STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00am Daily Mass - STC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00am Daily Mass - STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00am Daily Mass - STC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00am Daily Mass - STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00am Daily Mass - STC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00am Daily Mass - STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00am Daily Mass - STC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:15pm Daily Mass - CHAPEL"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:15pm Daily Mass - CHAPEL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:15pm Daily Mass - CHAPEL"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:15pm Daily Mass - CHAPEL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:15pm Daily Mass - CHAPEL"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:15pm Daily Mass - CHAPEL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:15pm Daily Mass - CHAPEL"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:15pm Daily Mass - CHAPEL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:15pm Daily Mass - CHAPEL"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:15pm Daily Mass - CHAPEL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:30pm Spanish Mass STC - Every Sunday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:30pm Spanish Mass STC - Every Sunday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-agnes-greenwich-ct",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00am Italian Mass STA- Every 3rd Sunday of the month"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00am Italian Mass STA- Every 3rd Sunday of the month"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "3:30pm Confession - STC"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "3:30 to 4:30 PM Confessions"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "3:30pm Confession - STC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "3:30 to 4:30 PM Confessions"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament Wednesdays 7:30 am - 4:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament Wednesdays 7:30 am - 4:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, November 26 — 9:00AM Intention: ALL MEMBERS OF THE PARISH"
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Every Thanksgiving at the 9:00 Mass we are invited to bring nonperishable foods to be blessed before they are sent to New Covenant Center."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, November 26 — 5:15PM NO MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-catherine-of-siena-riverside-ct",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-27",
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, November 27 — 5:15PM NO MASS"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "18a5972d348d99fcd7ea0612e673c030c7189490d2a0470cd7ca52ea5a50b2cc",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-11-29 18:30 cancelled @st-catherine-of-siena-riverside-ct",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "c73112d0",
+              "page": 4,
+              "said": "El domingo 29 de noviembre, la Santa Misa en español se celebrará a las 5:00 p. m. en Lucey Parish Hall, para que todos podamos participar en nuestra celebración de la Bendición del Nacimiento"
+            }
+          ],
+          "why": "POLICY (Weekly or dated: a moved event is a cancellation of the original date and time plus a single event at the new one), R16: the notice moves that Sunday's Spanish Mass from its weekly 6:30 PM to 5:00 PM, and the Nov 29 intentions (c73112d0 p2) list no 6:30 PM Spanish Mass, only '5:00PM PARISH HALL'.",
+          "at": "2026-12-03T09:24:16Z"
+        }
+      }
+    ]
+  }
+}
