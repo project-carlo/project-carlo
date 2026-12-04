@@ -1,0 +1,1123 @@
+{
+  "schema_version": 1,
+  "parish_slug": "sacred-heart-of-jesus-cambria-heights",
+  "status": "ready",
+  "as_of": "2026-11-29T17:57:08Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T00:35:25Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The Mass schedule box (Mon-Fri 9 AM; Sat 5 PM vigil; Sun 8, 10 English, 12:30 Creole) and Saturday 4 PM Confession are identical in all three issues (Nov 15, 22, 29) and match each week's intentions. No Adoration, holy-day or Christmas times are printed yet; no open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+      "fetched_at": "2026-11-29T17:57:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b0753db2ee5c69210151924c4bffd373ee2aaaa2d42ed97780c8d36f4a73a036",
+      "fetched_at": "2026-11-24T00:16:39Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7fcd59fd65ab79cfdc3a619d6cda1624af4bde524261f71028b4ee2a0d6d5347",
+      "fetched_at": "2026-11-15T16:56:15Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+      "bulletins": [
+        "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+        "b0753db2ee5c69210151924c4bffd373ee2aaaa2d42ed97780c8d36f4a73a036",
+        "7fcd59fd65ab79cfdc3a619d6cda1624af4bde524261f71028b4ee2a0d6d5347"
+      ],
+      "cached": false,
+      "cost_usd": 0.001869,
+      "at": "2026-12-04T00:38:02.570090+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; each week's intentions list a 9AM Mass Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; each week's intentions list a 9AM Mass Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; each week's intentions list a 9AM Mass Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; each week's intentions list a 9AM Mass Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 1,
+          "said": "Mass Schedule Monday to Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 4,
+          "said": "intentions list 9AM each weekday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; each week's intentions list a 9AM Mass Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 1,
+          "said": "Saturday (Vigil Mass) 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 1,
+          "said": "Saturday (Vigil Mass) 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 1,
+          "said": "Saturday (Vigil Mass) 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday (Vigil Mass) 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues and in each week's intentions (5PM).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 1,
+          "said": "Sunday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 1,
+          "said": "Sunday 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 1,
+          "said": "Sunday 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 1,
+          "said": "Sunday ... 10:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 1,
+          "said": "Sunday ... 10:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 1,
+          "said": "Sunday ... 10:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 1,
+          "said": "Sunday ... 12:30 pm (Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 1,
+          "said": "Sunday ... 12:30 pm (Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 1,
+          "said": "Sunday ... 12:30 pm (Creole)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30 pm (Creole)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 5,
+          "said": "The Sacrament of Reconciliation is offered on Saturdays at 4:00 PM in church, or by appointment in the rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 5,
+          "said": "The Sacrament of Reconciliation is offered on Saturdays at 4:00 PM in church, or by appointment in the rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fcd59fd",
+          "page": 5,
+          "said": "The Sacrament of Reconciliation is offered on Saturdays at 4:00 PM in church, or by appointment in the rectory."
+        },
+        {
+          "source": "c1",
+          "bulletin": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “The Sacrament of Reconciliation is offered on Saturdays at 4:00 PM in church, or by appointment in the rectory.”"
+        }
+      ],
+      "rationale": "R1: printed in the sacraments box of all three issues; no end time given, so none (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d2839f80",
+          "page": 5,
+          "said": "or by appointment in the rectory"
+        }
+      ],
+      "rationale": "R26: Confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-cambria-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b0753db2",
+          "page": 2,
+          "said": "Thanksgiving Day Mass at 9am"
+        }
+      ],
+      "rationale": "R16: a dated Mass before as_of, at the same hour as the weekday 9 AM Mass anyway; out of the seed's scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "3295402711106570590a09002b8a52ad",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T00:38:02.570090+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "d2839f800fb8dff623b74d7e09bd4c6da8780bf3e6f26d237b51adbdc3cd1f28",
+        "fetched_at": "2026-11-29T17:57:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "b0753db2ee5c69210151924c4bffd373ee2aaaa2d42ed97780c8d36f4a73a036",
+        "fetched_at": "2026-11-24T00:16:39Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "7fcd59fd65ab79cfdc3a619d6cda1624af4bde524261f71028b4ee2a0d6d5347",
+        "fetched_at": "2026-11-15T16:56:15Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001869,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-cambria-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-cambria-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-cambria-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-cambria-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-cambria-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-cambria-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday (Vigil Mass) 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday (Vigil Mass) 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday (Vigil Mass) 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-cambria-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-cambria-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-cambria-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30 pm (Creole)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30 pm (Creole)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:30 pm (Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-cambria-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "The Sacrament of Reconciliation is offered on Saturdays at 4:00 PM in church, or by appointment in the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "The Sacrament of Reconciliation is offered on Saturdays at 4:00 PM in church, or by appointment in the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "The Sacrament of Reconciliation is offered on Saturdays at 4:00 PM in church, or by appointment in the rectory."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b2c1116de0f31c9ee64bc4d03772286a1a058c085fcdda16535a245733ad488c",
+    "differences": []
+  }
+}
