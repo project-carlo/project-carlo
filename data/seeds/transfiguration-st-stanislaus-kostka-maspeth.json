@@ -1,0 +1,2851 @@
+{
+  "schema_version": 1,
+  "parish_slug": "transfiguration-st-stanislaus-kostka-maspeth",
+  "status": "ready",
+  "as_of": "2026-11-29T17:58:27Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T00:56:03Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: Transfiguration (Sat vigil, Sun 9:30 and Latin 12:30, Sat Confession) and St. Stanislaus Kostka (other Sunday Masses, all weekday Masses and weekday Confession). All three bulletins print the same schedule box (an image on p1). No Adoration is listed. The Christmas Masses and the Dec 21-22 Advent Confessions come from the parish's own 2026 flyer, linked from its homepage (R6). Neither the bulletins nor the website give a Dec 8 schedule ('Holy Days: to be announced'). No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+      "fetched_at": "2026-11-29T17:58:27Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "776d6e13e3b809e5a302693e6abf41713392c266c742a5f38ae9a59192115086",
+      "fetched_at": "2026-11-24T00:19:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "dd8d2caf6c11a41e7b82469dfb54d2697b30290794aff1941947002ae8b58d60",
+      "fetched_at": "2026-11-15T16:57:52Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+      "bulletins": [
+        "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+        "776d6e13e3b809e5a302693e6abf41713392c266c742a5f38ae9a59192115086",
+        "dd8d2caf6c11a41e7b82469dfb54d2697b30290794aff1941947002ae8b58d60"
+      ],
+      "cached": false,
+      "cost_usd": 0.003396,
+      "at": "2026-12-04T00:59:39.225370+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "transfiguration-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Sunday Vigil (Saturday) 4:00 pm at Transfiguration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Sunday Vigil (Saturday) 4:00 pm at Transfiguration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Sunday Vigil (Saturday) 4:00 pm at Transfiguration Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Vigil (Saturday) 4:00 pm at Transfiguration Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Sunday 8:00am at St. Stanislaus Kostka Church / 11:00am at St. Stanislaus Kostka Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Sunday 8:00am at St. Stanislaus Kostka Church / 11:00am at St. Stanislaus Kostka Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Sunday 8:00am at St. Stanislaus Kostka Church / 11:00am at St. Stanislaus Kostka Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00am at St. Stanislaus Kostka Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions (p2) list both.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Sunday 8:00am at St. Stanislaus Kostka Church / 11:00am at St. Stanislaus Kostka Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Sunday 8:00am at St. Stanislaus Kostka Church / 11:00am at St. Stanislaus Kostka Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Sunday 8:00am at St. Stanislaus Kostka Church / 11:00am at St. Stanislaus Kostka Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00am at St. Stanislaus Kostka Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions (p2) list both.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "transfiguration-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "9:30am at Transfiguration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "9:30am at Transfiguration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "9:30am at Transfiguration Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30am at Transfiguration Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "transfiguration-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Latin"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "12:30pm at Transfiguration Church (Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "12:30pm at Transfiguration Church (Latin)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "12:30pm at Transfiguration Church (Latin)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30pm at Transfiguration Church (Latin)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "12:30pm at St. Stanislaus Kostka (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "12:30pm at St. Stanislaus Kostka (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "12:30pm at St. Stanislaus Kostka (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30pm at St. Stanislaus Kostka (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Monday—Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 8:30 each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Monday—Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 8:30 each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Monday—Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 8:30 each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Monday—Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 8:30 each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Monday—Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 8:30 each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 8:30am Monday—Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Monday—Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 8:30 each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12 Noon Monday—Friday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 12:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12 Noon Monday—Friday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 12:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12 Noon Monday—Friday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 12:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12 Noon Monday—Friday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 12:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 12 Noon Monday—Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12 Noon Monday—Friday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the p2 intentions list 12:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 7:00pm Spanish Tuesdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 7:00pm Spanish Tuesdays"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Weekdays at St. Stanislaus Kostka Church 7:00pm Spanish Tuesdays"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00pm Spanish Tuesdays”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; p2 intentions Tue Dec 1 7:00pm Spanish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 11:30am—11:50am @ St. Stanislaus”"
+        }
+      ],
+      "rationale": "R1: printed in the box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 11:30am—11:50am @ St. Stanislaus”"
+        }
+      ],
+      "rationale": "R1: printed in the box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 11:30am—11:50am @ St. Stanislaus”"
+        }
+      ],
+      "rationale": "R1: printed in the box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 11:30am—11:50am @ St. Stanislaus”"
+        }
+      ],
+      "rationale": "R1: printed in the box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "11:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Reconciliation/Confessions: Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 11:30am—11:50am @ St. Stanislaus”"
+        }
+      ],
+      "rationale": "R1: printed in the box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "transfiguration-maspeth",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Saturday: 3:15pm - 3:45pm @Transfiguration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Saturday: 3:15pm - 3:45pm @Transfiguration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Saturday: 3:15pm - 3:45pm @Transfiguration Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 3:15pm - 3:45pm @ Transfiguration Church”"
+        }
+      ],
+      "rationale": "R1: printed in the box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "or call rectory for appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Devotions: Miraculous Medal Novena Monday: after 12 Noon Mass ... Rosary Mon - Sat.: after 8:30am Mass, Mon - Fri: 11:30am before Noon Mass"
+        }
+      ],
+      "rationale": "R24: a novena and the Rosary are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 2,
+          "said": "Helpers of God's Precious Infants ... Saturday, December 12, 2026 St. Charles Borromeo 31 Sidney Place, Brooklyn MASS BEGINS: 8:00 AM"
+        }
+      ],
+      "rationale": "R22: the Mass is at St. Charles Borromeo, Brooklyn, another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 7,
+          "start_day": 4,
+          "end_month": 9,
+          "end_day": 5
+        },
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/mass-schedule/",
+          "said": "Sunday Vigil (Saturday) 4 : 00pm -St. Stanislaus Kostka Church ((July 4 – Sept. 5)"
+        },
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/Return-of-4pm-Vigil-Mass-to-Transfiguration.png",
+          "said": "The celebration of our 4pm Saturday (Vigil) Mass has returned to Transfiguration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc1e4b0",
+          "page": 1,
+          "said": "Sunday Vigil (Saturday) 4:00 pm at Transfiguration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "776d6e13",
+          "page": 1,
+          "said": "Sunday Vigil (Saturday) 4:00 pm at Transfiguration Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dd8d2caf",
+          "page": 1,
+          "said": "Sunday Vigil (Saturday) 4:00 pm at Transfiguration Church"
+        }
+      ],
+      "rationale": "R40, R6: the website's summer move of the vigil to St. Stanislaus was a past temporary change; the homepage reminder says it has returned to Transfiguration, as all three bulletins print. Nothing says it recurs each summer.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; Nativity Pageant"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/2026-Christmas-Mass-Schedule_Advene-Reconciliation-Monday.png",
+          "said": "Christmas Eve, Thursday, December 24 4:00 PM at St. Stanislaus Kostka with Grades K & 1 Nativity Pageant",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:58:51Z",
+            "current_because": "The parish homepage (transtans.org) links this 2026 flyer; its dates and weekdays match 2026 (Thu Dec 24, Fri Dec 25, Mon Dec 21, Tue Dec 22).",
+            "bulletin": "7cc1e4b0",
+            "fits_because": "Its churches and Christmas Day times match the Sunday schedule in the newest bulletin box (7cc1e4b0 p1), whose Holy Days line says times are announced separately; the bulletin prints no Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule, linked from its homepage.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "transfiguration-maspeth",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/2026-Christmas-Mass-Schedule_Advene-Reconciliation-Monday.png",
+          "said": "Christmas Eve, Thursday, December 24 7:00 PM at Transfiguration",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:58:51Z",
+            "current_because": "The parish homepage (transtans.org) links this 2026 flyer; its dates and weekdays match 2026 (Thu Dec 24, Fri Dec 25, Mon Dec 21, Tue Dec 22).",
+            "bulletin": "7cc1e4b0",
+            "fits_because": "Its churches and Christmas Day times match the Sunday schedule in the newest bulletin box (7cc1e4b0 p1), whose Holy Days line says times are announced separately; the bulletin prints no Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule, linked from its homepage.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass, Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/2026-Christmas-Mass-Schedule_Advene-Reconciliation-Monday.png",
+          "said": "Christmas Eve, Thursday, December 24 12 Midnight at St. Stanislaus Kostka (Spanish)",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:58:51Z",
+            "current_because": "The parish homepage (transtans.org) links this 2026 flyer; its dates and weekdays match 2026 (Thu Dec 24, Fri Dec 25, Mon Dec 21, Tue Dec 22).",
+            "bulletin": "7cc1e4b0",
+            "fits_because": "Its churches and Christmas Day times match the Sunday schedule in the newest bulletin box (7cc1e4b0 p1), whose Holy Days line says times are announced separately; the bulletin prints no Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule; midnight after Dec 24 is 12:00 AM Dec 25.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/2026-Christmas-Mass-Schedule_Advene-Reconciliation-Monday.png",
+          "said": "Christmas Day, Friday, December 25 8:00 AM at St. Stanislaus Kostka / 11:00 AM at St. Stanislaus Koskta",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:58:51Z",
+            "current_because": "The parish homepage (transtans.org) links this 2026 flyer; its dates and weekdays match 2026 (Thu Dec 24, Fri Dec 25, Mon Dec 21, Tue Dec 22).",
+            "bulletin": "7cc1e4b0",
+            "fits_because": "Its churches and Christmas Day times match the Sunday schedule in the newest bulletin box (7cc1e4b0 p1), whose Holy Days line says times are announced separately; the bulletin prints no Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule, linked from its homepage.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/2026-Christmas-Mass-Schedule_Advene-Reconciliation-Monday.png",
+          "said": "Christmas Day, Friday, December 25 8:00 AM at St. Stanislaus Kostka / 11:00 AM at St. Stanislaus Koskta",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:58:51Z",
+            "current_because": "The parish homepage (transtans.org) links this 2026 flyer; its dates and weekdays match 2026 (Thu Dec 24, Fri Dec 25, Mon Dec 21, Tue Dec 22).",
+            "bulletin": "7cc1e4b0",
+            "fits_because": "Its churches and Christmas Day times match the Sunday schedule in the newest bulletin box (7cc1e4b0 p1), whose Holy Days line says times are announced separately; the bulletin prints no Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule, linked from its homepage.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "transfiguration-maspeth",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/2026-Christmas-Mass-Schedule_Advene-Reconciliation-Monday.png",
+          "said": "Christmas Day, Friday, December 25 9:30 AM at Transfiguration",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:58:51Z",
+            "current_because": "The parish homepage (transtans.org) links this 2026 flyer; its dates and weekdays match 2026 (Thu Dec 24, Fri Dec 25, Mon Dec 21, Tue Dec 22).",
+            "bulletin": "7cc1e4b0",
+            "fits_because": "Its churches and Christmas Day times match the Sunday schedule in the newest bulletin box (7cc1e4b0 p1), whose Holy Days line says times are announced separately; the bulletin prints no Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule, linked from its homepage.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "transfiguration-maspeth",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day, Latin"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/2026-Christmas-Mass-Schedule_Advene-Reconciliation-Monday.png",
+          "said": "Christmas Day, Friday, December 25 12:30 PM at Transfiguration (Latin) No Spanish Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:58:51Z",
+            "current_because": "The parish homepage (transtans.org) links this 2026 flyer; its dates and weekdays match 2026 (Thu Dec 24, Fri Dec 25, Mon Dec 21, Tue Dec 22).",
+            "bulletin": "7cc1e4b0",
+            "fits_because": "Its churches and Christmas Day times match the Sunday schedule in the newest bulletin box (7cc1e4b0 p1), whose Holy Days line says times are announced separately; the bulletin prints no Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 Christmas schedule, linked from its homepage.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "transfiguration-maspeth",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "14:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation Monday"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/2026-Christmas-Mass-Schedule_Advene-Reconciliation-Monday.png",
+          "said": "Advent Reconciliation Monday, December 21 2:00 PM – 4:00 PM – Transfiguration Church",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:58:51Z",
+            "current_because": "The parish homepage (transtans.org) links this 2026 flyer; its dates and weekdays match 2026 (Thu Dec 24, Fri Dec 25, Mon Dec 21, Tue Dec 22).",
+            "bulletin": "7cc1e4b0",
+            "fits_because": "Its churches and Christmas Day times match the Sunday schedule in the newest bulletin box (7cc1e4b0 p1), whose Holy Days line says times are announced separately; the bulletin prints no Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 flyer, linked from its homepage.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation Monday"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/2026-Christmas-Mass-Schedule_Advene-Reconciliation-Monday.png",
+          "said": "Advent Reconciliation Monday, December 21 6:00 PM – 8:00 PM – St. Stanislaus Koskta",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:58:51Z",
+            "current_because": "The parish homepage (transtans.org) links this 2026 flyer; its dates and weekdays match 2026 (Thu Dec 24, Fri Dec 25, Mon Dec 21, Tue Dec 22).",
+            "bulletin": "7cc1e4b0",
+            "fits_because": "Its churches and Christmas Day times match the Sunday schedule in the newest bulletin box (7cc1e4b0 p1), whose Holy Days line says times are announced separately; the bulletin prints no Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 flyer, linked from its homepage.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-maspeth",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-22",
+        "start_time": "18:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://transtans.org/wp-content/uploads/2026-Christmas-Mass-Schedule_Advene-Reconciliation-Monday.png",
+          "said": "Confesiones en espanol Martes 22 de diciembre, 6:30pm – 8pm St. Stanislaus Koskta",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:58:51Z",
+            "current_because": "The parish homepage (transtans.org) links this 2026 flyer; its dates and weekdays match 2026 (Thu Dec 24, Fri Dec 25, Mon Dec 21, Tue Dec 22).",
+            "bulletin": "7cc1e4b0",
+            "fits_because": "Its churches and Christmas Day times match the Sunday schedule in the newest bulletin box (7cc1e4b0 p1), whose Holy Days line says times are announced separately; the bulletin prints no Christmas schedule yet."
+          }
+        }
+      ],
+      "rationale": "R6, R16: the parish's own 2026 flyer, linked from its homepage.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f1aaa21f974dbf69fd2e578ba675364d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T00:59:39.225370+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7cc1e4b05aedf90f827a6977420bdacce934b6e7513a0b78830d905d8ce52563",
+        "fetched_at": "2026-11-29T17:58:27Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "776d6e13e3b809e5a302693e6abf41713392c266c742a5f38ae9a59192115086",
+        "fetched_at": "2026-11-24T00:19:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "dd8d2caf6c11a41e7b82469dfb54d2697b30290794aff1941947002ae8b58d60",
+        "fetched_at": "2026-11-15T16:57:52Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003396,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "transfiguration-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Vigil (Saturday) 4:00 pm at Transfiguration Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Vigil (Saturday) 4:00 pm at Transfiguration Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Vigil (Saturday) 4:00 pm at Transfiguration Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00am at St. Stanislaus Kostka Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00am at St. Stanislaus Kostka Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00am at St. Stanislaus Kostka Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "transfiguration-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30am at Transfiguration Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30am at Transfiguration Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30am at Transfiguration Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00am at St. Stanislaus Kostka Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00am at St. Stanislaus Kostka Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:00am at St. Stanislaus Kostka Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "transfiguration-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Latin",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30pm at Transfiguration Church (Latin)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30pm at Transfiguration Church (Latin)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:30pm at Transfiguration Church (Latin)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30pm at St. Stanislaus Kostka (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30pm at St. Stanislaus Kostka (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:30pm at St. Stanislaus Kostka (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Monday—Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12 Noon Monday—Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00pm Spanish Tuesdays"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00pm Spanish Tuesdays"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00pm Spanish Tuesdays"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-maspeth",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "11:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday—Friday: 11:30am—11:50am @ St. Stanislaus"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "transfiguration-maspeth",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 3:15pm - 3:45pm @ Transfiguration Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 3:15pm - 3:45pm @ Transfiguration Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 3:15pm - 3:45pm @ Transfiguration Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "8057337460d213415993c59e9c39ad3bec7627183a075125ad8dbe7ffeb8eab4",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s29"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 16:00 @st-stanislaus-kostka-maspeth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-24 19:00 @transfiguration-maspeth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 00:00 @st-stanislaus-kostka-maspeth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s32"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 08:00 @st-stanislaus-kostka-maspeth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s33"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 11:00 @st-stanislaus-kostka-maspeth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s34"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 09:30 @transfiguration-maspeth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s35"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 12:30 @transfiguration-maspeth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d8",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s36"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-21 14:00-16:00 @transfiguration-maspeth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d9",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s37"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-21 18:00-20:00 @st-stanislaus-kostka-maspeth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d10",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s38"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession 2026-12-22 18:30-20:00 @st-stanislaus-kostka-maspeth",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
