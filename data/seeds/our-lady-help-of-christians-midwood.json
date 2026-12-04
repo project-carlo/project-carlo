@@ -1,0 +1,1159 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-help-of-christians-midwood",
+  "status": "ready",
+  "as_of": "2026-11-29T17:56:53Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T08:42:58Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekday 8:30, Sat 4:00 PM, Sun 10:00, first-Sunday 2:00 PM Filipino Mass, Sat 3:45 PM Confession and first-Friday Benediction after the 8:30 Mass. All are printed identically in all three issues (Nov 1, 22 and 29), and the website agrees. No open questions. Simbang Gabi (Dec 15-23) has no times yet.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+      "fetched_at": "2026-11-29T17:56:53Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "dee121607532a55669faa89b1538eaed37e1b191efa06e7b6766482737471ca8",
+      "fetched_at": "2026-11-24T00:15:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3080f7a761ffd3f3863ecf838962d94a9a18afd8620cb236b649a9e2b1d45070",
+      "fetched_at": "2026-11-15T16:55:48Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+      "bulletins": [
+        "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+        "dee121607532a55669faa89b1538eaed37e1b191efa06e7b6766482737471ca8",
+        "3080f7a761ffd3f3863ecf838962d94a9a18afd8620cb236b649a9e2b1d45070"
+      ],
+      "cached": false,
+      "cost_usd": 0.001919,
+      "at": "2026-12-04T08:45:51.446844+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-help-of-christians-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://olhcbrooklyn.org/mass-and-sacraments/mass-times",
+          "said": "Monday-Friday, 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions list 8:30am each weekday and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-help-of-christians-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://olhcbrooklyn.org/mass-and-sacraments/mass-times",
+          "said": "Monday-Friday, 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions list 8:30am each weekday and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-help-of-christians-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://olhcbrooklyn.org/mass-and-sacraments/mass-times",
+          "said": "Monday-Friday, 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions list 8:30am each weekday and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-help-of-christians-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://olhcbrooklyn.org/mass-and-sacraments/mass-times",
+          "said": "Monday-Friday, 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions list 8:30am each weekday and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-help-of-christians-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "Mass Schedule Monday-Friday 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://olhcbrooklyn.org/mass-and-sacraments/mass-times",
+          "said": "Monday-Friday, 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday-Friday 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions list 8:30am each weekday and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-help-of-christians-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "Saturday Vigil Mass 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "Saturday Vigil Mass 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "Saturday Vigil Mass 4:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://olhcbrooklyn.org/mass-and-sacraments/mass-times",
+          "said": "Saturday Vigil, 4:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil Mass 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues and in the intentions; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-help-of-christians-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "Sunday 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "Sunday 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "Sunday 10:00 am"
+        },
+        {
+          "source": "website",
+          "url": "https://olhcbrooklyn.org/mass-and-sacraments/mass-times",
+          "said": "Sunday, 10am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 10:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues and in the intentions; the website agrees. The website's 'Family Mass Last Sunday of each month at 10am' is this same Mass (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-help-of-christians-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Filipino Ministry Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "Filipino Ministry Mass: First Sunday of the Month 2:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "Filipino Ministry Mass: First Sunday of the Month 2:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "Filipino Ministry Mass: First Sunday of the Month 2:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://olhcbrooklyn.org/mass-and-sacraments/mass-times",
+          "said": "Filipino Ministry: First Sunday of every month at 2pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Filipino Ministry Mass: First Sunday of the Month 2:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues, and the newest issue's week holds a first Sunday (Dec 6). The Dec 6 intentions list only the 10:00am Mass, which proves nothing (R39). The website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-help-of-christians-midwood",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 4:00 PM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "Confession: Saturday at 3:45 pm before the 4:00 pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "Confession: Saturday at 3:45 pm before the 4:00 pm Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "Confession: Saturday at 3:45 pm before the 4:00 pm Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://olhcbrooklyn.org/mass-and-sacraments/mass-times",
+          "said": "Saturdays at 3:45pm (before the 4:00pm Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday at 3:45 pm before the 4:00 pm Mass”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock time running until a Mass starts then and has no end time; the note names the Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-help-of-christians-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction after the 8:30 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 3,
+          "said": "First Friday of the Month Benediction after the 8:30am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 3,
+          "said": "First Friday of the Month Benediction after the 8:30am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 3,
+          "said": "First Friday of the Month Benediction after the 8:30am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “First Friday of the Month Benediction after the 8:30am Mass”"
+        }
+      ],
+      "rationale": "R1, R10: Benediction implies Adoration (POLICY). It comes after the weekday 8:30 AM Mass, so 9:00 AM with no end. Printed in all three issues. The newest issue's week holds first Friday Dec 4, and so does the Nov 1 issue's (Nov 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "OLHC Church is Open: Monday, Wednesday & Friday: 7 am - 9 am / Tuesday & Thursday: 7 am -12 pm / Saturday: 9 am - 12pm / Sunday: 8:30 am - 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "OLHC Church is Open: Monday, Wednesday & Friday: 7 am - 9 am / Tuesday & Thursday: 7 am -12 pm / Saturday: 9 am - 12pm / Sunday: 8:30 am - 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "OLHC Church is Open: Monday, Wednesday & Friday: 7 am - 9 am / Tuesday & Thursday: 7 am -12 pm / Saturday: 9 am - 12pm / Sunday: 8:30 am - 11:30 am"
+        }
+      ],
+      "rationale": "R38: these are the hours the church is open; nothing calls them Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 2,
+          "said": "Holy Days of Obligation Holy Day 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 2,
+          "said": "Holy Days of Obligation Holy Day 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 2,
+          "said": "Holy Days of Obligation Holy Day 8:30 am"
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 7: the coming holy days, Tue Dec 8 and Fri Jan 1, fall on the weekday 8:30 AM Mass already recorded, so they need no dated slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 4,
+          "said": "Save the Date ... Dec 15th-23rd Simbang Gabi"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 4,
+          "said": "Save the Date ... Dec 15th-23rd Simbang Gabi"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 4,
+          "said": "Save the Date ... Dec 15th-23rd Simbang Gabi"
+        }
+      ],
+      "rationale": "R26: no time is printed, and the flyer doesn't say Mass. Update mode will read the times once they are printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4016fc99",
+          "page": 4,
+          "said": "October 24th Closing Mass and Luncheon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dee12160",
+          "page": 4,
+          "said": "October 24th Closing Mass and Luncheon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3080f7a7",
+          "page": 4,
+          "said": "October 24th Closing Mass and Luncheon"
+        }
+      ],
+      "rationale": "R26: the 2027 centennial closing Mass has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "2856da3c11a58a62b2569469f31d58c5",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T08:45:51.446844+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "4016fc99264342de4afb4fc62b8c79d18e448338649730817993b8c68a9a1a52",
+        "fetched_at": "2026-11-29T17:56:53Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "dee121607532a55669faa89b1538eaed37e1b191efa06e7b6766482737471ca8",
+        "fetched_at": "2026-11-24T00:15:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "3080f7a761ffd3f3863ecf838962d94a9a18afd8620cb236b649a9e2b1d45070",
+        "fetched_at": "2026-11-15T16:55:48Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001919,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-01",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-help-of-christians-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-help-of-christians-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-help-of-christians-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-help-of-christians-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-help-of-christians-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday-Friday 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-help-of-christians-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil Mass 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil Mass 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil Mass 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-help-of-christians-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 10:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-help-of-christians-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Filipino Ministry Mass: First Sunday of the Month 2:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Filipino Ministry Mass: First Sunday of the Month 2:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Filipino Ministry Mass: First Sunday of the Month 2:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-help-of-christians-midwood",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 4:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday at 3:45 pm before the 4:00 pm Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday at 3:45 pm before the 4:00 pm Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday at 3:45 pm before the 4:00 pm Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-help-of-christians-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "First Friday of the Month Benediction after the 8:30am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "First Friday of the Month Benediction after the 8:30am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "First Friday of the Month Benediction after the 8:30am Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "d528cfc6726625538a5f611d31726e5963349b5492226bcebb5865727f63ba0e",
+    "differences": []
+  }
+}
