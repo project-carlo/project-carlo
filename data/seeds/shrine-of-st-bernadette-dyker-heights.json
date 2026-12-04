@@ -1,0 +1,1687 @@
+{
+  "schema_version": 1,
+  "parish_slug": "shrine-of-st-bernadette-dyker-heights",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:13:54Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T05:53:59Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend, weekday Mass, Confession and Thursday evening Adoration come from the identical p1 box of all three issues (Nov 15-29), matching the website; the newest adds the Dec 8 holy-day 12:00 PM and 7:00 PM Masses. Open: whether the first-Friday 12 Noon Cenacle (includes Exposition and Benediction) counts as Adoration at 12:00.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+      "fetched_at": "2026-11-29T17:13:54Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9fa252f4201d675ee770c164f5c5591baaefb10248b7c2ed4c86c00a4c1b5bc7",
+      "fetched_at": "2026-11-24T00:13:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5c4cee71632e7c9de0802ed84f00095b3a9b5c3cc5aff94487f206cafa3b2cce",
+      "fetched_at": "2026-11-15T16:28:44Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+      "bulletins": [
+        "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+        "9fa252f4201d675ee770c164f5c5591baaefb10248b7c2ed4c86c00a4c1b5bc7",
+        "5c4cee71632e7c9de0802ed84f00095b3a9b5c3cc5aff94487f206cafa3b2cce"
+      ],
+      "cached": false,
+      "cost_usd": 0.002855,
+      "at": "2026-12-04T05:56:57.602185+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Saturday Vigil Mass (fulfills Sunday obligation): 5:30p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Saturday Vigil Mass (fulfills Sunday obligation): 5:30p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Saturday Vigil Mass (fulfills Sunday obligation): 5:30p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass (fulfills Sunday obligation): 5:30p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions (p2) list 5:30 each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Sunday: 8:30a.m. and 11a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Sunday: 8:30a.m. and 11a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Sunday: 8:30a.m. and 11a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30a.m. and 11a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions (p2) list 8:30 and 11:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Sunday: 8:30a.m. and 11a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Sunday: 8:30a.m. and 11a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Sunday: 8:30a.m. and 11a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30a.m. and 11a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions (p2) list 8:30 and 11:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday: 8a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions (p2) list 8:00 each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday: 8a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions (p2) list 8:00 each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday: 8a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions (p2) list 8:00 each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday: 8a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions (p2) list 8:00 each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday: 8a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions (p2) list 8:00 each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, December 5th\n8:00 Carmela Ferrara”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; the intentions (p2) list 8:00 each weekday and Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "07:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Confessions Thursday and Friday: 7:30a.m.-7:50a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Confessions Thursday and Friday: 7:30a.m.-7:50a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Confessions Thursday and Friday: 7:30a.m.-7:50a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday and Friday: 7:30a.m.-7:50a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "07:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Confessions Thursday and Friday: 7:30a.m.-7:50a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Confessions Thursday and Friday: 7:30a.m.-7:50a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Confessions Thursday and Friday: 7:30a.m.-7:50a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday and Friday: 7:30a.m.-7:50a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": "07:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Saturday: 7:30a.m.-7:50a.m. and 1p.m.-1:30p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Saturday: 7:30a.m.-7:50a.m. and 1p.m.-1:30p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Saturday: 7:30a.m.-7:50a.m. and 1p.m.-1:30p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 7:30 a.m.-7:50 a.m. and 1p.m.-1:30p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "13:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Saturday: 7:30a.m.-7:50a.m. and 1p.m.-1:30p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Saturday: 7:30a.m.-7:50a.m. and 1p.m.-1:30p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Saturday: 7:30a.m.-7:50a.m. and 1p.m.-1:30p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 7:30 a.m.-7:50 a.m. and 1p.m.-1:30p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Except civic holidays"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Except for civic holidays, the Blessed Sacrament is exposed for Adoration in the Church on Thursday evenings from 6:30p.m. until 8p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Except for civic holidays, the Blessed Sacrament is exposed for Adoration in the Church on Thursday evenings from 6:30p.m. until 8p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Except for civic holidays, the Blessed Sacrament is exposed for Adoration in the Church on Thursday evenings from 6:30p.m. until 8p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration (Except for civic holidays, the Blessed Sacrament is exposed for Adoration in the Church on Thursday evenings from 6:30p.m. until 8p.m. Stay for as short or as long as you like.)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Devotions box of all three issues; the website's Adoration line says the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Holy Day of Obligation"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 3,
+          "said": "Immaculate Conception Mass Schedule Tuesday, December 8, 2026 Holy Day of Obligation Mass 8:00 AM Mass 12:00 PM Mass 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Immaculate Conception Mass Schedule\nTuesday, December 8, 2026\nHoly Day of Obligation\nMass 12:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule, dated on or after as_of (POLICY, Weekly or dated, rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Holy Day of Obligation"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 3,
+          "said": "Immaculate Conception Mass Schedule Tuesday, December 8, 2026 Holy Day of Obligation Mass 8:00 AM Mass 12:00 PM Mass 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Immaculate Conception Mass Schedule\nTuesday, December 8, 2026\nHoly Day of Obligation\nMass 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule, dated on or after as_of (POLICY, Weekly or dated, rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 3,
+          "said": "Tuesday, December 8, 2026 ... Mass 8:00 AM"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated, rule 6: the weekly Tuesday 8:00 AM Mass already covers it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "Monday through Friday: Rosary follows the 8a.m. Mass (On Monday, the Miraculous Medal Novena is prayed before the Rosary). Second Sunday of the Month: Divine Mercy Chaplet and Litany at 10a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "Monday through Friday: Rosary follows the 8a.m. Mass (On Monday, the Miraculous Medal Novena is prayed before the Rosary). Second Sunday of the Month: Divine Mercy Chaplet and Litany at 10a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "Monday through Friday: Rosary follows the 8a.m. Mass (On Monday, the Miraculous Medal Novena is prayed before the Rosary). Second Sunday of the Month: Divine Mercy Chaplet and Litany at 10a.m."
+        }
+      ],
+      "rationale": "R24: Rosary, novena and Divine Mercy Chaplet are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "You can also schedule an appointment with a Priest for other times"
+        }
+      ],
+      "rationale": "R26: Confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-of-st-bernadette-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 2,
+          "said": "Wednesday, November 25th ... 7:00 Thanksgiving Mass For The People Of The Parish"
+        }
+      ],
+      "rationale": "R16: dated before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "709f8ae7",
+          "page": 1,
+          "said": "First Friday of the Month: Cenacle at 12 Noon (Includes Exposition of the Blessed Sacrament and Benediction)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fa252f4",
+          "page": 1,
+          "said": "First Friday of the Month: Cenacle at 12 Noon (Includes Exposition of the Blessed Sacrament and Benediction)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c4cee71",
+          "page": 1,
+          "said": "First Friday of the Month: Cenacle at 12 Noon (Includes Exposition of the Blessed Sacrament and Benediction)"
+        },
+        {
+          "source": "website",
+          "url": "https://stbernadettebrooklyn.com/",
+          "said": "First Friday of the Month: Cenacle at 12 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “First Friday of the Month: Cenacle at 12 Noon (Includes Exposition of the Blessed Sacrament and Benediction)”"
+        }
+      ],
+      "rationale": "R30: POLICY (Final source checks) says an event that includes Adoration does not fix the Adoration's start, and the Cenacle (a Marian prayer meeting) gives exposition no time of its own. Leaning include at 12:00 PM with no end: the box gives the Cenacle a clock time and says it includes Exposition and Benediction (POLICY: Benediction implies Adoration), printed in all three issues and on the website. The newest issue's week holds first Friday Dec 4 (R11).",
+      "question": "Add the first-Friday 12 Noon Cenacle (with Exposition and Benediction) as Adoration at 12:00 PM?",
+      "options": [
+        {
+          "label": "First Fridays 12:00 PM",
+          "entry": {
+            "church_slug": "shrine-of-st-bernadette-dyker-heights",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Cenacle with Exposition and Benediction"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "03a5ee0ca415d3a70113a9364915a234",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T05:56:57.602185+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "709f8ae7f1ee6b64b274e3873175e22e6a3d26716e7d071e8379d1c8f7754f91",
+        "fetched_at": "2026-11-29T17:13:54Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "9fa252f4201d675ee770c164f5c5591baaefb10248b7c2ed4c86c00a4c1b5bc7",
+        "fetched_at": "2026-11-24T00:13:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "5c4cee71632e7c9de0802ed84f00095b3a9b5c3cc5aff94487f206cafa3b2cce",
+        "fetched_at": "2026-11-15T16:28:44Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002855,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday through Friday: 8a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, December 5th\n8:00 Carmela Ferrara"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, November 21st\n8:00 Deceased Members of the Luczun Family"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday, November 14th\n8:00 Gino, Dina & Diane Yurman"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass (fulfills Sunday obligation): 5:30p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass (fulfills Sunday obligation): 5:30p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil Mass (fulfills Sunday obligation): 5:30p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30a.m. and 11a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30a.m. and 11a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30a.m. and 11a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30a.m. and 11a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30a.m. and 11a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30a.m. and 11a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": "07:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday and Friday: 7:30a.m.-7:50a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday and Friday: 7:30a.m.-7:50a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday and Friday: 7:30a.m.-7:50a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": "07:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday and Friday: 7:30a.m.-7:50a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday and Friday: 7:30a.m.-7:50a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday and Friday: 7:30a.m.-7:50a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": "07:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 7:30 a.m.-7:50 a.m. and 1p.m.-1:30p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 7:30 a.m.-7:50 a.m. and 1p.m.-1:30p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 7:30 a.m.-7:50 a.m. and 1p.m.-1:30p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "13:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 7:30 a.m.-7:50 a.m. and 1p.m.-1:30p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 7:30 a.m.-7:50 a.m. and 1p.m.-1:30p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 7:30 a.m.-7:50 a.m. and 1p.m.-1:30p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration (Except for civic holidays, the Blessed Sacrament is exposed for Adoration in the Church on Thursday evenings from 6:30p.m. until 8p.m. Stay for as short or as long as you like.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration (Except for civic holidays, the Blessed Sacrament is exposed for Adoration in the Church on Thursday evenings from 6:30p.m. until 8p.m. Stay for as short or as long as you like.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration (Except for civic holidays, the Blessed Sacrament is exposed for Adoration in the Church on Thursday evenings from 6:30p.m. until 8p.m. Stay for as short or as long as you like.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday of the Month: Cenacle at 12 Noon (Includes Exposition of the Blessed Sacrament and Benediction)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday of the Month: Cenacle at 12 Noon (Includes Exposition of the Blessed Sacrament and Benediction)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday of the Month: Cenacle at 12 Noon (Includes Exposition of the Blessed Sacrament and Benediction)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Immaculate Conception Mass Schedule\nTuesday, December 8, 2026\nHoly Day of Obligation\nMass 12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "shrine-of-st-bernadette-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Immaculate Conception Mass Schedule\nTuesday, December 8, 2026\nHoly Day of Obligation\nMass 7:00 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "97f2570a686778b8c452ace234f2c40499220f6b0d3f5bf38f5fde7a31b988ff",
+    "differences": []
+  }
+}
