@@ -1,0 +1,1580 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+  "status": "ready",
+  "as_of": "2026-11-24T00:15:49Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:46:33Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Both issues read (Nov 15 and Nov 22) print the same box: Sun 8, 11, 6:30 PM Polish and 9:30 English; Mon-Fri 7 AM Polish and 12:10 English; Sat 7 AM; Sunday Confession 9:15 AM. Dec 8 adds a 7 PM Polish Mass. No open questions; the Nov 15-17 Forty Hours was before as_of.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+      "fetched_at": "2026-11-24T00:15:49Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7a5be6f848863f938f0453050f896fb215d7843a80dec2e20e5f2e42baced7e3",
+      "fetched_at": "2026-11-15T16:55:42Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+      "bulletins": [
+        "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+        "7a5be6f848863f938f0453050f896fb215d7843a80dec2e20e5f2e42baced7e3"
+      ],
+      "cached": false,
+      "cost_usd": 0.00244,
+      "at": "2026-12-04T03:48:40.487814+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish) 9:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish) 9:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "Sunday, November 29th ... 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Mass intentions list it each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish) 9:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish) 9:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "Sunday, November 29th ... 9:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Mass intentions list it each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish) 9:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish) 9:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "Sunday, November 29th ... 11:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Mass intentions list it each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish) 9:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish) 9:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "Sunday, November 29th ... 6:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Mass intentions list it each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "intentions Mon Nov 23 - Fri Nov 27 each list 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS- 7:00 AM (po polsku/ Polish),”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the week's intentions list 7:00 AM Monday to Friday. Saturday is listed separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "intentions Mon Nov 23 - Fri Nov 27 each list 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS- 7:00 AM (po polsku/ Polish),”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the week's intentions list 7:00 AM Monday to Friday. Saturday is listed separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "intentions Mon Nov 23 - Fri Nov 27 each list 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS- 7:00 AM (po polsku/ Polish),”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the week's intentions list 7:00 AM Monday to Friday. Saturday is listed separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "intentions Mon Nov 23 - Fri Nov 27 each list 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS- 7:00 AM (po polsku/ Polish),”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the week's intentions list 7:00 AM Monday to Friday. Saturday is listed separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "intentions Mon Nov 23 - Fri Nov 27 each list 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS- 7:00 AM (po polsku/ Polish),”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the week's intentions list 7:00 AM Monday to Friday. Saturday is listed separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "intentions Mon Nov 23 - Fri Nov 27 each list 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:10 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the week's intentions list 12:10 PM Monday to Friday, none on Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "intentions Mon Nov 23 - Fri Nov 27 each list 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:10 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the week's intentions list 12:10 PM Monday to Friday, none on Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "intentions Mon Nov 23 - Fri Nov 27 each list 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:10 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the week's intentions list 12:10 PM Monday to Friday, none on Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "intentions Mon Nov 23 - Fri Nov 27 each list 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:10 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the week's intentions list 12:10 PM Monday to Friday, none on Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "WEEKDAYS- 7:00 AM (po polsku/ Polish), 12:10 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "intentions Mon Nov 23 - Fri Nov 27 each list 12:10 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:10 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the week's intentions list 12:10 PM Monday to Friday, none on Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "SATURDAY - 7:00 AM (po polsku/Polish/)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "SATURDAY - 7:00 AM (po polsku/Polish/)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "Saturday November 28th ... 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY - 7:00 AM (po polsku/Polish/)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and the intentions. No Saturday evening Mass is printed anywhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, before the 9:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "CONFESSIONS: SPOWIEDŹ Sundays in Engl+ish at 9:15 AM OR BY PERSONAL APPOINTMENT WITH A PRIEST ONLY."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7a5be6f8",
+          "page": 1,
+          "said": "CONFESSIONS: SPOWIEDŹ Sundays in Engl+ish at 9:15 AM OR BY PERSONAL APPOINTMENT WITH A PRIEST ONLY."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays in Engl+ish at 9:15 AM OR BY PERSONAL APPOINTMENT WITH A PRIEST ONLY.”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock time running until a Mass starts then with no end_time, noting the Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "SUNDAYS - before Polish Masses"
+        }
+      ],
+      "rationale": "R24/R26: Sunday confession 'before Polish Masses' gives no clock time or number of minutes (POLICY, Times), so it has no definite start. By personal appointment also has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Polish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 6,
+          "said": "The Feast of the Immaculate Conception will be celebrated on Tuesday, December 8th. Masses will be on Holy Day Schedule: 12:10 p.m. Mass Will be in English, 7:00 a.m. and 7:00 p.m. will be in Polish."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 4,
+          "said": "W tym dniu Msze Święte w języku polskim będą o 7:00 rano i 7:00 wieczorem."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “The Feast of the Immaculate Conception will be celebrated on Tuesday, December 8th. Masses will be on Holy Day Schedule: 12:10 p.m. Mass Will be in English, 7:00 a.m. and 7:00 p.m. will be in Polish.”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule, on or after as_of. The 7:00 AM and 12:10 PM that day are the weekly Tuesday Masses (POLICY rule 6). The box's generic holy-day 10:30 AM is not in either Dec 8 notice, so no 10:30 is added (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "HOLY DAYS: 12:10 PM (English) 7:00 AM, 10:30 AM - 7:00 PM(po polsku/ Polish)"
+        }
+      ],
+      "rationale": "R40/R17: the generic holy-day box lists 10:30 AM, but both specific Dec 8 notices (p4 Polish, p6 English) give only 7:00 AM, 12:10 PM and 7:00 PM. The specific dated notice governs that date.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-05-15",
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Diocese 175th anniversary Mass, St. Patrick's Old Cathedral"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 5,
+          "said": "SATURDAY, MAY 15, 2027 ... THE BASILICA OF ST. PATRICK'S OLD CATHEDRAL 263 MULBERRY ST, NEW YORK ... 2:00PM MASS"
+        }
+      ],
+      "rationale": "R22: a diocesan Mass at another church in Manhattan, not this parish's.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4be20422",
+          "page": 1,
+          "said": "DEVOTIONS/NABOŻEŃSTWA TUESDAYS/WTORKI to Our Lady of Czestochowa - 7:00 AM. WEDNESDAY to St. Jude at 12:10 PM."
+        }
+      ],
+      "rationale": "R24: novena devotions (Tue 7:00 AM, Wed 12:10 PM) are not Mass, Confession or Adoration; the weekday Masses at those times are already their own slots.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "8eca57090195029b7c4cc3b5b125b83e",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T03:48:40.487814+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "4be204224edd2d71662bc52cc4b026e8b7a39a806d446e3a0ae915c5abad743e",
+        "fetched_at": "2026-11-24T00:15:49Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "7a5be6f848863f938f0453050f896fb215d7843a80dec2e20e5f2e42baced7e3",
+        "fetched_at": "2026-11-15T16:55:42Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00244,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS- 7:00 AM (po polsku/ Polish),"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS- 7:00 AM (po polsku/ Polish),"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS- 7:00 AM (po polsku/ Polish),"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS- 7:00 AM (po polsku/ Polish),"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS- 7:00 AM (po polsku/ Polish),"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS- 7:00 AM (po polsku/ Polish),"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS- 7:00 AM (po polsku/ Polish),"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS- 7:00 AM (po polsku/ Polish),"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS- 7:00 AM (po polsku/ Polish),"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS- 7:00 AM (po polsku/ Polish),"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:10 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:10 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:10 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:10 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:10 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:10 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:10 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:10 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:10 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:10 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY - 7:00 AM (po polsku/Polish/)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY - 7:00 AM (po polsku/Polish/)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAYS - 8:00 AM, 11:00 AM & 6:30 PM (po polsku/ Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays in Engl+ish at 9:15 AM OR BY PERSONAL APPOINTMENT WITH A PRIEST ONLY."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays in Engl+ish at 9:15 AM OR BY PERSONAL APPOINTMENT WITH A PRIEST ONLY."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-czestochowa-st-casimir-south-slope",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "The Feast of the Immaculate Conception will be celebrated on Tuesday, December 8th. Masses will be on Holy Day Schedule: 12:10 p.m. Mass Will be in English, 7:00 a.m. and 7:00 p.m. will be in Polish."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "5997bc57df9b628527c94f73a90e95b4eb4b7d7bdde956da227bedcf77342370",
+    "differences": []
+  }
+}
