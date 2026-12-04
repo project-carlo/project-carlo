@@ -1,0 +1,3406 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-frances-de-chantal-borough-park",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:33:54Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T05:19:43Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, Polish/English/Spanish. Weekly Masses, Adoration and Confession printed identically in the box of all three issues (Nov 15, 22, 29). Advent Rorate Masses Sat Dec 5, 12, 19 at 7 AM added as dated. Open: whether the Dec 5 first-Saturday vigil moves from 8 PM to 9 AM (p3 notice vs intentions).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+      "fetched_at": "2026-11-29T17:33:54Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "fbfd1f0c7bbbf82228957b61a27281033e7d0fb69fcf03c61254a8743e98c23a",
+      "fetched_at": "2026-11-24T00:32:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7934f37c66ab124ab6931c9485faa284b74232d2153ff047d78dad12bd45d447",
+      "fetched_at": "2026-11-15T16:26:00Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+      "bulletins": [
+        "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+        "fbfd1f0c7bbbf82228957b61a27281033e7d0fb69fcf03c61254a8743e98c23a",
+        "7934f37c66ab124ab6931c9485faa284b74232d2153ff047d78dad12bd45d447"
+      ],
+      "cached": false,
+      "cost_usd": 0.004618,
+      "at": "2026-12-04T05:22:46.869115+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Weekend Masses: Saturday 9:00 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Weekend Masses: Saturday 9:00 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Weekend Masses: Saturday 9:00 AM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 9:00 AM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list it each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Saturday ... 6:30 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Saturday ... 6:30 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Saturday ... 6:30 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:30 PM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sunday 8:00AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sunday 8:00AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sunday 8:00AM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00AM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sunday ... 9:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sunday ... 9:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sunday ... 9:30 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sunday ... 11:00 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sunday ... 11:00 AM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sunday ... 11:00 AM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 AM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sunday ... 6:30 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sunday ... 6:30 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sunday ... 6:30 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:30 PM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Monday, Thursday: 8:00 AM (Spanish) 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Monday, Thursday: 8:00 AM (Spanish) 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Monday, Thursday: 8:00 AM (Spanish) 7:00 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Monday, Thursday: 8:00 AM (Spanish) 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Monday, Thursday: 8:00 AM (Spanish) 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Monday, Thursday: 8:00 AM (Spanish) 7:00 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Tuesday, Wednesday, Friday: 8:00 AM (English) 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Tuesday, Wednesday, Friday: 8:00 AM (English) 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Tuesday, Wednesday, Friday: 8:00 AM (English) 7:00 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Tuesday, Wednesday, Friday: 8:00 AM (English) 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Tuesday, Wednesday, Friday: 8:00 AM (English) 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Tuesday, Wednesday, Friday: 8:00 AM (English) 7:00 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Tuesday, Wednesday, Friday: 8:00 AM (English) 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Tuesday, Wednesday, Friday: 8:00 AM (English) 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Tuesday, Wednesday, Friday: 8:00 AM (English) 7:00 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 7:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 7:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 7:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 7:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Weekday Masses: Monday, Thursday ... 7:00 PM (Polish); Tuesday, Wednesday, Friday ... 7:00 PM (Polish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 7:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday toFriday: 6:00—7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday toFriday: 6:00—7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday toFriday: 6:00—7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday toFriday: 6:00—7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: Monday to Friday: 6:00—7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday toFriday: 6:00—7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": "22:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: ... First Saturday: 8:00PM–10:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: ... First Saturday: 8:00PM–10:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Adoration of the Most Blessed Sacrament: ... First Saturday: 8:00PM–10:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Saturday: 8:00PM–10:00PM”"
+        }
+      ],
+      "rationale": "R1, POLICY weekly rule 2: listed under the Adoration heading of the schedule box in all three issues; the newest issue's week holds the first Saturday (Dec 5).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Holy Hour on First Friday/Godzina Święta 6:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 3,
+          "said": "I-szy Piątek (adoracja i spowiedź od godz.6:00PM)"
+        }
+      ],
+      "rationale": "R37: the first-Friday Holy Hour from 6 PM lies inside the every-Friday 6:00-7:00 PM Adoration already recorded; no second slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday6:45-7:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday6:45-7:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday6:45-7:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday6:45-7:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sacrament of Reconciliation/Spowiedź: Monday to Friday 6:45-7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday6:45-7:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Saturday 6:00-6:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Saturday 6:00-6:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Saturday 6:00-6:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 6:00-6:30PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 15min.before every Mass”"
+        }
+      ],
+      "rationale": "R1, R10: 15 minutes before the Sunday 8:00 AM Mass, ending at its start.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 15min.before every Mass”"
+        }
+      ],
+      "rationale": "R1, R10: 15 minutes before the Sunday 9:30 AM Mass, ending at its start.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:45",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 15min.before every Mass”"
+        }
+      ],
+      "rationale": "R1, R10: 15 minutes before the Sunday 11:00 AM Mass, ending at its start.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:15",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbfd1f0c",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7934f37c",
+          "page": 1,
+          "said": "Sunday - 15min. before every Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 15min.before every Mass”"
+        }
+      ],
+      "rationale": "R1, R10: 15 minutes before the Sunday 6:30 PM Mass, ending at its start. The line says Sunday, so the Saturday 6:30 PM Mass is not included.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 3,
+          "said": "W tym tygodniu przypada także I-szy Piątek (adoracja i spowiedź od godz.6:00PM)"
+        }
+      ],
+      "rationale": "R1, POLICY weekly rule 2: confession named for First Friday from 6:00 PM, no end given. R11: the two older issues (Nov 15-28) hold no first Friday, so printed once is expected.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rorate Mass (Advent)"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 2,
+          "said": "During Advent, we invite you to the Rorate Masses, celebrated on Saturdays at 7:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 3,
+          "said": "5,12 i 19 grudnia, godz. 7:00 rano – Msze Święte roratnie"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “7:00 RORATY: +Halina Grzymała (Msza Gregoriańska)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Masses on or after as_of. R17: the Dec 5 intentions list 7:00 RORATY and no 9:00, but nothing says the 9 AM Mass is cancelled, so the weekly Saturday 9 AM stays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rorate Mass (Advent)"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 3,
+          "said": "5,12 i 19 grudnia, godz. 7:00 rano – Msze Święte roratnie"
+        },
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 2,
+          "said": "Rorate Masses, celebrated on Saturdays at 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “5,12 i 19 grudnia, godz. 7:00 rano – Msze Święte roratnie ku czci Najświętszej Maryi Panny”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Mass on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-de-chantal-borough-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rorate Mass (Advent)"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 3,
+          "said": "5,12 i 19 grudnia, godz. 7:00 rano – Msze Święte roratnie"
+        },
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 2,
+          "said": "Rorate Masses, celebrated on Saturdays at 7:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “5,12 i 19 grudnia, godz. 7:00 rano – Msze Święte roratnie ku czci Najświętszej Maryi Panny”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Mass on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 3,
+          "said": "I-sza Sobota miesiąca (modlitewne czuwanie rozpocznie się w tym miesiącu wyjątkowo o godz. 9AM)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 2,
+          "said": "Saturday/Sobota - December 5 - First Saturday ... 7:00 RORATY ... 6:30 ... 8:00 CZUWANIE"
+        }
+      ],
+      "rationale": "R28: the p3 notice says the first-Saturday vigil starts 'exceptionally this month at 9AM', but the Dec 5 intentions list '8:00 CZUWANIE' after the 6:30 PM Mass, as the box's 8:00-10:00 PM. Leaning to the notice: 'wyjątkowo' marks a deliberate one-off change, the intentions line looks like the usual template, and with the 7 AM Rorate replacing the 9 AM intention that morning a 9 AM vigil fits. Doubt: '9AM' could be a misprint for 9 PM.",
+      "question": "First Saturday Dec 5: does the vigil (Adoration) move from 8 PM to 9 AM this month?",
+      "options": [
+        {
+          "label": "Moves to 9 AM Dec 5",
+          "entry": {
+            "church_slug": "st-frances-de-chantal-borough-park",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "20:00",
+            "end_time": "22:00",
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Moved to 9 AM this month"
+          },
+          "leaning": true
+        },
+        {
+          "label": "No change (8-10 PM)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "dec5-vigil"
+    },
+    {
+      "id": "s39",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 3,
+          "said": "modlitewne czuwanie rozpocznie się w tym miesiącu wyjątkowo o godz. 9AM"
+        }
+      ],
+      "rationale": "R28: as the grouped cancellation: the dated 9 AM start, no end printed.",
+      "question": "First Saturday Dec 5: does the vigil (Adoration) move from 8 PM to 9 AM this month?",
+      "options": [
+        {
+          "label": "Moves to 9 AM Dec 5",
+          "entry": {
+            "church_slug": "st-frances-de-chantal-borough-park",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "First Saturday vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "No change (8-10 PM)",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "dec5-vigil"
+    },
+    {
+      "id": "s40",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 1,
+          "said": "Novenas/Nowenny: to Our Lady of Perpetual Help – First Wednesday of the month after 7:00PM Mass; to St. Joseph – Second Wednesday of the month after 7:00 PM Mass"
+        }
+      ],
+      "rationale": "R24: novenas, not Adoration; the image shows these lines belong to the Novenas heading, not the Adoration list (the text layer mixes them).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 3,
+          "said": "Wieczerza Wigilijna - dla chętnych, 24 grudnia, 5 pm"
+        }
+      ],
+      "rationale": "R24: a Christmas Eve supper, not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s42",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "408001f0",
+          "page": 3,
+          "said": "13 grudnia - III Niedziela Adventowa: Rekolekcje adwentowe"
+        }
+      ],
+      "rationale": "R24/R26: the Advent retreat gives no service times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "5aaa34bfdf0e2f4e32d26a9032417894",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T05:22:46.869115+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "408001f0f17283d3623171a217e64bab241235d8d24d2930fb9c59dfa8b34223",
+        "fetched_at": "2026-11-29T17:33:54Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "fbfd1f0c7bbbf82228957b61a27281033e7d0fb69fcf03c61254a8743e98c23a",
+        "fetched_at": "2026-11-24T00:32:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "7934f37c66ab124ab6931c9485faa284b74232d2153ff047d78dad12bd45d447",
+        "fetched_at": "2026-11-15T16:26:00Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004618,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 9:00 AM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 9:00 AM (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 9:00 AM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:30 PM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:30 PM (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:30 PM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00AM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00AM (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 8:00AM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 AM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 AM (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:00 AM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:30 PM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:30 PM (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:30 PM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, Thursday:8:00 AM (Spanish) 7:00 PM (Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday, Wednesday, Friday:8:00 AM (English) 7:00 PM(Polish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday6:45-7:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 6:00-6:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 6:00-6:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 6:00-6:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before the 9:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:45",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before the 11:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:15",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before the 6:30 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 15min.before every Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "First Friday Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour on First Friday/Godzina Święta 6:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour on First Friday/Godzina Święta 6:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday toFriday: 6:00—7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Hour on First Friday/Godzina Święta 6:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "20:00",
+          "end_time": "22:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Saturday: 8:00PM–10:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Saturday: 8:00PM–10:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Saturday: 8:00PM–10:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rorate Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "7:00 RORATY: +Halina Grzymała (Msza Gregoriańska)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "5,12 i 19 grudnia, godz. 7:00 rano – Msze Święte roratnie ku czci Najświętszej Maryi Panny"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rorate Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "5,12 i 19 grudnia, godz. 7:00 rano – Msze Święte roratnie ku czci Najświętszej Maryi Panny"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "st-frances-de-chantal-borough-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-19",
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rorate Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "5,12 i 19 grudnia, godz. 7:00 rano – Msze Święte roratnie ku czci Najświętszej Maryi Panny"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "feef14baf98111ffc8e328a7576dede978969e8127e653a9aaf3a4716005bfd8",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s34"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Fri 18:00 @st-frances-de-chantal-borough-park first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "408001f0",
+              "page": 3,
+              "said": "W tym tygodniu przypada także I-szy Piątek (adoracja i spowiedź od godz.6:00PM)"
+            }
+          ],
+          "why": "R1, POLICY Weekly or dated rule 2: the notice names First Friday and gives confession from 6:00 PM, 45 minutes before the box's daily 6:45-7:00 PM confession, so it is a first-Friday slot of its own, no end printed. R11: the older issues' weeks hold no first Friday.",
+          "at": "2026-12-04T05:23:05Z"
+        }
+      }
+    ]
+  }
+}
