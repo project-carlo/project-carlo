@@ -1,0 +1,1694 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-teresa-woodside",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:15:27Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:05:04Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. No bulletin prints a schedule box: weekly times come from three weeks of Mass intentions (R35) and match the parish website's Mass & Sacraments page, which adds languages and the Saturday Confession end. Open: a Dec 3 9:00 AM Thursday Mass in the intentions, likely the Thanksgiving line carried over (leaning leave out per precedent).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+      "fetched_at": "2026-11-29T17:15:27Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e0350e1b65df7a2966d5d7e699ef44ad632bd141baf6d7373a521d9ea6c2b373",
+      "fetched_at": "2026-11-24T00:14:56Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3775cff1f957f4d46a9922e63a6ba92b05d1199ba4b543e35269a9b2448a3ddc",
+      "fetched_at": "2026-11-15T16:31:23Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+      "bulletins": [
+        "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+        "e0350e1b65df7a2966d5d7e699ef44ad632bd141baf6d7373a521d9ea6c2b373",
+        "3775cff1f957f4d46a9922e63a6ba92b05d1199ba4b543e35269a9b2448a3ddc"
+      ],
+      "cached": false,
+      "cost_usd": 0.003189,
+      "at": "2026-12-04T03:08:25.219599+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Saturday ... 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Saturday ... 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Saturday ... 5:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "Saturday / Sábado 5:00 p.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday - December 5th\n5:00 p.m.”"
+        }
+      ],
+      "rationale": "R35: the Saturday 5:00 PM Mass is in the intentions of all three issues (Nov 14, 21, 28, Dec 5); the website's schedule gives it in English (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Sunday ... 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Sunday ... 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Sunday ... 8:30 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "08:30 a.m. En Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday - November 29th - First Sunday of Advent\n8:30 a.m.”"
+        }
+      ],
+      "rationale": "R35: in the Sunday intentions of all three issues; the website gives the language (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Sunday ... 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Sunday ... 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Sunday ... 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 1,
+          "said": "LIVE STREAMING SUNDAY MASSES (10:00 AM & 11:30 AM)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "10:00 a.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday - November 29th - First Sunday of Advent\n10:00 a.m.”"
+        }
+      ],
+      "rationale": "R35: in the Sunday intentions of all three issues and the p1 live-streaming header; the website gives the language.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Sunday ... 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Sunday ... 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Sunday ... 11:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 1,
+          "said": "LIVE STREAMING SUNDAY MASSES (10:00 AM & 11:30 AM)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "11:30 a.m. en español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Sunday - November 29th - First Sunday of Advent\n11:30 a.m.”"
+        }
+      ],
+      "rationale": "R35: in the Sunday intentions of all three issues and the p1 header; the website gives the language.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "Weekdays / Diás de semana 8:00 a.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday - November 30th - St. Andrew\n8:00 a.m.”"
+        }
+      ],
+      "rationale": "R35: the 8:00 a.m. weekday Mass is in the intentions for these days in all three issues; the website gives weekdays 8:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "Weekdays / Diás de semana 8:00 a.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Tuesday – December 1st\n8:00 a.m.”"
+        }
+      ],
+      "rationale": "R35: the 8:00 a.m. weekday Mass is in the intentions for these days in all three issues; the website gives weekdays 8:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "Weekdays / Diás de semana 8:00 a.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Wednesday - December 2nd\n8:00 a.m.”"
+        }
+      ],
+      "rationale": "R35: the 8:00 a.m. weekday Mass is in the intentions for these days in all three issues; the website gives weekdays 8:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Monday/Tuesday/Wednesday/Friday ... 8:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "Weekdays / Diás de semana 8:00 a.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Friday – December 4th - St. John Damascene\n8:00 a.m.”"
+        }
+      ],
+      "rationale": "R35: the 8:00 a.m. weekday Mass is in the intentions for these days in all three issues; the website gives weekdays 8:00 a.m.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Thursday - November 19 8:00 a.m. Janet Rigadon"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "Weekdays / Diás de semana 8:00 a.m. English",
+          "schedule_check": {
+            "checked_at": "2026-12-04T03:07:51Z",
+            "current_because": "The page names a Wednesday 7 PM Spanish Mass and Sat 2:30 Confessions that the Nov 15-29, 2026 bulletins also print; its devotions block is word for word the bulletin p2 block; old copyright 2009 alone does not make it stale.",
+            "bulletin": "a4986fbc",
+            "fits_because": "Every Mass time it lists matches the Mass intentions of the Nov 29 issue (a4986fbc p4) and the two before it; it only adds languages and the Saturday Confession end."
+          }
+        }
+      ],
+      "rationale": "R6, R40: the website's weekday 8:00 a.m. covers Thursday, and the Nov 19 intentions print Thursday 8:00 a.m. The Nov 26 Thursday was the 9:00 Thanksgiving Mass (e0350e1b p3), and the Dec 3 9:00 line is a separate question (dated exception, not a standing change).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Wednesday ... 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Wednesday ... 7:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Wednesday ... 7:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "Los miércoles a las 7:00 p.m. en español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Wednesday - December 2nd\n7:00 p.m.”"
+        }
+      ],
+      "rationale": "R35: the Wednesday 7:00 p.m. Mass is in the intentions of all three issues (Nov 18, 25, Dec 2); the website gives it in Spanish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Saturday ... Confessions - Church 2:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Saturday ... Confessions - Church 2:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Saturday ... Confessions - Church 2:30 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "RECONCILIACION (Confesiones) Saturday / Sabados at 2:30 - 3:30 p.m.",
+          "schedule_check": {
+            "checked_at": "2026-12-04T03:07:51Z",
+            "current_because": "The page names a Wednesday 7 PM Spanish Mass and Sat 2:30 Confessions that the Nov 15-29, 2026 bulletins also print; its devotions block is word for word the bulletin p2 block; old copyright 2009 alone does not make it stale.",
+            "bulletin": "a4986fbc",
+            "fits_because": "Every Mass time it lists matches the Mass intentions of the Nov 29 issue (a4986fbc p4) and the two before it; it only adds languages and the Saturday Confession end."
+          }
+        }
+      ],
+      "rationale": "R35, R6: all three issues' Events of the Week give Saturday Confessions in the church at 2:30 pm; the website's matching schedule gives the 3:30 end.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour, English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 2,
+          "said": "First Friday: Holy Hour: 8:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 2,
+          "said": "First Friday: Holy Hour: 8:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 2,
+          "said": "First Friday: Holy Hour: 8:30 am English"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "First Friday: Holy Hour: 8:30 am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Friday: Holy Hour: 8:30 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the devotions box of all three issues; POLICY counts a Holy Hour as Adoration. The newest week holds first Friday Dec 4.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hora Santa, Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 2,
+          "said": "Primier Viernes: Hora Santa: 7:00pm, Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 2,
+          "said": "Primier Viernes: Hora Santa: 7:00pm, Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 2,
+          "said": "Primier Viernes: Hora Santa: 7pm, Espanol"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintteresachurch.org/mass.htm",
+          "said": "Primer Viernes: Hora Santa: 7:00 pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Primier Viernes: Hora Santa: 7:00pm, Español”"
+        }
+      ],
+      "rationale": "R1: printed in the devotions box of all three issues; a Holy Hour is Adoration (POLICY).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 5,
+          "said": "El Sábado 12 de Diciembre, honraremos a Nuestra Señora De Guadalupe con la Santa misa a las 7:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 5,
+          "said": "El Sábado 12 de Diciembre, honraremos a Nuestra Señora De Guadalupe con la Santa misa a las 7:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 5,
+          "said": "El Sábado 12 de Diciembre, honraremos a Nuestra Señora De Guadalupe con la Santa misa a las 7:00 pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “El Sábado 12 de Diciembre, honraremos a Nuestra Señora de Guadalupe con la Santa misa a las 7:00 pm.”"
+        }
+      ],
+      "rationale": "R1, R16: the Guadalupe flyer (image) in all three issues gives a dated 7:00 pm Mass at the Iglesia de Santa Teresa, outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Thursday - December 3 - St. Francis Xavier 9:00 a.m. Purificacion Blancaflor"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0350e1b",
+          "page": 4,
+          "said": "Thursday - November 26 (Thanksgiving Day) 9:00 a.m. People of the Parish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3775cff1",
+          "page": 4,
+          "said": "Thursday - November 19 8:00 a.m. Janet Rigadon"
+        }
+      ],
+      "rationale": "R30, R39; leaning per precedent sacred-heart-of-jesus-glendale s21 and blessed-sacrament-jackson-heights s38. The Dec 3 9:00 line follows the Thanksgiving 9:00 line of the previous issue; nothing announces a change, and the website gives weekdays 8:00. But it carries its own intention, so it may be real.",
+      "question": "Add a one-day 9:00 AM Mass on Thursday Dec 3 (intentions), in place of the weekly 8:00?",
+      "options": [
+        {
+          "label": "Add Dec 3 9:00 AM",
+          "entry": {
+            "church_slug": "st-teresa-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out (keep the weekly Thursday 8:00 AM)",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Charismatic Group"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 4,
+          "said": "Thursday Charismatic Group - Church 6:30 pm - 9:00 pm"
+        }
+      ],
+      "rationale": "R24: a prayer group meeting, not called Adoration, Mass or Confession.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Miraculous Medal Novena"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 2,
+          "said": "Miraculous Medal Novena: Mondays at 8:30 am"
+        }
+      ],
+      "rationale": "R24: a novena devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Triduo Rosario"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 5,
+          "said": "Triduo de Rosarios el Miércoles 9 de Diciembre, a las 7:00 pm, Jueves 10, a las 7:00 pm el Viernes 11 a las 7:00 pm, seguido con las tradicionales mañanitas"
+        }
+      ],
+      "rationale": "R24: a Rosary triduo; the flyer names a Mass only on Saturday Dec 12.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Triduo Rosario"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 5,
+          "said": "Triduo de Rosarios el Miércoles 9 de Diciembre, a las 7:00 pm, Jueves 10, a las 7:00 pm el Viernes 11 a las 7:00 pm, seguido con las tradicionales mañanitas"
+        }
+      ],
+      "rationale": "R24: a Rosary triduo; the flyer names a Mass only on Saturday Dec 12.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Triduo Rosario"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 5,
+          "said": "Triduo de Rosarios el Miércoles 9 de Diciembre, a las 7:00 pm, Jueves 10, a las 7:00 pm el Viernes 11 a las 7:00 pm, seguido con las tradicionales mañanitas"
+        }
+      ],
+      "rationale": "R24: a Rosary triduo; the flyer names a Mass only on Saturday Dec 12.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lessons & Carols"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a4986fbc",
+          "page": 5,
+          "said": "Lessons & Carols Candlelight Service Sunday, December 6, 2026 at 4PM Location: Saint Teresa RC Church"
+        }
+      ],
+      "rationale": "R25: a service of lessons and carols, not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "584dc541344df355eb37c6c4fb37c3d7",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:08:25.219599+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a4986fbc5547a1667e5e35fbcdf080650fc600eb8ca47871e03c8935bca8e6e0",
+        "fetched_at": "2026-11-29T17:15:27Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e0350e1b65df7a2966d5d7e699ef44ad632bd141baf6d7373a521d9ea6c2b373",
+        "fetched_at": "2026-11-24T00:14:56Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "3775cff1f957f4d46a9922e63a6ba92b05d1199ba4b543e35269a9b2448a3ddc",
+        "fetched_at": "2026-11-15T16:31:23Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003189,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday - December 5th\n5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday - November 28th -\n5:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday - November 21st - The Presentation of the Blessed Virgin Mary\n5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday - November 29th - First Sunday of Advent\n8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday - November 22nd Our Lord Jesus Christ, King of the Universe\n8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday - November 15th\n8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday - November 29th - First Sunday of Advent\n10:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday - November 22nd Our Lord Jesus Christ, King of the Universe\n10:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday - November 15th\n10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Sunday - November 29th - First Sunday of Advent\n11:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Sunday - November 22nd Our Lord Jesus Christ, King of the Universe\n11:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Sunday - November 15th\n11:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday - November 30th - St. Andrew\n8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Monday -November 23rd St Clement Pope\n8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Monday -November 16th\n8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday – December 1st\n8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Tuesday – November 24th St. Andrew Dung\n8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Tuesday – November 17th\n8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Wednesday - December 2nd\n8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Wednesday - November 25th St Catherine of Alexandria (Virgin Martyr)\n8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Wednesday - November 18th\n8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Wednesday - December 2nd\n7:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Wednesday - November 25th St Catherine of Alexandria (Virgin Martyr)\n7:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Wednesday - November 18th\n7:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Friday – December 4th - St. John Damascene\n8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Friday – November 27th\n8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Friday – November 20th\n8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Confessions - Church 2:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Confessions - Church 2:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Confessions - Church 2:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Friday: Holy Hour: 8:30 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "First Friday: Holy Hour: 8:30 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "First Friday: Holy Hour: 8:30 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Primier Viernes: Hora Santa: 7:00pm, Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Primier Viernes: Hora Santa: 7:00pm, Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Primier Viernes: Hora Santa: 7pm, Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Francis Xavier",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Thursday - December 3rd - St. Francis Xavier\n9:00 a.m. Purificacion Blancaflor"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-teresa-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "El Sábado 12 de Diciembre, honraremos a Nuestra Señora de Guadalupe con la Santa misa a las 7:00 pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "El Sábado 12 de Diciembre, honraremos a Nuestra Señora de Guadalupe con la Santa misa a las 7:00 pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "El Sábado 12 de Diciembre, honraremos a Nuestra Señora de Guadalupe con la Santa misa a las 7:00 pm."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0aab0c27d976e21bd8ea572c71c884963210a5e57e11b81a35b06b75b050f195",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "mass 2026-12-03 09:00 @st-teresa-woodside",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o10"
+        ],
+        "slots": [
+          "s11"
+        ],
+        "opinion_said": "confession Sat 14:30 @st-teresa-woodside",
+        "seed_said": "confession Sat 14:30-15:30 @st-teresa-woodside",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s9"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Thu 08:00 @st-teresa-woodside",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}
