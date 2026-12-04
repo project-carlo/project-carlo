@@ -1,0 +1,2406 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-brendan-midwood",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:57:24Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T08:14:36Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (St. Brendan, Midwood); all three November issues print the same schedule box, and the website's Mass Times page matches it. Weekend 5 PM, 7 PM Spanish and Sun 10 AM; Mon-Sat 9 AM in the chapel; chapel Adoration mornings Mon-Fri, evenings Wed-Fri only (the PDF's hidden text layer says Mon-Fri, the print and website don't), Saturday 9:30-4; Sat confession 4-4:30. Open: the Ukrainian Byzantine Divine Liturgy Sat/Sun 1 PM, and the website-only First Friday 7 PM Votive Mass. Holy-day (Dec 8) times are 'as announced' and not yet printed.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+      "fetched_at": "2026-11-29T17:57:24Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2f2cd1b2bacec904805b5a62a90cdd819e3f95dc9763b2b6984a1c29da906174",
+      "fetched_at": "2026-11-24T00:17:02Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b8f91d283ac8fd4f9b4cc3fd6eea8cbd72ad6ce607a0eee45c0a79b6d2ffc5b4",
+      "fetched_at": "2026-11-15T16:56:29Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+      "bulletins": [
+        "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+        "2f2cd1b2bacec904805b5a62a90cdd819e3f95dc9763b2b6984a1c29da906174",
+        "b8f91d283ac8fd4f9b4cc3fd6eea8cbd72ad6ce607a0eee45c0a79b6d2ffc5b4"
+      ],
+      "cached": false,
+      "cost_usd": 0.004119,
+      "at": "2026-12-04T08:18:10.729657+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "Saturday, December 5: ... 5:00 PM All Those Enrolled in the Parish Purgatorial Society"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "Saturday, December 5: ... 7:00 PM Roberto Gonzalez Maldonado"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Sunday — 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Sunday — 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Sunday — 10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday — 10:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "Monday, November 30: 9:00 AM ... Friday, December 4: 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Monday to Saturday - 9:00 a.m. (English) - In the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday — 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins and each day of the intentions; the website places it in the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "Monday, November 30: 9:00 AM ... Friday, December 4: 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Monday to Saturday - 9:00 a.m. (English) - In the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday — 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins and each day of the intentions; the website places it in the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "Monday, November 30: 9:00 AM ... Friday, December 4: 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Monday to Saturday - 9:00 a.m. (English) - In the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday — 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins and each day of the intentions; the website places it in the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "Monday, November 30: 9:00 AM ... Friday, December 4: 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Monday to Saturday - 9:00 a.m. (English) - In the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday — 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins and each day of the intentions; the website places it in the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "Monday, November 30: 9:00 AM ... Friday, December 4: 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Monday to Saturday - 9:00 a.m. (English) - In the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday — 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins and each day of the intentions; the website places it in the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Monday to Saturday — 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "Monday, November 30: 9:00 AM ... Friday, December 4: 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Monday to Saturday - 9:00 a.m. (English) - In the Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday — 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins and each day of the intentions; the website places it in the chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Holy Day — As Announced"
+        }
+      ],
+      "rationale": "R26: holy-day Mass times are 'as announced', and no Dec 8 schedule is printed in any issue read; the weekly Tue 9:00 AM covers that morning. Update mode will read the announced times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel ... Wednesday to Friday — 9:30 am to 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel ... Wednesday to Friday — 9:30 am to 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel ... Wednesday to Friday — 9:30 am to 10:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday to Friday — 9:30 am to 10:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; POLICY, Churches and chapels: the chapel is the church's.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel ... Wednesday to Friday — 9:30 am to 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel ... Wednesday to Friday — 9:30 am to 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel ... Wednesday to Friday — 9:30 am to 10:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday to Friday — 9:30 am to 10:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; POLICY, Churches and chapels: the chapel is the church's.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel ... Wednesday to Friday — 9:30 am to 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel ... Wednesday to Friday — 9:30 am to 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel ... Wednesday to Friday — 9:30 am to 10:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday to Friday — 9:30 am to 10:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; POLICY, Churches and chapels: the chapel is the church's.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel Monday & Tuesday—9:30 am to 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel Monday & Tuesday—9:30 am to 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel Monday & Tuesday—9:30 am to 10:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday & Tuesday—9:30 am to 10:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel Monday & Tuesday—9:30 am to 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel Monday & Tuesday—9:30 am to 10:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Eucharistic Adoration In the Chapel Monday & Tuesday—9:30 am to 10:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday & Tuesday—9:30 am to 10:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Wednesday to Friday — 9:30 am to 10:30 am / 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Wednesday to Friday — 9:30 am to 10:30 am / 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Wednesday to Friday — 9:30 am to 10:30 am / 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Wednesday to Friday - 9 :30 a.m. to 10:30 a.m. & 6:00 p.m. to 7:00 p.m ."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday — 6:00 pm to 7:00 pm”"
+        }
+      ],
+      "rationale": "R1: the printed box (zoomed) sets 6:00-7:00 pm under the Wednesday-to-Friday line; the website says the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Wednesday to Friday — 9:30 am to 10:30 am / 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Wednesday to Friday — 9:30 am to 10:30 am / 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Wednesday to Friday — 9:30 am to 10:30 am / 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Wednesday to Friday - 9 :30 a.m. to 10:30 a.m. & 6:00 p.m. to 7:00 p.m ."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday — 6:00 pm to 7:00 pm”"
+        }
+      ],
+      "rationale": "R1: the printed box (zoomed) sets 6:00-7:00 pm under the Wednesday-to-Friday line; the website says the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Wednesday to Friday — 9:30 am to 10:30 am / 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Wednesday to Friday — 9:30 am to 10:30 am / 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Wednesday to Friday — 9:30 am to 10:30 am / 6:00 pm to 7:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Wednesday to Friday - 9 :30 a.m. to 10:30 a.m. & 6:00 p.m. to 7:00 p.m ."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday — 6:00 pm to 7:00 pm”"
+        }
+      ],
+      "rationale": "R1: the printed box (zoomed) sets 6:00-7:00 pm under the Wednesday-to-Friday line; the website says the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "(hidden text layer) Monday to Friday — 6:00 pm to 7:00 pm"
+        }
+      ],
+      "rationale": "R1, R5: the PDF's text layer has a covered 'Monday to Friday — 6:00 pm to 7:00 pm', but the visible print of all three issues (zoomed render) gives 6:00-7:00 pm only under 'Wednesday to Friday', with Monday & Tuesday on their own morning-only line, and the website says 'Wednesday to Friday ... & 6:00 p.m. to 7:00 p.m.'. No Monday or Tuesday evening Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "(hidden text layer) Monday to Friday — 6:00 pm to 7:00 pm"
+        }
+      ],
+      "rationale": "R1, R5: the PDF's text layer has a covered 'Monday to Friday — 6:00 pm to 7:00 pm', but the visible print of all three issues (zoomed render) gives 6:00-7:00 pm only under 'Wednesday to Friday', with Monday & Tuesday on their own morning-only line, and the website says 'Wednesday to Friday ... & 6:00 p.m. to 7:00 p.m.'. No Monday or Tuesday evening Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Saturday — 9:30 am to 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Saturday — 9:30 am to 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Saturday — 9:30 am to 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday — 9:30 am to 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brendan-midwood",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "CONFESSIONS Saturday Afternoon — 4:00 pm to 4:30 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "CONFESSIONS Saturday Afternoon — 4:00 pm to 4:30 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "CONFESSIONS Saturday Afternoon — 4:00 pm to 4:30 pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Afternoon — 4:00 pm to 4:30 pm.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "You can also make an Appointment to have your Confession heard at the Rectory during Office Hours."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Join us as we pray the Rosary after the 9:00 am daily Masses. We pray the Miraculous Medal Novena after the Monday 9:00 am Mass every week."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 4,
+          "said": "monthly Rosary for Life & Vocations ... Wednesday, December 9, at 7:00 PM"
+        }
+      ],
+      "rationale": "R24: Rosary and Novena are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 4,
+          "said": "monthly Knights Mass ... Sunday, December 13, at 10:00 AM"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: a named Mass at the regular Sunday 10:00 AM Mass; the weekly slot covers it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "1:00 PM Ukrainian Divine Liturgy"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Byzantine Rite Divine Liturgy - Українська/Ukrainian Saturday - 1:00 p.m. Sunday - 1:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm”"
+        }
+      ],
+      "rationale": "R30: printed in St. Brendan's own schedule box (all three issues) and intentions; it is the Ukrainian Catholic Mission (Eparchy of Stamford) housed at the church, a Catholic Eucharistic liturgy open to all. POLICY doesn't say whether an Eastern-rite Divine Liturgy counts as a Mass, so asked; leaning include with a note naming the rite.",
+      "question": "Add the Ukrainian Catholic Mission's Byzantine Divine Liturgy, Saturdays and Sundays 1:00 PM, at St. Brendan?",
+      "options": [
+        {
+          "label": "Sat & Sun 1:00 PM",
+          "entry": {
+            "church_slug": "st-brendan-midwood",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "13:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Ukrainian Byzantine Rite Divine Liturgy"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "divine-liturgy"
+    },
+    {
+      "id": "s27",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f2cd1b2",
+          "page": 1,
+          "said": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b8f91d28",
+          "page": 1,
+          "said": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "1:00 PM Ukrainian Divine Liturgy"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "Byzantine Rite Divine Liturgy - Українська/Ukrainian Saturday - 1:00 p.m. Sunday - 1:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm”"
+        }
+      ],
+      "rationale": "R30: printed in St. Brendan's own schedule box (all three issues) and intentions; it is the Ukrainian Catholic Mission (Eparchy of Stamford) housed at the church, a Catholic Eucharistic liturgy open to all. POLICY doesn't say whether an Eastern-rite Divine Liturgy counts as a Mass, so asked; leaning include with a note naming the rite.",
+      "question": "Add the Ukrainian Catholic Mission's Byzantine Divine Liturgy, Saturdays and Sundays 1:00 PM, at St. Brendan?",
+      "options": [
+        {
+          "label": "Sat & Sun 1:00 PM",
+          "entry": {
+            "church_slug": "st-brendan-midwood",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "13:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Ukrainian Byzantine Rite Divine Liturgy"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "divine-liturgy"
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 1,
+          "said": "Byzantine Rite Divine Liturgy ... Holy Day — 6:00 pm Or As Announced"
+        }
+      ],
+      "rationale": "R26/R33: a holy-day 6 PM Divine Liturgy 'or as announced' names no date, and no holy day is announced in the issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.stbrendanbklyn.org/liturgy/mass-times",
+          "said": "First Friday of the Month - 7:00 p.m. - Votive Mass of the Sacred Heart of Jesus"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a7fe8fc",
+          "page": 2,
+          "said": "Friday, December 4: 9:00 AM"
+        }
+      ],
+      "rationale": "R6/R29: the parish's Mass Times page matches every other line of the newest box (including the Wed-Fri-only evening Adoration and the 2nd-Wednesday 7 PM Rosary that p4 dates Dec 9), so it looks current. But no bulletin prints it, and the Dec 4 (first Friday) intentions list only 9:00 AM although they do list evening Masses (2f2cd1b2 p2: Wed Nov 25 7:00 PM). Leaning include as in immaculate-conception-jamaica s27 (website-only Mass, missing bulletin line not a conflict); the intentions' silence is the doubt.",
+      "question": "Add the website's First Friday 7:00 PM Votive Mass of the Sacred Heart?",
+      "options": [
+        {
+          "label": "First Fridays 7:00 PM",
+          "entry": {
+            "church_slug": "st-brendan-midwood",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Votive Mass of the Sacred Heart"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "839dbad174e1122ab9c7fc7b54fad633",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T08:18:10.729657+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "4a7fe8fc548f935bd226ad21cea72bde3f6614a7b6da531795c1983f3a088bfc",
+        "fetched_at": "2026-11-29T17:57:24Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "2f2cd1b2bacec904805b5a62a90cdd819e3f95dc9763b2b6984a1c29da906174",
+        "fetched_at": "2026-11-24T00:17:02Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "b8f91d283ac8fd4f9b4cc3fd6eea8cbd72ad6ce607a0eee45c0a79b6d2ffc5b4",
+        "fetched_at": "2026-11-15T16:56:29Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004119,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday (Anticipatory) – 5:00 pm & 7:00 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday — 10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday — 10:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday — 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday — 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Ukrainian Byzantine Rite",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Ukrainian Byzantine Rite",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Byzantine Rite Divine Liturgy (Українська/Ukrainian) Saturday & Sunday — 1:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Afternoon — 4:00 pm to 4:30 pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Afternoon — 4:00 pm to 4:30 pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Afternoon — 4:00 pm to 4:30 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday & Tuesday—9:30 am to 10:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday & Tuesday—9:30 am to 10:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday & Tuesday—9:30 am to 10:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday & Tuesday—9:30 am to 10:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday & Tuesday—9:30 am to 10:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday & Tuesday—9:30 am to 10:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday to Friday — 9:30 am to 10:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday to Friday — 9:30 am to 10:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday to Friday — 9:30 am to 10:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday to Friday — 9:30 am to 10:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday to Friday — 9:30 am to 10:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday to Friday — 9:30 am to 10:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday to Friday — 9:30 am to 10:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday to Friday — 9:30 am to 10:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday to Friday — 9:30 am to 10:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday — 6:00 pm to 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-brendan-midwood",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday — 9:30 am to 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday — 9:30 am to 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday — 9:30 am to 4:00 pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0a26014eeebda497daa93ba146b0aad94ad46087610e2f14d3025a7e1778b7f3",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o18",
+          "o19"
+        ],
+        "slots": [
+          "s19",
+          "s20"
+        ],
+        "opinion_said": "adoration Mon,Tue 18:00-19:00 @st-brendan-midwood",
+        "seed_said": "adoration Mon,Tue 18:00-19:00 @st-brendan-midwood",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "4a7fe8fc",
+              "page": 1,
+              "said": "Monday & Tuesday—9:30 am to 10:30 am / Wednesday to Friday — 9:30 am to 10:30 am / 6:00 pm to 7:00 pm"
+            }
+          ],
+          "why": "R1, R5: zoomed renders of p1 in all three issues show 6:00-7:00 pm printed only under 'Wednesday to Friday', with Monday & Tuesday on a separate morning-only line; luna's 'Monday to Friday' is a covered stale string in the PDF text layer that does not print. The parish Mass Times page agrees: 'Wednesday to Friday - 9:30 a.m. to 10:30 a.m. & 6:00 p.m. to 7:00 p.m.'",
+          "at": "2026-12-04T08:18:44Z"
+        }
+      }
+    ]
+  }
+}
