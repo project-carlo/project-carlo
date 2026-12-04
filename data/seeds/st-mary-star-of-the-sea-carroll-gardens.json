@@ -1,0 +1,814 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-star-of-the-sea-carroll-gardens",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:26:37Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:27:04Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, St. Mary Star of the Sea at 467 Court Street. All three bulletins print the same schedule box: Sat 4:00 PM and Sun 9:00 AM Masses, Tue-Thu 9:30 AM Masses, and Saturday Confession at 3:15 PM. Holy days are 'to be announced', and none are announced yet. Open: Confession 'by request after weekday Mass' (C5).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c49b1f11a58b317ddecdd7f38f19c693fa9bd55b2e56a549159c3ba44732e904",
+      "fetched_at": "2026-11-29T17:26:37Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "77950beffc714c2c3b01beff4b03dd873b0457da5b041b4310e960fbd41301f4",
+      "fetched_at": "2026-11-24T00:14:36Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "aa049fce9b51fba67aed5044d649028191c58c98a4120890051e5b1ea26eeb0f",
+      "fetched_at": "2026-11-15T16:30:43Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c49b1f11a58b317ddecdd7f38f19c693fa9bd55b2e56a549159c3ba44732e904",
+      "bulletins": [
+        "c49b1f11a58b317ddecdd7f38f19c693fa9bd55b2e56a549159c3ba44732e904",
+        "77950beffc714c2c3b01beff4b03dd873b0457da5b041b4310e960fbd41301f4",
+        "aa049fce9b51fba67aed5044d649028191c58c98a4120890051e5b1ea26eeb0f"
+      ],
+      "cached": false,
+      "cost_usd": 0.001403,
+      "at": "2026-12-04T03:28:44.199464+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c49b1f11",
+          "page": 1,
+          "said": "Mass ... Saturday: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77950bef",
+          "page": 1,
+          "said": "Mass ... Saturday: 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa049fce",
+          "page": 1,
+          "said": "Mass ... Saturday: 4:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c49b1f11a58b317ddecdd7f38f19c693fa9bd55b2e56a549159c3ba44732e904",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins read; the intentions (p3) list the 4:00pm Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c49b1f11",
+          "page": 1,
+          "said": "Mass ... Sunday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77950bef",
+          "page": 1,
+          "said": "Mass ... Sunday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa049fce",
+          "page": 1,
+          "said": "Mass ... Sunday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c49b1f11a58b317ddecdd7f38f19c693fa9bd55b2e56a549159c3ba44732e904",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins read; the intentions (p3) list the 9:00am Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c49b1f11",
+          "page": 1,
+          "said": "Mass Tues, Wed & Thurs: 9:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77950bef",
+          "page": 1,
+          "said": "Mass Tues, Wed & Thurs: 9:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa049fce",
+          "page": 1,
+          "said": "Mass Tues, Wed & Thurs: 9:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c49b1f11a58b317ddecdd7f38f19c693fa9bd55b2e56a549159c3ba44732e904",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tues, Wed & Thurs: 9:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins read; the intentions (p3) list 9:30am Tue-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c49b1f11",
+          "page": 1,
+          "said": "Mass Tues, Wed & Thurs: 9:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77950bef",
+          "page": 1,
+          "said": "Mass Tues, Wed & Thurs: 9:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa049fce",
+          "page": 1,
+          "said": "Mass Tues, Wed & Thurs: 9:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c49b1f11a58b317ddecdd7f38f19c693fa9bd55b2e56a549159c3ba44732e904",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tues, Wed & Thurs: 9:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins read; the intentions (p3) list 9:30am Tue-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c49b1f11",
+          "page": 1,
+          "said": "Mass Tues, Wed & Thurs: 9:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77950bef",
+          "page": 1,
+          "said": "Mass Tues, Wed & Thurs: 9:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa049fce",
+          "page": 1,
+          "said": "Mass Tues, Wed & Thurs: 9:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c49b1f11a58b317ddecdd7f38f19c693fa9bd55b2e56a549159c3ba44732e904",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tues, Wed & Thurs: 9:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three bulletins read; the intentions (p3) list 9:30am Tue-Thu each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "before the 4:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c49b1f11",
+          "page": 1,
+          "said": "Reconciliation/Confession Saturdays 3:15pm before Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77950bef",
+          "page": 1,
+          "said": "Reconciliation/Confession Saturdays 3:15pm before Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa049fce",
+          "page": 1,
+          "said": "Reconciliation/Confession Saturdays 3:15pm before Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c49b1f11a58b317ddecdd7f38f19c693fa9bd55b2e56a549159c3ba44732e904",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays 3:15pm before Mass, by request after weekday Mass, and other times that are mutually convenient for you and Msgr. Massie.”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: a clock time running until the Mass, with no end of its own, starts at 3:15 PM with no end_time and a note naming the Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c49b1f11",
+          "page": 1,
+          "said": "Reconciliation/Confession ... by request after weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77950bef",
+          "page": 1,
+          "said": "Reconciliation/Confession ... by request after weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa049fce",
+          "page": 1,
+          "said": "Reconciliation/Confession ... by request after weekday Mass"
+        }
+      ],
+      "rationale": "Leaning per C5: confession after Mass on request is included at R10's time (30 minutes after a weekday Mass). Doubt: 'by request' may mean it is not offered unless asked.",
+      "question": "Add Confession after the Tue-Thu 9:30 AM Mass, offered 'by request', at 10:00 AM?",
+      "options": [
+        {
+          "label": "Tue-Thu 10:00 AM",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "on request, after the 9:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "after-weekday"
+    },
+    {
+      "id": "s8",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c49b1f11",
+          "page": 1,
+          "said": "Reconciliation/Confession ... by request after weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77950bef",
+          "page": 1,
+          "said": "Reconciliation/Confession ... by request after weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa049fce",
+          "page": 1,
+          "said": "Reconciliation/Confession ... by request after weekday Mass"
+        }
+      ],
+      "rationale": "Leaning per C5: confession after Mass on request is included at R10's time (30 minutes after a weekday Mass). Doubt: 'by request' may mean it is not offered unless asked.",
+      "question": "Add Confession after the Tue-Thu 9:30 AM Mass, offered 'by request', at 10:00 AM?",
+      "options": [
+        {
+          "label": "Tue-Thu 10:00 AM",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "on request, after the 9:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "after-weekday"
+    },
+    {
+      "id": "s9",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c49b1f11",
+          "page": 1,
+          "said": "Reconciliation/Confession ... by request after weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "77950bef",
+          "page": 1,
+          "said": "Reconciliation/Confession ... by request after weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "aa049fce",
+          "page": 1,
+          "said": "Reconciliation/Confession ... by request after weekday Mass"
+        }
+      ],
+      "rationale": "Leaning per C5: confession after Mass on request is included at R10's time (30 minutes after a weekday Mass). Doubt: 'by request' may mean it is not offered unless asked.",
+      "question": "Add Confession after the Tue-Thu 9:30 AM Mass, offered 'by request', at 10:00 AM?",
+      "options": [
+        {
+          "label": "Tue-Thu 10:00 AM",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "on request, after the 9:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "after-weekday"
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c49b1f11",
+          "page": 1,
+          "said": "and other times that are mutually convenient for you and Msgr. Massie"
+        }
+      ],
+      "rationale": "R26: confession by arrangement has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e4f467b99acb154b856bc20041d9b670",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:28:44.199464+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c49b1f11a58b317ddecdd7f38f19c693fa9bd55b2e56a549159c3ba44732e904",
+        "fetched_at": "2026-11-29T17:26:37Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "77950beffc714c2c3b01beff4b03dd873b0457da5b041b4310e960fbd41301f4",
+        "fetched_at": "2026-11-24T00:14:36Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "aa049fce9b51fba67aed5044d649028191c58c98a4120890051e5b1ea26eeb0f",
+        "fetched_at": "2026-11-15T16:30:43Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001403,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tues, Wed & Thurs: 9:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tues, Wed & Thurs: 9:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tues, Wed & Thurs: 9:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tues, Wed & Thurs: 9:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tues, Wed & Thurs: 9:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tues, Wed & Thurs: 9:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tues, Wed & Thurs: 9:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tues, Wed & Thurs: 9:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tues, Wed & Thurs: 9:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-carroll-gardens",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "before the 4:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays 3:15pm before Mass, by request after weekday Mass, and other times that are mutually convenient for you and Msgr. Massie."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays 3:15pm before Mass, by request after weekday Mass, and other times that are mutually convenient for you and Msgr. Massie."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays 3:15pm before Mass, by request after weekday Mass, and other times that are mutually convenient for you and Msgr. Massie."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "d3b086984c4ac7405c0ca5f22bca972779e4dda72beb5818762ac9d5d1121a84",
+    "differences": []
+  }
+}
