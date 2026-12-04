@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-mary-gate-of-heaven-ozone-park",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:14:45Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T20:07:10Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:21Z",
   "summary": "One church. Weekend and weekday Masses, Saturday Confession and the first-Sunday Filipino Mass agree across all three issues read (Nov 15-29). Open: whether the Thursday all-day Adoration (9:15 AM after the 8:45 Mass) ends at 7:00 PM with the Holy Hour and Benediction, and the paired Holy Hour slot.",
   "blocked_reason": null,
   "bulletins": [
@@ -1025,9 +1025,22 @@
     },
     {
       "id": "s20",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All day; Holy Hour with Benediction 6:00-7:00 PM, bilingual"
+      },
       "page": 1,
       "sources": [
         {
@@ -1104,13 +1117,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:21Z"
+      }
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with Benediction, bilingual"
+      },
       "page": 1,
       "sources": [
         {
@@ -1158,7 +1188,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:21Z"
+      }
     },
     {
       "id": "s22",

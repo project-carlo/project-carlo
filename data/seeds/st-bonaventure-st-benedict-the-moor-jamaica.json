@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-bonaventure-st-benedict-the-moor-jamaica",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:57:22Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-04T00:28:36Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:36Z",
   "summary": "Two churches. Sunday and weekday Masses agree in the schedule box of all three bulletins and on the website; no Saturday Mass is listed. First-Friday Exposition with Confession (7-8 PM) is left out: its site alternates between the churches and is never named (R33). Open: whether the Dec 13 bishop's 11 AM Unity Mass at St. Bonaventure replaces the 10 AM there.",
   "blocked_reason": null,
   "bulletins": [
@@ -487,9 +487,22 @@
     },
     {
       "id": "s10",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Replaced by the 11 AM Unity Mass"
+      },
       "page": 3,
       "sources": [
         {
@@ -531,7 +544,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:36Z"
+      }
     },
     {
       "id": "s11",

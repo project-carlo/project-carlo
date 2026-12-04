@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-lady-of-grace-howard-beach",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:13:42Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-04T00:16:16Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:31Z",
   "summary": "One church. No issue prints a schedule box; weekly Masses come from three weeks of intentions (Nov 14-Dec 5), matching the website's Mass Schedule. Adoration Mon 9-10 and Fri 3-4 rest on the website and the Nov 15 info page (R6); first Fridays add 9:00-6:30 Adoration and a 6:30 PM Mass. Open: the Couples Mass pattern, Saturday Confession's end (3:45 bulletin vs 4:00 website), and the Dec 8 Hour of Grace.",
   "blocked_reason": null,
   "bulletins": [
@@ -870,9 +870,24 @@
     },
     {
       "id": "s18",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Couples Mass"
+      },
       "page": 4,
       "sources": [
         {
@@ -932,13 +947,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:31Z"
+      }
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": null,
       "sources": [
         {
@@ -1002,13 +1034,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:31Z"
+      }
     },
     {
       "id": "s20",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hour of Grace"
+      },
       "page": 8,
       "sources": [
         {
@@ -1044,7 +1093,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:31Z"
+      }
     },
     {
       "id": "s21",

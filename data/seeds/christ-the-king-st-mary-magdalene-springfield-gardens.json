@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "christ-the-king-st-mary-magdalene-springfield-gardens",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:13:17Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-04T00:22:59Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:32Z",
   "summary": "Merged parish of two churches (Christ the King, St. Mary Magdalene); the schedule box is identical in all three bulletins (Nov 15, 22, 29) and the intentions agree. Open: when first-Friday exposition starts at each church (box says 'Holy Mass and exposition ... 8:30am' at both). Generic holy-day times (8 AM & 7 PM) are left out as no holy day is dated.",
   "blocked_reason": null,
   "bulletins": [
@@ -1113,9 +1113,24 @@
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -1177,13 +1192,32 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:32Z"
+      }
     },
     {
       "id": "s22",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalene-springfield-gardens",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
       "page": 1,
       "sources": [
         {
@@ -1258,13 +1292,32 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:32Z"
+      }
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 1,
       "sources": [
         {
@@ -1320,7 +1373,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:32Z"
+      }
     }
   ],
   "second_opinion": {

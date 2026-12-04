@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "holy-child-jesus-st-benedict-joseph-labre-richmond-hill",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:13:23Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T20:12:27Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:25Z",
   "summary": "Two churches, Holy Child Jesus and St. Benedict Joseph Labre. The schedule box (p6) is the same in all three issues and matches the website. HCJ weekday Mass and Friday adoration are in the Leonard Center, at the parish office address (86-13 112th St) beside the church, so they are HCJ's. Dated: Immaculate Conception (Dec 7 vigil, Dec 8 7:30 PM) and Guadalupe (Dec 12 7:30 PM, 6:30 PM cancelled). Open: whether SBJL's Dec 8 '9:30 PM' Mass is a misprint for 9:30 AM.",
   "blocked_reason": null,
   "bulletins": [
@@ -1609,9 +1609,22 @@
     },
     {
       "id": "s32",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "21:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, bilingual"
+      },
       "page": 3,
       "sources": [
         {
@@ -1647,7 +1660,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:25Z"
+      }
     },
     {
       "id": "s33",

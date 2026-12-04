@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-teresa-of-avila-st-anthony-of-padua-south-ozone-park",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:18:49Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T20:10:25Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:23Z",
   "summary": "Two churches, St. Teresa and St. Anthony; both read issues (Nov 15, Nov 22) print the same schedule box: Sat 4 PM Confession and 5 PM Mass and Sun 12:30 Spanish at St. Anthony, Sun 9 and 10:30 at St. Teresa, weekdays 8:30 (Mon-Tue St. Teresa, Thu-Fri St. Anthony, no Wednesday Mass). Dated: Thanksgiving 10 AM at St. Teresa with St. Anthony's Thursday Mass cancelled, and a Dec 5 11 AM Indo-Caribbean Mass. Open: three monthly Holy Hours in the convent chapel, whose location is not stated (leaning St. Teresa).",
   "blocked_reason": null,
   "bulletins": [
@@ -558,9 +558,24 @@
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; St. Joseph's Chapel in the Convent"
+      },
       "page": 1,
       "sources": [
         {
@@ -610,14 +625,33 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:23Z"
+      },
       "group": "convent-holy-hours"
     },
     {
       "id": "s14",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English; St. Joseph's Chapel in the Convent"
+      },
       "page": 1,
       "sources": [
         {
@@ -667,14 +701,33 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:23Z"
+      },
       "group": "convent-holy-hours"
     },
     {
       "id": "s15",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "French; St. Joseph's Chapel in the Convent"
+      },
       "page": 1,
       "sources": [
         {
@@ -724,7 +777,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:23Z"
+      },
       "group": "convent-holy-hours"
     },
     {

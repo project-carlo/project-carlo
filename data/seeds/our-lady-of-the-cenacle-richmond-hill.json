@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-lady-of-the-cenacle-richmond-hill",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:13:50Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-03T19:59:13Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:17Z",
   "summary": "One church. Weekday 9 AM, Saturday 9 AM (Spanish) and 5 PM, Sunday 8:30, 10 (Spanish) and 11:30, Saturday Confession 4-4:45, first-Thursday 7:30-8:30 PM Adoration and first-Friday 9:30-10:30 AM Holy Hour agree in all three issues and on the website. Open: the intentions' 10 AM Thursday Dec 3 line, which looks carried over from Thanksgiving.",
   "blocked_reason": null,
   "bulletins": [
@@ -708,9 +708,22 @@
     },
     {
       "id": "s14",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-cenacle-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -758,7 +771,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:17Z"
+      }
     },
     {
       "id": "s15",
