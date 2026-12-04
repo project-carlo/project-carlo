@@ -1,0 +1,2182 @@
+{
+  "schema_version": 1,
+  "parish_slug": "immaculate-conception-astoria",
+  "status": "ready",
+  "as_of": "2026-11-24T00:13:00Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T01:02:46Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Both issues read (Nov 15 and Nov 29) print the same schedule box: Sat 5 PM vigil, six Sunday Masses (Italian 8, Spanish 12), Mon-Sat 7 and 9 AM, Sat 4-4:45 Confession, and Mon-Sat Adoration between the morning Masses. Dated: Nov 30 7 PM Fathers' Guild Adoration, Dec 4 7 PM Parish Holy Hour, and the Dec 8 7 PM multilingual Mass. No open questions; no history stored.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+      "fetched_at": "2026-11-24T00:13:00Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f9fb7be78b32f0fd7dc90bd46bd988ad7b7ac0f8fb75ff2f18fc27e9f668608d",
+      "fetched_at": "2026-11-15T16:27:23Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+      "bulletins": [
+        "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+        "f9fb7be78b32f0fd7dc90bd46bd988ad7b7ac0f8fb75ff2f18fc27e9f668608d"
+      ],
+      "cached": false,
+      "cost_usd": 0.002944,
+      "at": "2026-12-04T01:05:27.235894+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekend Mass Saturday Vigil | 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekend Mass Saturday Vigil | 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil | 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the intentions list 5:00pm each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Italian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the intentions say '8:00am Italian'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the intentions say '12:00pm Spanish'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 7:00am Mon-Sat. Thanksgiving (Nov 26) kept 7:00 and 9:00 AM (f9fb7be7 p4), so no dated change.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 7:00am Mon-Sat. Thanksgiving (Nov 26) kept 7:00 and 9:00 AM (f9fb7be7 p4), so no dated change.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 7:00am Mon-Sat. Thanksgiving (Nov 26) kept 7:00 and 9:00 AM (f9fb7be7 p4), so no dated change.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 7:00am Mon-Sat. Thanksgiving (Nov 26) kept 7:00 and 9:00 AM (f9fb7be7 p4), so no dated change.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 7:00am Mon-Sat. Thanksgiving (Nov 26) kept 7:00 and 9:00 AM (f9fb7be7 p4), so no dated change.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 7:00am Mon-Sat. Thanksgiving (Nov 26) kept 7:00 and 9:00 AM (f9fb7be7 p4), so no dated change.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 9:00am Mon-Sat. The Thanksgiving 9:00AM concelebrated Mass (f9fb7be7 p4) is this weekly slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 9:00am Mon-Sat. The Thanksgiving 9:00AM concelebrated Mass (f9fb7be7 p4) is this weekly slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 9:00am Mon-Sat. The Thanksgiving 9:00AM concelebrated Mass (f9fb7be7 p4) is this weekly slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 9:00am Mon-Sat. The Thanksgiving 9:00AM concelebrated Mass (f9fb7be7 p4) is this weekly slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 9:00am Mon-Sat. The Thanksgiving 9:00AM concelebrated Mass (f9fb7be7 p4) is this weekly slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Mass Monday to Saturday | 7:00 am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday | 7:00 am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the p2 intentions list 9:00am Mon-Sat. The Thanksgiving 9:00AM concelebrated Mass (f9fb7be7 p4) is this weekly slot (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Reconciliation Saturday | 4:00pm - 4:45pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Reconciliation Saturday | 4:00pm - 4:45pm or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | 4:00pm - 4:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Reconciliation ... or by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:00 AM Mass, until before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        }
+      ],
+      "rationale": "R1, R10: printed in the schedule box of both issues; 'after the 7am Mass' is 7:30 AM (weekday Mass + 30 min). POLICY, Times: it runs until a Mass with no clock end, so end_time is null. 'Except holidays' is a standing exception; no holiday on or after as_of is named as cancelling it (Thanksgiving Nov 26 is not stated as an Adoration cancellation, R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:00 AM Mass, until before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        }
+      ],
+      "rationale": "R1, R10: printed in the schedule box of both issues; 'after the 7am Mass' is 7:30 AM (weekday Mass + 30 min). POLICY, Times: it runs until a Mass with no clock end, so end_time is null. 'Except holidays' is a standing exception; no holiday on or after as_of is named as cancelling it (Thanksgiving Nov 26 is not stated as an Adoration cancellation, R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:00 AM Mass, until before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        }
+      ],
+      "rationale": "R1, R10: printed in the schedule box of both issues; 'after the 7am Mass' is 7:30 AM (weekday Mass + 30 min). POLICY, Times: it runs until a Mass with no clock end, so end_time is null. 'Except holidays' is a standing exception; no holiday on or after as_of is named as cancelling it (Thanksgiving Nov 26 is not stated as an Adoration cancellation, R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:00 AM Mass, until before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        }
+      ],
+      "rationale": "R1, R10: printed in the schedule box of both issues; 'after the 7am Mass' is 7:30 AM (weekday Mass + 30 min). POLICY, Times: it runs until a Mass with no clock end, so end_time is null. 'Except holidays' is a standing exception; no holiday on or after as_of is named as cancelling it (Thanksgiving Nov 26 is not stated as an Adoration cancellation, R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:00 AM Mass, until before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        }
+      ],
+      "rationale": "R1, R10: printed in the schedule box of both issues; 'after the 7am Mass' is 7:30 AM (weekday Mass + 30 min). POLICY, Times: it runs until a Mass with no clock end, so end_time is null. 'Except holidays' is a standing exception; no holiday on or after as_of is named as cancelling it (Thanksgiving Nov 26 is not stated as an Adoration cancellation, R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 7:00 AM Mass, until before the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+        }
+      ],
+      "rationale": "R1, R10: printed in the schedule box of both issues; 'after the 7am Mass' is 7:30 AM (weekday Mass + 30 min). POLICY, Times: it runs until a Mass with no clock end, so end_time is null. 'Except holidays' is a standing exception; no holiday on or after as_of is named as cancelling it (Thanksgiving Nov 26 is not stated as an Adoration cancellation, R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-30",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Joseph Fathers' Guild evening of Eucharistic Adoration"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 4,
+          "said": "ST. JOSEPH FATHERS' GUILD SAVE THE DATE A Special Evening of EUCHARISTIC ADORATION ... NOVEMBER 30, 2026 7:00 PM ... An evening of prayer for fathers and their families."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 5,
+          "said": "A Special Evening of EUCHARISTIC ADORATION NOVEMBER 30, 2026 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “A Special Evening of\nEUCHARISTIC ADORATION\nNOVEMBER 30, 2026\n7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated Adoration on or after as_of, printed in both issues; aimed at fathers and their families but not limited to them. No end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; Multilingual Solemn High Mass"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 6,
+          "said": "Tuesday December 8 at 7pm MULTILINGUAL SOLEMN HIGH MASS Tree Lighting and International desserts to follow."
+        },
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 4,
+          "said": "Tuesday, December 8, 2026 ... 7:00 PM • Multilingual Solemn High Mass ... All are welcome!"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Tuesday December 8 at 7pm\nMULTILINGUAL SOLEMN HIGH MASS”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holy-day Mass outside the weekly schedule (POLICY rule 7), on or after as_of. The weekly Tue 7:00 and 9:00 AM Masses are unaffected (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": "21:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Charismatic prayer group Amor y Fe, chapel"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 5,
+          "said": "Invita: Grupo de oración carismático Amor y fe todos los jueves de 7:30pm a 9:30pm en la capillia de la iglesia"
+        }
+      ],
+      "rationale": "R24: a weekly charismatic prayer group meeting, not called Adoration or a Holy Hour; only the one-off Nov 20 'Noche de Adoración y Hora Santa' (before as_of, R16) was Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 1,
+          "said": "Miraculous Medal Novena Monday | after 9am Mass Monday | 5pm with Rosary & Evening Prayer"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9fb7be7",
+          "page": 1,
+          "said": "Miraculous Medal Novena Monday | after 9am Mass Monday | 5pm with Rosary & Evening Prayer"
+        }
+      ],
+      "rationale": "R24: a novena (Monday after the 9am Mass and 5pm), not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-astoria",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Parish Holy Hour"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09b1ea88",
+          "page": 5,
+          "said": "Parish Holy Hour / Hora santa parroquial Friday, December 4 / Viernes, 4 de diciembre 7PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Parish Holy Hour\nFriday, December 4\n7PM”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY (Weekly or dated, rule 3; R13): a Holy Hour is Adoration; printed only with its date (not called 'First Friday'), so dated, on or after as_of. No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0a536c07a86e892da2f04a2dcce93793",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T01:05:27.235894+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "09b1ea887557e8415633cfe5ffd1d962da2c83fb06645eb5ab825231720c2825",
+        "fetched_at": "2026-11-24T00:13:00Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f9fb7be78b32f0fd7dc90bd46bd988ad7b7ac0f8fb75ff2f18fc27e9f668608d",
+        "fetched_at": "2026-11-15T16:27:23Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002944,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil | 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil | 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | 7:00am, 8:00am (Italian), 9:00am, 10:30am, 12:00pm (Spanish), & 1:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday | 7:00 am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | 4:00pm - 4:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | 4:00pm - 4:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Tuesday December 8 at 7pm\nMULTILINGUAL SOLEMN HIGH MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-30",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "A Special Evening of\nEUCHARISTIC ADORATION\nNOVEMBER 30, 2026\n7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "immaculate-conception-astoria",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Parish Holy Hour\nFriday, December 4\n7PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "eaa4862851f85320de73f99c1eac10b84a8b907166390df86c3f819ce9a8d5dd",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o23"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-12-04 19:00 @immaculate-conception-astoria",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22",
+          "s23",
+          "s24",
+          "s25",
+          "s26",
+          "s27"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Mon,Tue,Wed,Thu,Fri,Sat 07:30 @immaculate-conception-astoria",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "09b1ea88",
+              "page": 1,
+              "said": "Weekday Adoration Every weekday & Saturdays, except holidays, after the 7am Mass to before the start of the 9am Mass. The Holy Rosary is recited beginning at 8:20am, the Morning Prayer celebrated at 8:45am."
+            }
+          ],
+          "why": "R1, R10: the schedule box of both issues (also f9fb7be7 p1) prints standing Mon-Sat Adoration after the 7am weekday Mass, i.e. 7:30 AM (weekday Mass + 30 min); no clock end, so end null (POLICY, Times).",
+          "at": "2026-12-04T01:05:55Z"
+        }
+      }
+    ]
+  }
+}
