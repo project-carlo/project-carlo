@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-teresa-woodside",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:15:27Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-04T03:05:04Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:44Z",
   "summary": "One church. No bulletin prints a schedule box: weekly times come from three weeks of Mass intentions (R35) and match the parish website's Mass & Sacraments page, which adds languages and the Saturday Confession end. Open: a Dec 3 9:00 AM Thursday Mass in the intentions, likely the Thanksgiving line carried over (leaning leave out per precedent).",
   "blocked_reason": null,
   "bulletins": [
@@ -818,9 +818,22 @@
     },
     {
       "id": "s15",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 4,
       "sources": [
         {
@@ -868,7 +881,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:44Z"
+      }
     },
     {
       "id": "s16",

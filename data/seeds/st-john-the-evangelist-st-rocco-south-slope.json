@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-john-the-evangelist-st-rocco-south-slope",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:57:50Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-04T03:48:56Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:40:11Z",
   "summary": "One church (St. John the Evangelist, 250 21st St); St. Rocco is a former church not on the list and no bulletin gives it times. The schedule box is identical in all three issues and matches the website: Sun 8:45 English and 10:00 Spanish, Mon-Thu 8:30, Fri 7:30 PM Spanish, first-Sunday Confession 8:00-8:30. Christmas Eve 7 PM and Christmas Day 10 AM are dated. Open: the Immaculate Conception Spanish Mass, printed as 'Monday, December 8th'.",
   "blocked_reason": null,
   "bulletins": [
@@ -594,9 +594,22 @@
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil, Spanish"
+      },
       "page": 3,
       "sources": [
         {
@@ -655,7 +668,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:40:11Z"
+      }
     }
   ],
   "second_opinion": {

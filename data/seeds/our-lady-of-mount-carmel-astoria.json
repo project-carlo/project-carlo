@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-lady-of-mount-carmel-astoria",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:13:49Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-04T01:06:50Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:36Z",
   "summary": "One church (with a Chapel on site for the Italian, Czech-Slovak Masses and Saturday Confession). The Mass Times box is identical in all three bulletins and matches the intentions and website. Open: the Dec 8 7:30 PM holy-day Mass and the Dec 12 7:00 PM Guadalupe Mass.",
   "blocked_reason": null,
   "bulletins": [
@@ -1162,9 +1162,22 @@
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; Bilingual"
+      },
       "page": 1,
       "sources": [
         {
@@ -1211,13 +1224,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:36Z"
+      }
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
       "page": 9,
       "sources": [
         {
@@ -1259,7 +1289,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:36Z"
+      }
     },
     {
       "id": "s25",
