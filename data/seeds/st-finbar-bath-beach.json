@@ -1,0 +1,1135 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-finbar-bath-beach",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:17:24Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T05:57:14Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Weekend and weekday Masses agree in both bulletins read (the Nov 1 and Nov 8 issues; the newest was fetched Nov 24) and the website. Open: Saturday Confession time (bulletins 4:15-5:15 vs website 4-4:45) and the Thursday 9:30 AM-6:45 PM Adoration announced only in the Nov 1 issue.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+      "fetched_at": "2026-11-24T00:17:24Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3a98da48c182202339ee3c89af01c3b0227c4481815e826100bda0fad25b2a24",
+      "fetched_at": "2026-11-15T16:56:53Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+      "bulletins": [
+        "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+        "3a98da48c182202339ee3c89af01c3b0227c4481815e826100bda0fad25b2a24"
+      ],
+      "cached": false,
+      "cost_usd": 0.002272,
+      "at": "2026-12-04T05:59:56.623753+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Saturday / Sábado 6:00pm Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Saturday / Sábado 6:00pm Bilingual"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday / Sábado 6:00pm Bilingual”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Sunday / Domingo 10:00am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Sunday / Domingo 10:00am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday / Domingo 10:00am Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Sunday / Domingo ... 12:00pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Sunday / Domingo ... 12:00pm English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00pm English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday / Lunes a Sábado 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions (p3) list a 9:00am Mass each day; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday / Lunes a Sábado 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions (p3) list a 9:00am Mass each day; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday / Lunes a Sábado 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions (p3) list a 9:00am Mass each day; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday / Lunes a Sábado 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions (p3) list a 9:00am Mass each day; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday / Lunes a Sábado 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions (p3) list a 9:00am Mass each day; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Monday - Saturday / Lunes a Sábado 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday / Lunes a Sábado 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions (p3) list a 9:00am Mass each day; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Tuesday / Martes 7:00pm Español; Thursday / Jueves 7:00pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Tuesday / Martes 7:00pm Español; Thursday / Jueves 7:00pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday / Martes 7:00pm Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-finbar-bath-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 1,
+          "said": "Tuesday / Martes 7:00pm Español; Thursday / Jueves 7:00pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 1,
+          "said": "Tuesday / Martes 7:00pm Español; Thursday / Jueves 7:00pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday / Jueves 7:00pm Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 2,
+          "said": "CONFESSIONS/CONFESIONES Saturday/Sabado: 4:15pm - 5:15pm or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 2,
+          "said": "CONFESSIONS/CONFESIONES Saturday/Sabado: 4:15pm - 5:15pm or by appointment"
+        },
+        {
+          "source": "website",
+          "url": "https://stfinbarbrooklyn.org/mass-times",
+          "said": "Confession Times Saturday: 4-4:45pm or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Saturday/Sabado: 4:15pm - 5:15pm”"
+        }
+      ],
+      "rationale": "R6/R28: the website conflicts with the bulletins. Leaning per precedent our-lady-of-grace-howard-beach s19: the parish's printed bulletin figure, the same in both issues read, over the website; 4:15-5:15 also ends before the 6:00 PM Mass.",
+      "question": "Saturday Confession: 4:15-5:15 PM (both bulletins) or 4:00-4:45 PM (website)?",
+      "options": [
+        {
+          "label": "Sat 4:15-5:15 PM",
+          "entry": {
+            "church_slug": "st-finbar-bath-beach",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:15",
+            "end_time": "17:15",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sat 4:00-4:45 PM",
+          "entry": {
+            "church_slug": "st-finbar-bath-beach",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "16:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3a98da48",
+          "page": 4,
+          "said": "St. Finbar Parish Weekly Eucharistic Adoration. Beginning Thursday, November 5, 2026. EVERY THURSDAY 9:00 AM Holy Mass in English, 9:30 AM Exposition of the Blessed Sacrament, 6:45 PM Reposition & Solemn Benediction, 7:00 PM Holy Mass in Spanish. Commit to one hour each Thursday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3a98da48c182202339ee3c89af01c3b0227c4481815e826100bda0fad25b2a24",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p4 “Beginning Thursday, November 5, 2026\nEVERY THURSDAY\n9:30 AM — Exposition of the Blessed Sacrament\n6:45 PM — Reposition & Solemn Benediction”"
+        }
+      ],
+      "rationale": "R29: the newest bulletin (Nov 8 issue) does not print it, and only the Nov 1 issue does; R36 needs two older weeks and R6 can't help (the website lists no Adoration). Leaning include: the Nov 1 flyer announces a new standing weekly program from Nov 5 with sign-ups for hours, and nothing ends it. Its times are clock times, so no R10 working-out.",
+      "question": "Add the weekly Thursday Eucharistic Adoration, 9:30 AM to 6:45 PM (Benediction), begun Nov 5?",
+      "options": [
+        {
+          "label": "Thursdays 9:30 AM-6:45 PM",
+          "entry": {
+            "church_slug": "st-finbar-bath-beach",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "18:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "039fefb6",
+          "page": 2,
+          "said": "Saturday/Sabado: 4:15pm - 5:15pm or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "6561aa616dbb447e4bbace7fcf343a0f",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T05:59:56.623753+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "039fefb6fa1cdcc2944f541fcdc6a1b6e4b902aa28ce05722d90f7961754f1d3",
+        "fetched_at": "2026-11-24T00:17:24Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3a98da48c182202339ee3c89af01c3b0227c4481815e826100bda0fad25b2a24",
+        "fetched_at": "2026-11-15T16:56:53Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002272,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-01",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday / Lunes a Sábado 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday / Martes 7:00pm Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday / Martes 7:00pm Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday / Jueves 7:00pm Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday / Jueves 7:00pm Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday / Sábado 6:00pm Bilingual"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday / Sábado 6:00pm Bilingual"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday / Domingo 10:00am Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday / Domingo 10:00am Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:15",
+          "end_time": "17:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday/Sabado: 4:15pm - 5:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday/Sabado: 4:15pm - 5:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-finbar-bath-beach",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Beginning Thursday, November 5, 2026\nEVERY THURSDAY\n9:30 AM — Exposition of the Blessed Sacrament\n6:45 PM — Reposition & Solemn Benediction"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "e474ae61e16ea2479873b909526adb185905854be69f191c1ca48bc4f5bf7a5d",
+    "differences": []
+  }
+}
