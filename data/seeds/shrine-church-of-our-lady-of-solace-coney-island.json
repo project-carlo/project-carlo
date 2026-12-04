@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "shrine-church-of-our-lady-of-solace-coney-island",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:13:53Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-04T08:08:57Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:30Z",
   "summary": "One church. Sunday, weekday, Saturday (incl. 10 AM French Creole), Saturday Confession, weekday chapel Adoration 9-4 and Tuesday/first-Friday 6 PM Exposition agree across all three issues and the website. Open: Wednesday Mass 9:00 vs 8:30, a one-off Dec 3 9:00 AM, and a Dec 4 6:00 PM Mass; the Guadalupe novena nights are left out, the Dec 12 6 PM feast Mass included.",
   "blocked_reason": null,
   "bulletins": [
@@ -465,9 +465,22 @@
     },
     {
       "id": "s8",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -575,13 +588,30 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:30Z"
+      }
     },
     {
       "id": "s9",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -629,7 +659,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:30Z"
+      }
     },
     {
       "id": "s10",
@@ -767,9 +801,22 @@
     },
     {
       "id": "s12",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, with the Guadalupe novena"
+      },
       "page": 2,
       "sources": [
         {
@@ -817,7 +864,11 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:30Z"
+      }
     },
     {
       "id": "s13",

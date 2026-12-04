@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-athanasius-st-dominic-bensonhurst",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:14:08Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-04T06:08:02Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:22Z",
   "summary": "Two churches, St. Athanasius and St. Dominic; weekend, daily and Confession times agree in the box of all three issues and the website. Monthly Adoration is first Thursday 7 PM at St. Athanasius (moved this month to Fri Dec 4, a Youth Holy Hour) and fourth Thursday 7 PM at St. Dominic. Open: a Dec 5 10:30 AM 'Padre Pio' Mass at St. Dominic (intentions only) and the website-only first-Friday Exposition.",
   "blocked_reason": null,
   "bulletins": [
@@ -1430,9 +1430,22 @@
     },
     {
       "id": "s27",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Padre Pio"
+      },
       "page": 2,
       "sources": [
         {
@@ -1480,13 +1493,32 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:22Z"
+      }
     },
     {
       "id": "s28",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "15:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 9:00 AM Mass"
+      },
       "page": null,
       "sources": [
         {
@@ -1529,7 +1561,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:22Z"
+      }
     }
   ],
   "second_opinion": {

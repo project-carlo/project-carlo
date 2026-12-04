@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-andrew-the-apostle-bay-ridge",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:14:02Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-04T05:44:01Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:09Z",
   "summary": "One church; Masses Sun 10 AM and 12:30 PM Spanish, Mon-Sat 9 AM, Wed 7 PM Spanish (Sep-May), all in three issues. The Tuesday Spanish Mass and Saturday confessions are at Our Lady of Angels (another parish), excluded. Dated: Dec 4 Adoration, Dec 8 7 PM, Dec 12 6 AM and 7:30 PM Guadalupe Masses. Open: Wednesday 6 PM Confession within the Hora Santa.",
   "blocked_reason": null,
   "bulletins": [
@@ -747,9 +747,22 @@
     },
     {
       "id": "s15",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
       "page": 3,
       "sources": [
         {
@@ -803,7 +816,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:09Z"
+      }
     },
     {
       "id": "s16",

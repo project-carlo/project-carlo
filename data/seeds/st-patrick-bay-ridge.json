@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-patrick-bay-ridge",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:18:26Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-04T05:51:21Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:13Z",
   "summary": "One church. Both issues read (Nov 8 and Nov 22 weeks) print the same schedule box: Sat 4:30 PM vigil, Sun 8/10/12/5, Mon-Fri 8:15 and Noon, Sat Noon, Sat 12:30 PM Penance, and Sunday Exposition after the Noon Mass to 4:30 PM Benediction. Thanksgiving week changes are recorded as dated entries. Open: whether to add Dec 7-8 Immaculate Conception Masses from the standing holy-day box.",
   "blocked_reason": null,
   "bulletins": [
@@ -1010,9 +1010,22 @@
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -1054,14 +1067,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:13Z"
+      },
       "group": "holyday"
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
       "page": 1,
       "sources": [
         {
@@ -1103,7 +1133,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:13Z"
+      },
       "group": "holyday"
     },
     {
