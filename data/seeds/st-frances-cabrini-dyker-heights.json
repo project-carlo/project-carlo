@@ -1,0 +1,1756 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-frances-cabrini-dyker-heights",
+  "status": "ready",
+  "as_of": "2026-11-29T17:57:38Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T06:00:08Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. The Masses box (p1) and intentions agree across issues: Sat 4 PM, Sun 9:30 (English/Italian) and 12:30 PM Spanish, Mon-Fri 9 AM, Sat Confession 3:30-3:50, first-Friday Exposition after the 9 AM Mass. Dated: Dec 7 7 PM bilingual Immaculate Conception vigil, Dec 11 11 PM and Dec 12 8 PM Guadalupe Masses. The p2 box with 5:30/8:30/11/8 AM times is St. Bernadette's (neighbouring parish) and is excluded. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+      "fetched_at": "2026-11-29T17:57:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d9e731efb6571fe40a398fff09adaeb54831e0ced6f71c0d6ce4ba661aa31bf4",
+      "fetched_at": "2026-11-24T00:17:32Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7785fed5d25155015beefe600c4714d25e88f7ce6c54e3fde11616ddf47809b9",
+      "fetched_at": "2026-11-15T16:56:53Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+      "bulletins": [
+        "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+        "d9e731efb6571fe40a398fff09adaeb54831e0ced6f71c0d6ce4ba661aa31bf4",
+        "7785fed5d25155015beefe600c4714d25e88f7ce6c54e3fde11616ddf47809b9"
+      ],
+      "cached": false,
+      "cost_usd": 0.003586,
+      "at": "2026-12-04T06:03:35.124352+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "Saturday Vigil (English, fulfills Sunday obligation): 4p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 1,
+          "said": "Saturday Vigil (English, fulfills Sunday obligation): 4p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 1,
+          "said": "Saturday,November 14th 4:00 pm People of the Parish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “+ Saturday Vigil (English, fulfills Sunday obligation): 4p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of the two newest issues (p1) and in every issue's Saturday intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English and Italian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "Sunday (English and Italian): 9:30a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 1,
+          "said": "Sunday (English and Italian): 9:30a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 1,
+          "said": "9:30 am † Colomba Sachetti"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “+ Sunday (English and Italian): 9:30a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of the two newest issues and in every issue's Sunday intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "Misa Dominical, en Espanol (Sunday Mass in Spanish): 12:30p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 1,
+          "said": "Misa Dominical, en Espanol (Sunday Mass in Spanish): 12:30p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 1,
+          "said": "12:30pm Misa en español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “+ Misa Dominical, en Espanol (Sunday Mass in Spanish): 12:30p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Masses box of the two newest issues and in every issue's Sunday intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "Monday through Friday (English): 9a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 1,
+          "said": "Monday through Friday (English): 9a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday, November 30th 9:00 am ... Friday, December 4th 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “+ Monday through Friday (English): 9a.m.”"
+        }
+      ],
+      "rationale": "R1: Masses box of the two newest issues; the weekday intentions of every issue list 9:00 am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "Monday through Friday (English): 9a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 1,
+          "said": "Monday through Friday (English): 9a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday, November 30th 9:00 am ... Friday, December 4th 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “+ Monday through Friday (English): 9a.m.”"
+        }
+      ],
+      "rationale": "R1: Masses box of the two newest issues; the weekday intentions of every issue list 9:00 am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "Monday through Friday (English): 9a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 1,
+          "said": "Monday through Friday (English): 9a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday, November 30th 9:00 am ... Friday, December 4th 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “+ Monday through Friday (English): 9a.m.”"
+        }
+      ],
+      "rationale": "R1: Masses box of the two newest issues; the weekday intentions of every issue list 9:00 am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "Monday through Friday (English): 9a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 1,
+          "said": "Monday through Friday (English): 9a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday, November 30th 9:00 am ... Friday, December 4th 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “+ Monday through Friday (English): 9a.m.”"
+        }
+      ],
+      "rationale": "R1: Masses box of the two newest issues; the weekday intentions of every issue list 9:00 am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "Monday through Friday (English): 9a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 1,
+          "said": "Monday through Friday (English): 9a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday, November 30th 9:00 am ... Friday, December 4th 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “+ Monday through Friday (English): 9a.m.”"
+        }
+      ],
+      "rationale": "R1: Masses box of the two newest issues; the weekday intentions of every issue list 9:00 am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "15:50",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "Confessions + Saturday 3:30-3:50p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 1,
+          "said": "Confessions + Saturday 3:30-3:50p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “+ Saturday 3:30-3:50p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Confessions box of the two newest issues (zoomed: 3:50, the text layer reads 3:S0).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "You can also arrange for an appointment with a priest for other times"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 9:00 AM Mass; Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "(On the First Friday of the month, this Novena and Litany are incorporated into Exposition, Adoration, and Benediction of the Blessed Sacrament, concluding at around 10a.m.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 1,
+          "said": "(On the First Friday of the month, this Novena and Litany are incorporated into Exposition, Adoration, and Benediction of the Blessed Sacrament, concluding at around 10a.m.)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “On the First Friday of the month, this Novena and Litany are incorporated into Exposition, Adoration, and Benediction of the Blessed Sacrament, concluding at around 10a.m.”"
+        }
+      ],
+      "rationale": "R1, R10: first-Friday Exposition follows the Friday 9 AM Mass (the novena is 'Friday after 9a.m. Mass'), so it starts at 9:30 and concludes about 10:00. The newest issue's week holds first Friday Dec 4 and prints it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, bilingual"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 4,
+          "said": "FEAST OF THE IMMACULATE CONCEPTION ... Mon, Dec. 7 - 7:00 p.m. (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “FEAST OF THE IMMACULATE CONCEPTION\nMon, Dec. 7 – 7:00 p.m. (Bilingual)”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holy-day vigil Mass outside the weekly schedule, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 4,
+          "said": "Tue, Dec. 8 - 9:00 a.m. (English)"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 6/7: the weekly Tuesday 9:00 AM Mass already covers the holy-day Mass (box: 'Holy Days of Obligation (English): 9a.m.').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 4,
+          "said": "Friday, December 11 11:00 p.m. - Mass (English) / Viernes, 11 de diciembre 11:00 p.m. - Misa (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Friday, December 11\n11:00 p.m. – Mass (English)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Guadalupe eve Mass, printed in both columns at 11:00 p.m. The English column says English and the Spanish column Español, so no language is noted.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 4,
+          "said": "Saturday, December 12 6:30 p.m. - Street Procession 8:00 p.m. - Mass (Spanish) ... On Saturday, December 12, the 4:00 p.m. English Mass will take place as usual."
+        },
+        {
+          "source": "c1",
+          "bulletin": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday, December 12\n8:00 p.m. – Mass (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: dated feast Mass outside the weekly schedule; the flyer confirms the weekly Sat 4 PM stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Bernadette's schedule"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Saturday Vigil Mass at 5:30p.m. Sunday: 8:30a.m. and 11:00a.m. Monday through Saturday: 8a.m. The Blessed Sacrament is exposed for Adoration in Church on Thursday evenings from 6:30-8:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 2,
+          "said": "Saturday Vigil Mass at 5:30p.m. Sunday: 8:30a.m. and 11:00a.m. Monday through Saturday: 8a.m. The Blessed Sacrament is exposed for Adoration in Church on Thursday evenings from 6:30-8:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 2,
+          "said": "Saturday Vigil Mass at 5:30p.m. Sunday: 8:30a.m. and 11:00a.m. Monday through Saturday: 8a.m. The Blessed Sacrament is exposed for Adoration in Church on Thursday evenings from 6:30-8:00 p.m."
+        }
+      ],
+      "rationale": "R22: this box carries the Shrine Church of St. Bernadette logo (p2 image); it is the neighbouring parish's schedule (shrine-of-st-bernadette-dyker-heights, 8201 13th Ave), not this parish's. Its Sat 5:30, Sun 8:30/11, Mon-Sat 8 AM Masses and Thu 6:30-8 PM Adoration all belong to St. Bernadette.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Radio Maria day at Our Lady of Grace, Gravesend"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 5,
+          "said": "GIORNATA DI SPIRITUALITA' ... SABATO 5 DICEMBRE, 2026 ... 11:15 am - Santa Messa ... 2:30 - 3:30 pm - Adorazione Eucaristica ... Our Lady of Grace 430 Avenue W"
+        }
+      ],
+      "rationale": "R22: held at Our Lady of Grace, Gravesend, another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 1,
+          "said": "Our Lady of the Miraculous Medal (Monday after 9a.m. Mass) ... Saint Frances Cabrini (Wednesday after 9a.m. Mass) ... Novena and Litany to the Sacred Heart of Jesus (Friday after 9a.m. Mass)"
+        }
+      ],
+      "rationale": "R24: the Mon/Wed/Fri novenas after the 9 AM Mass are devotions, not Mass, Confession or Adoration (the first-Friday Exposition is its own slot).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Bernadette's schedule"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Sunday: 8:30a.m. and 11:00a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 2,
+          "said": "Sunday: 8:30a.m. and 11:00a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 2,
+          "said": "Sunday: 8:30a.m. and 11:00a.m."
+        }
+      ],
+      "rationale": "R22: from the Shrine Church of St. Bernadette box (its logo beside it), the neighbouring parish's schedule; see the Sat 5:30 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Bernadette's schedule"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Sunday: 8:30a.m. and 11:00a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 2,
+          "said": "Sunday: 8:30a.m. and 11:00a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 2,
+          "said": "Sunday: 8:30a.m. and 11:00a.m."
+        }
+      ],
+      "rationale": "R22: from the Shrine Church of St. Bernadette box (its logo beside it), the neighbouring parish's schedule; see the Sat 5:30 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Bernadette's schedule"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        }
+      ],
+      "rationale": "R22: from the Shrine Church of St. Bernadette box, the neighbouring parish's schedule; see the Sat 5:30 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Bernadette's schedule"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        }
+      ],
+      "rationale": "R22: from the Shrine Church of St. Bernadette box, the neighbouring parish's schedule; see the Sat 5:30 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Bernadette's schedule"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        }
+      ],
+      "rationale": "R22: from the Shrine Church of St. Bernadette box, the neighbouring parish's schedule; see the Sat 5:30 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Bernadette's schedule"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        }
+      ],
+      "rationale": "R22: from the Shrine Church of St. Bernadette box, the neighbouring parish's schedule; see the Sat 5:30 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Bernadette's schedule"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        }
+      ],
+      "rationale": "R22: from the Shrine Church of St. Bernadette box, the neighbouring parish's schedule; see the Sat 5:30 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Bernadette's schedule"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 2,
+          "said": "Monday through Saturday: 8a.m."
+        }
+      ],
+      "rationale": "R22: from the Shrine Church of St. Bernadette box, the neighbouring parish's schedule; see the Sat 5:30 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Bernadette's schedule"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 2,
+          "said": "The Blessed Sacrament is exposed for Adoration in Church on Thursday evenings from 6:30-8:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9e731ef",
+          "page": 2,
+          "said": "The Blessed Sacrament is exposed for Adoration in Church on Thursday evenings from 6:30-8:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7785fed5",
+          "page": 2,
+          "said": "The Blessed Sacrament is exposed for Adoration in Church on Thursday evenings from 6:30-8:00 p.m."
+        }
+      ],
+      "rationale": "R22: from the Shrine Church of St. Bernadette box, the neighbouring parish's schedule; this parish's own Devotions list (p1) has no Thursday Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-frances-cabrini-dyker-heights",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Radio Maria day at Our Lady of Grace, Gravesend"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "61951248",
+          "page": 5,
+          "said": "2:30 - 3:30 pm - Adorazione Eucaristica ... Our Lady of Grace 430 Avenue W"
+        }
+      ],
+      "rationale": "R22: held at Our Lady of Grace, Gravesend, another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "3c3fd26de81c0808ada677d4e109f9ec",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T06:03:35.124352+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "61951248b35a34b43c8ceaa7774f178c3a4a91402c34297cb7b9e95dff68841a",
+        "fetched_at": "2026-11-29T17:57:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d9e731efb6571fe40a398fff09adaeb54831e0ced6f71c0d6ce4ba661aa31bf4",
+        "fetched_at": "2026-11-24T00:17:32Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "7785fed5d25155015beefe600c4714d25e88f7ce6c54e3fde11616ddf47809b9",
+        "fetched_at": "2026-11-15T16:56:53Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003586,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-14",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "+ Saturday Vigil (English, fulfills Sunday obligation): 4p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "+ Saturday Vigil (English, fulfills Sunday obligation): 4p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday,November 14th\n4:00 pm People of the Parish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English and Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "+ Sunday (English and Italian): 9:30a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "+ Sunday (English and Italian): 9:30a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30 am † Colomba Sachetti by Vincenza Virone & Family"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "+ Misa Dominical, en Espanol (Sunday Mass in Spanish): 12:30p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "+ Misa Dominical, en Espanol (Sunday Mass in Spanish): 12:30p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:30pm Misa en español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday, November 16th\n9:00 am † Frank Scro by Carmelina Scro"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 am † Mauro & Giovanni Monaco by Mom & Wife"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 am People of the Parish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 am † Nana Lee by Monica & Michael"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 am † Guy Basile by Mr. & Mrs. Carmine Trevicano"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "15:50",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "+ Saturday 3:30-3:50p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "+ Saturday 3:30-3:50p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "On the First Friday of the month, this Novena and Litany are incorporated into Exposition, Adoration, and Benediction of the Blessed Sacrament, concluding at around 10a.m."
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "(Friday after 9a.m. Mass)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "On the First Friday of the month, this Novena and Litany are incorporated into Exposition, Adoration, and Benediction of the Blessed Sacrament, concluding at around 10a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "(Friday after 9a.m. Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "+ Monday through Friday (English): 9a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Immaculate Conception; bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "FEAST OF THE IMMACULATE CONCEPTION\nMon, Dec. 7 – 7:00 p.m. (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "23:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe; English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Friday, December 11\n11:00 p.m. – Mass (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-frances-cabrini-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday, December 12\n8:00 p.m. – Mass (Spanish)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "fb8de6bfca916242b5ef5cd6a563b82185f4dfede73d65e43438652758218efb",
+    "differences": []
+  }
+}
