@@ -1,0 +1,3122 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-child-jesus-st-benedict-joseph-labre-richmond-hill",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:13:23Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T20:12:27Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches, Holy Child Jesus and St. Benedict Joseph Labre. The schedule box (p6) is the same in all three issues and matches the website. HCJ weekday Mass and Friday adoration are in the Leonard Center, at the parish office address (86-13 112th St) beside the church, so they are HCJ's. Dated: Immaculate Conception (Dec 7 vigil, Dec 8 7:30 PM) and Guadalupe (Dec 12 7:30 PM, 6:30 PM cancelled). Open: whether SBJL's Dec 8 '9:30 PM' Mass is a misprint for 9:30 AM.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+      "fetched_at": "2026-11-29T17:13:23Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a662458d38b4404fd178f5c3462c16d425418cdbf78e5b7a43755e82dc2297ec",
+      "fetched_at": "2026-11-24T00:12:49Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c7c7bc14dd7d125afe4037ec825a5f92ba39d74b49b2304d168fbfa12f0c9d28",
+      "fetched_at": "2026-11-15T16:26:57Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+      "bulletins": [
+        "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+        "a662458d38b4404fd178f5c3462c16d425418cdbf78e5b7a43755e82dc2297ec",
+        "c7c7bc14dd7d125afe4037ec825a5f92ba39d74b49b2304d168fbfa12f0c9d28"
+      ],
+      "cached": false,
+      "cost_usd": 0.010681,
+      "at": "2026-12-03T20:16:58.389076+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Holy Child Jesus Saturday: 5:00 pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Holy Child Jesus Saturday: 5:00 pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Holy Child Jesus Saturday: 5:00 pm (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Saturday: 5:00 pm (Vigil)”"
+        }
+      ],
+      "rationale": "R1: HCJ column of the schedule box in all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "6:30 pm (Vigilia - Esp.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "6:30 pm (Vigilia - Esp.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "6:30 pm (Vigilia - Esp.)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “6:30 pm (Vigilia - Esp.)”"
+        }
+      ],
+      "rationale": "R1: HCJ column of the schedule box in all three issues; intentions list HCJ 6:30 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Sunday: 8:30 am - 10:30 am (Español) 12:30 pm & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Sunday: 8:30 am - 10:30 am (Español) 12:30 pm & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Sunday: 8:30 am - 10:30 am (Español) 12:30 pm & 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “8:30 am - 10:30 am (Español)”"
+        }
+      ],
+      "rationale": "R1: HCJ column of the schedule box in all three issues; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Sunday: 8:30 am - 10:30 am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Sunday: 8:30 am - 10:30 am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Sunday: 8:30 am - 10:30 am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “8:30 am - 10:30 am (Español)”"
+        }
+      ],
+      "rationale": "R1: HCJ column of the schedule box in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Sunday: ... 12:30 pm & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Sunday: ... 12:30 pm & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Sunday: ... 12:30 pm & 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “12:30 pm & 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: HCJ column of the schedule box in all three issues; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Sunday: ... 12:30 pm & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Sunday: ... 12:30 pm & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Sunday: ... 12:30 pm & 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “12:30 pm & 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: HCJ column of the schedule box in all three issues; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Leonard Center"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 3,
+          "said": "At the Leonard Center, 86-13 112th St. Richmond Hill"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Weekday: Leonard Center\n8:30 am (Monday - Friday)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: HCJ column of the schedule box in all three issues. The Leonard Center is at 86-13 112th St, the parish office address beside the church (111-11 86th Ave), so it belongs to Holy Child Jesus.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Leonard Center"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 3,
+          "said": "At the Leonard Center, 86-13 112th St. Richmond Hill"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Weekday: Leonard Center\n8:30 am (Monday - Friday)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: HCJ column of the schedule box in all three issues. The Leonard Center is at 86-13 112th St, the parish office address beside the church (111-11 86th Ave), so it belongs to Holy Child Jesus.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Leonard Center"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 3,
+          "said": "At the Leonard Center, 86-13 112th St. Richmond Hill"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Weekday: Leonard Center\n8:30 am (Monday - Friday)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: HCJ column of the schedule box in all three issues. The Leonard Center is at 86-13 112th St, the parish office address beside the church (111-11 86th Ave), so it belongs to Holy Child Jesus.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Leonard Center"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 3,
+          "said": "At the Leonard Center, 86-13 112th St. Richmond Hill"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Weekday: Leonard Center\n8:30 am (Monday - Friday)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: HCJ column of the schedule box in all three issues. The Leonard Center is at 86-13 112th St, the parish office address beside the church (111-11 86th Ave), so it belongs to Holy Child Jesus.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Leonard Center"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Weekday: Leonard Center 8:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 3,
+          "said": "At the Leonard Center, 86-13 112th St. Richmond Hill"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Weekday: Leonard Center\n8:30 am (Monday - Friday)”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: HCJ column of the schedule box in all three issues. The Leonard Center is at 86-13 112th St, the parish office address beside the church (111-11 86th Ave), so it belongs to Holy Child Jesus.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Miércoles: 7:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Miércoles: 7:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Miércoles: 7:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 7,
+          "said": "WEDNESDAY DECEMBER 2ND ... HCJ 7:30 pm Communitaria de Difuntos"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Miércoles: 7:30 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: HCJ column of the schedule box in all three issues; intentions list HCJ 7:30 pm each Wednesday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "1st Saturday of the month 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "1st Saturday of the month 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "1st Saturday of the month 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 2,
+          "said": "PURGATORIAL SOCIETY December 5th, 2026 HCJ 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “1st Saturday of the month 8:30 am”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: first-Saturday Mass in the HCJ column of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "St. Benedict Joseph Labre Sunday Masses 10:00 am 11:30am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "St. Benedict Joseph Labre Sunday Masses 10:00 am 11:30am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "St. Benedict Joseph Labre Sunday Masses 10:00 am 11:30am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “10:00 am”"
+        }
+      ],
+      "rationale": "R1: SBJL column of the schedule box in all three issues; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "11:30am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "11:30am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "11:30am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “11:30am (Español)”"
+        }
+      ],
+      "rationale": "R1: SBJL column of the schedule box in all three issues; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “9:30 am (Monday - Friday)”"
+        }
+      ],
+      "rationale": "R1: SBJL column of the schedule box in all three issues; intentions list SBJL 9:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “9:30 am (Monday - Friday)”"
+        }
+      ],
+      "rationale": "R1: SBJL column of the schedule box in all three issues; intentions list SBJL 9:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “9:30 am (Monday - Friday)”"
+        }
+      ],
+      "rationale": "R1: SBJL column of the schedule box in all three issues; intentions list SBJL 9:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “9:30 am (Monday - Friday)”"
+        }
+      ],
+      "rationale": "R1: SBJL column of the schedule box in all three issues; intentions list SBJL 9:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Weekday: 9:30 am (Monday - Friday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “9:30 am (Monday - Friday)”"
+        }
+      ],
+      "rationale": "R1: SBJL column of the schedule box in all three issues; intentions list SBJL 9:30 am daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": true,
+        "season": null,
+        "note": "Leonard Center"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Friday | Viernes: 9 am - 7 pm (Leonard Center) 1st Friday of the month in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Friday | Viernes: 9 am - 7 pm (Leonard Center) 1st Friday of the month in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Friday | Viernes: 9 am - 7 pm (Leonard Center) 1st Friday of the month in church"
+        }
+      ],
+      "rationale": "R1: HCJ adoration in all three issues. First Fridays are in the church, a separate slot, so the Leonard Center slot skips the first week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the church"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Friday | Viernes: 9 am - 7 pm (Leonard Center) 1st Friday of the month in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Friday | Viernes: 9 am - 7 pm (Leonard Center) 1st Friday of the month in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Friday | Viernes: 9 am - 7 pm (Leonard Center) 1st Friday of the month in church"
+        }
+      ],
+      "rationale": "R1: the same 9-7 Friday adoration, held in the church on first Fridays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "St. Benedict Joseph Labre Thursday | Jueves: 10:00 am - 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "St. Benedict Joseph Labre Thursday | Jueves: 10:00 am - 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "St. Benedict Joseph Labre Thursday | Jueves: 10:00 am - 12:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Thursday | Jueves:\n10:00 am - 12:00 pm”"
+        }
+      ],
+      "rationale": "R1: SBJL column of the adoration box in all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour, Leonard Center chapel"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Cofradía del Sagrado Corazón - ... Hora Santa en la Capilla del Leonard Centro a las 7pm cada primer Jueves del mes."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Cofradía del Sagrado Corazón - ... Hora Santa en la Capilla del Leonard Centro a las 7pm cada primer Jueves del mes."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Cofradía del Sagrado Corazón - ... Hora Santa en la Capilla del Leonard Centro a las 7pm cada primer Jueves del mes."
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Hora Santa en la Capilla del Leonard Centro a las 7pm cada primer Jueves del mes.”"
+        }
+      ],
+      "rationale": "R1, POLICY What to extract: a Holy Hour is Adoration; the parish groups box of all three issues gives it monthly at the Leonard Center chapel (HCJ); nothing limits who may attend.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divine Mercy Holy Hour, Leonard Center chapel"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Divina Misericordia - ... Hora Santa en la Capilla del Centro Leonard a las 3pm cada primer viernes del mes."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Divina Misericordia - ... Hora Santa en la Capilla del Centro Leonard a las 3pm cada primer viernes del mes."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Divina Misericordia - ... Hora Santa en la Capilla del Centro Leonard a las 3pm cada primer viernes del mes."
+        }
+      ],
+      "rationale": "R37: inside the first-Friday 9 AM-7 PM adoration at Holy Child Jesus, which is kept.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "RECONCILIATION SCHEDULE Holy Child Jesus Saturdays | Sábado 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "RECONCILIATION SCHEDULE Holy Child Jesus Saturdays | Sábado 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "RECONCILIATION SCHEDULE Holy Child Jesus Saturdays | Sábado 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Saturdays | Sábado\n4:30 pm”"
+        }
+      ],
+      "rationale": "R1: reconciliation box in all three issues; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Holy Child Jesus Sundays | Domingos 8:00 am & 10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Holy Child Jesus Sundays | Domingos 8:00 am & 10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Holy Child Jesus Sundays | Domingos 8:00 am & 10 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Sundays | Domingos\n8:00 am & 10 am”"
+        }
+      ],
+      "rationale": "R1: reconciliation box in all three issues; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "Holy Child Jesus Sundays | Domingos 8:00 am & 10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "Holy Child Jesus Sundays | Domingos 8:00 am & 10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "Holy Child Jesus Sundays | Domingos 8:00 am & 10 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Sundays | Domingos\n8:00 am & 10 am”"
+        }
+      ],
+      "rationale": "R1: reconciliation box in all three issues; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 6,
+          "said": "St. Benedict Joseph Labre Sundays | Domingos 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a662458d",
+          "page": 6,
+          "said": "St. Benedict Joseph Labre Sundays | Domingos 11 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c7c7bc14",
+          "page": 6,
+          "said": "St. Benedict Joseph Labre Sundays | Domingos 11 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Sundays | Domingos\n11 am”"
+        }
+      ],
+      "rationale": "R1: reconciliation box in all three issues; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 3,
+          "said": "MONDAY, DECEMBER 7 HCJ Vigil Mass 7:30 PM (ENG)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “MONDAY, DECEMBER 7\nHCJ Vigil Mass\n7:30 PM (ENG)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 7: holy-day vigil outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 3,
+          "said": "TUESDAY, DECEMBER 8 Mass at Holy Child Jesus 8:30 AM (ENG) 7:30 PM (SPA)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “TUESDAY, DECEMBER 8\nMass at Holy Child Jesus\n8:30 AM (ENG)\n7:30 PM (SPA)”"
+        }
+      ],
+      "rationale": "R1: holy-day Mass outside the weekly schedule. The 8:30 AM is the weekly HCJ weekday Mass (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 3,
+          "said": "Mass at St. Benedict Joseph Labre 9:30 PM (Bilingual)"
+        }
+      ],
+      "rationale": "R30/R31: printed clearly as 9:30 PM, but SBJL's weekday Mass is 9:30 AM (p6), HCJ's holy-day morning Mass is its usual weekday 8:30 AM, and a 9:30 PM Mass would be unusually late. Printed once; no other issue gives the Dec 8 times. Leaning to a misprint, since a wrong time is worse than a missing one.",
+      "question": "Dec 8 Immaculate Conception at St. Benedict Joseph Labre: add a 9:30 PM bilingual Mass as printed, or read it as the weekly 9:30 AM Mass?",
+      "options": [
+        {
+          "label": "9:30 PM as printed",
+          "entry": {
+            "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "21:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, bilingual"
+          }
+        },
+        {
+          "label": "Leave out; the weekly 9:30 AM Mass covers it",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Solemn Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 3,
+          "said": "SATURDAY, DECEMBER 12 ... 7:30 PM: Solemn Mass (HCJ) (NO 6:30 PM MASS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “7:30 PM: Solemn Mass (HCJ)”"
+        }
+      ],
+      "rationale": "R1: dated feast Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-child-jesus-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 3,
+          "said": "(NO 6:30 PM MASS)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “6:30 PM: Procession (HCJ)\n7:30 PM: Solemn Mass (HCJ)\n(NO 6:30 PM MASS)”"
+        }
+      ],
+      "rationale": "R16, R18: the newest bulletin cancels the Dec 12 6:30 PM Spanish vigil in favor of the 7:30 PM Solemn Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Las Mañanitas"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 3,
+          "said": "5 PM: Las Mañanitas (SBJL) 6:30 PM: Procession (HCJ)"
+        }
+      ],
+      "rationale": "R24: Las Mañanitas and the procession are devotions the bulletin does not call a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 5,
+          "said": "Filipino Mass December 13; Simbang Gabi 2026 December 15-18"
+        }
+      ],
+      "rationale": "R26: the events list gives no times; no read issue does.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "067e768c",
+          "page": 2,
+          "said": "Vísperas Solemnes at Holy Child Jesus Friday, December 4th at 7pm"
+        }
+      ],
+      "rationale": "R24: Vespers is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://hcj-sbjl.org/mass-times",
+          "said": "Confession also available by appointment."
+        }
+      ],
+      "rationale": "R26: by appointment has no time (website); the bulletin's Anointing of the Sick is also by appointment.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "885123b6a036f3c11024413cfbe5d581",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T20:16:58.389076+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "067e768c26b4815fc64ee9face8ebb63c7aff9ccd00c0a74256e004a8549370c",
+        "fetched_at": "2026-11-29T17:13:23Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a662458d38b4404fd178f5c3462c16d425418cdbf78e5b7a43755e82dc2297ec",
+        "fetched_at": "2026-11-24T00:12:49Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "c7c7bc14dd7d125afe4037ec825a5f92ba39d74b49b2304d168fbfa12f0c9d28",
+        "fetched_at": "2026-11-15T16:26:57Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.010681,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Saturday: 5:00 pm (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Saturday: 5:00 pm (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Saturday: 5:00 pm (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "6:30 pm (Vigilia - Esp.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "6:30 pm (Vigilia - Esp.)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "6:30 pm (Vigilia - Esp.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "8:30 am - 10:30 am (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "8:30 am - 10:30 am (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "8:30 am - 10:30 am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "8:30 am - 10:30 am (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "8:30 am - 10:30 am (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "8:30 am - 10:30 am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "12:30 pm & 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "12:30 pm & 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "12:30 pm & 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "12:30 pm & 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "12:30 pm & 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "12:30 pm & 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Leonard Center",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Leonard Center",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Leonard Center",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Leonard Center",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Leonard Center",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Weekday: Leonard Center\n8:30 am (Monday - Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Miércoles: 7:30 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Miércoles: 7:30 pm (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Miércoles: 7:30 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "1st Saturday of the month 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "1st Saturday of the month 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "1st Saturday of the month 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "10:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "11:30am (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "11:30am (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "11:30am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "9:30 am (Monday - Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Saturdays | Sábado\n4:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Saturdays | Sábado\n4:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Saturdays | Sábado\n4:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Sundays | Domingos\n8:00 am & 10 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Sundays | Domingos\n8:00 am & 10 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Sundays | Domingos\n8:00 am & 10 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Sundays | Domingos\n8:00 am & 10 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Sundays | Domingos\n8:00 am & 10 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Sundays | Domingos\n8:00 am & 10 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Sundays | Domingos\n11 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Sundays | Domingos\n11 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Sundays | Domingos\n11 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Leonard Center; first Friday in church; includes a 3:00 PM Holy Hour in the Leonard Center Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Friday | Viernes: 9 am - 7 pm\n(Leonard Center)\n1st Friday of the month in church"
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Hora Santa en la Capilla del Centro Leonard a las 3pm cada primer viernes del mes."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Friday | Viernes: 9 am - 7 pm\n(Leonard Center)\n1st Friday of the month in church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Hora Santa en la Capilla del Centro Leonard a las 3pm cada primer viernes del mes."
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Friday | Viernes: 9 am - 7 pm\n(Leonard Center)\n1st Friday of the month in church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Hora Santa en la Capilla del Centro Leonard a las 3pm cada primer viernes del mes."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Leonard Center Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Hora Santa en la Capilla del Leonard Centro a las 7pm cada primer Jueves del mes."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Hora Santa en la Capilla del Leonard Centro a las 7pm cada primer Jueves del mes."
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Hora Santa en la Capilla del Leonard Centro a las 7pm cada primer Jueves del mes."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Thursday | Jueves:\n10:00 am - 12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Thursday | Jueves:\n10:00 am - 12:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "Thursday | Jueves:\n10:00 am - 12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception vigil Mass; English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "MONDAY, DECEMBER 7\nHCJ Vigil Mass\n7:30 PM (ENG)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "TUESDAY, DECEMBER 8\nMass at Holy Child Jesus\n8:30 AM (ENG)\n7:30 PM (SPA)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-benedict-joseph-labre-south-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "21:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Mass at St. Benedict Joseph Labre\n9:30 PM (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "7:30 PM: Solemn Mass (HCJ)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "holy-child-jesus-richmond-hill",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6:30 PM: Procession (HCJ)\n7:30 PM: Solemn Mass (HCJ)\n(NO 6:30 PM MASS)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c12e8ff990c8e878f99c1965ecaf9e92b655bf4bd500e9f42643fb8b2972b489",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o30"
+        ],
+        "slots": [
+          "s32"
+        ],
+        "opinion_said": "mass 2026-12-08 21:30 @st-benedict-joseph-labre-south-richmond-hill",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o25"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "adoration Fri 09:00-19:00 @holy-child-jesus-richmond-hill",
+        "seed_said": "adoration Fri 09:00-19:00 @holy-child-jesus-richmond-hill except=first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "067e768c",
+              "page": 6,
+              "said": "Friday | Viernes: 9 am - 7 pm (Leonard Center) 1st Friday of the month in church"
+            }
+          ],
+          "why": "R1: same every-Friday 9-7 adoration; the page puts it in the Leonard Center except on first Fridays, when it is in the church, so the slot skips the first week and s22 carries the first Friday with its location note. Together they equal the single weekly reading.",
+          "at": "2026-12-04T00:10:40Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Fri 09:00-19:00 @holy-child-jesus-richmond-hill first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "067e768c",
+              "page": 6,
+              "said": "Friday | Viernes: 9 am - 7 pm (Leonard Center) 1st Friday of the month in church"
+            }
+          ],
+          "why": "R1: first-Friday adoration 9-7 is printed, held in the church rather than the Leonard Center; it is the first-week part of the second opinion's every-Friday entry (see d2).",
+          "at": "2026-12-04T00:10:44Z"
+        }
+      }
+    ]
+  }
+}
