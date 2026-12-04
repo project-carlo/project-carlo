@@ -1,0 +1,1201 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-clare-rosedale",
+  "status": "ready",
+  "as_of": "2026-11-24T00:17:10Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T00:26:33Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church, St. Clare, Rosedale. Both issues read (Nov 15 and Nov 22, 2026) print the same schedule box: Mon-Sat 8:30 AM, Sat 5 PM Vigil, Sun 8 and 11 AM, Saturday Confession 3:30-4:30 PM and a First Friday Holy Hour at 7:30 PM. Dated: Thanksgiving 10 AM Mass (Nov 26) and the Immaculate Conception 7:30 PM Mass (Dec 8). No history stored; no open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+      "fetched_at": "2026-11-24T00:17:10Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0c8ffc6a7de708a96195d48edb361fc8c8211658c1f54b02f543256c17843000",
+      "fetched_at": "2026-11-15T16:56:40Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+      "bulletins": [
+        "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+        "0c8ffc6a7de708a96195d48edb361fc8c8211658c1f54b02f543256c17843000"
+      ],
+      "cached": false,
+      "cost_usd": 0.001988,
+      "at": "2026-12-04T00:28:25.084548+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Monday, November 23 8:30am—Morning Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the weekly calendars and intentions list 8:30am Mass Monday to Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Monday, November 23 8:30am—Morning Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the weekly calendars and intentions list 8:30am Mass Monday to Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Monday, November 23 8:30am—Morning Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the weekly calendars and intentions list 8:30am Mass Monday to Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Monday, November 23 8:30am—Morning Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the weekly calendars and intentions list 8:30am Mass Monday to Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Monday, November 23 8:30am—Morning Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the weekly calendars and intentions list 8:30am Mass Monday to Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "Mass Schedule Monday-Saturday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Monday, November 23 8:30am—Morning Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Saturday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read; the weekly calendars and intentions list 8:30am Mass Monday to Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Saturday Vigil: 5pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "Saturday Vigil: 5pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Saturday, November 28 ... 5:00pm—Vigil Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil: 5pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in the weekly calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Sundays: 8am & 11:00am Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "Sundays: 8am & 11:00am Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Sunday November 29 ... 8:00am Mass, 11:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 8am & 11:00am Masses”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in the weekly calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Sundays: 8am & 11:00am Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "Sundays: 8am & 11:00am Masses"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Sunday November 29 ... 8:00am Mass, 11:00am Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sundays: 8am & 11:00am Masses”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of both issues read and in the weekly calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Confessions: Offered every Saturday from 3: 30pm—4: 30pm or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "Confessions: Offered every Saturday from 3: 30pm—4: 30pm or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Saturday, November 28 ... 3:30pm—Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions: Offered every Saturday from 3: 30pm—4: 30pm or by appointment.”"
+        }
+      ],
+      "rationale": "R1: the Sacraments box of both issues gives Saturdays 3:30-4:30 PM; the weekly calendar agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "First Friday Holy Hour: 7:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0c8ffc6a",
+          "page": 1,
+          "said": "First Friday Holy Hour: 7:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday Holy Hour: 7:30pm”"
+        }
+      ],
+      "rationale": "R1, POLICY (Weekly or dated rule 2; a Holy Hour is Adoration): the standing Devotions box of both issues prints it. Neither issue's week holds a first Friday (R11), but the box is the parish's regular schedule, not a dated listing. No end time is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "THURSDAY, NOVEMBER 26— THANKSGIVING DAY 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 4,
+          "said": "Our Thanksgiving Mass will take place on Thursday November 26th at 10:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 3,
+          "said": "On Thanksgiving Day, November 26th, Holy Mass will be offered here at Saint Clare at 10 AM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Our Thanksgiving Mass will take place on Thursday November 26th at 10:00am.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass on or after as_of. R17: the calendar lists only 10:00am that day, but no cancellation of the weekly 8:30 is stated, so the weekly Thursday slot is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-clare-rosedale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 6,
+          "said": "This Mass will be on Tuesday, December 8th at 8:30am and at 7:30pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “This Mass will be on Tuesday, December 8th at 8:30am and at 7:30pm.”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule. The 8:30am Mass that day is the weekly Tuesday 8:30 slot (POLICY, Weekly or dated rule 6), so it gets no dated slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Miraculous Medal is said on Monday mornings after Mass. St. Clare Novena is said on Saturday mornings after Mass. The Rosary is said daily after weekday Mass. Sacred Heart Novena is said on every First Friday after Mass, 20 Decades of the Rosary is said on every First Saturday after Mass."
+        }
+      ],
+      "rationale": "R24: novenas and the Rosary are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 2,
+          "said": "Sunday November 29 ... 6:00pm—Lessons and Carols (With the Blessing & Lighting of Christmas Trees)"
+        }
+      ],
+      "rationale": "R24: a Lessons and Carols service is not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "25727024",
+          "page": 1,
+          "said": "Confessions: ... or by appointment."
+        }
+      ],
+      "rationale": "R26: Confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "05d500830744e7eb6faa2a334356b763",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T00:28:25.084548+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "257270243db4c9072ef259a4347505ba82a43cebb1042dbb658da183c748b4e4",
+        "fetched_at": "2026-11-24T00:17:10Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "0c8ffc6a7de708a96195d48edb361fc8c8211658c1f54b02f543256c17843000",
+        "fetched_at": "2026-11-15T16:56:40Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001988,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Saturday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil: 5pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil: 5pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 8am & 11:00am Masses"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 8am & 11:00am Masses"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sundays: 8am & 11:00am Masses"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sundays: 8am & 11:00am Masses"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: Offered every Saturday from 3: 30pm—4: 30pm or by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions: Offered every Saturday from 3: 30pm—4: 30pm or by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday Holy Hour: 7:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday Holy Hour: 7:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Our Thanksgiving Mass will take place on Thursday November 26th at 10:00am."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Our Thanksgiving Mass will take place on Thursday November 26th at 10:00am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-clare-rosedale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "This Mass will be on Tuesday, December 8th at 8:30am and at 7:30pm."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "70bf851d44ff32bda027a515bc2af870108e2d464f998f5bd59431b5f03c7aea",
+    "differences": []
+  }
+}
