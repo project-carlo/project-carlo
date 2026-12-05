@@ -1,0 +1,1545 @@
+{
+  "schema_version": 1,
+  "parish_slug": "all-saints-pompeii-east-williamsburg",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:14:48Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T08:11:51Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (All Saints, 115 Throop Ave). Both issues read (Oct 25 and Nov 29) print the same box: Sun 9:00 English and 11:30 Spanish; Mon/Wed/Thu 9:30 AM and 6:45 PM in the chapel; Fri 9:30 AM and 6:45 PM; Tue 7:30 PM; confession by appointment only. Open: whether the Neocatechumenal Saturday 8 PM Mass is public, and the Dec 5 Guadalupe Mass time (4 PM flyer vs 1 PM notice). The Guadalupe novena's program (page 11) is missing from the PDF.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+      "fetched_at": "2026-11-24T00:14:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "baaa1843cb97e9b11f8f52cbda22c4cc09a449d4fcf91d3b7b36e07cf506a1ac",
+      "fetched_at": "2026-11-15T16:55:00Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+      "bulletins": [
+        "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+        "baaa1843cb97e9b11f8f52cbda22c4cc09a449d4fcf91d3b7b36e07cf506a1ac"
+      ],
+      "cached": false,
+      "cost_usd": 0.003022,
+      "at": "2026-12-05T08:14:20.687011+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Sunday Mass Schedule/ Misas Dominicales 9:00 am English Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "Sunday Mass Schedule/ Misas Dominicales 9:00 am English Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 am English Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the website's Mass Times page gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "11:30 am Misa en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "11:30 am Misa en Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 am Misa en Español”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "website",
+          "url": "https://allsaints-brooklyn.org/mass-times",
+          "said": "9:30 am: Español (excepto el martes)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read. POLICY, Churches and chapels: a chapel of the church itself belongs to it (only one church, 115 Throop Ave), named in the note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "website",
+          "url": "https://allsaints-brooklyn.org/mass-times",
+          "said": "9:30 am: Español (excepto el martes)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read. POLICY, Churches and chapels: a chapel of the church itself belongs to it (only one church, 115 Throop Ave), named in the note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "website",
+          "url": "https://allsaints-brooklyn.org/mass-times",
+          "said": "9:30 am: Español (excepto el martes)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read. POLICY, Churches and chapels: a chapel of the church itself belongs to it (only one church, 115 Throop Ave), named in the note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 5,
+          "said": "Lunes Noviembre 2: Misa memorial ... a las 6:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the Nov 2 memorial at 6:45 pm fits the weekday evening slot. The website lists only the 9:30, a missing mention, not a conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 5,
+          "said": "Lunes Noviembre 2: Misa memorial ... a las 6:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the Nov 2 memorial at 6:45 pm fits the weekday evening slot. The website lists only the 9:30, a missing mention, not a conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; in the chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 5,
+          "said": "Lunes Noviembre 2: Misa memorial ... a las 6:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the Nov 2 memorial at 6:45 pm fits the weekday evening slot. The website lists only the 9:30, a missing mention, not a conflict (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Friday: 9:30 am and 6:45 pm IN THE CHURCH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "Friday: 9:30 am and 6:45 pm IN THE CHURCH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday: 9:30 am and 6:45 pm IN THE CHURCH”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Friday: 9:30 am and 6:45 pm IN THE CHURCH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "Friday: 9:30 am and 6:45 pm IN THE CHURCH"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday: 9:30 am and 6:45 pm IN THE CHURCH”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "(Tuesday/Martes 7:30 pm only) In the Church…….En la Iglesia"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "(Tuesday/Martes 7:30 pm only) In the Church…….En la Iglesia"
+        },
+        {
+          "source": "website",
+          "url": "https://allsaints-brooklyn.org/mass-times",
+          "said": "7:30 pm: Español (martes)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “(Tuesday/Martes 7:30 pm only) In the Church…….En la Iglesia”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the website gives it too.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Saturday Mass at 8:00 pm (Neocatechumenal Way)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 1,
+          "said": "Saturday Mass at 8:00 pm (Neocatechumenal Way)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Saturday Mass at 8:00 pm (Neocatechumenal Way)”"
+        }
+      ],
+      "rationale": "R30: the schedule box of both issues lists it first among the Masses and does not limit attendance, so POLICY ('with' a group is open unless limited) leans include. Doubt: Neocatechumenal Saturday Eucharists are usually community celebrations, and the website's Mass Times page (allsaints-brooklyn.org/mass-times) omits it.",
+      "question": "Add the Saturday 8:00 PM Mass the box lists for the Neocatechumenal Way?",
+      "options": [
+        {
+          "label": "Saturdays 8:00 PM",
+          "entry": {
+            "church_slug": "all-saints-east-williamsburg",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "20:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Neocatechumenal Way"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 8,
+          "said": "Habrá un misa en Honor a nuestra Virgen Morena de Guadalupe a las 4:00 PM ... Con la participacion de Mariachi el sabado 5 de diciembre a las 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 5,
+          "said": "Sabado Diciembre 5: Misa memorial en honor a la Virgen de la Guadalupe a las 1:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+          "page": 8,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p8 “Habrá un misa en Honor a nuestra, Virgen Morena de Guadalupe a las 4:00 PM.”"
+        }
+      ],
+      "rationale": "R28: the p5 notice says 1:00 pm, but the p8 flyer (image) has the torch leave St. Brigid, Manhattan, at 1:00 PM and the Mass at All Saints at 4:00 PM, so the notice most likely copied the torch's departure time. Leaning 4:00 PM.",
+      "question": "Dec 5 Guadalupe memorial Mass (Maratón Guadalupano): 4:00 PM (flyer) or 1:00 PM (Spanish notice)?",
+      "options": [
+        {
+          "label": "Dec 5 4:00 PM",
+          "entry": {
+            "church_slug": "all-saints-east-williamsburg",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "16:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe, with Mariachi"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Dec 5 1:00 PM",
+          "entry": {
+            "church_slug": "all-saints-east-williamsburg",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "13:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 5,
+          "said": "Martes Diciembre 8: ... Misa Solemme ... Inmaculada Concepcion a las 7:30 pm"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: the feast is celebrated at the weekly Tuesday 7:30 PM Mass, so only the weekly slot is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 1,
+          "said": "Confessions/Confesiones Every day by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 5,
+          "said": "Sabado Diciembre 5: ... retiro ... en la Iglesia de San Martin de Tours"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 7,
+          "said": "Retiro Espiritual de Adviento ... 9:00 AM - 4:00 PM ... Parroquia San Martin de Tours (Sótano) 1288 Hancock Street"
+        }
+      ],
+      "rationale": "R22: the deanery Advent retreat is at another parish and prints no Mass time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "96cd8da9",
+          "page": 5,
+          "said": "Jueves Diciembre 3: Damos inicio al novenario de la Virgen de Guadalupe, para mas informacion ver la pagina # 11 del bulletin."
+        }
+      ],
+      "rationale": "R24/R26: a novena is not a Mass, Confession or Adoration, and its times are on a page 11 the 10-page bulletin does not have; nothing names a Mass or a time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 5,
+          "said": "Jueves noviembre 26: Dia de accion de gracias: La Santa Misa será' a las 10:00 am (No habra' Misa por la noche)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "baaa1843cb97e9b11f8f52cbda22c4cc09a449d4fcf91d3b7b36e07cf506a1ac",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B2 p5 “Jueves noviembre 26: Dia de accion de gracias: La Santa Misa será’ a las 10:00 am”"
+        }
+      ],
+      "rationale": "R19, R16: the Oct 25 issue announces the Thanksgiving Mass for Nov 26, after as_of (Nov 24); nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day; Mass at 10:00 AM instead"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 5,
+          "said": "Jueves noviembre 26: Dia de accion de gracias: La Santa Misa será' a las 10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baaa1843cb97e9b11f8f52cbda22c4cc09a449d4fcf91d3b7b36e07cf506a1ac",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B2 p5 “Jueves noviembre 26: Dia de accion de gracias: La Santa Misa será’ a las 10:00 am”"
+        }
+      ],
+      "rationale": "R19, R16, POLICY (a moved event is a cancellation plus the new time): the day's one Mass is set at 10:00 am, so the weekly Thursday 9:30 AM moves to 10:00 that day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baaa1843",
+          "page": 5,
+          "said": "(No habra' Misa por la noche)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "baaa1843cb97e9b11f8f52cbda22c4cc09a449d4fcf91d3b7b36e07cf506a1ac",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B2 p5 “Jueves noviembre 26: Dia de accion de gracias: La Santa Misa será’ a las 10:00 am (No habra’ Misa por la noche).”"
+        }
+      ],
+      "rationale": "R19, R16: the Oct 25 issue cancels the Thursday evening (6:45 PM) Mass on Thanksgiving, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "70cdc623cf0b7bed4cf56e8a165828e8",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-05T08:14:20.687011+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "96cd8da9f8983caebb0021710183503622905e15f3702ea7bb77fc7dbb26ae03",
+        "fetched_at": "2026-11-24T00:14:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "baaa1843cb97e9b11f8f52cbda22c4cc09a449d4fcf91d3b7b36e07cf506a1ac",
+        "fetched_at": "2026-11-15T16:55:00Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003022,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-10-25",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; in the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; in the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "(Tuesday/Martes 7:30 pm only) In the Church…….En la Iglesia"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "(Tuesday/Martes 7:30 pm only) In the Church…….En la Iglesia"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; in the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; in the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; in the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; in the chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday, Wednesday, Thursday 9:30 am and 6:45 pm Mass in Spanish In the chapel—En la Capilla"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday: 9:30 am and 6:45 pm IN THE CHURCH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday: 9:30 am and 6:45 pm IN THE CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday: 9:30 am and 6:45 pm IN THE CHURCH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday: 9:30 am and 6:45 pm IN THE CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Neocatechumenal Way",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Mass at 8:00 pm (Neocatechumenal Way)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Mass at 8:00 pm (Neocatechumenal Way)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 am English Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 am English Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 am Misa en Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 am Misa en Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Jueves noviembre 26: Dia de accion de gracias: La Santa Misa será’ a las 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Memorial Mass honoring Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Habrá un misa en Honor a nuestra, Virgen Morena de Guadalupe a las 4:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemn Mass for the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Martes Diciembre 8: Todos estan invitados a participar de Misa Solemme a nuestra Madre Maria Santisima bajo el nombre de la Inmaculada Concepcion a las 7:30 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Jueves noviembre 26: Dia de accion de gracias: La Santa Misa será’ a las 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "all-saints-east-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Jueves noviembre 26: Dia de accion de gracias: La Santa Misa será’ a las 10:00 am (No habra’ Misa por la noche)."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "36e5659d047e48da55e3a06664e7d1641449f9f0bbac22e650752073907f94ea",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o15"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "mass 2026-12-08 19:30 @all-saints-east-williamsburg",
+        "seed_said": "mass 2026-12-08 19:30 @all-saints-east-williamsburg",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "96cd8da9",
+              "page": 5,
+              "said": "Martes Diciembre 8: ... Misa Solemme ... Inmaculada Concepcion a las 7:30 pm"
+            }
+          ],
+          "why": "POLICY, Weekly or dated rule 7: Dec 8 is a Tuesday and the feast is celebrated at the weekly Tuesday 7:30 PM Mass (p1 '(Tuesday/Martes 7:30 pm only)'), so only the weekly slot s11 is recorded.",
+          "at": "2026-12-05T08:15:02Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-26 10:00 @all-saints-east-williamsburg",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-26 09:30 cancelled @all-saints-east-williamsburg",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-26 18:45 cancelled @all-saints-east-williamsburg",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      }
+    ]
+  }
+}
