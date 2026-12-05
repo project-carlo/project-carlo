@@ -1,0 +1,1223 @@
+{
+  "schema_version": 1,
+  "parish_slug": "divine-mercy-williamsburg",
+  "status": "ready",
+  "as_of": "2026-11-24T00:15:06Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T08:02:16Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Three churches (St. Nicholas, St. Cecilia, St. Francis of Paola). The page-1 schedule box is identical in both issues read and agrees with the Mass intentions; no history stored. The Dec 8 holy-day Mass (9 AM St. Francis) and the Dec 6 bilingual St. Nicholas feast Mass (10:45) fall on weekly slots, so no dated entries; no open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+      "fetched_at": "2026-11-24T00:15:06Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0a717ccc21cb42e9ab263b6cf26e7130f1da60d89841a0179ae1e1f649ef4e6b",
+      "fetched_at": "2026-11-15T16:55:17Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+      "bulletins": [
+        "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+        "0a717ccc21cb42e9ab263b6cf26e7130f1da60d89841a0179ae1e1f649ef4e6b"
+      ],
+      "cached": false,
+      "cost_usd": 0.002055,
+      "at": "2026-12-05T08:03:54.267948+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. NICHOLAS ... SUNDAY / DOMINGO 10:45AM MISA EN ESPAÑOL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. NICHOLAS ... SUNDAY / DOMINGO 10:45AM MISA EN ESPAÑOL"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY / DOMINGO 10:45AM MISA EN ESPAÑOL”"
+        }
+      ],
+      "rationale": "R1: St. Nicholas column of the schedule box in both issues read; intentions list 10:45AM each Sunday (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. NICHOLAS ... WEEKDAY MASS WEDNESDAY / MIERCOLES 6:30PM MISA EN ESPAÑOL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. NICHOLAS ... WEEKDAY MASS WEDNESDAY / MIERCOLES 6:30PM MISA EN ESPAÑOL"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS WEDNESDAY / MIERCOLES 6:30PM MISA EN ESPAÑOL”"
+        }
+      ],
+      "rationale": "R1: St. Nicholas column of the box in both issues; intentions list Wednesday 6:30PM (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-williamsburg",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 6:30 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "CONFESSIONS WEDNESDAY / MIERCOLES 6PM O LLAME PARA UNA CITA"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "CONFESSIONS WEDNESDAY / MIERCOLES 6PM O LLAME PARA UNA CITA"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS WEDNESDAY / MIERCOLES 6PM O LLAME PARA UNA CITA”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: clock start 6 PM given with no end, running up to the 6:30 PM Mass, so no end_time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-nicholas-williamsburg",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. NICHOLAS ... ADORATION & BENEDICTION SUNDAY 9AM-10AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. NICHOLAS ... ADORATION & BENEDICTION SUNDAY 9AM-10AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “ADORATION & BENEDICTION SUNDAY 9AM-10AM”"
+        }
+      ],
+      "rationale": "R1: St. Nicholas column of the box in both issues (column layout checked on the rendered page).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. CECILIA ... SUNDAY 9:30AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. CECILIA ... SUNDAY 9:30AM ENGLISH MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 9:30AM ENGLISH MASS”"
+        }
+      ],
+      "rationale": "R1: St. Cecilia column of the box in both issues; intentions under St. Cecilia Chapel list Sunday 9:30AM (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-cecilia-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Cecilia Chapel, Herbert St entrance"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. CECILIA ... WEEKDAY MASS MONDAY 11:30AM ENGLISH MASS ST. CECILIA CHAPEL (HERBERT ST)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. CECILIA ... WEEKDAY MASS MONDAY 11:30AM ENGLISH MASS ST. CECILIA CHAPEL (HERBERT ST)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 2,
+          "said": "ST. CECILIA CHAPEL ENTRANCE ON HERBERT STREET MONDAY, NOVEMBER 30, 2026 11:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASS MONDAY 11:30AM ENGLISH MASS ST. CECILIA CHAPEL (HERBERT ST)”"
+        }
+      ],
+      "rationale": "R1: in the box of both issues; the chapel is entered on Herbert Street, the church's own street (84 Herbert St), so it is part of St. Cecilia (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. CECILIA ... CONFESSIONS CALL FOR APPOINTMENT"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. CECILIA ... CONFESSIONS CALL FOR APPOINTMENT"
+        }
+      ],
+      "rationale": "R26: confession by appointment at St. Cecilia has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-paola-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. FRANCIS ... SATURDAY 5PM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. FRANCIS ... SATURDAY 5PM ENGLISH MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY 5PM ENGLISH MASS”"
+        }
+      ],
+      "rationale": "R1: St. Francis column of the box in both issues; intentions list Saturday 5:00PM (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-paola-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. FRANCIS ... SUNDAY 12PM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. FRANCIS ... SUNDAY 12PM ENGLISH MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 12PM ENGLISH MASS”"
+        }
+      ],
+      "rationale": "R1: St. Francis column of the box in both issues; intentions list Sunday 12 NOON (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-paola-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. FRANCIS ... WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. FRANCIS ... WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30 ... FRIDAY, DECEMBER 4, 2026 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS”"
+        }
+      ],
+      "rationale": "R1: box of both issues and each weekday's intentions. The Dec 8 holy-day Mass 'at 9:00am at St. Francis of Paola' (p3) is the weekly Tuesday 9 AM (POLICY, Weekly or dated rule 7), so no dated slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-paola-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. FRANCIS ... WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. FRANCIS ... WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30 ... FRIDAY, DECEMBER 4, 2026 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS”"
+        }
+      ],
+      "rationale": "R1: box of both issues and each weekday's intentions. The Dec 8 holy-day Mass 'at 9:00am at St. Francis of Paola' (p3) is the weekly Tuesday 9 AM (POLICY, Weekly or dated rule 7), so no dated slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-paola-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. FRANCIS ... WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. FRANCIS ... WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30 ... FRIDAY, DECEMBER 4, 2026 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS”"
+        }
+      ],
+      "rationale": "R1: box of both issues and each weekday's intentions. The Dec 8 holy-day Mass 'at 9:00am at St. Francis of Paola' (p3) is the weekly Tuesday 9 AM (POLICY, Weekly or dated rule 7), so no dated slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-paola-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. FRANCIS ... WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. FRANCIS ... WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30 ... FRIDAY, DECEMBER 4, 2026 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS”"
+        }
+      ],
+      "rationale": "R1: box of both issues and each weekday's intentions. The Dec 8 holy-day Mass 'at 9:00am at St. Francis of Paola' (p3) is the weekly Tuesday 9 AM (POLICY, Weekly or dated rule 7), so no dated slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-paola-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. FRANCIS ... WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. FRANCIS ... WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30 ... FRIDAY, DECEMBER 4, 2026 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS”"
+        }
+      ],
+      "rationale": "R1: box of both issues and each weekday's intentions. The Dec 8 holy-day Mass 'at 9:00am at St. Francis of Paola' (p3) is the weekly Tuesday 9 AM (POLICY, Weekly or dated rule 7), so no dated slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-paola-williamsburg",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d381bdb0",
+          "page": 1,
+          "said": "ST. FRANCIS ... CONFESSIONS SATURDAY 4PM-4:45PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0a717ccc",
+          "page": 1,
+          "said": "ST. FRANCIS ... CONFESSIONS SATURDAY 4PM-4:45PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS SATURDAY 4PM-4:45PM”"
+        }
+      ],
+      "rationale": "R1: St. Francis column of the box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "7e25ac0b630fd3977d516483baf99bec",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-05T08:03:54.267948+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "d381bdb0c3855e1d2e7aac5f64ff291632c62c785b494c807194942b92bc1f01",
+        "fetched_at": "2026-11-24T00:15:06Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "0a717ccc21cb42e9ab263b6cf26e7130f1da60d89841a0179ae1e1f649ef4e6b",
+        "fetched_at": "2026-11-15T16:55:17Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002055,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-nicholas-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY / DOMINGO 10:45AM MISA EN ESPAÑOL"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY / DOMINGO 10:45AM MISA EN ESPAÑOL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-nicholas-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS WEDNESDAY / MIERCOLES 6:30PM MISA EN ESPAÑOL"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS WEDNESDAY / MIERCOLES 6:30PM MISA EN ESPAÑOL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-cecilia-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 9:30AM ENGLISH MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 9:30AM ENGLISH MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-cecilia-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Cecilia Chapel (Herbert St)",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASS MONDAY 11:30AM ENGLISH MASS ST. CECILIA CHAPEL (HERBERT ST)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASS MONDAY 11:30AM ENGLISH MASS ST. CECILIA CHAPEL (HERBERT ST)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-francis-of-paola-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY 5PM ENGLISH MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY 5PM ENGLISH MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-francis-of-paola-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 12PM ENGLISH MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 12PM ENGLISH MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-francis-of-paola-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-francis-of-paola-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-francis-of-paola-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-francis-of-paola-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-francis-of-paola-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAY MASSES MONDAY - FRIDAY 9AM ENGLISH MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-nicholas-williamsburg",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS WEDNESDAY / MIERCOLES 6PM O LLAME PARA UNA CITA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS WEDNESDAY / MIERCOLES 6PM O LLAME PARA UNA CITA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-francis-of-paola-williamsburg",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS SATURDAY 4PM-4:45PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS SATURDAY 4PM-4:45PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-nicholas-williamsburg",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION & BENEDICTION SUNDAY 9AM-10AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION & BENEDICTION SUNDAY 9AM-10AM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b2472be1bdbe811c206361799d88e2fa8737f41dfd7ac1e5751542ef0d29bd52",
+    "differences": []
+  }
+}
