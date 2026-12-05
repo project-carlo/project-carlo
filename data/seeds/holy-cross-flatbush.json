@@ -213,7 +213,7 @@
         "weeks_of_month": [],
         "exclude_weeks": false,
         "season": null,
-        "note": "Haitian Creole, in the church"
+        "note": "Haitian Creole in the church; English in the chapel at the same time"
       },
       "page": 1,
       "sources": [
@@ -242,13 +242,37 @@
           "said": "11:30 AM Messe Haïtienne - église"
         },
         {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "11:30 AM Sunday (chapel) - in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "11:30 AM Sunday (chapel) - in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "11:30 AM Sunday (chapel) - in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "11:30 AM English Mass - chapel"
+        },
+        {
           "source": "c1",
           "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
           "page": 1,
           "said": "gpt-6-luna read the same: B1 p1 “11:30 AM Sunday (chapel) - in English”"
         }
       ],
-      "rationale": "R1: printed in the schedule box of all three bulletins and in each week's intentions.",
+      "rationale": "R1: printed in the schedule box of all three bulletins and in each week's intentions. Two Masses run at 11:30: Creole in the church and English in 'the chapel'. The file can hold one slot per church, day and time, so the chapel Mass, which seed-review included as a chapel of Holy Cross (107-seed-review, s32 answer), is named in this note.",
       "question": null,
       "options": null,
       "answer": null
@@ -1200,7 +1224,7 @@
         "weeks_of_month": [],
         "exclude_weeks": false,
         "season": null,
-        "note": "Christmas, Haitian Creole, in the church"
+        "note": "Christmas; Haitian Creole in the church, English in the chapel"
       },
       "page": 3,
       "sources": [
@@ -1211,13 +1235,19 @@
           "said": "10:00 AM Spanish; & 11:30 AM Haitian (church)"
         },
         {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "English Masses: 11:30 AM (Chapel) 10:00 AM Spanish; & 11:30 AM Haitian (church)"
+        },
+        {
           "source": "c1",
           "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
           "page": 3,
           "said": "gpt-6-luna read the same: B1 p3 “FRIDAY, DEC. 25th\nCHRISTMAS DAY\nEnglish Masses: 11:30 AM (Chapel)\n10:00 AM Spanish; & 11:30 AM Haitian (church)”"
         }
       ],
-      "rationale": "R1, R16: dated Christmas Mass.",
+      "rationale": "R1, R16: dated Christmas Masses at 11:30, Creole in the church and English in the chapel; one slot per time, so the chapel Mass (included by seed-review, s32 answer) is in the note.",
       "question": null,
       "options": null,
       "answer": null
@@ -1410,7 +1440,7 @@
         "weeks_of_month": [],
         "exclude_weeks": false,
         "season": null,
-        "note": "Epiphany, Haitian Creole"
+        "note": "Epiphany; Haitian Creole in the church, English in the chapel"
       },
       "page": 3,
       "sources": [
@@ -1421,157 +1451,10 @@
           "said": "the last two Masses will begin at 11:45 AM"
         }
       ],
-      "rationale": "R1, R16: the 11:30 Creole Mass moved to 11:45 for Epiphany.",
+      "rationale": "R1, R16: 'the last two Masses will begin at 11:45 AM' moves both 11:30 Masses (Creole church, English chapel) to 11:45; one slot per time, so the chapel Mass (included by seed-review, s32 answer) is in the note.",
       "question": null,
       "options": null,
       "answer": null
-    },
-    {
-      "id": "s32",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
-      "page": 1,
-      "sources": [
-        {
-          "source": "agent",
-          "bulletin": "8b1034c3",
-          "page": 1,
-          "said": "8:30 AM (church) & 11:30 AM Sunday (chapel) - in English"
-        },
-        {
-          "source": "agent",
-          "bulletin": "2cd924fc",
-          "page": 1,
-          "said": "8:30 AM (church) & 11:30 AM Sunday (chapel) - in English"
-        },
-        {
-          "source": "agent",
-          "bulletin": "a7d04288",
-          "page": 1,
-          "said": "8:30 AM (church) & 11:30 AM Sunday (chapel) - in English"
-        },
-        {
-          "source": "agent",
-          "bulletin": "8b1034c3",
-          "page": 2,
-          "said": "11:30 AM English Mass - chapel"
-        }
-      ],
-      "rationale": "R32: the chapel is never located; the bulletins contrast it with 'église' for the same-hour Creole Mass, so it is a separate room or building. Leaning include: the parish lists one church and gives the chapel no other address, so it is most likely on the Holy Cross grounds (POLICY, Churches and chapels).",
-      "question": "Add the 11:30 AM English Mass held in 'the chapel' at Holy Cross (Sundays, and Christmas Day; Epiphany at 11:45)?",
-      "options": [
-        {
-          "label": "Include at Holy Cross, note Chapel",
-          "entry": {
-            "church_slug": "holy-cross-flatbush",
-            "event_type": "mass",
-            "event_kind": "weekly",
-            "day_of_week": "Sunday",
-            "date": null,
-            "start_time": "11:30",
-            "end_time": null,
-            "cancelled": false,
-            "weeks_of_month": [],
-            "exclude_weeks": false,
-            "season": null,
-            "note": "English, in the chapel"
-          },
-          "leaning": true
-        },
-        {
-          "label": "Leave out",
-          "entry": null
-        }
-      ],
-      "answer": null,
-      "group": "chapel"
-    },
-    {
-      "id": "s33",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
-      "page": 3,
-      "sources": [
-        {
-          "source": "agent",
-          "bulletin": "8b1034c3",
-          "page": 3,
-          "said": "English Masses: 11:30 AM (Chapel)"
-        }
-      ],
-      "rationale": "R32: as for the Sunday chapel Mass; same answer.",
-      "question": "Add the 11:30 AM English Mass held in 'the chapel' at Holy Cross (Sundays, and Christmas Day; Epiphany at 11:45)?",
-      "options": [
-        {
-          "label": "Include at Holy Cross, note Chapel",
-          "entry": {
-            "church_slug": "holy-cross-flatbush",
-            "event_type": "mass",
-            "event_kind": "specific_date",
-            "day_of_week": null,
-            "date": "2026-12-25",
-            "start_time": "11:30",
-            "end_time": null,
-            "cancelled": false,
-            "weeks_of_month": [],
-            "exclude_weeks": false,
-            "season": null,
-            "note": "Christmas, English, in the chapel"
-          },
-          "leaning": true
-        },
-        {
-          "label": "Leave out",
-          "entry": null
-        }
-      ],
-      "answer": null,
-      "group": "chapel"
-    },
-    {
-      "id": "s34",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
-      "page": 3,
-      "sources": [
-        {
-          "source": "agent",
-          "bulletin": "8b1034c3",
-          "page": 3,
-          "said": "Please note that the last two Masses will begin at 11:45 AM"
-        }
-      ],
-      "rationale": "R32: as for the Sunday chapel Mass; Epiphany moves it to 11:45, and the weekly 11:30 is then cancelled that day.",
-      "question": "Add the 11:30 AM English Mass held in 'the chapel' at Holy Cross (Sundays, and Christmas Day; Epiphany at 11:45)?",
-      "options": [
-        {
-          "label": "Include at Holy Cross, note Chapel",
-          "entry": {
-            "church_slug": "holy-cross-flatbush",
-            "event_type": "mass",
-            "event_kind": "specific_date",
-            "day_of_week": null,
-            "date": "2027-01-03",
-            "start_time": "11:45",
-            "end_time": null,
-            "cancelled": false,
-            "weeks_of_month": [],
-            "exclude_weeks": false,
-            "season": null,
-            "note": "Epiphany, English, in the chapel"
-          },
-          "leaning": true
-        },
-        {
-          "label": "Leave out",
-          "entry": null
-        }
-      ],
-      "answer": null,
-      "group": "chapel"
     },
     {
       "id": "s35",
