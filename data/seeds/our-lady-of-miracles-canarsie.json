@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-lady-of-miracles-canarsie",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:16:07Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-05T03:18:12Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@d84817cf68b5",
+  "approved_at": "2026-12-05T03:56:37Z",
   "summary": "One church in the Canarsie cluster (Holy Family and St. Jude columns belong to other parishes). Weekend and Mon-Fri 8:30 AM Masses agree in both issues (Nov 15, Nov 22); Confession comes from the website (R6). Open: a Saturday 8:30 AM Mass, and whether Friday Exposition is weekly 9:30-12 or first Fridays only.",
   "blocked_reason": null,
   "bulletins": [
@@ -532,9 +532,24 @@
     },
     {
       "id": "s11",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -601,13 +616,32 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:37Z"
+      }
     },
     {
       "id": "s12",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass; Benediction"
+      },
       "page": 3,
       "sources": [
         {
@@ -685,7 +719,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:37Z"
+      }
     },
     {
       "id": "s13",

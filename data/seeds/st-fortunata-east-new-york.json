@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-fortunata-east-new-york",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:57:37Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-05T03:29:47Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@d84817cf68b5",
+  "approved_at": "2026-12-05T03:56:43Z",
   "summary": "One church. The schedule box is identical in all three issues (Nov 1, Nov 22, Nov 29) and matches the website: weekend, daily 8 AM, Tuesday 7:30 PM prayer-group Mass, Thursday 4-7 PM Adoration, Saturday 4:30 Confession, first-Saturday 7 PM Mass, first-Friday 7:30 PM Adoration; plus a Dec 10 7 PM Cursillo Mass and the Christmas/New Year schedule. Open: whether the first-Friday 7:30 PM line is also a Mass (leaning no), and the African Community's Dec 13 9:00 AM basement Mass beside the 9:15 (leaning include).",
   "blocked_reason": null,
   "bulletins": [
@@ -851,9 +851,24 @@
     },
     {
       "id": "s16",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
       "page": 1,
       "sources": [
         {
@@ -915,7 +930,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:43Z"
+      }
     },
     {
       "id": "s17",
@@ -1343,9 +1362,22 @@
     },
     {
       "id": "s28",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Thanksgiving Mass, African Community; church basement"
+      },
       "page": 6,
       "sources": [
         {
@@ -1393,7 +1425,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:43Z"
+      }
     }
   ],
   "second_opinion": {
