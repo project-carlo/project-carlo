@@ -1,0 +1,1116 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-the-presentation-our-lady-of-mercy-brownsville",
+  "status": "ready",
+  "as_of": "2026-11-24T00:16:21Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T03:26:20Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches, Presentation and Mercy. All Masses, first-Friday Adoration and confession-by-appointment come from the p1 schedule box (an image), identical in both 2-page issues read (Nov 15, Nov 22). Dated: Dec 12 6 PM Guadalupe Mass at Presentation. The Dec 3-11 7 PM Guadalupe novenas are left out because the flyer names no Mass (per precedent our-lady-of-lourdes-queens-village s36). No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+      "fetched_at": "2026-11-24T00:16:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "608c2737b370c7e6e1af60a48652fc3db782c9f871663ea409522a09d0421be4",
+      "fetched_at": "2026-11-15T16:56:09Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+      "bulletins": [
+        "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+        "608c2737b370c7e6e1af60a48652fc3db782c9f871663ea409522a09d0421be4"
+      ],
+      "cached": false,
+      "cost_usd": 0.001603,
+      "at": "2026-12-05T03:28:43.249862+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-presentation-brownsville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 1,
+          "said": "Our Lady of the Presentation Sunday/Domingo: 9:00 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 1,
+          "said": "Our Lady of the Presentation Sunday/Domingo: 9:00 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday/Domingo: 9:00 am (English)”"
+        }
+      ],
+      "rationale": "R1: schedule box (an image) on p1 of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-presentation-brownsville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 1,
+          "said": "Our Lady of the Presentation Sunday/Domingo: 12:00 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 1,
+          "said": "Our Lady of the Presentation Sunday/Domingo: 12:00 pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday/Domingo: 12:00 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: schedule box (an image) on p1 of both issues read; the Mass intentions list 12:00 PM at Presentation.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-presentation-brownsville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 1,
+          "said": "Our Lady of the Presentation Tuesdays/Martes: 9:00 am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 1,
+          "said": "Our Lady of the Presentation Tuesdays/Martes: 9:00 am (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesdays/Martes: 9:00 am (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: schedule box on p1 of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-presentation-brownsville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 1,
+          "said": "Our Lady of the Presentation Thursdays/Jueves: 9:00 am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 1,
+          "said": "Our Lady of the Presentation Thursdays/Jueves: 9:00 am (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursdays/Jueves: 9:00 am (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: schedule box on p1 of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-presentation-brownsville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 1,
+          "said": "Our Lady of the Presentation First Fridays Only: 10:00 am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 1,
+          "said": "Our Lady of the Presentation First Fridays Only: 10:00 am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 2,
+          "said": "after the 10:00 AM First Friday Mass at Presentation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Fridays/Primer Viernes: 10:00 am (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: schedule box on p1 of both issues read, and the p2 First Friday Adoration notice. POLICY, Weekly or dated rule 2: a first-Friday slot is weekly with weeks_of_month.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mercy-brownsville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 1,
+          "said": "Our Lady of Mercy Sunday/Domingo: 10:30 am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 1,
+          "said": "Our Lady of Mercy Sunday/Domingo: 10:30 am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday/Domingo: 10:30 am (Español)”"
+        }
+      ],
+      "rationale": "R1: schedule box on p1 of both issues read; the intentions list 10:30 AM at Mercy.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mercy-brownsville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 1,
+          "said": "Our Lady of Mercy Sunday/Domingo: 1:00 pm (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 1,
+          "said": "Our Lady of Mercy Sunday/Domingo: 1:00 pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday/Domingo: 1:00 pm (English)”"
+        }
+      ],
+      "rationale": "R1: schedule box on p1 of both issues read; the intentions list 1:00 PM at Mercy.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mercy-brownsville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 1,
+          "said": "Our Lady of Mercy Monday/Lunes: 9:00 am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 1,
+          "said": "Our Lady of Mercy Monday/Lunes: 9:00 am (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday/Lunes: 9:00 am (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: schedule box on p1 of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mercy-brownsville",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "third",
+          "fourth",
+          "fifth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 1,
+          "said": "Our Lady of Mercy Friday/Viernes: 9:00 am (Bilingual) No mass the first Friday of every month"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 1,
+          "said": "Our Lady of Mercy Friday/Viernes: 9:00 am (Bilingual) No mass the first Friday of every month"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday/Viernes: 9:00 am (Bilingual) No mass the first Friday of every month. No hay misa el primer viernes de cada mes.”"
+        }
+      ],
+      "rationale": "R1: schedule box on p1 of both issues read. POLICY, Weekly qualifiers: 'no mass the first Friday' is written as the weeks that remain.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-presentation-brownsville",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 10:00 AM First Friday Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 2,
+          "said": "Please join us for the Adoration of the Blessed Sacrament in Presentation, on the first Friday of the month at 10:30 AM (after the 10:00 AM First Friday Mass at Presentation)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 2,
+          "said": "Please join us for the Adoration of the Blessed Sacrament in Presentation, on the first Friday of the month at 10:30 AM (after the 10:00 AM First Friday Mass at Presentation)."
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Friday Adoration Please join us for the Adoration of the Blessed Sacrament in Presentation, on the first Friday of the month at 10:30 AM (after the 10:00 AM First Friday Mass at Presentation).”"
+        }
+      ],
+      "rationale": "R1: printed with a clock time on p2 of both issues; no end is given, so end_time is null (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-presentation-brownsville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 2,
+          "said": "LE PEDIMOS QUE PARTICIPEN EN LA MISA EL 12 DE DICIEMBRE DE 2026 A LAS 6 PM / WE ASK THAT YOU ATTEND THE MASS ON DECEMBER 12, 2026 AT 6PM ... 1677 ST. MARKS AVE, BROOKLYN, NY 11233"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “WE ASK THAT YOU ATTEND THE MASS ON DECEMBER 12, 2026 AT 6 PM”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass after as_of, on the Guadalupe flyer (an image) on p2 of the newest issue. The flyer prints 1677 St. Marks Ave, Our Lady of the Presentation's address. Dec 12 is a Saturday, when no weekly Mass is scheduled.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-the-presentation-brownsville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe novena nights Dec 3-11"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 2,
+          "said": "WE INVITE YOU TO PARTICIPATE IN THE NOVENAS OF OUR LADY OF GUADALUPE FROM DECEMBER 3RD TO 11TH AT 7 PM"
+        }
+      ],
+      "rationale": "R24: the flyer calls the Dec 3-11 7 PM nights novenas and names no Mass, so POLICY leaves them out. This follows precedent our-lady-of-lourdes-queens-village s36 ('a Novena each night at 7PM' with no Mass named was left out), not st-matthias-ridgewood s31, where the program named a Mass each night.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mercy-brownsville",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-20",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Virgen de la Providencia"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 2,
+          "said": "Misa en honor a la Divina Virgen de la Providencia ... Viernes 20 de Noviembre 2026 7 pm Iglesia Nuestra Señora de la Merced"
+        }
+      ],
+      "rationale": "R16: a dated Mass before as_of (Nov 24), so it is out of seed scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 1,
+          "said": "Confessions / Confesiones By Appointment / Con Cita Previa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 1,
+          "said": "Confessions / Confesiones By Appointment / Con Cita Previa"
+        }
+      ],
+      "rationale": "R26: confession by appointment only; no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6962b6c1",
+          "page": 2,
+          "said": "The Holy Rosary will be prayed Sunday mornings at 8:30 am before the English Mass ... El Santo Rosario se rezará los domingos después de la Ultreya a las 11:15am ... rosario para la Virgen de Guadalupe ... cada Segundo Viernes del mes en los hogares a las 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "608c2737",
+          "page": 2,
+          "said": "The Holy Rosary will be prayed Sunday mornings at 8:30 am before the English Mass ... El Santo Rosario se rezará los domingos después de la Ultreya a las 11:15am ... rosario para la Virgen de Guadalupe ... cada Segundo Viernes del mes en los hogares a las 6PM"
+        }
+      ],
+      "rationale": "R24: Rosaries are devotions, not Mass, Confession or Adoration (the Guadalupe one is also held in homes).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "1fbfcf94255a20de62864a8d36eb5f03",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-05T03:28:43.249862+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "6962b6c1c4f0995106bdb7b007e73f0d65f79a98384df9b0eb2ca67491b34ce3",
+        "fetched_at": "2026-11-24T00:16:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "608c2737b370c7e6e1af60a48652fc3db782c9f871663ea409522a09d0421be4",
+        "fetched_at": "2026-11-15T16:56:09Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001603,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-the-presentation-brownsville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday/Domingo: 9:00 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday/Domingo: 9:00 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-the-presentation-brownsville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday/Domingo: 12:00 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday/Domingo: 12:00 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-the-presentation-brownsville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesdays/Martes: 9:00 am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesdays/Martes: 9:00 am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-the-presentation-brownsville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursdays/Jueves: 9:00 am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursdays/Jueves: 9:00 am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-the-presentation-brownsville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Fridays/Primer Viernes: 10:00 am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Fridays/Primer Viernes: 10:00 am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-mercy-brownsville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday/Domingo: 10:30 am (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday/Domingo: 10:30 am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-mercy-brownsville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday/Domingo: 1:00 pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday/Domingo: 1:00 pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-mercy-brownsville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday/Lunes: 9:00 am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday/Lunes: 9:00 am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-mercy-brownsville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday/Sábado: 9:00 am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday/Sábado: 9:00 am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-mercy-brownsville",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "third",
+            "fourth",
+            "fifth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday/Viernes: 9:00 am (Bilingual) No mass the first Friday of every month. No hay misa el primer viernes de cada mes."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday/Viernes: 9:00 am (Bilingual) No mass the first Friday of every month. No hay misa el primer viernes de cada mes."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-the-presentation-brownsville",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Friday Adoration Please join us for the Adoration of the Blessed Sacrament in Presentation, on the first Friday of the month at 10:30 AM (after the 10:00 AM First Friday Mass at Presentation)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "First Friday Adoration Please join us for the Adoration of the Blessed Sacrament in Presentation, on the first Friday of the month at 10:30 AM (after the 10:00 AM First Friday Mass at Presentation)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-the-presentation-brownsville",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "WE ASK THAT YOU ATTEND THE MASS ON DECEMBER 12, 2026 AT 6 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "a99a2743e9db9bb22ae94679a1086d428b4e80afe07a5debf7e89ec28f746935",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o9"
+        ],
+        "slots": [],
+        "opinion_said": "mass Sat 09:00 @our-lady-of-mercy-brownsville",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "6962b6c1",
+              "page": 1,
+              "said": "Our Lady of Mercy Sunday/Domingo: 10:30 am (Español) 1:00 pm (English) Monday/Lunes: 9:00 am (Bilingual) Friday/Viernes: 9:00 am (Bilingual) No mass the first Friday of every month"
+            }
+          ],
+          "why": "R1: re-read the p1 schedule box (an image) of both issues at 300 dpi. Mercy's column lists Sunday, Monday and Friday only; no 'Saturday/Sábado' line is printed, and seed grep finds Saturday only in the sponsor's business hours and the prayer group. The quote is not on the page.",
+          "at": "2026-12-05T03:29:18Z"
+        }
+      }
+    ]
+  }
+}
