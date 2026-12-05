@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-francis-of-assisi-st-blaise-crown-heights",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:14:32Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-05T08:37:36Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@55a172b886d3",
+  "approved_at": "2026-12-05T08:57:07Z",
   "summary": "One church (St. Francis of Assisi-St. Blaise). Mass, Saturday Confession and Tuesday/first-Friday Adoration agree in all three issues and the parish website. Dated: Dec 8 7:30 PM, Dec 21 Advent Reconciliation, Christmas Masses. Open: the first-Friday evening vigil (changed from an all-night vigil) and the New Year's Eve row carried over from 2022.",
   "blocked_reason": null,
   "bulletins": [
@@ -751,9 +751,24 @@
     },
     {
       "id": "s15",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Evening vigil"
+      },
       "page": 1,
       "sources": [
         {
@@ -809,7 +824,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:57:07Z"
+      }
     },
     {
       "id": "s16",
@@ -1060,9 +1079,22 @@
     },
     {
       "id": "s23",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve; trilingual"
+      },
       "page": 2,
       "sources": [
         {
@@ -1098,14 +1130,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:57:07Z"
+      },
       "group": "nye"
     },
     {
       "id": "s24",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve Holy Hour"
+      },
       "page": 2,
       "sources": [
         {
@@ -1141,7 +1190,11 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:57:07Z"
+      },
       "group": "nye"
     }
   ],

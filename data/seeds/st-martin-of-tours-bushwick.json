@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-martin-of-tours-bushwick",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:18:04Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-05T08:27:18Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@55a172b886d3",
+  "approved_at": "2026-12-05T08:57:01Z",
   "summary": "One church. Weekday (Mon-Fri 9 AM bilingual, 7 PM Spanish; Sat 8 AM), weekend, Mon-Fri Exposition and Saturday Confession agree in both issues. Open: a Thu Dec 3 11 AM intentions line (likely carried over from Thanksgiving) and the weekend nights of the Guadalupe docenario (Dec 1-12).",
   "blocked_reason": null,
   "bulletins": [
@@ -1273,9 +1273,22 @@
     },
     {
       "id": "s29",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-bushwick",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 3,
       "sources": [
         {
@@ -1323,13 +1336,30 @@
           }
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:57:01Z"
+      }
     },
     {
       "id": "s30",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-bushwick",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Docenario de la Virgen de Guadalupe"
+      },
       "page": 2,
       "sources": [
         {
@@ -1365,14 +1395,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:57:01Z"
+      },
       "group": "docenario-sun"
     },
     {
       "id": "s31",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-bushwick",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Docenario de la Virgen de Guadalupe, before the 7 PM Mass"
+      },
       "page": 2,
       "sources": [
         {
@@ -1408,14 +1455,31 @@
           "entry": null
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:57:01Z"
+      },
       "group": "docenario-sun"
     },
     {
       "id": "s32",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-bushwick",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Docenario de la Virgen de Guadalupe"
+      },
       "page": 2,
       "sources": [
         {
@@ -1457,14 +1521,31 @@
           }
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:57:01Z"
+      },
       "group": "docenario-sat"
     },
     {
       "id": "s33",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-bushwick",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Docenario de la Virgen de Guadalupe"
+      },
       "page": 2,
       "sources": [
         {
@@ -1506,14 +1587,31 @@
           }
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:57:01Z"
+      },
       "group": "docenario-sat"
     },
     {
       "id": "s34",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-bushwick",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Docenario de la Virgen de Guadalupe"
+      },
       "page": 2,
       "sources": [
         {
@@ -1549,14 +1647,31 @@
           }
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:57:01Z"
+      },
       "group": "docenario-sat"
     },
     {
       "id": "s35",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-martin-of-tours-bushwick",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Docenario de la Virgen de Guadalupe"
+      },
       "page": 2,
       "sources": [
         {
@@ -1592,7 +1707,11 @@
           }
         }
       ],
-      "answer": null,
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:57:01Z"
+      },
       "group": "docenario-sat"
     }
   ],

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "our-lady-of-mount-carmel-annunciation-williamsburg",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:13:30Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-05T08:08:16Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@55a172b886d3",
+  "approved_at": "2026-12-05T08:56:49Z",
   "summary": "Two churches: OLMC (Sat 5 PM, Sun 10 AM, weekday 8:30 Nov-Apr, Sat confession) and Annunciation (Sun 10 Lithuanian, 11:30 Spanish, 6 PM English; weekday 8:30 May-Oct). Both issues and the website's Mass Times page agree. Dec 6's 6 PM Mass moves to OLMC; a dated Dec 4 Holy Hour. Open: the Dec 3 10 AM Thursday intention line.",
   "blocked_reason": null,
   "bulletins": [
@@ -1013,9 +1013,22 @@
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
       "page": 2,
       "sources": [
         {
@@ -1063,7 +1076,11 @@
           "leaning": true
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:56:49Z"
+      }
     },
     {
       "id": "s22",

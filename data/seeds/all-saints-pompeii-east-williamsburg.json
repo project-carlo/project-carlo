@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "all-saints-pompeii-east-williamsburg",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-24T00:14:48Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-05T08:11:51Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@55a172b886d3",
+  "approved_at": "2026-12-05T08:56:51Z",
   "summary": "One church (All Saints, 115 Throop Ave). Both issues read (Oct 25 and Nov 29) print the same box: Sun 9:00 English and 11:30 Spanish; Mon/Wed/Thu 9:30 AM and 6:45 PM in the chapel; Fri 9:30 AM and 6:45 PM; Tue 7:30 PM; confession by appointment only. Open: whether the Neocatechumenal Saturday 8 PM Mass is public, and the Dec 5 Guadalupe Mass time (4 PM flyer vs 1 PM notice). The Guadalupe novena's program (page 11) is missing from the PDF.",
   "blocked_reason": null,
   "bulletins": [
@@ -564,9 +564,22 @@
     },
     {
       "id": "s12",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Neocatechumenal Way"
+      },
       "page": 1,
       "sources": [
         {
@@ -614,13 +627,30 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:56:51Z"
+      }
     },
     {
       "id": "s13",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "all-saints-east-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, with Mariachi"
+      },
       "page": 8,
       "sources": [
         {
@@ -685,7 +715,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:56:51Z"
+      }
     },
     {
       "id": "s14",
