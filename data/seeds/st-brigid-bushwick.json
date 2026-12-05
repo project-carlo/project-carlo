@@ -1,0 +1,2031 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-brigid-bushwick",
+  "status": "ready",
+  "as_of": "2026-11-24T00:17:06Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T08:21:28Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (St. Brigid, 409 Linden St) with an upper and Lower Church. Weekend, daily, Thursday and first-Friday Adoration and Confession times are identical in the box of both issues read. Dated: Thanksgiving 10 AM (older issue), Dec 4 first-Friday 7 PM Holy Hour and Confessions cancelled, Dec 8 7 PM bilingual Mass, Dec 11 7 PM Holy Hour and 11 PM Guadalupe Mass. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+      "fetched_at": "2026-11-24T00:17:06Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "de76695dc7365b7a0ddd87c12f03328b3267d616b4d626e4dda1f08b129c451e",
+      "fetched_at": "2026-11-15T16:56:35Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+      "bulletins": [
+        "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+        "de76695dc7365b7a0ddd87c12f03328b3267d616b4d626e4dda1f08b129c451e"
+      ],
+      "cached": false,
+      "cost_usd": 0.0044,
+      "at": "2026-12-05T08:24:07.684434+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Saturday | Sábado: 5:00pm (English), 7:00pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Saturday | Sábado: 5:00pm (English), 7:00pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | Sábado: 5:00pm (English), 7:00pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Sunday Mass schedule box of both issues; the intentions list it both weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Saturday | Sábado: 5:00pm (English), 7:00pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Saturday | Sábado: 5:00pm (English), 7:00pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday | Sábado: 5:00pm (English), 7:00pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Sunday Mass schedule box of both issues. The Dec 5 Purísima Mass (p6) and the Dec 12 7:00pm Santa Misa Solemne (p5) fall on this Mass (POLICY, Weekly or dated, rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Sunday | Domingo: 7:30am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Sunday | Domingo: 7:30am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English in the church; Spanish in the Lower Church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "9:00am (English), 9:00am (Español, Iglesia de Abajo)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "9:00am (English), 9:00am (Español, Iglesia de Abajo)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; two simultaneous 9:00 Masses in the same church building (upper church English, Lower Church Spanish, intentions '9:00am LC'), which the file holds as one slot with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "11:00am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "11:00am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "1:00pm (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "1:00pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: printed in the daily Mass box of both issues; the intentions list 8:45am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: printed in the daily Mass box of both issues; the intentions list 8:45am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: printed in the daily Mass box of both issues; the intentions list 8:45am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: printed in the daily Mass box of both issues; the intentions list 8:45am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: printed in the daily Mass box of both issues; the intentions list 8:45am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: printed in the daily Mass box of both issues; the intentions list 8:45am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Thursday | Jueves: 7:00pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Thursday | Jueves: 7:00pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday | Jueves: 7:00pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the daily Mass box of both issues; the Thursday intentions list 7:00pm both weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "18:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:45 AM Mass; Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Thursdays: All-day, beginning after the 8:45am Mass. 6:45pm Benediction of the Blessed Sacrament followed by Holy Mass at 7:00pm in Spanish."
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Thursdays: All-day, beginning after the 8:45am Mass. 6:45pm Benediction of the Blessed Sacrament followed by Holy Mass at 7:00pm in Spanish."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursdays: All-day, beginning after the 8:45am Mass. 6:45pm Benediction of the Blessed Sacrament followed by Holy Mass at 7:00pm in Spanish.”"
+        }
+      ],
+      "rationale": "R1, R10: after the 8:45 weekday Mass is 9:15; Benediction at 6:45pm closes it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "14:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": "after the 8:45 AM Mass; Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "First Fridays: All-day, beginning after the 8:45am Mass. 2:45pm Benediction of the Blessed Sacrament (September-June)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "First Fridays: All-day, beginning after the 8:45am Mass. 2:45pm Benediction of the Blessed Sacrament (September-June)."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 4,
+          "said": "8:45am Santa Misa | Holy Mass 2:45pm Benediction of the Blessed Sacrament"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Fridays: All-day, beginning after the 8:45am Mass. 2:45pm Benediction of the Blessed Sacrament (September-June).”"
+        }
+      ],
+      "rationale": "R1, R10: 9:15 after the 8:45 weekday Mass, Benediction at 2:45pm. The box ties the 2:45 Benediction to September-June and gives no summer end, so the season is September-June (POLICY, Weekly qualifiers).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with Litany of the Sacred Heart"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "7:00pm Holy Hour & Confessions with the Recitation of the Litany of the Sacred Heart of Jesus."
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "7:00pm Holy Hour & Confessions with the Recitation of the Litany of the Sacred Heart of Jesus."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00pm Holy Hour & Confessions with the Recitation of the Litany of the Sacred Heart of Jesus.”"
+        }
+      ],
+      "rationale": "R1: first-Friday Holy Hour in the box of both issues. No end printed for the Holy Hour itself, so none recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "First Fridays | Primer Viernes: 7:00pm-8:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "First Fridays | Primer Viernes: 7:00pm-8:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Fridays | Primer Viernes: 7:00pm-8:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Confessions box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Saturdays | Sábados: 4:00pm - 4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 1,
+          "said": "Saturdays | Sábados: 4:00pm - 4:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays | Sábados: 4:00pm - 4:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Confessions box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 1,
+          "said": "Our Parish Priests are always available to hear Confessions. Please call the rectory to make an appointment."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Lessons and Carols"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 4,
+          "said": "NOTE: This month, there will be no Holy Hour or Confessions at 7:00 p.m. We invite you to join us for our Advent Lessons and Carols. 4 de Diciembre del 2026"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “This month, there will be no Holy Hour or Confessions at 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16, R18: the first-Friday box cancels this month's 7 PM Holy Hour on Dec 4.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Lessons and Carols"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 4,
+          "said": "NOTE: This month, there will be no Holy Hour or Confessions at 7:00 p.m. ... 4 de Diciembre del 2026"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “This month, there will be no Holy Hour or Confessions at 7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16, R18: the same notice cancels this month's 7 PM first-Friday Confessions on Dec 4.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; bilingual"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 6,
+          "said": "Solemnity of the Immaculate Conception TUESDAY DECEMBER 8TH 8:45am Bilingual Mass 7:00pm Misa Bilingüe"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “SOLEMNITY OF THE IMMACULATE CONCEPTION / TUESDAY DECEMBER 8TH / 8:45am Bilingual Mass / 7:00pm Misa Bilingüe”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule; the 8:45am is the weekly Tuesday Mass (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe; Hora Santa with Rosary"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 5,
+          "said": "VIERNES, 11 DE DICIEMBRE 7:00pm Hora Santa Eucarística con el Rezo del Santo Rosario"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Viernes, 11 de Diciembre / 7:00pm Hora Santa Eucarística con el Rezo del Santo Rosario”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Eucharistic Holy Hour at the church (Iglesia Santa Brígida, 409 Linden St); no end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 5,
+          "said": "VIERNES, 11 DE DICIEMBRE ... 11:00pm Santa Misa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Viernes, 11 de Diciembre / 11:00pm Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast-eve Mass at the church outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-brigid-bushwick",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "de76695d",
+          "page": 3,
+          "said": "THANKSGIVING DAY MASS ... JUEVES, 26 DE NOVIEMBRE 10:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "de76695dc7365b7a0ddd87c12f03328b3267d616b4d626e4dda1f08b129c451e",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “THANKSGIVING DAY MASS / JUEVES, 26 DE NOVIEMBRE / 10:00AM”"
+        }
+      ],
+      "rationale": "R19: announced in the Nov 15 issue for a date after as_of; the newest issue (printed Nov 23) does not contradict it. R17: no cancellation of the 8:45 is printed, so the weekly slot is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fa233be1",
+          "page": 5,
+          "said": "NOVENA EN HONOR A NUESTRA SEÑORA DE GUADALUPE DICIEMBRE 3 AL 11 Todos las noches ... Dic 3: 6:00pm ..."
+        }
+      ],
+      "rationale": "R24: a novena the bulletin does not call a Mass, Confession or Adoration. Also left out for the same reason: Advent Vespers Sundays 4:00PM (p3), Advent Lessons & Carols Dec 4 7:00PM (p3), First Saturday prayers of reparation Dec 5 7:30am (p4), Dec 12 12:00am Serenata and 5:00am Mañanitas (p5), Las Posadas y Novena de Navidad Dec 15-23 (p6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b7715a3b384cf2708cc056a938fc8fb8",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-05T08:24:07.684434+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "fa233be1e502ff694b7cdcc5b10a204c2567be61c0becf2bc7e3772c52104570",
+        "fetched_at": "2026-11-24T00:17:06Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "de76695dc7365b7a0ddd87c12f03328b3267d616b4d626e4dda1f08b129c451e",
+        "fetched_at": "2026-11-15T16:56:35Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.0044,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday | Lunes a Sábado: 8:45am (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday | Jueves: 7:00pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday | Jueves: 7:00pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | Sábado: 5:00pm (English), 7:00pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | Sábado: 5:00pm (English), 7:00pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday | Sábado: 5:00pm (English), 7:00pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday | Sábado: 5:00pm (English), 7:00pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish, Iglesia de Abajo",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday | Domingo: 7:30am (Español), 9:00am (English), 9:00am (Español, Iglesia de Abajo), 11:00am (Español), 1:00pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays | Sábados: 4:00pm - 4:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays | Sábados: 4:00pm - 4:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Fridays | Primer Viernes: 7:00pm-8:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Fridays | Primer Viernes: 7:00pm-8:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": "18:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursdays: All-day, beginning after the 8:45am Mass. 6:45pm Benediction of the Blessed Sacrament followed by Holy Mass at 7:00pm in Spanish."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursdays: All-day, beginning after the 8:45am Mass. 6:45pm Benediction of the Blessed Sacrament followed by Holy Mass at 7:00pm in Spanish."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": "14:45",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Fridays: All-day, beginning after the 8:45am Mass. 2:45pm Benediction of the Blessed Sacrament (September-June)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Fridays: All-day, beginning after the 8:45am Mass. 2:45pm Benediction of the Blessed Sacrament (September-June)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00pm Holy Hour & Confessions with the Recitation of the Litany of the Sacred Heart of Jesus."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00pm Holy Hour & Confessions with the Recitation of the Litany of the Sacred Heart of Jesus."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "THANKSGIVING DAY MASS / JUEVES, 26 DE NOVIEMBRE / 10:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "SOLEMNITY OF THE IMMACULATE CONCEPTION / TUESDAY DECEMBER 8TH / 8:45am Bilingual Mass / 7:00pm Misa Bilingüe"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "23:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Viernes, 11 de Diciembre / 11:00pm Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Sábado, 12 de Diciembre / 7:00pm SANTA MISA SOLEMNE"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Before Advent Lessons & Carols",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "This month, there will be no Holy Hour or Confessions at 7:00 p.m. There is an Adoration at 7:00 p.m. followed by the Lessons & Villancicos of Advent."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "With the recitation of the Rosary",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Viernes, 11 de Diciembre / 7:00pm Hora Santa Eucarística con el Rezo del Santo Rosario"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "This month, there will be no Holy Hour or Confessions at 7:00 p.m."
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Fridays | Primer Viernes: 7:00pm-8:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-brigid-bushwick",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Regular First Friday Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "This month, there will be no Holy Hour or Confessions at 7:00 p.m."
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00pm Holy Hour & Confessions with the Recitation of the Litany of the Sacred Heart of Jesus."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "55077f054f5a01a58a8dcb3310865a09574d42ebfa2a00b53abcbbc786d2749b",
+    "differences": []
+  }
+}
