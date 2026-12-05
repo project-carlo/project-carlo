@@ -1,0 +1,1777 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-jerome-flatbush",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:57:42Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T03:10:11Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (Upper Church Sundays, Lower Church weekdays). Sunday 7:30/9:45/11:30/1:15 and weekday Mon-Fri 7:30, Mon-Sat 9:00 Masses agree across three issues' intentions; the website is stale on two Sunday times. Open: website-only Saturday Confession (bulletins say by appointment), Friday morning Adoration (Nov 15 box + website), third-Friday 7 PM Spanish Adoration (website only).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+      "fetched_at": "2026-11-29T17:57:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "8b6c6b649f29f5f66f9a2a9a069cc2ed46016ef8e62f841d2714957d5e4b326d",
+      "fetched_at": "2026-11-24T00:17:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e4673413096068f6b5ac1cbcb789bed5529d650340462338a72fd885bccfdf47",
+      "fetched_at": "2026-11-15T16:56:59Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+      "bulletins": [
+        "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+        "8b6c6b649f29f5f66f9a2a9a069cc2ed46016ef8e62f841d2714957d5e4b326d",
+        "e4673413096068f6b5ac1cbcb789bed5529d650340462338a72fd885bccfdf47"
+      ],
+      "cached": false,
+      "cost_usd": 0.003211,
+      "at": "2026-12-05T03:13:19.391769+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole, Upper Church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 7:30 AM — Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 7:30 AM — Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Sunday Upper Church 7:30 AM - Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "7:30 AM MESSE CRÉOLE"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "7:30 AM MESSE CRÉOLE"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "7:30 AM MESSE CRÉOLE"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:30 AM — Creole”"
+        }
+      ],
+      "rationale": "R1: the Sunday box of all three issues and each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, Upper Church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 1,
+          "said": "9:45 AM — English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 1,
+          "said": "9:45 AM — English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Sunday Upper Church 9:45 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "9:45 AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "9:45 AM ENGLISH MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "9:45 AM ENGLISH MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:45 AM — English”"
+        }
+      ],
+      "rationale": "R1: the Sunday box of all three issues and each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, Upper Church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 1,
+          "said": "11:30 AM — Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 1,
+          "said": "11:30 AM — Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Sunday Upper Church 11:30 AM - Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "11:30 AM MISA ESPANOL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "11:30 AM MISA ESPANOL"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "11:30 AM MISA ESPANOL"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "11:15AM Upper Church: Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 AM — Spanish”"
+        }
+      ],
+      "rationale": "R1: all three issues print 11:30 in the box and intentions. The website's 11:15 (page dated June 2026) is stale; the bulletins win (R6, R7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole, Upper Church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 1,
+          "said": "1:15 PM — Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 1,
+          "said": "1:15 PM — Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Sunday Upper Church 1:15 PM - Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "1:15 PM MESSE CRÉOLE"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "1:15 PM MESSE CRÉOLE"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "1:15 PM MESSE CRÉOLE"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "1:00PM Upper Church: Creole/French"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:15 PM — Creole”"
+        }
+      ],
+      "rationale": "R1: all three issues print 1:15 PM in the box and intentions. The website's 1:00PM is stale; the bulletins win (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH: 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "Monday-Friday 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "Monday-Friday 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Weekdays Lower Church 7:30 AM Monday – Friday: English"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "7:30AM Monday-Friday: English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4673413096068f6b5ac1cbcb789bed5529d650340462338a72fd885bccfdf47",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B3 p1 “7:30 AM Monday – Friday: English”"
+        }
+      ],
+      "rationale": "R35: each weekday's 7:30 AM line in three weeks of intentions (Thanksgiving Thu Nov 26 only had 9:00, a past holiday), matching the Nov 15 box and the website (R6). Blank intentions are the parish's template, not a cancellation (R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH: 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "Monday-Friday 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "Monday-Friday 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Weekdays Lower Church 7:30 AM Monday – Friday: English"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "7:30AM Monday-Friday: English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4673413096068f6b5ac1cbcb789bed5529d650340462338a72fd885bccfdf47",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B3 p1 “7:30 AM Monday – Friday: English”"
+        }
+      ],
+      "rationale": "R35: each weekday's 7:30 AM line in three weeks of intentions (Thanksgiving Thu Nov 26 only had 9:00, a past holiday), matching the Nov 15 box and the website (R6). Blank intentions are the parish's template, not a cancellation (R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH: 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "Monday-Friday 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "Monday-Friday 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Weekdays Lower Church 7:30 AM Monday – Friday: English"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "7:30AM Monday-Friday: English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4673413096068f6b5ac1cbcb789bed5529d650340462338a72fd885bccfdf47",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B3 p1 “7:30 AM Monday – Friday: English”"
+        }
+      ],
+      "rationale": "R35: each weekday's 7:30 AM line in three weeks of intentions (Thanksgiving Thu Nov 26 only had 9:00, a past holiday), matching the Nov 15 box and the website (R6). Blank intentions are the parish's template, not a cancellation (R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH: 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "Monday-Friday 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "Monday-Friday 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Weekdays Lower Church 7:30 AM Monday – Friday: English"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "7:30AM Monday-Friday: English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4673413096068f6b5ac1cbcb789bed5529d650340462338a72fd885bccfdf47",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B3 p1 “7:30 AM Monday – Friday: English”"
+        }
+      ],
+      "rationale": "R35: each weekday's 7:30 AM line in three weeks of intentions (Thanksgiving Thu Nov 26 only had 9:00, a past holiday), matching the Nov 15 box and the website (R6). Blank intentions are the parish's template, not a cancellation (R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30TH ... FRIDAY, DECEMBER 4TH: 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "Monday-Friday 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "Monday-Friday 7:30 AM NO MASS INTENTION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Weekdays Lower Church 7:30 AM Monday – Friday: English"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "7:30AM Monday-Friday: English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4673413096068f6b5ac1cbcb789bed5529d650340462338a72fd885bccfdf47",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B3 p1 “7:30 AM Monday – Friday: English”"
+        }
+      ],
+      "rationale": "R35: each weekday's 7:30 AM line in three weeks of intentions (Thanksgiving Thu Nov 26 only had 9:00, a past holiday), matching the Nov 15 box and the website (R6). Blank intentions are the parish's template, not a cancellation (R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY ... SATURDAY, DECEMBER 5TH: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Lower Church 9:30 AM Monday – Saturday: Croole; Adoration ... 9:00 AM Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "9:00AM Monday-Saturday: Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00 AM Action de grace a Dieu en l'honneur de St Andre pour Andrelia Jean”"
+        }
+      ],
+      "rationale": "R35: 9:00 AM Monday to Saturday in three weeks of intentions and on the website (R6). The Nov 15 box's '9:30 AM' sits in a garbled AI-rendered image ('Wersdays', 'Croole') whose own Adoration line says '9:00 AM Mass'; read as a misprint (R7). The Nov 22 and 29 covers have no weekday box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY ... SATURDAY, DECEMBER 5TH: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Lower Church 9:30 AM Monday – Saturday: Croole; Adoration ... 9:00 AM Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "9:00AM Monday-Saturday: Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00 AM Action de grace a Dieu pour Elaine Jean Baptiste et sa famille”"
+        }
+      ],
+      "rationale": "R35: 9:00 AM Monday to Saturday in three weeks of intentions and on the website (R6). The Nov 15 box's '9:30 AM' sits in a garbled AI-rendered image ('Wersdays', 'Croole') whose own Adoration line says '9:00 AM Mass'; read as a misprint (R7). The Nov 22 and 29 covers have no weekday box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY ... SATURDAY, DECEMBER 5TH: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Lower Church 9:30 AM Monday – Saturday: Croole; Adoration ... 9:00 AM Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "9:00AM Monday-Saturday: Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00 AM NO MASS INTENTION”"
+        }
+      ],
+      "rationale": "R35: 9:00 AM Monday to Saturday in three weeks of intentions and on the website (R6). The Nov 15 box's '9:30 AM' sits in a garbled AI-rendered image ('Wersdays', 'Croole') whose own Adoration line says '9:00 AM Mass'; read as a misprint (R7). The Nov 22 and 29 covers have no weekday box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY ... SATURDAY, DECEMBER 5TH: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Lower Church 9:30 AM Monday – Saturday: Croole; Adoration ... 9:00 AM Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "9:00AM Monday-Saturday: Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00 AM NO MASS INTENTION”"
+        }
+      ],
+      "rationale": "R35: 9:00 AM Monday to Saturday in three weeks of intentions and on the website (R6). The Nov 15 box's '9:30 AM' sits in a garbled AI-rendered image ('Wersdays', 'Croole') whose own Adoration line says '9:00 AM Mass'; read as a misprint (R7). The Nov 22 and 29 covers have no weekday box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY ... SATURDAY, DECEMBER 5TH: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Lower Church 9:30 AM Monday – Saturday: Croole; Adoration ... 9:00 AM Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "9:00AM Monday-Saturday: Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00 AM NO MASS INTENTION”"
+        }
+      ],
+      "rationale": "R35: 9:00 AM Monday to Saturday in three weeks of intentions and on the website (R6). The Nov 15 box's '9:30 AM' sits in a garbled AI-rendered image ('Wersdays', 'Croole') whose own Adoration line says '9:00 AM Mass'; read as a misprint (R7). The Nov 22 and 29 covers have no weekday box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jerome-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole, Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 2,
+          "said": "MONDAY ... SATURDAY, DECEMBER 5TH: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 2,
+          "said": "9:00 AM each day Monday-Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "Lower Church 9:30 AM Monday – Saturday: Croole; Adoration ... 9:00 AM Mass"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "9:00AM Monday-Saturday: Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00 AM NO MASS INTENTION”"
+        }
+      ],
+      "rationale": "R35: 9:00 AM Monday to Saturday in three weeks of intentions and on the website (R6). The Nov 15 box's '9:30 AM' sits in a garbled AI-rendered image ('Wersdays', 'Croole') whose own Adoration line says '9:00 AM Mass'; read as a misprint (R7). The Nov 22 and 29 covers have no weekday box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 1,
+          "said": "CONFESSIONS / CONFESIONES By appointment."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "Confessions Saturday, Samedi, Sabado 4:00PM-4:45PM in the Lower Church and by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3974ba0a",
+          "page": 1,
+          "said": "CONFESSIONS / CONFESIONES By appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b6c6b64",
+          "page": 1,
+          "said": "CONFESSIONS / CONFESIONES By appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "CONFESSIONS / CONFESIONES By appointment."
+        }
+      ],
+      "rationale": "R6/R28: all three bulletins say Confession is by appointment only; the website (page dated June 2026, stale on two Sunday Mass times) adds Sat 4:00-4:45 PM. A real conflict, so asked; lean to the newer bulletins.",
+      "question": "Add Saturday Confession 4:00-4:45 PM in the Lower Church (website only)?",
+      "options": [
+        {
+          "label": "Sat 4:00-4:45 PM",
+          "entry": {
+            "church_slug": "st-jerome-flatbush",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "16:00",
+            "end_time": "16:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e4673413",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION ... Eorry, Faiday ahes: 8n: 9:00 AM Mass with Baradiction b: Noon. [garbled image: 'Every Friday after the 9:00 AM Mass with Benediction at Noon']"
+        },
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "Eucharistic Adoration every Friday after the 9:00AM Mass with benediction at noon."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e4673413096068f6b5ac1cbcb789bed5529d650340462338a72fd885bccfdf47",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B3 p1 “Every Friday after 9:00 AM Mass with Benediction at: Noon”"
+        }
+      ],
+      "rationale": "R29: the newest two issues' covers carry no Adoration line; the Nov 15 box prints it (garbled image text) and the website matches it. Start 9:30 by R10, end at Benediction. Leaning include: two independent sources, nothing contradicts it, and the Nov 22/29 covers dropped the whole weekday box (a missing mention, R6).",
+      "question": "Add Friday Adoration after the 9:00 AM Mass to Benediction at noon (9:30 AM-12:00 PM)?",
+      "options": [
+        {
+          "label": "Fridays 9:30 AM-12:00 PM",
+          "entry": {
+            "church_slug": "st-jerome-flatbush",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "after the 9:00 AM Mass; Benediction"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjeromercchurch.org/mass-schedules/",
+          "said": "Adoracion Eucaristica el tercer Viernes de cada mes a las 7:00PM"
+        }
+      ],
+      "rationale": "R29/R6: only the website prints it; no bulletin read mentions it (the Nov 15 issue's week holds the third Friday Nov 20 but only in a cover box that lists Friday morning Adoration). The site's weekday lines match the bulletins but its Sunday times are stale, so its currency is doubtful. Leaning include as a parish-stated monthly service; no end given.",
+      "question": "Add third-Friday 7:00 PM Spanish Eucharistic Adoration (website only)?",
+      "options": [
+        {
+          "label": "Third Fridays 7:00 PM",
+          "entry": {
+            "church_slug": "st-jerome-flatbush",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "third"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f28eab82813a33bd47f0258a7e461e86",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T03:13:19.391769+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3974ba0ad80c621797639341daed771e736a5c7ae0c5887f880294a940ae97d2",
+        "fetched_at": "2026-11-29T17:57:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "8b6c6b649f29f5f66f9a2a9a069cc2ed46016ef8e62f841d2714957d5e4b326d",
+        "fetched_at": "2026-11-24T00:17:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "e4673413096068f6b5ac1cbcb789bed5529d650340462338a72fd885bccfdf47",
+        "fetched_at": "2026-11-15T16:56:59Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003211,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole; Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:30 AM — Creole"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:30 AM – Creole"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:30 AM – Creole"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:45 AM — English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:45 AM – English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:45 AM – English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 AM — Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 AM – Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:30 AM – Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole; Upper Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:15 PM — Creole"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:15 PM – Creole"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1:15 PM – Creole"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:30 AM Monday – Friday: English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:30 AM Monday – Friday: English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:30 AM Monday – Friday: English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:30 AM Monday – Friday: English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:30 AM Monday – Friday: English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM Action de grace a Dieu en l'honneur de St Andre pour Andrelia Jean"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM NO MASS INTENTION"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM Action de grace a Dieu pour Elide Pierre nan okasyon anivèsè nesans li"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM Action de grace a Dieu pour Elaine Jean Baptiste et sa famille"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM NO MASS INTENTION"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM NO MASS INTENTION"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM NO MASS INTENTION"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM Action de grace en l’honneur de l’enfant Jesus Christ de prague Pour Chantal Doreus"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM Repos de L'ame de mona Joseph"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM NO MASS INTENTION"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM Action de grace a Dieu pour Irma Toussaint nan okasyon anivèsè nesans li"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM NO MASS INTENTION"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM NO MASS INTENTION"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM NO MASS INTENTION"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM Action de grace a Dieu pour ses Bienfaits pour Mr et Mme Suze et Edvard Mathador"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole; Lower Church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM NO MASS INTENTION"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM Repos de toutes les ames du purgatoire par Germaine Bellamy"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM Action de grace a Dieu pour Guirlaine Duvert nan okasyon anivèsè nesans li"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-jerome-flatbush",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Every Friday after 9:00 AM Mass with Benediction at: Noon"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "efc2f3f06567db6f966a3de8b18006ec4e1815775756fc388c72d0f32b4966e4",
+    "differences": []
+  }
+}
