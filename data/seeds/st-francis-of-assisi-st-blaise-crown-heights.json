@@ -1,0 +1,1941 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:14:32Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T08:37:36Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church (St. Francis of Assisi-St. Blaise). Mass, Saturday Confession and Tuesday/first-Friday Adoration agree in all three issues and the parish website. Dated: Dec 8 7:30 PM, Dec 21 Advent Reconciliation, Christmas Masses. Open: the first-Friday evening vigil (changed from an all-night vigil) and the New Year's Eve row carried over from 2022.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+      "fetched_at": "2026-11-29T17:14:32Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d6109ccb340304269a0e145f8cf72b40836f24e7bdde4d4310df70f50209db32",
+      "fetched_at": "2026-11-24T00:14:18Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3abe1e859f0e876bd347967ae60d2f40a96c81f60361f9b620f8b3b0291b43d1",
+      "fetched_at": "2026-11-15T16:30:03Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+      "bulletins": [
+        "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+        "d6109ccb340304269a0e145f8cf72b40836f24e7bdde4d4310df70f50209db32",
+        "3abe1e859f0e876bd347967ae60d2f40a96c81f60361f9b620f8b3b0291b43d1"
+      ],
+      "cached": false,
+      "cost_usd": 0.003966,
+      "at": "2026-12-05T08:40:54.630643+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: English 8:30 a.m. Monday to Saturday in the Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions (p3) list 8:30 AM each weekday and Saturday, and sfa-stb.org/mass-times gives Monday-Saturday 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: English 8:30 a.m. Monday to Saturday in the Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions (p3) list 8:30 AM each weekday and Saturday, and sfa-stb.org/mass-times gives Monday-Saturday 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: English 8:30 a.m. Monday to Saturday in the Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions (p3) list 8:30 AM each weekday and Saturday, and sfa-stb.org/mass-times gives Monday-Saturday 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: English 8:30 a.m. Monday to Saturday in the Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions (p3) list 8:30 AM each weekday and Saturday, and sfa-stb.org/mass-times gives Monday-Saturday 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: English 8:30 a.m. Monday to Saturday in the Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions (p3) list 8:30 AM each weekday and Saturday, and sfa-stb.org/mass-times gives Monday-Saturday 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: English 8:30 a.m. Monday to Saturday in the Church”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions (p3) list 8:30 AM each weekday and Saturday, and sfa-stb.org/mass-times gives Monday-Saturday 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Saturday: Vigil 5:00 p.m. English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Saturday: Vigil 5:00 p.m. English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Sunday: Vigil 5:00p.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: Vigil 5:00 p.m. English”"
+        }
+      ],
+      "rationale": "R1: Saturday vigil in the schedule box of all three issues (the Nov 15 box misprints 'Sunday: Vigil'); the intentions list Saturday 5:00 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 a.m. & 12:30 p.m. English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 a.m. & 12:30 p.m. English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Sunday: 11:00 a.m. Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Sunday: 11:00 a.m. Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Sunday: 11:00 a.m. Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 11:00 a.m. Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Haitian Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Sunday: 5:00 p.m. Haitian Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Sunday: 5:00 p.m. Haitian Kreyol"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Sunday: 5:00 p.m. Haitian Kreyol"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 5:00 p.m. Haitian Creole”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "RECONCILIATION: Saturday 4:00 p.m. - 4:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "RECONCILIATION: Saturday 4:00 p.m. - 4:45 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "RECONCILIATION: Saturday 4:00 p.m. - 4:45 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “RECONCILIATION: Saturday 4:00 p.m. - 4:45 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "Eucharistic Adoration Tuesdays: 7:00 p.m. - 9:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Eucharistic Adoration Tuesdays: 7:00 p.m. - 9:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Eucharistic Adoration Tuesdays: 7:00 p.m. - 9:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Eucharistic Adoration Tuesdays: 7:00 p.m. –9:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Devotions box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass; Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "First Fridays: Adoration after 8:30 a.m. Mass Benediction at 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "First Fridays: Adoration after 8:30 a.m. Mass Benediction at 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "First Fridays: Adoration after 8:30 a.m. Mass Benediction at 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Fridays: Adoration after 8:30 a.m. Mass Benediction at 12:00 noon.”"
+        }
+      ],
+      "rationale": "R1, R10: first-Friday Adoration in all three issues; it starts 30 minutes after the 8:30 AM weekday Mass and Benediction at noon closes it. The newest week holds first Friday Dec 4.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 1,
+          "said": "First Fridays: Adoration after 8:30 a.m. Mass Benediction at 12:00 noon. Evening vigil: 7:00 p.m. - 8:30 p.m. morning Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6109ccb",
+          "page": 1,
+          "said": "Benediction at 12:00 noon and all night vigil: 7:00 p.m. - 8:30 a.m. morning Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3abe1e85",
+          "page": 1,
+          "said": "Benediction at 12:00 noon and all night vigil: 7:00 p.m. - 8:30 a.m. morning Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Evening vigil: 7:00 p.m. – 8:30 p.m. morning Mass”"
+        }
+      ],
+      "rationale": "R30, R40: the two older issues gave an all-night first-Friday vigil from 7 PM to the 8:30 AM Saturday Mass (which the file cannot express across midnight, R33). The newest box was deliberately edited to 'Evening vigil: 7:00 p.m. - 8:30 p.m.', but kept the leftover words 'morning Mass', so the end could still be a misprint. The vigil sits in the Adoration line, so it reads as Adoration. Leaning to the newest print, 7:00-8:30 PM. The website (sfa-stb.org/mass-times) lists no devotions beyond morning prayer.",
+      "question": "Add the first-Friday 'Evening vigil' 7:00-8:30 PM as Adoration?",
+      "options": [
+        {
+          "label": "First Fridays 7:00-8:30 PM",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": "20:30",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Evening vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 2,
+          "said": "8:30 am & 7:30pm Tuesday, December 8, 2026 Feast of the Immaculate Conception"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 am & 7:30pm Tuesday, December 8, 2026 Feast of the Immaculate Conception”"
+        }
+      ],
+      "rationale": "R1, R16: the Holiday Schedule gives the holy day 8:30 AM and 7:30 PM; 8:30 is the weekly Tuesday Mass (POLICY, Weekly or dated, rule 6), so only 7:30 PM is dated. The Tuesday 7-9 PM Adoration that evening is not cancelled in print (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "14:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 2,
+          "said": "2:00 pm - 4:00 pm 6:00 pm - 9:00 pm Monday, December 21st 2026 Advent Reconciliation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “2:00 pm - 4:00 pm Monday, December 21st 2026 Advent Reconciliation”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Reconciliation hours in the Holiday Schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "18:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reconciliation"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 2,
+          "said": "2:00 pm - 4:00 pm 6:00 pm - 9:00 pm Monday, December 21st 2026 Advent Reconciliation"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “6:00 pm - 9:00 pm Monday, December 21st 2026 Advent Reconciliation”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent Reconciliation hours in the Holiday Schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 2,
+          "said": "CHRISTMAS EVE Thursday December 24th, Lessons & Carols 11:00pm (TBD) & Midnight Mass-12:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “CHRISTMAS EVE Thursday December 24th, Lessons & Carols 11:00pm (TBD) & Midnight Mass—12:00am”"
+        }
+      ],
+      "rationale": "R1, R16: the Midnight Mass starts at 12:00 AM on Dec 25.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas; English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 2,
+          "said": "CHRISTMAS DAY Friday, December 25th 9:00 am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “CHRISTMAS DAY Friday, December 25th 9:00 am English”"
+        }
+      ],
+      "rationale": "R1, R16: Christmas Day Mass in the Holiday Schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas; French/Kreyol"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 2,
+          "said": "CHRISTMAS DAY Friday, December 25th 11:00 am French/Kreyol"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “CHRISTMAS DAY Friday, December 25th 11:00 am French/Kreyol”"
+        }
+      ],
+      "rationale": "R1, R16: Christmas Day Mass in the Holiday Schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 2,
+          "said": "Lessons & Carols 11:00pm (TBD)"
+        }
+      ],
+      "rationale": "R24: Lessons and Carols is not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 2,
+          "said": "NEW YEAR'S EVE Saturday, December 31st, Holy Hour at 10pm to usher in the New Year 2023 Tri-Lingual Mass-11:00pm"
+        }
+      ],
+      "rationale": "R30: the row is carried over from 2022 (Dec 31 was a Saturday then; 'New Year 2023'), while every other row of the same Holiday Schedule has 2026 weekdays. The date 'December 31st' is still unambiguous and the parish printed it in this year's holiday schedule, so leaning to include. Unlike our-lady-of-lourdes-queens-village s47, the printed date itself is valid; only the weekday and year are stale.",
+      "question": "Add the New Year's Eve Holy Hour 10 PM and Tri-Lingual Mass 11 PM on Thu Dec 31?",
+      "options": [
+        {
+          "label": "Dec 31 as printed",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-31",
+            "start_time": "23:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "New Year's Eve; trilingual"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "nye"
+    },
+    {
+      "id": "s24",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1b8b7c9e",
+          "page": 2,
+          "said": "NEW YEAR'S EVE Saturday, December 31st, Holy Hour at 10pm to usher in the New Year 2023 Tri-Lingual Mass-11:00pm"
+        }
+      ],
+      "rationale": "R30: the row is carried over from 2022 (Dec 31 was a Saturday then; 'New Year 2023'), while every other row of the same Holiday Schedule has 2026 weekdays. The date 'December 31st' is still unambiguous and the parish printed it in this year's holiday schedule, so leaning to include. Unlike our-lady-of-lourdes-queens-village s47, the printed date itself is valid; only the weekday and year are stale. No end printed for the Holy Hour.",
+      "question": "Add the New Year's Eve Holy Hour 10 PM and Tri-Lingual Mass 11 PM on Thu Dec 31?",
+      "options": [
+        {
+          "label": "Dec 31 as printed",
+          "entry": {
+            "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-31",
+            "start_time": "22:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "New Year's Eve Holy Hour"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "nye"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "3f88b831e05912f8106cae6da8b9b689",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T08:40:54.630643+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "1b8b7c9eb8aa101ca3be1c51bb002ea51b87b81d710532f717f5492befe8f485",
+        "fetched_at": "2026-11-29T17:14:32Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d6109ccb340304269a0e145f8cf72b40836f24e7bdde4d4310df70f50209db32",
+        "fetched_at": "2026-11-24T00:14:18Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "3abe1e859f0e876bd347967ae60d2f40a96c81f60361f9b620f8b3b0291b43d1",
+        "fetched_at": "2026-11-15T16:30:03Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003966,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m.Monday to Saturday in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m.Monday to Saturday in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m.Monday to Saturday in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m.Monday to Saturday in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m.Monday to Saturday in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m. Monday to Saturday in the Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: English 8:30 a.m.Monday to Saturday in the Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: Vigil 5:00 p.m. English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: Vigil 5:00 p.m. English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: Vigil 5:00p.m. English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 11:00 a.m. Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 11:00 a.m. Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 11:00 a.m. Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. & 12:30 p.m. English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 5:00 p.m. Haitian Creole"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 5:00 p.m. Haitian Kreyol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 5:00 p.m. Haitian Kreyol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "RECONCILIATION: Saturday 4:00 p.m. - 4:45 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "RECONCILIATION: Saturday 4:00 p.m. – 4:45 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "RECONCILIATION: Saturday 4:00 p.m. – 4:45 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration Tuesdays: 7:00 p.m. –9:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration Tuesdays: 7:00 p.m. – 9:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Eucharistic Adoration Tuesdays: 7:00 p.m.—9:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 8:30 AM Mass; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Fridays: Adoration after 8:30 a.m. Mass Benediction at 12:00 noon."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Fridays: Adoration after 8:30 a.m. Mass Benediction at 12:00 noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Fridays: Adoration after 8:30 a.m. Mass Benediction at 12:00 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Evening vigil",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Evening vigil: 7:00 p.m. – 8:30 p.m. morning Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "and all night vigil: 7:00 p.m. - 8:30 a.m, morning Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "and all night vigil: 7:00 p.m. - 8:30 a.m. morning Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 am & 7:30pm Tuesday, December 8, 2026 Feast of the Immaculate Conception"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve Midnight Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "CHRISTMAS EVE Thursday December 24th, Lessons & Carols 11:00pm (TBD) & Midnight Mass—12:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day; English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "CHRISTMAS DAY Friday, December 25th 9:00 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day; French/Kreyol",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "CHRISTMAS DAY Friday, December 25th 11:00 am French/Kreyol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "2:00 pm - 4:00 pm Monday, December 21st 2026 Advent Reconciliation"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-francis-of-assisi-st-blaise-crown-heights",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "18:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Reconciliation",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "6:00 pm - 9:00 pm Monday, December 21st 2026 Advent Reconciliation"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "5df0a06188e93dd217cf7d1b07f70167fb1db20867186c025116976baae10cfd",
+    "differences": []
+  }
+}
