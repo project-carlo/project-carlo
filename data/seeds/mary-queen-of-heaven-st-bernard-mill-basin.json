@@ -1,0 +1,2889 @@
+{
+  "schema_version": 1,
+  "parish_slug": "mary-queen-of-heaven-st-bernard-mill-basin",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:13:34Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T08:48:17Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches, Mary Queen of Heaven and St. Bernard of Clairvaux; the schedule box is identical in all three issues (Nov 15-29). Weekend, weekday, monthly Haitian/Filipino/Spanish Masses, Saturday Confessions and both churches' first-Friday Exposition are settled. Open: the Immaculate Conception Masses (MQH vigil printed 'Monday December 6th', MQH 10 AM holy-day Mass, and the unattributed Dec 8 7 PM Mass).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+      "fetched_at": "2026-11-29T17:13:34Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "1be27167d9dd16e36e755ce330a84cb47ad9ac4ab585b68114f44702dd4dcadb",
+      "fetched_at": "2026-11-24T00:13:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "103717718853057b65a3876e2bbf7269d96ab57f83aabb6fac318f1034f72db4",
+      "fetched_at": "2026-11-15T16:27:38Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+      "bulletins": [
+        "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+        "1be27167d9dd16e36e755ce330a84cb47ad9ac4ab585b68114f44702dd4dcadb",
+        "103717718853057b65a3876e2bbf7269d96ab57f83aabb6fac318f1034f72db4"
+      ],
+      "cached": false,
+      "cost_usd": 0.005415,
+      "at": "2026-12-04T08:51:51.507614+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Saturday, 5:00 pm St. Bernard of Clairvaux"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Saturday, 5:00 pm St. Bernard of Clairvaux"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Saturday, 5:00 pm St. Bernard of Clairvaux"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday, 5:00 pm St. Bernard of Clairvaux”"
+        }
+      ],
+      "rationale": "R1: weekend Mass box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Sunday, 9:00 am / Sunday, 11:00 am St. Bernard of Clairvaux"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Sunday, 9:00 am / Sunday, 11:00 am St. Bernard of Clairvaux"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Sunday, 9:00 am / Sunday, 11:00 am St. Bernard of Clairvaux"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 9:00 am St. Bernard of Clairvaux”"
+        }
+      ],
+      "rationale": "R1: weekend Mass box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Sunday, 9:00 am / Sunday, 11:00 am St. Bernard of Clairvaux"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Sunday, 9:00 am / Sunday, 11:00 am St. Bernard of Clairvaux"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Sunday, 9:00 am / Sunday, 11:00 am St. Bernard of Clairvaux"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 11:00 am St. Bernard of Clairvaux”"
+        }
+      ],
+      "rationale": "R1: weekend Mass box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Life Teen"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Sunday, 5:30 pm (Life Teen) St. Bernard of Clairvaux"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Sunday, 5:30 pm (Life Teen) St. Bernard of Clairvaux"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Sunday, 5:30 pm (Life Teen) St. Bernard of Clairvaux"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 5:30 pm (Life Teen) St. Bernard of Clairvaux”"
+        }
+      ],
+      "rationale": "R1: weekend Mass box of all three issues; no limit on who may attend.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Sunday, 8:00 am / 10:00 am / 12:00 pm Mary Queen of Heaven"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Sunday, 8:00 am / 10:00 am / 12:00 pm Mary Queen of Heaven"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Sunday, 8:00 am / 10:00 am / 12:00 pm Mary Queen of Heaven"
+        },
+        {
+          "source": "website",
+          "url": "https://maryqueenofheaven-brooklyn.org/mass-times",
+          "said": "Sunday at 8am, 10am, 12pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 8:00 am Mary Queen of Heaven”"
+        }
+      ],
+      "rationale": "R1: weekend Mass box of all three issues; the parish site agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Sunday, 8:00 am / 10:00 am / 12:00 pm Mary Queen of Heaven"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Sunday, 8:00 am / 10:00 am / 12:00 pm Mary Queen of Heaven"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Sunday, 8:00 am / 10:00 am / 12:00 pm Mary Queen of Heaven"
+        },
+        {
+          "source": "website",
+          "url": "https://maryqueenofheaven-brooklyn.org/mass-times",
+          "said": "Sunday at 8am, 10am, 12pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 10:00 am Mary Queen of Heaven”"
+        }
+      ],
+      "rationale": "R1: weekend Mass box of all three issues; the parish site agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Sunday, 8:00 am / 10:00 am / 12:00 pm Mary Queen of Heaven"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Sunday, 8:00 am / 10:00 am / 12:00 pm Mary Queen of Heaven"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Sunday, 8:00 am / 10:00 am / 12:00 pm Mary Queen of Heaven"
+        },
+        {
+          "source": "website",
+          "url": "https://maryqueenofheaven-brooklyn.org/mass-times",
+          "said": "Sunday at 8am, 10am, 12pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, 12:00 pm Mary Queen of Heaven”"
+        }
+      ],
+      "rationale": "R1: weekend Mass box of all three issues; the parish site agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mary Queen of Heaven Monday - Friday: 8:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; the p4 intentions list 8:00am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mary Queen of Heaven Monday - Friday: 8:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; the p4 intentions list 8:00am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mary Queen of Heaven Monday - Friday: 8:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; the p4 intentions list 8:00am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mary Queen of Heaven Monday - Friday: 8:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; the p4 intentions list 8:00am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mary Queen of Heaven Monday - Friday: 8:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; the p4 intentions list 8:00am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Mary Queen of Heaven Saturday: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Mary Queen of Heaven Saturday: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Mary Queen of Heaven Saturday: 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mary Queen of Heaven Saturday: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; p4 intentions list 9:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Bernard of Clairvaux Monday - Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; p4 intentions list 8:30am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Bernard of Clairvaux Monday - Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; p4 intentions list 8:30am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Bernard of Clairvaux Monday - Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; p4 intentions list 8:30am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Bernard of Clairvaux Monday - Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; p4 intentions list 8:30am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Bernard of Clairvaux Monday - Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; p4 intentions list 8:30am Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Saturday: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Saturday: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Saturday: 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “St. Bernard of Clairvaux Saturday: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: weekday box of all three issues; p4 intentions list 9:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Haitian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Haitian Mass-1st Sunday of the month 2:00pm at MQH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Haitian Mass-1st Sunday of the month 2:00pm at MQH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Haitian Mass-1st Sunday of the month 2:00pm at MQH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 5,
+          "said": "Haitian Mass at Mary Queen of Heaven every first Sunday of the month at 2:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Haitian Mass-1st Sunday of the month 2:00pm at MQH”"
+        }
+      ],
+      "rationale": "R1, POLICY weekly rule 2: named monthly Mass; the Dec 6 MQH intentions (p4) list 2:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "fifth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Filipino"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Filipino Mass-5th Sunday of the month at 2:30pm at MQH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Filipino Mass-5th Sunday of the month at 2:30pm at MQH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Filipino Mass-5th Sunday of the month at 2:30pm at MQH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 5,
+          "said": "The Filipino Mass will be held this weekend at 2:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Filipino Mass-5th Sunday of the month at 2:30pm at MQH”"
+        }
+      ],
+      "rationale": "R1, POLICY weekly rule 2: named monthly Mass; Nov 29 is a fifth Sunday and p5 confirms it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Spanish Mass-1st Saturday of the month at 7:00pm at St. Bernard"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Spanish Mass-1st Saturday of the month at 7:00pm at St. Bernard"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Spanish Mass-1st Saturday of the month at 7:00pm at St. Bernard"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Spanish Mass-1st Saturday of the month at 7:00pm at St. Bernard”"
+        }
+      ],
+      "rationale": "R1, POLICY weekly rule 2: named monthly Mass in the box of all three issues. The Dec 5 St. Bernard intentions (p4) omit it; R39, a missing intention proves nothing.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-flatlands",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "3rd Saturday of the month at 7:00pm at St. Thomas Aquinas"
+        }
+      ],
+      "rationale": "R22: St. Thomas Aquinas (1550 Hendrickson St) is another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Mary Queen of Heaven Saturday: 11:00 am-11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "Mary Queen of Heaven Saturday: 11:00 am-11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "Mary Queen of Heaven Saturday: 11:00 am-11:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://maryqueenofheaven-brooklyn.org/mass-times",
+          "said": "Saturdays from 11-11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 11:00 am-11:30 am”"
+        }
+      ],
+      "rationale": "R1: Confessions box of all three issues; the site agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:15",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Saturday: 4:15 pm-4:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Saturday: 4:15 pm-4:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux Saturday: 4:15 pm-4:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:15 pm-4:45 pm”"
+        }
+      ],
+      "rationale": "R1: Confessions box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "mary-queen-of-heaven-mill-basin",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 10,
+          "said": "Exposition of the Blessed Sacrament First Fridays after the 8:00 am Mass until 10:30 am, Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 10,
+          "said": "Exposition of the Blessed Sacrament First Fridays after the 8:00 am Mass until 10:30 am, Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 10,
+          "said": "Exposition of the Blessed Sacrament First Fridays after the 8:00 am Mass until 10:30 am, Church."
+        },
+        {
+          "source": "website",
+          "url": "https://maryqueenofheaven-brooklyn.org/mass-times",
+          "said": "Exposition of the Blessed Sacrament: First Fridays after the 8am Mass until 10:30am."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “First Fridays after the 8:00 am Mass until 10:30 am, Church.”"
+        }
+      ],
+      "rationale": "R1, R10: after the 8:00 AM weekday Mass is 8:30; the printed end is 10:30. Dec 4 is in the newest issue's week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 10,
+          "said": "FIRST FRIDAYS Exposition: 9:00 a.m. to 10:00 a.m. in Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 10,
+          "said": "FIRST FRIDAYS Exposition: 9:00 a.m. to 10:00 a.m. in Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 10,
+          "said": "FIRST FRIDAYS Exposition: 9:00 a.m. to 10:00 a.m. in Chapel"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 10,
+          "said": "gpt-6-luna read the same: B1 p10 “FIRST FRIDAYS Exposition: 9:00 a.m. to 10:00 a.m. in Chapel”"
+        }
+      ],
+      "rationale": "R1: St. Bernard devotions column of all three issues; the chapel is in the church (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-thomas-aquinas-flatlands",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 6,
+          "said": "On Saturday, December 12th ... Mass in Spanish at 7:00pm at St. Thomas Aquinas on Flatbush Avenue"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 6,
+          "said": "On Saturday, December 12th ... Mass in Spanish at 7:00pm at St. Thomas Aquinas on Flatbush Avenue"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 6,
+          "said": "On Saturday, December 12th ... Mass in Spanish at 7:00pm at St. Thomas Aquinas on Flatbush Avenue"
+        }
+      ],
+      "rationale": "R22: held at another parish's church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe nights of prayer"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 6,
+          "said": "there will be 2 nights of prayer-December 10th and 11th at 7:00pm at St. Bernard Church"
+        }
+      ],
+      "rationale": "R24: nights of prayer, not called Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe nights of prayer"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 6,
+          "said": "there will be 2 nights of prayer-December 10th and 11th at 7:00pm at St. Bernard Church"
+        }
+      ],
+      "rationale": "R24: nights of prayer, not called Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 3,
+          "said": "Immediately after the 7:30pm Immaculate Conception Vigil Mass at Mary Queen of Heaven Church on Monday December 6th"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Mary Queen of Heaven HOLYDAYS Vigil: 7:30 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://maryqueenofheaven-brooklyn.org/mass-times",
+          "said": "Holy Days at 8am, 10am, 7:30 pm"
+        }
+      ],
+      "rationale": "R31: Dec 6, 2026 is a Sunday. The vigil of Tuesday Dec 8 is Monday Dec 7, which fits both 'Monday' and 'Vigil', and MQH's box gives a holy-day vigil at 7:30. A vigil two days before the feast is not a vigil, and MQH has no Sunday 7:30 PM Mass. Leaning Dec 7, as st-john-the-evangelist-st-rocco-south-slope s13 read a misdated Immaculate Conception notice by its weekday. gpt-6-luna read Dec 6 as printed.",
+      "question": "Add the Immaculate Conception vigil Mass, 7:30 PM at Mary Queen of Heaven, printed 'Monday December 6th'? On which date?",
+      "options": [
+        {
+          "label": "Mon Dec 7 7:30 PM",
+          "entry": {
+            "church_slug": "mary-queen-of-heaven-mill-basin",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sun Dec 6 7:30 PM (date as printed)",
+          "entry": {
+            "church_slug": "mary-queen-of-heaven-mill-basin",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-06",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "Mary Queen of Heaven HOLYDAYS ... Day: 8:00 am, 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 3,
+          "said": "Tuesday, December 8th we celebrate the Feast of the Immaculate Conception. It is a Holy Day of Obligation. Masses will be at 8:30am and 7:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://maryqueenofheaven-brooklyn.org/mass-times",
+          "said": "Holy Days at 8am, 10am, 7:30 pm"
+        }
+      ],
+      "rationale": "R30: MQH's box (all three issues) and site give holy-day Masses at 8:00 and 10:00; 8:00 is already the weekly Tuesday Mass. The p3 Dec 8 notice gives only 8:30 and 7:00, St. Bernard's holy-day times, and names no church. Leaning include per precedent our-lady-of-mount-carmel-astoria s23 (standing holy-day times from the box).",
+      "question": "Add a Dec 8 Immaculate Conception 10:00 AM Mass at Mary Queen of Heaven (the box's standing holy-day time)?",
+      "options": [
+        {
+          "label": "Dec 8 10:00 AM",
+          "entry": {
+            "church_slug": "mary-queen-of-heaven-mill-basin",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 3,
+          "said": "Feast of the Immaculate Conception Tuesday, December 8th ... Masses will be at 8:30am and 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux HOLYDAYS 8:30 am, 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1be27167",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux HOLYDAYS 8:30 am, 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10371771",
+          "page": 1,
+          "said": "St. Bernard of Clairvaux HOLYDAYS 8:30 am, 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Tuesday, December 8th we celebrate the Feast of the Immaculate Conception. It is a Holy Day of Obligation. Masses will be at 8:30am and 7:00pm”"
+        }
+      ],
+      "rationale": "R32: no church named, but 8:30 and 7:00 are exactly St. Bernard's holy-day times in the box; MQH's are 8:00, 10:00 and a 7:30 vigil. The 8:30 is St. Bernard's weekly Tuesday Mass (POLICY rule 6). Leaning St. Bernard.",
+      "question": "The Dec 8 notice 'Masses will be at 8:30am and 7:00pm' names no church. Add the 7:00 PM Mass at St. Bernard?",
+      "options": [
+        {
+          "label": "Dec 8 7:00 PM at St. Bernard",
+          "entry": {
+            "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f8904018",
+          "page": 8,
+          "said": "The Holy Spirit Prayer Group has moved to Mary Queen of Heaven Church on Thursdays at 7:00pm in the Parish Center Chapel"
+        }
+      ],
+      "rationale": "R24: a prayer group, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "27d0f566d3466734aa690f8a3fb503d7",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T08:51:51.507614+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "f89040185c65fa3d7a7a609f49e5b859071e00d88c33d7dcaed9cc8a9c7a835a",
+        "fetched_at": "2026-11-29T17:13:34Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "1be27167d9dd16e36e755ce330a84cb47ad9ac4ab585b68114f44702dd4dcadb",
+        "fetched_at": "2026-11-24T00:13:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "103717718853057b65a3876e2bbf7269d96ab57f83aabb6fac318f1034f72db4",
+        "fetched_at": "2026-11-15T16:27:38Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005415,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday, 5:00 pm St. Bernard of Clairvaux"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday, 5:00 pm St. Bernard of Clairvaux"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday, 5:00 pm St. Bernard of Clairvaux"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 8:00 am Mary Queen of Heaven"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 8:00 am Mary Queen of Heaven"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 8:00 am Mary Queen of Heaven"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 9:00 am St. Bernard of Clairvaux"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 9:00 am St. Bernard of Clairvaux"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 9:00 am St. Bernard of Clairvaux"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 10:00 am Mary Queen of Heaven"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 10:00 am Mary Queen of Heaven"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 10:00 am Mary Queen of Heaven"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 11:00 am St. Bernard of Clairvaux"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 11:00 am St. Bernard of Clairvaux"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 11:00 am St. Bernard of Clairvaux"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 12:00 pm Mary Queen of Heaven"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 12:00 pm Mary Queen of Heaven"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 12:00 pm Mary Queen of Heaven"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Life Teen",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, 5:30 pm (Life Teen) St. Bernard of Clairvaux"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, 5:30 pm (Life Teen) St. Bernard of Clairvaux"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, 5:30 pm (Life Teen) St. Bernard of Clairvaux"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Monday - Friday: 8:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Monday - Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Saturday: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Saturday: 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mary Queen of Heaven Saturday: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Saturday: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Saturday: 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux Saturday: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Haitian Mass-1st Sunday of the month 2:00pm at MQH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Haitian Mass-1st Sunday of the month 2:00pm at MQH"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Haitian Mass-1st Sunday of the month 2:00pm at MQH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Spanish Mass-1st Saturday of the month at 7:00pm at St. Bernard"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Spanish Mass-1st Saturday of the month at 7:00pm at St. Bernard"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Spanish Mass-1st Saturday of the month at 7:00pm at St. Bernard"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "fifth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Filipino",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Filipino Mass-5th Sunday of the month at 2:30pm at MQH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Filipino Mass-5th Sunday of the month at 2:30pm at MQH"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Filipino Mass-5th Sunday of the month at 2:30pm at MQH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "11:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 11:00 am-11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 11:00 am-11:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 11:00 am-11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:15",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:15 pm-4:45 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:15 pm-4:45 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:15 pm-4:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "First Fridays after the 8:00 am Mass until 10:30 am, Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "First Fridays after the 8:00 am Mass until 10:30 am, Church."
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "First Fridays after the 8:00 am Mass until 10:30 am, Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 10,
+            "quote": "FIRST FRIDAYS Exposition: 9:00 a.m. to 10:00 a.m. in Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 10,
+            "quote": "FIRST FRIDAYS Exposition: 9:00 a.m. to 10:00 a.m. in Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 10,
+            "quote": "FIRST FRIDAYS Exposition: 9:00 a.m. to 10:00 a.m. in Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "mary-queen-of-heaven-mill-basin",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-06",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception Vigil",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Immediately after the 7:30pm Immaculate Conception Vigil Mass at Mary Queen of Heaven Church on Monday December 6th"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-bernard-of-clairvaux-bergen-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, December 8th we celebrate the Feast of the Immaculate Conception. It is a Holy Day of Obligation. Masses will be at 8:30am and 7:00pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "St. Bernard of Clairvaux HOLYDAYS 8:30 am, 7:00 pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "cf4003e36ab7c88816b26694be02b8ee1003bf6eb3ba0944e76598616ba9ea94",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o27"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-06 19:30 @mary-queen-of-heaven-mill-basin",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o27"
+        ],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "mass 2026-12-06 19:30 @mary-queen-of-heaven-mill-basin",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
