@@ -1,0 +1,1745 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-mount-carmel-annunciation-williamsburg",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:13:30Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T08:08:16Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: OLMC (Sat 5 PM, Sun 10 AM, weekday 8:30 Nov-Apr, Sat confession) and Annunciation (Sun 10 Lithuanian, 11:30 Spanish, 6 PM English; weekday 8:30 May-Oct). Both issues and the website's Mass Times page agree. Dec 6's 6 PM Mass moves to OLMC; a dated Dec 4 Holy Hour. Open: the Dec 3 10 AM Thursday intention line.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+      "fetched_at": "2026-11-24T00:13:30Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f9930ddcf28b71392e544a46fc86b9af4cdaaa538ce00cead04c4e60e3147802",
+      "fetched_at": "2026-11-15T16:28:12Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+      "bulletins": [
+        "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+        "f9930ddcf28b71392e544a46fc86b9af4cdaaa538ce00cead04c4e60e3147802"
+      ],
+      "cached": false,
+      "cost_usd": 0.003799,
+      "at": "2026-12-05T08:10:35.437507+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel Saturday 5:00 pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel Saturday 5:00 pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "Saturday ... 5:00 PM (OLMC column)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 2,
+          "said": "Saturday ... 5:00 PM (OLMC column)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday 5:00 pm (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each Saturday's OLMC intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Sunday 10:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Sunday 10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday 10:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in the OLMC Sunday intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "annunciation-bvm-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lithuanian"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Annunciation of the Blessed Virgin Mary Sunday 10:00 am — Lithuanian"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Annunciation of the Blessed Virgin Mary Sunday 10:00 am — Lithuanian"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “10:00 am — Lithuanian”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and the Annunciation intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "annunciation-bvm-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "11:30 am — Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "11:30 am — Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “11:30 am — Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and the Annunciation intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "annunciation-bvm-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "6:00 pm — English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "6:00 pm — English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “6:00 pm — English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and the Annunciation intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": null,
+          "end_month": 4,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Weekday Mass 8:30am - November thru April"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Weekday Mass 8:30am - November thru April"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "Monday-Wednesday and Friday Nov 30-Dec 4 8:30 AM in the OLMC column; no Saturday morning Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 2,
+          "said": "Mon-Wed, Fri Nov 23-27 8:30 AM (OLMC column)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Mass 8:30am - November thru April”"
+        }
+      ],
+      "rationale": "R1: the box gives OLMC's weekday Mass for November-April as the season; R35: the intentions of both issues give it Monday to Friday and never on Saturday morning, so 'Weekday' is Mon-Fri. Thursday's 10:00 lines are the Thanksgiving time (see the Dec 3 question).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": null,
+          "end_month": 4,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Weekday Mass 8:30am - November thru April"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Weekday Mass 8:30am - November thru April"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "Monday-Wednesday and Friday Nov 30-Dec 4 8:30 AM in the OLMC column; no Saturday morning Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 2,
+          "said": "Mon-Wed, Fri Nov 23-27 8:30 AM (OLMC column)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Mass 8:30am - November thru April”"
+        }
+      ],
+      "rationale": "R1: the box gives OLMC's weekday Mass for November-April as the season; R35: the intentions of both issues give it Monday to Friday and never on Saturday morning, so 'Weekday' is Mon-Fri. Thursday's 10:00 lines are the Thanksgiving time (see the Dec 3 question).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": null,
+          "end_month": 4,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Weekday Mass 8:30am - November thru April"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Weekday Mass 8:30am - November thru April"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "Monday-Wednesday and Friday Nov 30-Dec 4 8:30 AM in the OLMC column; no Saturday morning Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 2,
+          "said": "Mon-Wed, Fri Nov 23-27 8:30 AM (OLMC column)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Mass 8:30am - November thru April”"
+        }
+      ],
+      "rationale": "R1: the box gives OLMC's weekday Mass for November-April as the season; R35: the intentions of both issues give it Monday to Friday and never on Saturday morning, so 'Weekday' is Mon-Fri. Thursday's 10:00 lines are the Thanksgiving time (see the Dec 3 question).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": null,
+          "end_month": 4,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Weekday Mass 8:30am - November thru April"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Weekday Mass 8:30am - November thru April"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "Monday-Wednesday and Friday Nov 30-Dec 4 8:30 AM in the OLMC column; no Saturday morning Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 2,
+          "said": "Mon-Wed, Fri Nov 23-27 8:30 AM (OLMC column)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Mass 8:30am - November thru April”"
+        }
+      ],
+      "rationale": "R1: the box gives OLMC's weekday Mass for November-April as the season; R35: the intentions of both issues give it Monday to Friday and never on Saturday morning, so 'Weekday' is Mon-Fri. Thursday's 10:00 lines are the Thanksgiving time (see the Dec 3 question).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": null,
+          "end_month": 4,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Weekday Mass 8:30am - November thru April"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Our Lady of Mount Carmel ... Weekday Mass 8:30am - November thru April"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "Monday-Wednesday and Friday Nov 30-Dec 4 8:30 AM in the OLMC column; no Saturday morning Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 2,
+          "said": "Mon-Wed, Fri Nov 23-27 8:30 AM (OLMC column)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Weekday Mass 8:30am - November thru April”"
+        }
+      ],
+      "rationale": "R1: the box gives OLMC's weekday Mass for November-April as the season; R35: the intentions of both issues give it Monday to Friday and never on Saturday morning, so 'Weekday' is Mon-Fri. Thursday's 10:00 lines are the Thanksgiving time (see the Dec 3 question).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "annunciation-bvm-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 5,
+          "start_day": null,
+          "end_month": 10,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Annunciation ... Weekday Mass 8:30am —May thru October"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Annunciation ... Weekday Mass 8:30am —May thru October"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues as Annunciation's weekday Mass for May-October; Mon-Fri as for the OLMC weekday slot (intentions never show a Saturday morning Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "annunciation-bvm-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 5,
+          "start_day": null,
+          "end_month": 10,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Annunciation ... Weekday Mass 8:30am —May thru October"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Annunciation ... Weekday Mass 8:30am —May thru October"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues as Annunciation's weekday Mass for May-October; Mon-Fri as for the OLMC weekday slot (intentions never show a Saturday morning Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "annunciation-bvm-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 5,
+          "start_day": null,
+          "end_month": 10,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Annunciation ... Weekday Mass 8:30am —May thru October"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Annunciation ... Weekday Mass 8:30am —May thru October"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues as Annunciation's weekday Mass for May-October; Mon-Fri as for the OLMC weekday slot (intentions never show a Saturday morning Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "annunciation-bvm-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 5,
+          "start_day": null,
+          "end_month": 10,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Annunciation ... Weekday Mass 8:30am —May thru October"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Annunciation ... Weekday Mass 8:30am —May thru October"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues as Annunciation's weekday Mass for May-October; Mon-Fri as for the OLMC weekday slot (intentions never show a Saturday morning Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "annunciation-bvm-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 5,
+          "start_day": null,
+          "end_month": 10,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Annunciation ... Weekday Mass 8:30am —May thru October"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Annunciation ... Weekday Mass 8:30am —May thru October"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues as Annunciation's weekday Mass for May-October; Mon-Fri as for the OLMC weekday slot (intentions never show a Saturday morning Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:15",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Confession: Saturday 4:15 to 4:45 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 3,
+          "said": "Confession: Saturday 4:15 to 4:45 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "Saturday ... 4:15 PM Confession (OLMC column, before the 5:00 PM Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 2,
+          "said": "Saturday ... 4:15 PM Confession (OLMC column, before the 5:00 PM Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday 4:15 to 4:45 pm.”"
+        }
+      ],
+      "rationale": "R1: printed in the box of both issues; the intentions place it in the OLMC column before the OLMC Saturday 5 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 3,
+          "said": "Any other time, please call Rectory for an appointment."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "annunciation-bvm-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "6:00 PM NO 6:00PM MASS AT ANNUNCIATION"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 5,
+          "said": "On Sunday, December 6th, there will be NO 6:00PM MASS at Annunciation."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “On Sunday, December 6th, there will be NO 6:00PM MASS at Annunciation. The 6:00PM Mass will be celebrated at Our Lady of Mount Carmel with the Angel & Christmas Tree Lighting immediately following the Mass.”"
+        }
+      ],
+      "rationale": "R1, R16: the newest bulletin cancels Annunciation's Dec 6 6 PM Mass; it moves to OLMC (POLICY: a move is a cancellation plus a new dated Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Angel & Christmas Tree Lighting follows"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 5,
+          "said": "The 6:00PM Mass will be celebrated at Our Lady of Mount Carmel with the Angel & Christmas Tree Lighting"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "Sunday, December 6 ... 6:00 PM Teresa Wnek (OLMC column)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 7,
+          "said": "join us on Sunday, December 6th, for the 6:00pm Mass at Our Lady of Mount Carmel Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “On Sunday, December 6th, there will be NO 6:00PM MASS at Annunciation. The 6:00PM Mass will be celebrated at Our Lady of Mount Carmel with the Angel & Christmas Tree Lighting immediately following the Mass.”"
+        }
+      ],
+      "rationale": "R1, R16: the moved Dec 6 6 PM Mass, at OLMC.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "Friday, December 4 ... 7:00 PM Holy Hour (OLMC column)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 4,
+          "said": "The next Holy Hour will be December 4th at 7:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 4,
+          "said": "The next Holy Hour will be December 4th at 7:00pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “The next Holy Hour will be December 4th at 7:00pm.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Holy Hour (POLICY: Adoration) on or after as_of, placed in the OLMC intentions column. No week of the month is named, so it is dated, not first-Friday (R13).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2d41642f",
+          "page": 2,
+          "said": "Thursday, December 3, 2026 - St. Francis Xavier 10:00 AM Sal Manzolillo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 2,
+          "said": "Thursday, November 26, 2026 - Thanksgiving Day 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 7,
+          "said": "Morning Mass on Thanksgiving Day will be at 10:00AM."
+        }
+      ],
+      "rationale": "R30. Leaning per precedent blessed-sacrament-jackson-heights s38 and sacred-heart-of-jesus-glendale s21: the box gives weekday Mass 8:30am and nothing announces a Dec 3 change; the Thanksgiving issue explicitly makes 10:00 the holiday time, so the Dec 3 10:00 reads as the Thanksgiving line carried over. Doubt: it is the only Thursday besides Thanksgiving in the issues read.",
+      "question": "Add a 10:00 AM Mass on Thursday Dec 3 (intentions), instead of the usual 8:30 AM?",
+      "options": [
+        {
+          "label": "Dec 3 10:00 AM at OLMC",
+          "entry": {
+            "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out; keep the weekly 8:30 AM",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 2,
+          "said": "Thursday, November 26, 2026 - Thanksgiving Day 10:00 AM In Thanksgiving to Our Lady of Mount Carmel (OLMC column)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f9930ddc",
+          "page": 7,
+          "said": "Morning Mass on Thanksgiving Day will be at 10:00AM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f9930ddcf28b71392e544a46fc86b9af4cdaaa538ce00cead04c4e60e3147802",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B2 p2 “Thursday, November 26, 2026 - Thanksgiving Day\n10:00 AM In Thanksgiving to Our Lady of Mount Carmel for the Blessings of the Parish”"
+        }
+      ],
+      "rationale": "R19, R16, R17: the older issue announces the Thanksgiving Day 10 AM Mass, dated after as_of (Nov 24); the weekly 8:30 is left alone since no cancellation is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e304676ad9d507440091be268fcb548f",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-05T08:10:35.437507+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2d41642f814aad7ac8407a76241fba47176e37d3087d1f82518168f3aed18696",
+        "fetched_at": "2026-11-24T00:13:30Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f9930ddcf28b71392e544a46fc86b9af4cdaaa538ce00cead04c4e60e3147802",
+        "fetched_at": "2026-11-15T16:28:12Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003799,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday 5:00 pm (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday 5:00 pm (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday 10:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Sunday 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 11,
+            "start_day": null,
+            "end_month": 4,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Mass 8:30am - November thru April"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Mass 8:30am - November thru April"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 11,
+            "start_day": null,
+            "end_month": 4,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Mass 8:30am - November thru April"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Mass 8:30am - November thru April"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 11,
+            "start_day": null,
+            "end_month": 4,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Mass 8:30am - November thru April"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Mass 8:30am - November thru April"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 11,
+            "start_day": null,
+            "end_month": 4,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Mass 8:30am - November thru April"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Mass 8:30am - November thru April"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 11,
+            "start_day": null,
+            "end_month": 4,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Weekday Mass 8:30am - November thru April"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday Mass 8:30am - November thru April"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "annunciation-bvm-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lithuanian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "10:00 am — Lithuanian"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "10:00 am — Lithuanian"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "annunciation-bvm-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "11:30 am — Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "11:30 am — Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "annunciation-bvm-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6:00 pm — English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "6:00 pm — English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:15",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday 4:15 to 4:45 pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday 4:15 to 4:45 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday, November 26, 2026 - Thanksgiving Day\n10:00 AM In Thanksgiving to Our Lady of Mount Carmel for the Blessings of the Parish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Francis Xavier",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, December 3, 2026 - St. Francis Xavier\n10:00 AM Sal Manzolillo"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-06",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Angel & Christmas Tree Lighting",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "On Sunday, December 6th, there will be NO 6:00PM MASS at Annunciation. The 6:00PM Mass will be celebrated at Our Lady of Mount Carmel with the Angel & Christmas Tree Lighting immediately following the Mass."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-shrine-williamsburg",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The next Holy Hour will be December 4th at 7:00pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The next Holy Hour will be December 4th at 7:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "annunciation-bvm-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-06",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Celebrated at Our Lady of Mount Carmel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "On Sunday, December 6th, there will be NO 6:00PM MASS at Annunciation. The 6:00PM Mass will be celebrated at Our Lady of Mount Carmel with the Angel & Christmas Tree Lighting immediately following the Mass."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "947c62263b82313cd52357f413c794ed0746d206ace5dd9955e880578b3e2f3d",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "mass 2026-12-03 10:00 @our-lady-of-mount-carmel-shrine-williamsburg",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-26 10:00 @our-lady-of-mount-carmel-shrine-williamsburg",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s11",
+          "s12",
+          "s13",
+          "s14",
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Mon,Tue,Wed,Thu,Fri 08:30 @annunciation-bvm-williamsburg season=5-10",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "2d41642f",
+              "page": 3,
+              "said": "Annunciation of the Blessed Virgin Mary ... Weekday Mass 8:30am —May thru October"
+            }
+          ],
+          "why": "R1: the schedule box of both issues (and the website) prints Annunciation's weekday Mass as a May-October season; the newest week falls outside it, which is why no intention shows it.",
+          "at": "2026-12-05T08:11:17Z"
+        }
+      }
+    ]
+  }
+}
