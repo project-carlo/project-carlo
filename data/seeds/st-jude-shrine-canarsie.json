@@ -1,0 +1,1421 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-jude-shrine-canarsie",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:14:41Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T03:22:11Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Mass (Sat 5:30 PM; Sun 8:30, 10:30, 12:30; Mon-Fri 8:10 AM) and Saturday 4-5 PM Confession agree in the schedule box of all three bulletins and on the website. Open: the website-only Adoration Chapel hours, whose location no source states. The standing 'Holy Days 8:30 am' line is left out for want of dates.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+      "fetched_at": "2026-11-29T17:14:41Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a02dd4b0f6658b1af5476a0a010c21f0f61c0e7e7082a1e179de02f77ed5799a",
+      "fetched_at": "2026-11-24T00:14:23Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9904936be7588db89069f533ed73889bc352701c55a66527ae0af6b154a29b35",
+      "fetched_at": "2026-11-15T16:30:16Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+      "bulletins": [
+        "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+        "a02dd4b0f6658b1af5476a0a010c21f0f61c0e7e7082a1e179de02f77ed5799a",
+        "9904936be7588db89069f533ed73889bc352701c55a66527ae0af6b154a29b35"
+      ],
+      "cached": false,
+      "cost_usd": 0.001614,
+      "at": "2026-12-05T03:26:08.225334+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-shrine-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "MASS SCHEDULE SATURDAY: 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "MASS SCHEDULE SATURDAY: 5:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "MASS SCHEDULE SATURDAY: 5:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY: 5:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins; the Dec 5 intentions (p2) list 5:30 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-shrine-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "SUNDAY: 8:30 am 10:30 am 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "SUNDAY: 8:30 am 10:30 am 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "SUNDAY: 8:30 am 10:30 am 12:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins; the Nov 29 intentions and attendance counts (p2) give the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-shrine-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "SUNDAY: 8:30 am 10:30 am 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "SUNDAY: 8:30 am 10:30 am 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "SUNDAY: 8:30 am 10:30 am 12:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins; the Nov 29 intentions and attendance counts (p2) give the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-shrine-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "SUNDAY: 8:30 am 10:30 am 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "SUNDAY: 8:30 am 10:30 am 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "SUNDAY: 8:30 am 10:30 am 12:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins; the Nov 29 intentions and attendance counts (p2) give the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-shrine-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "Monday, November 30th 8:10 am ... Friday, December 4th 8:10 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8:10 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins and in each weekday's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-shrine-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "Monday, November 30th 8:10 am ... Friday, December 4th 8:10 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8:10 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins and in each weekday's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-shrine-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "Monday, November 30th 8:10 am ... Friday, December 4th 8:10 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8:10 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins and in each weekday's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-shrine-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "Monday, November 30th 8:10 am ... Friday, December 4th 8:10 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8:10 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins and in each weekday's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-shrine-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "WEEKDAYS Monday - Friday 8:10 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "Monday, November 30th 8:10 am ... Friday, December 4th 8:10 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8:10 am”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass schedule box of all three bulletins and in each weekday's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-jude-shrine-canarsie",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "CONFESSIONS: Saturdays 4:00 pm to 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "CONFESSIONS: Saturdays 4:00 pm to 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "CONFESSIONS: Saturdays 4:00 pm to 5:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS: Saturdays 4:00 pm to 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed under the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 1,
+          "said": "HOLY DAYS 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 1,
+          "said": "HOLY DAYS 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 1,
+          "said": "HOLY DAYS 8:30 am"
+        }
+      ],
+      "rationale": "R33, POLICY Dates: a standing holy-day time with no dates; no bulletin read names Dec 8 or another holy day on or after as_of, so no date may be projected. Update mode will record dated holy-day Masses when a bulletin prints them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://shrinechurchofsaintjude.org/mass-sacraments/mass-times",
+          "said": "Novena to St. Jude Every Thursday after the 8:10am Mass Rosary and Divine Mercy Monday - Friday after the 8:10am Mass"
+        }
+      ],
+      "rationale": "R24: devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://shrinechurchofsaintjude.org/mass-sacraments/mass-times",
+          "said": "Adoration Hours Monday - Friday: 8:45am - 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        }
+      ],
+      "rationale": "R6/R32: no bulletin prints these hours or says where the chapel is. The website's Mass Times page matches every Mass and Confession line of the newest box, and each bulletin's candle honors list an 'Adoration Chapel', so the chapel exists now. 8:45 follows the 8:10 weekday Mass. Doubt: the chapel's location (POLICY leaves out a chapel whose place is unclear) and whether the hours are current (the homepage news dates from 2024).",
+      "question": "Add the website's Adoration Chapel hours (Mon-Fri 8:45 AM-6:00 PM, Sat 9:30 AM-12:00 PM) at the church?",
+      "options": [
+        {
+          "label": "Include the website hours",
+          "entry": {
+            "church_slug": "st-jude-shrine-canarsie",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:45",
+            "end_time": "18:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration"
+    },
+    {
+      "id": "s14",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://shrinechurchofsaintjude.org/mass-sacraments/mass-times",
+          "said": "Adoration Hours Monday - Friday: 8:45am - 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        }
+      ],
+      "rationale": "R6/R32: no bulletin prints these hours or says where the chapel is. The website's Mass Times page matches every Mass and Confession line of the newest box, and each bulletin's candle honors list an 'Adoration Chapel', so the chapel exists now. 8:45 follows the 8:10 weekday Mass. Doubt: the chapel's location (POLICY leaves out a chapel whose place is unclear) and whether the hours are current (the homepage news dates from 2024).",
+      "question": "Add the website's Adoration Chapel hours (Mon-Fri 8:45 AM-6:00 PM, Sat 9:30 AM-12:00 PM) at the church?",
+      "options": [
+        {
+          "label": "Include the website hours",
+          "entry": {
+            "church_slug": "st-jude-shrine-canarsie",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "08:45",
+            "end_time": "18:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration"
+    },
+    {
+      "id": "s15",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://shrinechurchofsaintjude.org/mass-sacraments/mass-times",
+          "said": "Adoration Hours Monday - Friday: 8:45am - 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        }
+      ],
+      "rationale": "R6/R32: no bulletin prints these hours or says where the chapel is. The website's Mass Times page matches every Mass and Confession line of the newest box, and each bulletin's candle honors list an 'Adoration Chapel', so the chapel exists now. 8:45 follows the 8:10 weekday Mass. Doubt: the chapel's location (POLICY leaves out a chapel whose place is unclear) and whether the hours are current (the homepage news dates from 2024).",
+      "question": "Add the website's Adoration Chapel hours (Mon-Fri 8:45 AM-6:00 PM, Sat 9:30 AM-12:00 PM) at the church?",
+      "options": [
+        {
+          "label": "Include the website hours",
+          "entry": {
+            "church_slug": "st-jude-shrine-canarsie",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:45",
+            "end_time": "18:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration"
+    },
+    {
+      "id": "s16",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://shrinechurchofsaintjude.org/mass-sacraments/mass-times",
+          "said": "Adoration Hours Monday - Friday: 8:45am - 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        }
+      ],
+      "rationale": "R6/R32: no bulletin prints these hours or says where the chapel is. The website's Mass Times page matches every Mass and Confession line of the newest box, and each bulletin's candle honors list an 'Adoration Chapel', so the chapel exists now. 8:45 follows the 8:10 weekday Mass. Doubt: the chapel's location (POLICY leaves out a chapel whose place is unclear) and whether the hours are current (the homepage news dates from 2024).",
+      "question": "Add the website's Adoration Chapel hours (Mon-Fri 8:45 AM-6:00 PM, Sat 9:30 AM-12:00 PM) at the church?",
+      "options": [
+        {
+          "label": "Include the website hours",
+          "entry": {
+            "church_slug": "st-jude-shrine-canarsie",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:45",
+            "end_time": "18:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration"
+    },
+    {
+      "id": "s17",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://shrinechurchofsaintjude.org/mass-sacraments/mass-times",
+          "said": "Adoration Hours Monday - Friday: 8:45am - 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        }
+      ],
+      "rationale": "R6/R32: no bulletin prints these hours or says where the chapel is. The website's Mass Times page matches every Mass and Confession line of the newest box, and each bulletin's candle honors list an 'Adoration Chapel', so the chapel exists now. 8:45 follows the 8:10 weekday Mass. Doubt: the chapel's location (POLICY leaves out a chapel whose place is unclear) and whether the hours are current (the homepage news dates from 2024).",
+      "question": "Add the website's Adoration Chapel hours (Mon-Fri 8:45 AM-6:00 PM, Sat 9:30 AM-12:00 PM) at the church?",
+      "options": [
+        {
+          "label": "Include the website hours",
+          "entry": {
+            "church_slug": "st-jude-shrine-canarsie",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:45",
+            "end_time": "18:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration"
+    },
+    {
+      "id": "s18",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://shrinechurchofsaintjude.org/mass-sacraments/mass-times",
+          "said": "Adoration Hours ... Saturday: 9:30am - 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5a7a03b4",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a02dd4b0",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9904936b",
+          "page": 2,
+          "said": "HONORS AND MEMORIALS ... Adoration Chapel:"
+        }
+      ],
+      "rationale": "R6/R32: as for the weekday hours: website only, chapel location unstated; the bulletins' honors list an 'Adoration Chapel'.",
+      "question": "Add the website's Adoration Chapel hours (Mon-Fri 8:45 AM-6:00 PM, Sat 9:30 AM-12:00 PM) at the church?",
+      "options": [
+        {
+          "label": "Include the website hours",
+          "entry": {
+            "church_slug": "st-jude-shrine-canarsie",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "adoration"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0133dde466ffad93bc3e39484885efd3",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T03:26:08.225334+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5a7a03b466e6c79f7250a725ffec5650c6bd5e400d3f1f46e50523f34d05ff32",
+        "fetched_at": "2026-11-29T17:14:41Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a02dd4b0f6658b1af5476a0a010c21f0f61c0e7e7082a1e179de02f77ed5799a",
+        "fetched_at": "2026-11-24T00:14:23Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "9904936be7588db89069f533ed73889bc352701c55a66527ae0af6b154a29b35",
+        "fetched_at": "2026-11-15T16:30:16Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001614,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-jude-shrine-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY: 5:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY: 5:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY: 5:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-jude-shrine-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-jude-shrine-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-jude-shrine-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-jude-shrine-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-jude-shrine-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-jude-shrine-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-jude-shrine-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-jude-shrine-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8:10 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-jude-shrine-canarsie",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS: Saturdays 4:00 pm to 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS: Saturdays 4:00 pm to 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS: Saturdays 4:00 pm to 5:00 pm"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0d5e771ff9f7ce69da7b0310967b09344eb1c358003de1f5cc5feecd3b921028",
+    "differences": []
+  }
+}
