@@ -1,0 +1,2211 @@
+{
+  "schema_version": 1,
+  "parish_slug": "ss-peter-and-paul-epiphany-williamsburg",
+  "status": "ready",
+  "as_of": "2026-11-29T17:57:18Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T04:00:36Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church. Mass times come from the newest issue's p1 box (the two older issues have only a cover image on p1); the Adoration and Confession box on p2 is the same in all three issues. The first-Friday 40 Hours is recorded as first Fridays 12:00 AM-5:45 PM plus the printed Dec 3 Thursday (the Thursday before first Friday can't be expressed, R33). Dec 12 Guadalupe: one 7 PM Mass replaces the Saturday 6 PM. No open questions; no history stored.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+      "fetched_at": "2026-11-29T17:57:18Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3e230d8bb34ef5739e19534bc5f0fe98a70133179bd9d1747b92de1aec02d381",
+      "fetched_at": "2026-11-24T00:16:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cefef087d563e68cbc8aa3be00b1e75a3dfa97867114004be57194643e08ff13",
+      "fetched_at": "2026-11-15T16:56:23Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+      "bulletins": [
+        "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+        "3e230d8bb34ef5739e19534bc5f0fe98a70133179bd9d1747b92de1aec02d381",
+        "cefef087d563e68cbc8aa3be00b1e75a3dfa97867114004be57194643e08ff13"
+      ],
+      "cached": false,
+      "cost_usd": 0.004134,
+      "at": "2026-12-05T04:03:24.905190+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Sunday Mass Schedule / Sábado en la tarde: 6:00pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sábado en la tarde: 6:00pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's schedule box; the two older issues print no Mass box (cover image only), so nothing contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Sunday: 9:00am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's schedule box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Domingo: 10:30am (Español) 12:00pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Domingo: 10:30am (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's schedule box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Domingo: 10:30am (Español) 12:00pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Domingo: 12:00pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's schedule box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Daily Mass Schedule / Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's daily Mass box; the Confession box (all three issues p2) also names the Saturday and first-Friday 9:30am Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Daily Mass Schedule / Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's daily Mass box; the Confession box (all three issues p2) also names the Saturday and first-Friday 9:30am Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Daily Mass Schedule / Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's daily Mass box; the Confession box (all three issues p2) also names the Saturday and first-Friday 9:30am Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Daily Mass Schedule / Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's daily Mass box; the Confession box (all three issues p2) also names the Saturday and first-Friday 9:30am Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Daily Mass Schedule / Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest bulletin's daily Mass box; the Confession box (all three issues p2) also names the Saturday and first-Friday 9:30am Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Jueves solamente a las 6:00pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Jueves solamente a las 6:00pm (Español)”"
+        }
+      ],
+      "rationale": "R1: Thursday's only Mass, printed in the daily Mass box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Tuesdays 6:00pm (English) Fridays 6:00pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesdays 6:00pm (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the daily Mass box; the first-Friday Confession line (p2, all three issues) names the Friday 6:00pm Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 1,
+          "said": "Tuesdays 6:00pm (English) Fridays 6:00pm (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Fridays 6:00pm (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the daily Mass box; the first-Friday Confession line (p2, all three issues) names the Friday 6:00pm Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "10:15",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament / Lunes / Monday: 10:15am - 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament / Lunes / Monday: 10:15am - 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "Adoration of the Blessed Sacrament / Lunes / Monday: 10:15am - 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Lunes / Monday: 10:15am - 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the Adoration box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "17:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "Martes / Tuesday: 5:00pm - 5:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "Martes / Tuesday: 5:00pm - 5:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "Martes / Tuesday: 5:00pm - 5:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Martes / Tuesday: 5:00pm - 5:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Adoration box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "17:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "Thursday: 5:00pm - 5:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "Thursday: 5:00pm - 5:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "Thursday: 5:00pm - 5:45pm"
+        }
+      ],
+      "rationale": "R1: printed in the Adoration box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": "17:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "Saturday: 4:30pm—5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "Saturday: 4:30pm—5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "Saturday: 4:30pm—5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 4:30pm–5:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Adoration box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "17:45",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "40 Hours Devotion, exposed from Thursday 12:00 AM; Benediction"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 4,
+          "said": "40 Hours Exposition of the Blessed Sacrament December 3rd & 4th 12:00 AM Thursday until 5:45 PM - Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Friday devotion in all three issues' Adoration box. The Friday part runs from midnight (continuing Thursday's exposition) to Benediction at 5:45pm. The Thursday part is the Thursday before first Friday, which the file can't express (R33); see the dated Dec 3 slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "00:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "40 Hours Devotion, Thursday before first Friday"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday"
+        }
+      ],
+      "rationale": "R33: the Thursday half of the 40 Hours runs on the Thursday before first Friday, which is not always the first Thursday (it falls in the previous month when the 1st is a Friday). Recorded only as the printed dated occurrence, Dec 3.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "00:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "40 Hours Devotion, continues until Friday 5:45 PM Benediction"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 4,
+          "said": "40 Hours Exposition of the Blessed Sacrament December 3rd & 4th 12:00 AM Thursday / Jueves until / hasta 5:45 PM - Friday / Viernes"
+        }
+      ],
+      "rationale": "R14/R33, R16: the printed occurrence on or after as_of of the Thursday half of the first-Friday 40 Hours; Friday Dec 4 is covered by the weekly first-Friday slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "17:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "Confessions / Thursday: 5:00pm - 5:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "Confessions / Thursday: 5:00pm - 5:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "Confessions / Thursday: 5:00pm - 5:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday: 5:00pm - 5:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 9:30 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "Saturday: After (después) 9:30am Mass until (hasta)11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "Saturday: After (después) 9:30am Mass until (hasta)11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "Saturday: After (después) 9:30am Mass until (hasta)11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: After 9:30am Mass until 11:00am”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all three issues; Saturday morning Mass is a weekday Mass under POLICY, so 30 minutes after 9:30 is 10:00, ending at the printed 11:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": "17:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "and 4:30pm—5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "and 4:30pm—5:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "and 4:30pm—5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “and 4:30pm–5:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 9:30 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "Also every First Friday of the Month: After 9:30am Mass until 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "Also every First Friday of the Month: After 9:30am Mass until 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "Also every First Friday of the Month: After 9:30am Mass until 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Also every First Friday of the Month: After 9:30am Mass until 11:00am”"
+        }
+      ],
+      "rationale": "R1, R10: a named first-Friday slot in all three issues; 30 minutes after the 9:30am weekday Mass, until the printed 11:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 6:00 PM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "& After 6:00pm Mass until 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3e230d8b",
+          "page": 2,
+          "said": "& After 6:00pm Mass until 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cefef087",
+          "page": 2,
+          "said": "& After 6:00pm Mass until 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “After 6:00pm Mass until 7:00pm”"
+        }
+      ],
+      "rationale": "R1, R10: a named first-Friday slot in all three issues; 30 minutes after the 6:00pm Friday Mass, until the printed 7:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 2,
+          "said": "You can also call the Rectory Office and make an appointment with one of the Parish Priests"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe; Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 5,
+          "said": "Sábado, 12 de Diciembre ... Santa Misa a las 7:00pm (Solamente una misa esta noche)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Santa Misa a las 7:00pm (Solamente una misa esta noche)”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass outside the weekly schedule, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Replaced by the 7:00 PM Our Lady of Guadalupe Mass"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 5,
+          "said": "Santa Misa a las 7:00pm (Solamente una misa esta noche)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Santa Misa a las 7:00pm (Solamente una misa esta noche)”"
+        }
+      ],
+      "rationale": "R16, POLICY Weekly or dated (a moved event): 'only one Mass this evening' says the usual Saturday 6:00pm Mass will not take place on Dec 12; the 7:00pm Mass replaces it. Recorded as a cancellation so update mode doesn't show two evening Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vísperas Solemnes, Our Lady of Guadalupe"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d9b23abd",
+          "page": 5,
+          "said": "Viernes, 11 de Diciembre Procesión a las 5:30pm ... Vísperas Solemnes a las 7:00pm"
+        }
+      ],
+      "rationale": "R24: Solemn Vespers, a procession, Mañanitas (Dec 12 4:30am) and the Rosary (5:30am) are not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "2177e6eb81429ea09730c1c3c408cdfc",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T04:03:24.905190+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "d9b23abde7289fdec468f9814f5c76146c8b84fb139d886663155344756d8d02",
+        "fetched_at": "2026-11-29T17:57:18Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3e230d8bb34ef5739e19534bc5f0fe98a70133179bd9d1747b92de1aec02d381",
+        "fetched_at": "2026-11-24T00:16:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "cefef087d563e68cbc8aa3be00b1e75a3dfa97867114004be57194643e08ff13",
+        "fetched_at": "2026-11-15T16:56:23Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004134,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sábado en la tarde: 6:00pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Domingo: 10:30am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Domingo: 12:00pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Jueves solamente a las 6:00pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesdays 6:00pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Fridays 6:00pm (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "17:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday: 5:00pm - 5:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday: 5:00pm - 5:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday: 5:00pm - 5:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 9:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: After 9:30am Mass until 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: After 9:30am Mass until 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: After 9:30am Mass until 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": "17:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "and 4:30pm–5:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "and 4:30pm–5:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "and 4:30pm–5:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 9:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Also every First Friday of the Month: After 9:30am Mass until 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Also every First Friday of the Month: After 9:30am Mass until 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Also every First Friday of the Month: After 9:30am Mass until 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 6:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "After 6:00pm Mass until 7:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "After 6:00pm Mass until 7:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "After 6:00pm Mass until 7:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "10:15",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Lunes / Monday: 10:15am - 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Lunes / Monday: 10:15am - 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Lunes / Monday: 10:15am - 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "17:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Martes / Tuesday: 5:00pm - 5:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Martes / Tuesday: 5:00pm - 5:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Martes / Tuesday: 5:00pm - 5:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "17:45",
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "third",
+            "fourth",
+            "fifth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday: 5:00pm - 5:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday: 5:00pm - 5:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday: 5:00pm - 5:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": "17:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 4:30pm–5:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 4:30pm–5:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday: 4:30pm–5:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "40 Hours First Friday Exposition",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "17:45",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Santa Misa a las 7:00pm (Solamente una misa esta noche)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "ss-peter-and-paul-epiphany-williamsburg",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Santa Misa a las 7:00pm (Solamente una misa esta noche)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "1d88b50df18609c585a5a6dfa081f5d8f7d287903a087c7eee7171985f447ae0",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o23"
+        ],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "adoration Thu 00:00-23:59 @ss-peter-and-paul-epiphany-williamsburg first",
+        "seed_said": "adoration Thu 00:00-23:59 @ss-peter-and-paul-epiphany-williamsburg first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d9b23abd",
+              "page": 2,
+              "said": "40 Hours First Friday Devotion: Exposition at Midnight on Thursday (11:59pm Wednesday Night) until Benediction on Friday beginning at 5:45pm."
+            }
+          ],
+          "why": "R33: the Thursday half runs on the Thursday before first Friday, which is the last Thursday of the previous month whenever the 1st is a Friday, so 'first Thursday' would be a false pattern. The weekly first-Friday slot (s17) holds the Friday half and the printed Thursday Dec 3 is dated (s19, p4).",
+          "at": "2026-12-05T08:01:27Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o8"
+        ],
+        "slots": [],
+        "opinion_said": "mass Thu 09:30 @ss-peter-and-paul-epiphany-williamsburg",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d9b23abd",
+              "page": 1,
+              "said": "Lunes, Martes, Miércoles, Viernes, y Sábado 9:30am (Español) / Jueves solamente a las 6:00pm (Español)"
+            }
+          ],
+          "why": "R1: the 9:30am line names Monday, Tuesday, Wednesday, Friday and Saturday, not Thursday, and the next line says Thursday's Mass is 'solamente' (only) at 6:00pm (s10).",
+          "at": "2026-12-05T08:01:31Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o21"
+        ],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "adoration Thu 17:00-17:45 @ss-peter-and-paul-epiphany-williamsburg second,third,fourth,fifth",
+        "seed_said": "adoration Thu 17:00-17:45 @ss-peter-and-paul-epiphany-williamsburg",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d9b23abd",
+              "page": 2,
+              "said": "Adoration of the Blessed Sacrament ... Thursday: 5:00pm - 5:45pm"
+            },
+            {
+              "source": "agent",
+              "bulletin": "3e230d8b",
+              "page": 2,
+              "said": "Adoration of the Blessed Sacrament ... Thursday: 5:00pm - 5:45pm"
+            },
+            {
+              "source": "agent",
+              "bulletin": "cefef087",
+              "page": 2,
+              "said": "Adoration of the Blessed Sacrament ... Thursday: 5:00pm - 5:45pm"
+            }
+          ],
+          "why": "R1: all three issues print Thursday 5:00-5:45pm Adoration with no week excluded. The 40 Hours Thursday is the Thursday before first Friday, not the first Thursday (R33), and the weekly hour simply falls inside that exposition; nothing says it skips any week.",
+          "at": "2026-12-05T08:01:35Z"
+        }
+      }
+    ]
+  }
+}
