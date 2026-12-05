@@ -1,0 +1,1330 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-miracles-canarsie",
+  "status": "needs_review",
+  "as_of": "2026-11-24T00:16:07Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T03:18:12Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church in the Canarsie cluster (Holy Family and St. Jude columns belong to other parishes). Weekend and Mon-Fri 8:30 AM Masses agree in both issues (Nov 15, Nov 22); Confession comes from the website (R6). Open: a Saturday 8:30 AM Mass, and whether Friday Exposition is weekly 9:30-12 or first Fridays only.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+      "fetched_at": "2026-11-24T00:16:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3a2260dbcecb9b815a19949fb2dba4fbf435fcdd571dedf9f838b19aa0f28875",
+      "fetched_at": "2026-11-15T16:55:57Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+      "bulletins": [
+        "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+        "3a2260dbcecb9b815a19949fb2dba4fbf435fcdd571dedf9f838b19aa0f28875"
+      ],
+      "cached": false,
+      "cost_usd": 0.003331,
+      "at": "2026-12-05T03:21:10.182511+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 1,
+          "said": "Our Lady of Miracles (E. 86th St. & Flatlands Ave.) Sat. 5:30 PM (Eng.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 1,
+          "said": "Our Lady of Miracles (E. 86th St. & Flatlands Ave.) Sat. 5:30 PM (Eng.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "Saturday: November 28 5:30 PM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 2,
+          "said": "Saturday: November 28 5:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sat. 5:30 PM (Eng.)”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend box and the week list of both issues; intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 1,
+          "said": "Sun. 9:00 AM (Eng.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 1,
+          "said": "Sun. 9:00 AM (Eng.)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "Sunday: November 29 9:00 AM English Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sun. 9:00 AM (Eng.)”"
+        }
+      ],
+      "rationale": "R1: printed in the weekend box and the week list of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "French/Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 1,
+          "said": "11:00 AM (French/Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 1,
+          "said": "11:00 AM (French/Creole)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "11:00 AM Creole/Haitian Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 AM (French/Creole)”"
+        }
+      ],
+      "rationale": "R1: printed in the OLM column of the weekend box and the week list of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "Monday ... Friday: 8:30 AM Mass (week list; Thursday printed '8:30 AM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 2,
+          "said": "Monday ... Friday: 8:30 AM Mass (week list; Thursday printed '8:30 AM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "intentions Monday-Friday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday: November 23 8:30 AM Mass”"
+        }
+      ],
+      "rationale": "R1, R35: the week list of both issues gives 8:30 AM each weekday, and the intentions list 8:30 AM Masses each weekday. Thursday's line lacks the word Mass, but its intentions are 8:30 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "Monday ... Friday: 8:30 AM Mass (week list; Thursday printed '8:30 AM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 2,
+          "said": "Monday ... Friday: 8:30 AM Mass (week list; Thursday printed '8:30 AM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "intentions Monday-Friday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday: November 24 8:30 AM Mass”"
+        }
+      ],
+      "rationale": "R1, R35: the week list of both issues gives 8:30 AM each weekday, and the intentions list 8:30 AM Masses each weekday. Thursday's line lacks the word Mass, but its intentions are 8:30 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "Monday ... Friday: 8:30 AM Mass (week list; Thursday printed '8:30 AM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 2,
+          "said": "Monday ... Friday: 8:30 AM Mass (week list; Thursday printed '8:30 AM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "intentions Monday-Friday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday: November 25 8:30 AM Mass”"
+        }
+      ],
+      "rationale": "R1, R35: the week list of both issues gives 8:30 AM each weekday, and the intentions list 8:30 AM Masses each weekday. Thursday's line lacks the word Mass, but its intentions are 8:30 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "Monday ... Friday: 8:30 AM Mass (week list; Thursday printed '8:30 AM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 2,
+          "said": "Monday ... Friday: 8:30 AM Mass (week list; Thursday printed '8:30 AM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "intentions Monday-Friday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday: November 26 8:30 AM”"
+        }
+      ],
+      "rationale": "R1, R35: the week list of both issues gives 8:30 AM each weekday, and the intentions list 8:30 AM Masses each weekday. Thursday's line lacks the word Mass, but its intentions are 8:30 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "Monday ... Friday: 8:30 AM Mass (week list; Thursday printed '8:30 AM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 2,
+          "said": "Monday ... Friday: 8:30 AM Mass (week list; Thursday printed '8:30 AM')"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "intentions Monday-Friday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday: November 27 8:30 AM Mass”"
+        }
+      ],
+      "rationale": "R1, R35: the week list of both issues gives 8:30 AM each weekday, and the intentions list 8:30 AM Masses each weekday. Thursday's line lacks the word Mass, but its intentions are 8:30 AM Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "last"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 3,
+          "said": "Every Last Monday of the month The OLM Vision Divine Group will have a Prayer & a Mass at 7PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 3,
+          "said": "Every Last Monday of the month The OLM Vision Divine Group will have a Prayer & a Mass at 7PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Every Last Monday of the month The OLM Vision Divine Group will have a Prayer & a Mass at 7PM”"
+        }
+      ],
+      "rationale": "R1: a standing monthly Mass in the announcements of both issues; POLICY: a Mass with a group is open unless limited, and nothing limits it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 3,
+          "said": "OLM Thanks giving Mass is on Thursday November 26th at 9:00 am. All are welcome."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “OLM Thanks giving Mass is on Thursday November 26th at 9:00 am. All are welcome.”"
+        }
+      ],
+      "rationale": "R1, R16, R17: a dated Mass on or after as_of (Nov 24). No cancellation of the weekly Thursday 8:30 is stated (the intentions still list 8:30 that day), so the weekly slot is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 2,
+          "said": "Saturday November 28 8:30 AM No Mass Intentions 5:30 PM No Mass Intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 2,
+          "said": "Saturday November 14 8:30 AM No Mass Intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 3,
+          "said": "1,000 Hail Mary's every second Saturday of the month after the 8:30 AM Mass the next one will be on December 12th"
+        }
+      ],
+      "rationale": "R28/C1: the week list (p2, both issues) gives Saturday only '5:30 PM Mass' and the website lists no weekday Masses, but every Saturday's intentions in both issues carry an 8:30 AM line (always 'No Mass Intentions': Nov 14, 21 and 28, so not only second Saturdays), and the dated Hail Mary notice (p3) names a Saturday 8:30 AM Mass on Dec 12. Leaning every Saturday: the notice ties only the devotion, not the Mass, to second Saturdays, and the intentions show 8:30 on third and fourth Saturdays too. gpt-6-luna read the notice as a second-Saturday Mass (option 2). Doubt: the always-empty 8:30 line could be a template.",
+      "question": "Add a Saturday 8:30 AM Mass (intentions and the Hail Mary notice; the week list gives Saturday only 5:30 PM)?",
+      "options": [
+        {
+          "label": "Saturdays 8:30 AM",
+          "entry": {
+            "church_slug": "our-lady-of-miracles-canarsie",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Second Saturdays 8:30 AM",
+          "entry": {
+            "church_slug": "our-lady-of-miracles-canarsie",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "second"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 3,
+          "said": "BEGINNING NEXT MONTH OCTOBER Exposition of the Blessed Sacrament WILL BE Every FIRST Friday OF THE MONTH after the 8:30AM mass till 12 Noon. OTHER FRIDAYS WILL ONLY BE HOLY HOUR."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 3,
+          "said": "BEGINNING NEXT MONTH OCTOBER Exposition of the Blessed Sacrament WILL BE Every FIRST Friday OF THE MONTH after the 8:30AM mass till 12 Noon. OTHER FRIDAYS WILL ONLY BE HOLY HOUR."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a6ab467f",
+          "page": 4,
+          "said": "Every Friday, from 9:30 AM till 12:00 Noon, we have exposition of the Blessed Sacrament, and Benediction."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3a2260db",
+          "page": 4,
+          "said": "Every Friday, from 9:30 AM till 12:00 Noon, we have exposition of the Blessed Sacrament, and Benediction."
+        },
+        {
+          "source": "website",
+          "url": "https://olmrcchurch.org/mass-times",
+          "said": "Friday: Exposition of the Blessed Sacrament, 9:30am-12pm."
+        }
+      ],
+      "rationale": "R28: both issues print both statements. The p3 notice announces a change from October (first Fridays only, exposition from 9:00 per R10 after the 8:30 AM Mass); the p4 box and website keep every Friday 9:30-12, and may be standing text not updated. Leaning to the explicit change notice. The other Fridays' 'Holy Hour' has no time (R26) and is left out in every option; the newest week holds no first Friday (R11).",
+      "question": "Friday Exposition: every Friday 9:30 AM-12 Noon (p4 box, website), or only first Fridays after the 8:30 AM Mass until noon (p3 notice)?",
+      "options": [
+        {
+          "label": "First Fridays 9:00 AM-12:00 PM",
+          "entry": {
+            "church_slug": "our-lady-of-miracles-canarsie",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass; Benediction"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Every Friday 9:30 AM-12:00 PM",
+          "entry": {
+            "church_slug": "our-lady-of-miracles-canarsie",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://olmrcchurch.org/mass-times",
+          "said": "Confession Times Saturday: 4-5pm",
+          "schedule_check": {
+            "checked_at": "2026-12-05T03:20:27Z",
+            "current_because": "The page links the Nov 29, 2026 bulletin and its Mass times match both read issues line for line.",
+            "bulletin": "a6ab467f",
+            "fits_because": "The Nov 22 bulletin prints no Confession time at all, so the site fills a gap without conflicting; the 8:30 AM Wed and Fri Masses it refers to are in the bulletin."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own Mass times page, current (it links the Nov 29 issue) and matching every bulletin Mass time; the bulletins print no Confession time, which is a missing mention, not a conflict. It ends before the 5:30 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://olmrcchurch.org/mass-times",
+          "said": "Wednesdays and Fridays: After the 8:30am Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-05T03:20:27Z",
+            "current_because": "The page links the Nov 29, 2026 bulletin and its Mass times match both read issues line for line.",
+            "bulletin": "a6ab467f",
+            "fits_because": "The Nov 22 bulletin prints no Confession time at all, so the site fills a gap without conflicting; the 8:30 AM Wed and Fri Masses it refers to are in the bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R10: the parish's Mass times page; 30 minutes after the 8:30 AM weekday Mass is 9:00 AM. The bulletins print no Confession time (a missing mention, not a conflict).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-miracles-canarsie",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://olmrcchurch.org/mass-times",
+          "said": "Wednesdays and Fridays: After the 8:30am Mass",
+          "schedule_check": {
+            "checked_at": "2026-12-05T03:20:27Z",
+            "current_because": "The page links the Nov 29, 2026 bulletin and its Mass times match both read issues line for line.",
+            "bulletin": "a6ab467f",
+            "fits_because": "The Nov 22 bulletin prints no Confession time at all, so the site fills a gap without conflicting; the 8:30 AM Wed and Fri Masses it refers to are in the bulletin."
+          }
+        }
+      ],
+      "rationale": "R6, R10: the parish's Mass times page; 30 minutes after the 8:30 AM weekday Mass is 9:00 AM. The bulletins print no Confession time (a missing mention, not a conflict).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "473aa498f1745919c402a44be02094d1",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-05T03:21:10.182511+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a6ab467ff7c6ce7490078b9b90d2093fd50ff0134f43eac0505fe4fb467045ce",
+        "fetched_at": "2026-11-24T00:16:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3a2260dbcecb9b815a19949fb2dba4fbf435fcdd571dedf9f838b19aa0f28875",
+        "fetched_at": "2026-11-15T16:55:57Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003331,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sat. 5:30 PM (Eng.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sat. 5:30 PM (Eng.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sun. 9:00 AM (Eng.)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sun. 9:00 AM (Eng.)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "French/Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 AM (French/Creole)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 AM (French/Creole)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday: November 23 8:30 AM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday: November 16 8:30 AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday: November 24 8:30 AM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday: November 17 8:30 AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday: November 25 8:30 AM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday: November 18 8:30 AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday: November 26 8:30 AM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 AM Thanksgiving for The Blessed Mother by Letecia Casipe"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday: November 19 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday: November 27 8:30 AM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday: November 20 8:30 AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "1,000 Hail Mary's every second Saturday of the month after the 8:30 AM Mass the next one will be on December 12th"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "1,000 Hail Mary's every second Saturday of the month after the 8:30 AM Mass the next one will be on November 14th"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "last"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Every Last Monday of the month The OLM Vision Divine Group will have a Prayer & a Mass at 7PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Every Last Monday of the month The OLM Vision Divine Group will have a Prayer & a Mass at 7PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction; First Friday exposition, Holy Hour other Fridays",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Every Friday, from 9:30 AM till 12:00 Noon, we have exposition of the Blessed Sacrament, and Benediction."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "BEGINNING NEXT MONTH OCTOBER Exposition of the Blessed Sacrament WILL BE Every FIRST Friday OF THE MONTH after the 8:30AM mass till 12 Noon. OTHER FRIDAYS WILL ONLY BE HOLY HOUR."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Every Friday, from 9:30 AM till 12:00 Noon, we have exposition of the Blessed Sacrament, and Benediction."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "BEGINNING NEXT MONTH OCTOBER Exposition of the Blessed Sacrament WILL BE Every FIRST Friday OF THE MONTH after the 8:30AM mass till 12 Noon. OTHER FRIDAYS WILL ONLY BE HOLY HOUR."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-miracles-canarsie",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "OLM Thanks giving Mass is on Thursday November 26th at 9:00 am. All are welcome."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "5c2df0ca262a34313425e31c395fa02169793ff53bfefb26e810ff661b45eb29",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o11"
+        ],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "adoration Fri 09:30-12:00 @our-lady-of-miracles-canarsie",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o9"
+        ],
+        "slots": [],
+        "opinion_said": "mass Sat 08:30 @our-lady-of-miracles-canarsie second",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sat 16:00-17:00 @our-lady-of-miracles-canarsie",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s14",
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Wed,Fri 09:00 @our-lady-of-miracles-canarsie",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o9"
+        ],
+        "slots": [
+          "s11"
+        ],
+        "opinion_said": "mass Sat 08:30 @our-lady-of-miracles-canarsie second",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
