@@ -1,0 +1,2715 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-cross-flatbush",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:56:24Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T03:01:05Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "One church; all three bulletins are images with the same schedule box (Sat 5 PM; Sun 8:30 English, 10:00 Spanish, 11:30 Creole; Mon-Sat 8:30; Sat confessions 9 AM and 4 PM). First-Friday Adoration 7:30-10 PM, Advent and Christmas dated Masses from the newest issue. Open: the 11:30 English Mass 'in the chapel' (location unstated), Tue/Fri 9:30 AM Adoration from the homepage only, and the Dec 21 evening confession end (9 vs 8 PM).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+      "fetched_at": "2026-11-29T17:56:24Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2cd924fca4da9631c8a26fadddf31f04ec71ac6aeda69cbba459e1ecf452df05",
+      "fetched_at": "2026-11-24T00:15:15Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a7d04288272dcfaefb43c8ab9967c6b4ad53665b7448357953d5cacf3d3b1b00",
+      "fetched_at": "2026-11-15T16:55:18Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+      "bulletins": [
+        "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+        "2cd924fca4da9631c8a26fadddf31f04ec71ac6aeda69cbba459e1ecf452df05",
+        "a7d04288272dcfaefb43c8ab9967c6b4ad53665b7448357953d5cacf3d3b1b00"
+      ],
+      "cached": false,
+      "cost_usd": 0.009392,
+      "at": "2026-12-05T03:05:33.221866+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "Sunday Mass Schdule 5:00 PM Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "Sunday Mass Schdule 5:00 PM Saturday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "Sunday Mass Schdule 5:00 PM Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:00 PM Saturday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions (p2) list Sat 5:00 PM each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "8:30 AM (church) ... in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "8:30 AM (church) ... in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "8:30 AM (church) ... in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30 AM (church)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in each week's intentions (p2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "10:00 AM - domingo en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "10:00 AM - domingo en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "10:00 AM - domingo en español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 AM - domingo en español;”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in each week's intentions (p2 'Misa en español').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Haitian Creole, in the church"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "11h30 AM - en créole - dans l'église"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "11h30 AM - en créole - dans l'église"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "11h30 AM - en créole - dans l'église"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "11:30 AM Messe Haïtienne - église"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 AM Sunday (chapel) - in English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "MONDAY Nov. 30 ... 8:30 AM; Saturday, Dec. 5 ... 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: every day 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: the box of all three bulletins gives every day 8:30 AM, and the intentions list 8:30 AM Monday to Saturday each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "MONDAY Nov. 30 ... 8:30 AM; Saturday, Dec. 5 ... 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: every day 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: the box of all three bulletins gives every day 8:30 AM, and the intentions list 8:30 AM Monday to Saturday each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "MONDAY Nov. 30 ... 8:30 AM; Saturday, Dec. 5 ... 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: every day 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: the box of all three bulletins gives every day 8:30 AM, and the intentions list 8:30 AM Monday to Saturday each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "MONDAY Nov. 30 ... 8:30 AM; Saturday, Dec. 5 ... 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: every day 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: the box of all three bulletins gives every day 8:30 AM, and the intentions list 8:30 AM Monday to Saturday each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "MONDAY Nov. 30 ... 8:30 AM; Saturday, Dec. 5 ... 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday Masses: every day 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: the box of all three bulletins gives every day 8:30 AM, and the intentions list 8:30 AM Monday to Saturday each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "Weekday Masses: every day 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "MONDAY Nov. 30 ... 8:30 AM; Saturday, Dec. 5 ... 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, Dec. 5 - First Saturday\n-8:30 AM † Purgatorial Society”"
+        }
+      ],
+      "rationale": "R1: the box of all three bulletins gives every day 8:30 AM, and the intentions list 8:30 AM Monday to Saturday each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions: Saturday 9 AM & 4 PM or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the box of all three bulletins; no end time is given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions: Saturday 9 AM & 4 PM or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the box of all three bulletins; no end time is given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": "22:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; Holy Hour 9:00 PM"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "FRI., Dec. 4 - St.John Damascene [1st Friday] 7:30 PM Expoaition & Rosary 9:00 PM Holy Hour 10:00 PM Benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 4,
+          "said": "VENDREDI 4 décembre, Premier vendredi 7h30 PM Adoration 9h00 PM Heure Sainte"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 4,
+          "said": "VENDREDI 4 décembre, Premier vendredi 7h30 PM Adoration 9h00 PM Heure Sainte"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 4,
+          "said": "VENDREDI 4 décembre, Premier vendredi 7h30 PM Adoration 9h00 PM Heure Sainte"
+        },
+        {
+          "source": "website",
+          "url": "https://www.holycrossrcchurch.org/",
+          "said": "Eucharistic Adoration happen every Tuesday and Friday after Mass, and every First Friday of the month at 7:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “FRI., Dec. 4 - St. John Damascene [1st Friday]\n7:30 PM Exposition & Rosary\n9:00 PM Holy Hour 10:00 PM Benediction”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: the newest bulletin labels Dec 4 '1st Friday' and the parish homepage gives Adoration every First Friday at 7:30 PM. Exposition at 7:30 runs to Benediction at 10:00 PM; the 9 PM Holy Hour is inside it (R37). The 10 PM end is printed only for this month.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Messe Charismatique (Haitian Creole)"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "TUESDAY, Dec. 1 ... 7:30 PM Messe Charismatique"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass on or after as_of. Not called first Tuesday and not seen in the Nov 17 or Nov 24 weeks (2cd924fc, a7d04288 p2), so dated (POLICY rule 3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lessons & Carols + Illumination"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "Sunday, Dec. 6 - 3rd Sunday of Advent 5:00 PM - Lessons & Carols + Illumination"
+        }
+      ],
+      "rationale": "R24: Lessons and Carols is not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, multilingual"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "Tuesday, Dec. 8 - The Immaculate Conception ... 8:00 PM Multilingual Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 2,
+          "said": "8:00 PM Multilingual Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 2,
+          "said": "8:00 PM Multilingual Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “TUESDAY, DEC. 8 - The Immaculate Conception\n8:00 PM Multilingual Mass”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule; the 8:30 AM 'Mass in English' is the weekly Tuesday 8:30 (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Living Rosary"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "7:30 PM Living Rosary"
+        }
+      ],
+      "rationale": "R24: a Rosary is not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "23:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Las Mañanitas"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 5,
+          "said": "viernes, 11 de diciembre 11:30 PM Las Mañanitas"
+        }
+      ],
+      "rationale": "R24: Las Mañanitas is a sung devotion, not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 5,
+          "said": "sábado, 12 de diciembre 5:00 PM Procesión ... 7:30 PM La Santa Misa 9:00 PM Recibimiento"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “sábado, 12 de diciembre\n7:30 PM La Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: dated feast Mass outside the weekly schedule. The 5 PM procession is not a Mass and nothing cancels the Saturday 5 PM Mass (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "09:15",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "MONDAY, Dec. 21st RECONCILIATION MONDAU Confessions: 9:15 to 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 4,
+          "said": "Confessions: 9:15 à 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 5,
+          "said": "Confesiones: 9:15 a 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “MONDAY, DEC. 21st\nRECONCILIATION MONDAY\nConfessions: 9:15 to 11:00 AM\n4:00 PM to 9:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated, printed alike in all three languages.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "Confessions ... 4:00 PM to 9:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 5,
+          "said": "4:00 PM a 9:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 4,
+          "said": "4:00 PM à 8:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “MONDAY, DEC. 21st\nRECONCILIATION MONDAY\nConfessions: 9:15 to 11:00 AM\n4:00 PM to 9:00 PM”"
+        }
+      ],
+      "rationale": "R28: the newest bulletin's three language boxes disagree on the end. Leaning 9 PM, printed in two of the three boxes including the English one.",
+      "question": "Reconciliation Monday Dec 21 evening confessions: 4:00-9:00 PM (English and Spanish boxes) or 4:00-8:00 PM (French box)?",
+      "options": [
+        {
+          "label": "4:00-9:00 PM",
+          "entry": {
+            "church_slug": "holy-cross-flatbush",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-21",
+            "start_time": "16:00",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Reconciliation Monday"
+          },
+          "leaning": true
+        },
+        {
+          "label": "4:00-8:00 PM",
+          "entry": {
+            "church_slug": "holy-cross-flatbush",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-21",
+            "start_time": "16:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Reconciliation Monday"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Solemn Mass (trilingual)"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "THUR., DEC. 24th - CHRISTMAS EVE ... Midnight Solemn Mass (trilingual)"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass; midnight of Dec 24 is 12:00 AM Dec 25. The 9:45-11:10 PM lines (doors, Rosary, dramatization, carols) are not services.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "FRIDAY, DEC. 25th CHRISTMAS DAY ... 10:00 AM Spanish; & 11:30 AM Haitian (church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “FRIDAY, DEC. 25th\nCHRISTMAS DAY\nEnglish Masses: 11:30 AM (Chapel)\n10:00 AM Spanish; & 11:30 AM Haitian (church)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass. Nothing cancels the weekly Friday 8:30 AM (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, Haitian Creole, in the church"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "10:00 AM Spanish; & 11:30 AM Haitian (church)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “FRIDAY, DEC. 25th\nCHRISTMAS DAY\nEnglish Masses: 11:30 AM (Chapel)\n10:00 AM Spanish; & 11:30 AM Haitian (church)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "22:30",
+        "end_time": "23:40",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve Holy Hour; Benediction"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "THUR., DEC. 31st - OLD YEAR'S NEW YEAR'S EVE 9:45 PM Doors Open 10:30 PM Holy Hour 11:40 PM Benediction"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “THUR., DEC. 31st - OLD YEAR'S NEW YEAR'S EVE\n10:30 PM Holy Hour\n11:40 PM Benediction”"
+        }
+      ],
+      "rationale": "R1, R16: dated Holy Hour closing with Benediction (POLICY: one Adoration event).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Midnight Solemn Mass (trilingual)"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "Midnight Solemn Mass (trilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “THUR., DEC. 31st - OLD YEAR'S NEW YEAR'S EVE\n10:30 PM Holy Hour\n11:40 PM Benediction\nMidnight Solemn Mass (trilingual)”"
+        }
+      ],
+      "rationale": "R1, R16: midnight of Dec 31 is 12:00 AM Jan 1.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day, English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "FRIDAY, JAN. 1st - NEW YEAR'S DAY English Masses: 10:00 AM (Church)"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass. Nothing cancels the weekly Friday 8:30 AM (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day, Haitian Creole"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "& 11:30 AM Haitian (church)"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-03",
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Epiphany: moved to 11:45 AM"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "SUN., JAN. 3rd - THE EPIPHANY OF THE LORD Please note that the last two Masses will begin at 11:45 AM"
+        }
+      ],
+      "rationale": "R1, R16: a moved Mass is a cancellation plus the new time (POLICY); the last two Sunday Masses are the 11:30s.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-cross-flatbush",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-03",
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Epiphany, Haitian Creole"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "the last two Masses will begin at 11:45 AM"
+        }
+      ],
+      "rationale": "R1, R16: the 11:30 Creole Mass moved to 11:45 for Epiphany.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 1,
+          "said": "8:30 AM (church) & 11:30 AM Sunday (chapel) - in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cd924fc",
+          "page": 1,
+          "said": "8:30 AM (church) & 11:30 AM Sunday (chapel) - in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a7d04288",
+          "page": 1,
+          "said": "8:30 AM (church) & 11:30 AM Sunday (chapel) - in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 2,
+          "said": "11:30 AM English Mass - chapel"
+        }
+      ],
+      "rationale": "R32: the chapel is never located; the bulletins contrast it with 'église' for the same-hour Creole Mass, so it is a separate room or building. Leaning include: the parish lists one church and gives the chapel no other address, so it is most likely on the Holy Cross grounds (POLICY, Churches and chapels).",
+      "question": "Add the 11:30 AM English Mass held in 'the chapel' at Holy Cross (Sundays, and Christmas Day; Epiphany at 11:45)?",
+      "options": [
+        {
+          "label": "Include at Holy Cross, note Chapel",
+          "entry": {
+            "church_slug": "holy-cross-flatbush",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "English, in the chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s33",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "English Masses: 11:30 AM (Chapel)"
+        }
+      ],
+      "rationale": "R32: as for the Sunday chapel Mass; same answer.",
+      "question": "Add the 11:30 AM English Mass held in 'the chapel' at Holy Cross (Sundays, and Christmas Day; Epiphany at 11:45)?",
+      "options": [
+        {
+          "label": "Include at Holy Cross, note Chapel",
+          "entry": {
+            "church_slug": "holy-cross-flatbush",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "11:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas, English, in the chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s34",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "8b1034c3",
+          "page": 3,
+          "said": "Please note that the last two Masses will begin at 11:45 AM"
+        }
+      ],
+      "rationale": "R32: as for the Sunday chapel Mass; Epiphany moves it to 11:45, and the weekly 11:30 is then cancelled that day.",
+      "question": "Add the 11:30 AM English Mass held in 'the chapel' at Holy Cross (Sundays, and Christmas Day; Epiphany at 11:45)?",
+      "options": [
+        {
+          "label": "Include at Holy Cross, note Chapel",
+          "entry": {
+            "church_slug": "holy-cross-flatbush",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2027-01-03",
+            "start_time": "11:45",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Epiphany, English, in the chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "chapel"
+    },
+    {
+      "id": "s35",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.holycrossrcchurch.org/",
+          "said": "Eucharistic Adoration happen every Tuesday and Friday after Mass ... Adoration After Mass 9:30 AM ... Tues & Fri"
+        }
+      ],
+      "rationale": "R6: the parish homepage names the current pastor and its Mass times match the bulletin box exactly; its First Friday 7:30 PM matches the Dec 4 bulletin. No bulletin prints Tue/Fri Adoration, which is not a conflict, but nothing confirms it either; leaning include as immaculate-conception-jamaica s27 did (leaning per precedent).",
+      "question": "Add Eucharistic Adoration Tuesdays and Fridays at 9:30 AM, after the 8:30 AM Mass (parish homepage only)?",
+      "options": [
+        {
+          "label": "Tue & Fri 9:30 AM",
+          "entry": {
+            "church_slug": "holy-cross-flatbush",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-adoration"
+    },
+    {
+      "id": "s36",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://www.holycrossrcchurch.org/",
+          "said": "Eucharistic Adoration happen every Tuesday and Friday after Mass ... Adoration After Mass 9:30 AM ... Tues & Fri"
+        }
+      ],
+      "rationale": "R6: the parish homepage names the current pastor and its Mass times match the bulletin box exactly; its First Friday 7:30 PM matches the Dec 4 bulletin. No bulletin prints Tue/Fri Adoration, which is not a conflict, but nothing confirms it either; leaning include as immaculate-conception-jamaica s27 did (leaning per precedent).",
+      "question": "Add Eucharistic Adoration Tuesdays and Fridays at 9:30 AM, after the 8:30 AM Mass (parish homepage only)?",
+      "options": [
+        {
+          "label": "Tue & Fri 9:30 AM",
+          "entry": {
+            "church_slug": "holy-cross-flatbush",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null,
+      "group": "web-adoration"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "07431a9b0ce384bf0a5674c4cb95ce3a",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T03:05:33.221866+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "8b1034c36728d899c0c0866ba7438c61209638da6e7ac6147a932221d37fef9b",
+        "fetched_at": "2026-11-29T17:56:24Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "2cd924fca4da9631c8a26fadddf31f04ec71ac6aeda69cbba459e1ecf452df05",
+        "fetched_at": "2026-11-24T00:15:15Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "a7d04288272dcfaefb43c8ab9967c6b4ad53665b7448357953d5cacf3d3b1b00",
+        "fetched_at": "2026-11-15T16:55:18Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.009392,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday Masses: every day 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, Dec. 5 - First Saturday\n-8:30 AM † Purgatorial Society"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, Nov. 28\n8:30 AM In Thanksgiving"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday, Nov. 21 - Presenion of Mary\n8:30 AM † Elizabeth Joseph & Wilkens Marcel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:00 PM Saturday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:00 PM Saturday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5:00 PM Saturday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30 AM (church)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30 AM (church)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30 AM (church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 AM - domingo en español;"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 AM - domingo en español;"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00 AM - domingo en español;"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 AM Sunday (chapel) - in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 AM Sunday (chapel) - in English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:30 AM Sunday (chapel) - in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11h30 AM - en créole - dans l'église"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11h30 AM - en créole - dans l'église"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11h30 AM - en créole - dans l'église"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions: Saturday 9 AM & 4 PM or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": "22:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Holy Hour; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "FRI., Dec. 4 - St. John Damascene [1st Friday]\n7:30 PM Exposition & Rosary\n9:00 PM Holy Hour 10:00 PM Benediction"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "VENDREDI, 4 décembre, Premier vendredi\n7h30 PM Adoration\n9h00 PM Heure Sainte"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "VENDREDI, 4 décembre, Premier vendredi\n7h30 PM Adoration\n9h00 PM Heure Sainte"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Multilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "TUESDAY, DEC. 8 - The Immaculate Conception\n8:00 PM Multilingual Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, Dec. 8 - The Immaculate Conception\n8:00 PM Multilingual Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, Dec. 8 - The Immaculate Conception\n8:00 PM Multilingual Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "sábado, 12 de diciembre\n7:30 PM La Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "sábado, 12 de diciembre\n7:30 PM La Santa Misa"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "sábado, 12 de diciembre\n7:30 PM La Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve; Trilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "THUR., DEC. 24th - CHRISTMAS EVE\n9:45 PM doors open\n10:15 PM Rosary\n10:45 PM Christmas Dramatization\n11:10 PM Christmas Carols\nMidnight Solemn Mass (trilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "FRIDAY, DEC. 25th\nCHRISTMAS DAY\nEnglish Masses: 11:30 AM (Chapel)\n10:00 AM Spanish; & 11:30 AM Haitian (church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day; Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "FRIDAY, DEC. 25th\nCHRISTMAS DAY\nEnglish Masses: 11:30 AM (Chapel)\n10:00 AM Spanish; & 11:30 AM Haitian (church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day; Haitian Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "FRIDAY, DEC. 25th\nCHRISTMAS DAY\nEnglish Masses: 11:30 AM (Chapel)\n10:00 AM Spanish; & 11:30 AM Haitian (church)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve; Trilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "THUR., DEC. 31st - OLD YEAR'S NEW YEAR'S EVE\n10:30 PM Holy Hour\n11:40 PM Benediction\nMidnight Solemn Mass (trilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "09:15",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "MONDAY, DEC. 21st\nRECONCILIATION MONDAY\nConfessions: 9:15 to 11:00 AM\n4:00 PM to 9:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "16:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "MONDAY, DEC. 21st\nRECONCILIATION MONDAY\nConfessions: 9:15 to 11:00 AM\n4:00 PM to 9:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "holy-cross-flatbush",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "22:30",
+          "end_time": "23:40",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "THUR., DEC. 31st - OLD YEAR'S NEW YEAR'S EVE\n10:30 PM Holy Hour\n11:40 PM Benediction"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "13ba0447eb9a997c845a07a70641c58c8422ad4daa12c8353a0aa3d6c80bbadf",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-21 00:00 @holy-cross-flatbush",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "8b1034c3",
+              "page": 3,
+              "said": "THUR., DEC. 24th - CHRISTMAS EVE ... Midnight Solemn Mass (trilingual)"
+            }
+          ],
+          "why": "R1, POLICY Dates: the Midnight Mass belongs to Christmas Eve, Dec 24, so it is 12:00 AM Dec 25 (s23). Nothing on the page puts a Mass on Dec 21, which is Reconciliation Monday (confessions only, p2).",
+          "at": "2026-12-05T03:06:11Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-01 19:30 @holy-cross-flatbush",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "8b1034c3",
+              "page": 2,
+              "said": "TUESDAY, Dec. 1 ... 7:30 PM Messe Charismatique † Jacqueline Nelson"
+            }
+          ],
+          "why": "R1, R16: re-read at 300 dpi; a dated Mass with an intention in the newest week's list, on or after as_of.",
+          "at": "2026-12-05T03:06:15Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 00:00 @holy-cross-flatbush",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "8b1034c3",
+              "page": 3,
+              "said": "THUR., DEC. 24th - CHRISTMAS EVE ... Midnight Solemn Mass (trilingual)"
+            }
+          ],
+          "why": "R1, R16: midnight following Christmas Eve is 12:00 AM on Dec 25; this is the Mass gpt-6-luna dated Dec 21 (d1).",
+          "at": "2026-12-05T03:06:19Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s28"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 10:00 @holy-cross-flatbush",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "8b1034c3",
+              "page": 3,
+              "said": "FRIDAY, JAN. 1st - NEW YEAR'S DAY English Masses: 10:00 AM (Church)"
+            }
+          ],
+          "why": "R1, R16: a dated holy-day Mass printed in the Christmas schedule box; Jan 1 is after as_of.",
+          "at": "2026-12-05T03:06:23Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s29"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-01 11:30 @holy-cross-flatbush",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "8b1034c3",
+              "page": 3,
+              "said": "FRIDAY, JAN. 1st - NEW YEAR'S DAY ... & 11:30 AM Haitian (church)"
+            }
+          ],
+          "why": "R1, R16: a dated holy-day Mass printed in the same box.",
+          "at": "2026-12-05T03:06:27Z"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-03 11:30 cancelled @holy-cross-flatbush",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "8b1034c3",
+              "page": 3,
+              "said": "SUN., JAN. 3rd - THE EPIPHANY OF THE LORD Please note that the last two Masses will begin at 11:45 AM"
+            }
+          ],
+          "why": "R1, R16, POLICY Weekly or dated: a moved Mass is a cancellation of the old time plus the new one; the last two Sunday Masses are the 11:30s (p1 box).",
+          "at": "2026-12-05T03:06:30Z"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2027-01-03 11:45 @holy-cross-flatbush",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "8b1034c3",
+              "page": 3,
+              "said": "SUN., JAN. 3rd - THE EPIPHANY OF THE LORD Please note that the last two Masses will begin at 11:45 AM"
+            }
+          ],
+          "why": "R1, R16: the new 11:45 AM time of the moved Creole Mass (the chapel Mass's 11:45 is in the open chapel question).",
+          "at": "2026-12-05T03:06:34Z"
+        }
+      }
+    ]
+  }
+}
