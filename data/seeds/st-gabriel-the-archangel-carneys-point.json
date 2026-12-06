@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "parish_slug": "st-gabriel-the-archangel-carneys-point",
-  "status": "needs_review",
+  "status": "approved",
   "as_of": "2026-11-29T17:51:25Z",
   "drafted_by": "claude-code/draft-parish-seed",
   "drafted_at": "2026-12-06T22:00:03Z",
-  "reviewer": null,
-  "approved_at": null,
+  "reviewer": "agent:seed-review@95a7d27f16e1",
+  "approved_at": "2026-12-06T22:13:32Z",
   "summary": "Two churches: Corpus Christi (with its chapel, where weekday Masses, confessions and Adoration are held) and St. Mary's, Salem. The schedule box is identical in all three bulletins (Nov 8, 22, 29); Immaculate Conception (Dec 7-8) and Guadalupe (Dec 12) services are dated. Open: Wednesday Adoration's end (English box 3 PM vs Spanish box 7 PM), St. Mary's Sunday 7:45 AM confession 'on request', and the Dec 10 Advent Penance service's church.",
   "blocked_reason": null,
   "bulletins": [
@@ -1048,9 +1048,22 @@
     },
     {
       "id": "s19",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-salem",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "On request"
+      },
       "page": 1,
       "sources": [
         {
@@ -1104,7 +1117,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@95a7d27f16e1",
+        "at": "2026-12-06T22:13:32Z"
+      }
     },
     {
       "id": "s20",
@@ -1158,9 +1175,22 @@
     },
     {
       "id": "s21",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "15:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Corpus Christi Chapel"
+      },
       "page": 1,
       "sources": [
         {
@@ -1248,7 +1278,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@95a7d27f16e1",
+        "at": "2026-12-06T22:13:32Z"
+      }
     },
     {
       "id": "s22",
@@ -1586,9 +1620,22 @@
     },
     {
       "id": "s30",
-      "decision": null,
-      "status": "needs_human",
-      "entry": null,
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "17:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Penance"
+      },
       "page": 3,
       "sources": [
         {
@@ -1659,7 +1706,11 @@
           "entry": null
         }
       ],
-      "answer": null
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@95a7d27f16e1",
+        "at": "2026-12-06T22:13:32Z"
+      }
     },
     {
       "id": "s29",

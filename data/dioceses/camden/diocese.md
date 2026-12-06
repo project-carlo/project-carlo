@@ -253,6 +253,15 @@ Decisions that apply to more than one record, and who made them.
 - When a parish posts its printer's issues on its own platform too, the row reads the printer's listing if the parish copy runs behind it, even by a week, and keeps the parish copy's id in `publication` (St. Rose of Lima: John Patrick 646 over eCatholic 35649). (reconcile, 034-reconcile, 2026-10-29)
 - A church a current bulletin lists with Mass stays under that parish even when an older merger decree named it a worship site of another (St. Elizabeth, Goshen: Our Lady of the Angels' bulletin and site list it; the 2011 Kolbe decree named it). (reconcile, 034-reconcile, 2026-10-29)
 
+## Seeding precedents
+
+Seed questions `seed-review` settled that no rule covered: the situation, the choice and the parishes. Later reviews in this diocese follow them; only the owner turns one into a rule.
+
+- Include St. Mary's Sunday 7:45 AM confession, listed 'on request'? → Sundays 7:45 AM, on request. cec2e8101d3b p1 (image checked) prints 'Sunday - 7:45am [on request]' under 'St. Mary's Church' in the CONFESSIONS box, just before the 8 AM St. Mary's Mass. It has a definite time and is not 'by appointment', so it is included with the 'On request' note, as C5 (a candidate, not in force) leans. (st-gabriel-the-archangel-carneys-point s19; 002-seed-review, 2026-12-06)
+- Wednesday Adoration in the Corpus Christi Chapel: until 3 PM or 7 PM? → 9 AM-3 PM. Hard call. The English box (cec2e8101d3b p1, also in 2f8b3b30 and e1806c4a) gives 'Wednesday - 9am to 3pm' in all three issues. The Spanish box changed from '9am a 3pm' (Nov 8) to '9am a 7pm' (Nov 22, Nov 29, p9), which matches the c2022 website ('until 7pm') and would run into the 6 PM Spanish confession and 7 PM Spanish Mass. The edit may be a real change, or an old template brought back. With the bulletins split, I kept the lean: the main English box is unchanged, and 9-3 is true for its hours either way. Missing: a date or note explaining the Spanish edit. (st-gabriel-the-archangel-carneys-point s21; 002-seed-review, 2026-12-06)
+- Add the Dec 10 Advent Penance (5:30-7:30 PM) as confession, and where? → Corpus Christi. POLICY counts Penance as Confession. Both flyers, 'Advent Penance Thursday, December 10, 2026 Time: 5:30PM to 7:30PM' (cec2e8101d3b p3, 2f8b3b30 p3) and 'SERVICIO DE PENITENCIA DE ADVIENTO JUEVES, DICIEMBRE 10 5:30PM - 7:30PM' (cec2e8101d3b p9), name no church. I chose Corpus Christi as the lean does: every scheduled confession except St. Mary's Sunday 'on request' is there, and the service is announced to both the English and Spanish communities, which share that church. Missing: the flyers name no church. (st-gabriel-the-archangel-carneys-point s30; 002-seed-review, 2026-12-06)
+
+
 ## Log
 
 Newest first: date, what was done, and the `pnpm diocese coverage` numbers after it.
