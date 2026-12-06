@@ -1,0 +1,3144 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-gabriel-the-archangel-carneys-point",
+  "status": "needs_review",
+  "as_of": "2026-11-29T17:51:25Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-06T22:00:03Z",
+  "reviewer": null,
+  "approved_at": null,
+  "summary": "Two churches: Corpus Christi (with its chapel, where weekday Masses, confessions and Adoration are held) and St. Mary's, Salem. The schedule box is identical in all three bulletins (Nov 8, 22, 29); Immaculate Conception (Dec 7-8) and Guadalupe (Dec 12) services are dated. Open: Wednesday Adoration's end (English box 3 PM vs Spanish box 7 PM), St. Mary's Sunday 7:45 AM confession 'on request', and the Dec 10 Advent Penance service's church.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+      "fetched_at": "2026-11-29T17:51:25Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2f8b3b304139cf345ec41250bff8b14d3d15c63b9e0225c1111aaf48c310fce6",
+      "fetched_at": "2026-11-24T00:08:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e1806c4a27c7bfe1d855e748d45081df89df4795e0af60fb218ece9ca40ce19b",
+      "fetched_at": "2026-11-08T15:56:07Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+      "bulletins": [
+        "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+        "2f8b3b304139cf345ec41250bff8b14d3d15c63b9e0225c1111aaf48c310fce6",
+        "e1806c4a27c7bfe1d855e748d45081df89df4795e0af60fb218ece9ca40ce19b"
+      ],
+      "cached": false,
+      "cost_usd": 0.005613,
+      "at": "2026-12-06T22:05:07.728693+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "Corpus Christi Church Saturday - 4pm [Vigil]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "Corpus Christi Church Saturday - 4pm [Vigil]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "Corpus Christi Church Saturday - 4pm [Vigil]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 4pm [Vigil]”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "Corpus Christi Church ... Sunday - 10am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "Corpus Christi Church ... Sunday - 10am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "Corpus Christi Church ... Sunday - 10am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 10am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "Corpus Christi Church ... Sunday-12:30pm [Español]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "Corpus Christi Church ... Sunday-12:30pm [Español]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "Corpus Christi Church ... Sunday-12:30pm [Español]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday-12:30pm [Español]”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-salem",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "St. Mary's Church Sunday - 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "St. Mary's Church Sunday - 8am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "St. Mary's Church Sunday - 8am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 4,
+          "said": "11/30-8:30AM ... 12/5-8:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday - 8:30am-CC Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list each day at 8:30. The CC Chapel is at Corpus Christi (the website lists the chapel's Adoration under Corpus Christi Church; lost-and-found is in the chapel vestibule).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 4,
+          "said": "11/30-8:30AM ... 12/5-8:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday - 8:30am-CC Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list each day at 8:30. The CC Chapel is at Corpus Christi (the website lists the chapel's Adoration under Corpus Christi Church; lost-and-found is in the chapel vestibule).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 4,
+          "said": "11/30-8:30AM ... 12/5-8:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday - 8:30am-CC Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list each day at 8:30. The CC Chapel is at Corpus Christi (the website lists the chapel's Adoration under Corpus Christi Church; lost-and-found is in the chapel vestibule).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 4,
+          "said": "11/30-8:30AM ... 12/5-8:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday - 8:30am-CC Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list each day at 8:30. The CC Chapel is at Corpus Christi (the website lists the chapel's Adoration under Corpus Christi Church; lost-and-found is in the chapel vestibule).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 4,
+          "said": "11/30-8:30AM ... 12/5-8:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday - 8:30am-CC Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list each day at 8:30. The CC Chapel is at Corpus Christi (the website lists the chapel's Adoration under Corpus Christi Church; lost-and-found is in the chapel vestibule).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 4,
+          "said": "11/30-8:30AM ... 12/5-8:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday - 8:30am-CC Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list each day at 8:30. The CC Chapel is at Corpus Christi (the website lists the chapel's Adoration under Corpus Christi Church; lost-and-found is in the chapel vestibule).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "Wednesday - 7pm [Español]-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "Wednesday - 7pm [Español]-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "Wednesday - 7pm [Español]-CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 4,
+          "said": "12/2-7:00PM (español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday - 7pm [Español]-CC Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "First Friday - 7pm - CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "First Friday - 7pm - CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "First Friday - 7pm - CC Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 4,
+          "said": "12/4-7:00PM- Intentions of ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday - 7pm - CC Chapel”"
+        }
+      ],
+      "rationale": "R1, R11: named First Friday Mass in all three schedule boxes; the newest week holds Friday Dec 4, a first Friday, and its intentions list 12/4 7:00PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church Wednesday - 6pm [Español]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church Wednesday - 6pm [Español]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church Wednesday - 6pm [Español]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday - 6pm [Español]”"
+        }
+      ],
+      "rationale": "R1: printed in the confession box of all three bulletins; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Thursday - 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Thursday - 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Thursday - 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 5,
+          "said": "Sacrament of Reconciliation: On Thursdays at 7PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 6,
+          "said": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour Confession Available"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 6,
+          "said": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour Confession Available"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 6,
+          "said": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour Confession Available"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintgabrielarchangel.org/",
+          "said": "Confession is available from 7pm to 8pm in the Chapel."
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday - 7pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: Thursday 7pm confession in all three schedule boxes; the p6 flyer offers it during the 7:00-8:00 Holy Hour, so it takes the Holy Hour's times. The website agrees (7pm to 8pm in the Chapel).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... First Friday - 7:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... First Friday - 7:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... First Friday - 7:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 5,
+          "said": "First Friday at 7:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday - 7:30pm”"
+        }
+      ],
+      "rationale": "R1, R11: named First Friday confession in all three bulletins; the newest week holds a first Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Saturday - 9am & 3:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Saturday - 9am & 3:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Saturday - 9am & 3:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 5,
+          "said": "Saturdays at 9AM and 3:15PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 9am & 3:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in all three bulletins; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Saturday - 9am & 3:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Saturday - 9am & 3:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Saturday - 9am & 3:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 5,
+          "said": "Saturdays at 9AM and 3:15PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 9am & 3:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in all three bulletins; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Sunday - 12pm [Español]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Sunday - 12pm [Español]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "CONFESSIONS Corpus Christi Church ... Sunday - 12pm [Español]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 12pm [Español]”"
+        }
+      ],
+      "rationale": "R1: printed in the confession box of all three bulletins; no end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "St. Mary'sChurch Sunday - 7:45am [on request]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "St. Mary'sChurch Sunday - 7:45am [on request]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "St. Mary'sChurch Sunday - 7:45am [on request]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Sunday - 7:45am [on request]”"
+        }
+      ],
+      "rationale": "R30, leaning per C5: a clock time is printed (before the 8 AM Mass) but offered on request; C5 includes confession on request when it has a time, as distinct from 'by appointment'.",
+      "question": "Include St. Mary's Sunday 7:45 AM confession, listed 'on request'?",
+      "options": [
+        {
+          "label": "Sundays 7:45 AM, on request",
+          "entry": {
+            "church_slug": "st-mary-salem",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "07:45",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "On request"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Corpus Christi Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "ADORATION Corpus Christi Chapel Monday - 9am to 6pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "ADORATION Corpus Christi Chapel Monday - 9am to 6pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "ADORATION Corpus Christi Chapel Monday - 9am to 6pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - 9am to 6pm”"
+        }
+      ],
+      "rationale": "R1: printed in all three bulletins. The website's older list (Monday following 8:30am Mass until 6pm) agrees; the chapel is at Corpus Christi Church per the website.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "ADORATION Corpus Christi Chapel Wednesday - 9am to 3pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "ADORATION Corpus Christi Chapel Wednesday - 9am to 3pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "ADORATION Corpus Christi Chapel Wednesday - 9am to 3pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 9,
+          "said": "ADORACION AL SANTISIMO CAPILLA CORPUS CHRISTI Miercoles - 9am a 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 9,
+          "said": "ADORACION AL SANTISIMO CAPILLA CORPUS CHRISTI Miercoles - 9am a 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 9,
+          "said": "Miersoles - 9am a 3pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.saintgabrielarchangel.org/eucharistic-adoration",
+          "said": "Wednesdays following 8:30am Mass until 7pm"
+        }
+      ],
+      "rationale": "R28: the English box (p1) gives 9am to 3pm in all three issues; the Spanish box gave 9am a 3pm on Nov 8 but 9am a 7pm on Nov 22 and 29, and the old (c2022) website page says until 7pm. Leaning 3 PM: the English box is the parish's main schedule, and the shorter period is never wrong for its first six hours, but the Spanish edit may be a real change.",
+      "question": "Wednesday Adoration in the Corpus Christi Chapel: until 3 PM or 7 PM?",
+      "options": [
+        {
+          "label": "9 AM-3 PM",
+          "entry": {
+            "church_slug": "corpus-christi-carneys-point",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "15:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Corpus Christi Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "9 AM-7 PM",
+          "entry": {
+            "church_slug": "corpus-christi-carneys-point",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Corpus Christi Chapel"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Corpus Christi Chapel; Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "ADORATION ... Thursday– 7pm - CC– Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "ADORATION ... Thursday– 7pm - CC– Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "ADORATION ... Thursday– 7pm - CC– Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 6,
+          "said": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour Confession Available"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 6,
+          "said": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour Confession Available"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 6,
+          "said": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour Confession Available"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday– 7pm - CC– Chapel”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives Thursday 7pm Adoration in the CC Chapel; the prayer group flyer (p6, all three issues) times it as the 7:00-8:00 Holy Hour, which POLICY counts as Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": "23:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Corpus Christi Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "ADORATION ... First Friday - 7:30pm to 11pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "ADORATION ... First Friday - 7:30pm to 11pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "ADORATION ... First Friday - 7:30pm to 11pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday - 7:30pm to 11pm”"
+        }
+      ],
+      "rationale": "R1, R11: named First Friday Adoration in all three bulletins; the newest week holds a first Friday. The website's older '8pm to 11pm' is superseded by the bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Corpus Christi Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 1,
+          "said": "ADORATION ... Saturday - 9am to 10am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 1,
+          "said": "ADORATION ... Saturday - 9am to 10am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1806c4a",
+          "page": 1,
+          "said": "ADORATION ... Saturday - 9am to 10am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 9am to 10am”"
+        }
+      ],
+      "rationale": "R1: printed in all three bulletins; the website agrees (Saturday 9am to 10am).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception Vigil"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 2,
+          "said": "Immaculate Conception ... Corpus Christi Church Vigil -Monday, December 7, 2026 Time: 7:00 PM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 7,
+          "said": "December 7 (Monday) 7 pm The Imm. Concepcion of BVM Vigil CC English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “December 7 7 pm The Imm. Concepcion of BVM Vigil (Holy Day of Obligation) CC English”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-salem",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 2,
+          "said": "Saint Mary's Church Time: 12:00 PM- English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 7,
+          "said": "December 8 (Tuesday) 12 pm ... SM English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “December 8 12 pm The Imm. Concepcion of BVM Feast SM English”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule, after as_of. The p2 flyer's St. Mary's box sits under the Dec 8 feast-day heading; the Nov 22 table dates it Dec 8.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 2,
+          "said": "Corpus Christi Church Feast Day- Tuesday, December 8, 2026 ... Time: 7:00 PM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 7,
+          "said": "December 8 (Tuesday) 7 pm ... CC Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “December 8 7 pm The Imm. Concepcion of BVM Feast CC Spanish”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 2,
+          "said": "Feast Day- Tuesday, December 8, 2026 Time: 8:30 AM- English"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rules 6-7: the feast is kept at the weekly Tuesday 8:30 AM Mass at Corpus Christi, already a weekly slot; not duplicated as a dated entry.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": null,
+      "status": "needs_human",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 3,
+          "said": "ADVENT PENANCE Thursday, December 10, 2026 Time: 5:30PM to 7:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 3,
+          "said": "Advent Penance Thursday, December 10, 2026 Time: 5:30PM to 7:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 9,
+          "said": "SERVICIO DE PENITENCIA DE ADVIENTO JUEVES, DICIEMBRE 10 5:30PM - 7:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Advent Penance Thursday, December 10, 2026 Time: 5:30PM to 7:30PM”"
+        }
+      ],
+      "rationale": "R30, R32: an Advent penance service usually offers confession, but the flyer names no church and does not say confession. Leaning Corpus Christi, where all the parish's weekday confessions are heard.",
+      "question": "Add the Dec 10 Advent Penance (5:30-7:30 PM) as confession, and where?",
+      "options": [
+        {
+          "label": "Corpus Christi",
+          "entry": {
+            "church_slug": "corpus-christi-carneys-point",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-10",
+            "start_time": "17:30",
+            "end_time": "19:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Penance"
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Mary's",
+          "entry": {
+            "church_slug": "st-mary-salem",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-10",
+            "start_time": "17:30",
+            "end_time": "19:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Penance"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 8,
+          "said": "Virgen de Guadalupe ... Diciembre Sábado 12 ... SANTA MISA 8:00 PM ... 369 Georgetown Rd. Carneys Point"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 8,
+          "said": "Virgen de Guadalupe ... Diciembre Sábado 12 ... SANTA MISA 8:00 PM ... 369 Georgetown Rd. Carneys Point"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 7,
+          "said": "December 12 (Saturday) TBA Our Lady of Guadalupe Feast CC Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “SANTA MISA 8:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: feast-day Mass outside the weekly schedule, after as_of. The p7 table still says TBA; the p8 flyer gives 8:00 PM at 369 Georgetown Rd, Corpus Christi's address, matching the table's CC.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-carneys-point",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe; Hora Santa & Rosario"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cec2e810",
+          "page": 8,
+          "said": "PROCESION 6:00 PM HORA SANTA & ROSARIO 7:00 PM SANTA MISA 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2f8b3b30",
+          "page": 8,
+          "said": "PROCESION 6:00 PM HORA SANTA & ROSARIO 7:00 PM SANTA MISA 8:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “HORA SANTA & ROSARIO 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY What to extract: a Holy Hour is Adoration even with other prayer; dated, at Corpus Christi (369 Georgetown Rd). No end time printed; it runs until the 8 PM Mass, so POLICY Times leaves the end null.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "4062b0aa1dd0bf1b03ee68cf2b1fe2e2",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-06T22:05:07.728693+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "cec2e8101d3b3bff0874884c2990d2417b50b247d1c1845db455d22b351b62bb",
+        "fetched_at": "2026-11-29T17:51:25Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "2f8b3b304139cf345ec41250bff8b14d3d15c63b9e0225c1111aaf48c310fce6",
+        "fetched_at": "2026-11-24T00:08:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "e1806c4a27c7bfe1d855e748d45081df89df4795e0af60fb218ece9ca40ce19b",
+        "fetched_at": "2026-11-08T15:56:07Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005613,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 4pm [Vigil]"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 4pm [Vigil]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday - 4pm [Vigil]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 10am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 10am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 10am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday-12:30pm [Español]"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday-12:30pm [Español]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday-12:30pm [Español]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-salem",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday - 8:30am-CC Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday - 7pm [Español]-CC Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday - 7pm [Español]-CC Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday - 7pm [Español]-CC Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday - 7pm - CC Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday - 7pm - CC Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday - 7pm - CC Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday - 6pm [Español]"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday - 6pm [Español]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday - 6pm [Español]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration; Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday - 7pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour Confession Available"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday - 7pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour Confession Available"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday - 7pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour Confession Available"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday - 7:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday - 7:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday - 7:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 9am & 3:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 9am & 3:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday - 9am & 3:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 9am & 3:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 9am & 3:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday - 9am & 3:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 12pm [Español]"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 12pm [Español]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 12pm [Español]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mary-salem",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "On request",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 7:45am [on request]"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 7:45am [on request]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 7:45am [on request]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - 9am to 6pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - 9am to 6pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - 9am to 6pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday - 9am to 3pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Miercoles - 9am a 7pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday - 9am to 3pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 9,
+            "quote": "Miercoles - 9am a 7pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday - 9am to 3pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday– 7pm - CC– Chapel"
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday– 7pm - CC– Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday– 7pm - CC– Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "THURSDAY EVENING 7:00 ~ 8:00 Holy Hour"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": "23:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday - 7:30pm to 11pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday - 7:30pm to 11pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday - 7:30pm to 11pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Corpus Christi Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 9am to 10am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 9am to 10am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday - 9am to 10am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "December 7 7 pm The Imm. Concepcion of BVM Vigil (Holy Day of Obligation) CC English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "December 7 7 pm The Imm. Concepcion of BVM Vigil (Holy Day of Obligation) CC English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "December 7 7 pm The Imm. Concepcion of BVM Vigil (Holy Day of Obligation) CC English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "December 8 8:30 am The Imm. Concepcion of BVM Feast (Holy Day of Obligation) CC English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "December 8 8:30 am The Imm. Concepcion of BVM Feast (Holy Day of Obligation) CC English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "December 8 8:30 am The Imm. Concepcion of BVM Feast (Holy Day of Obligation) CC English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-mary-salem",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "December 8 12 pm The Imm. Concepcion of BVM Feast SM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "December 8 12 pm The Imm. Concepcion of BVM Feast SM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "December 8 12 pm The Imm. Concepcion of BVM Feast SM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "December 8 7 pm The Imm. Concepcion of BVM Feast CC Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "December 8 7 pm The Imm. Concepcion of BVM Feast CC Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "December 8 7 pm The Imm. Concepcion of BVM Feast CC Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Our Lady of Guadalupe Feast",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "SANTA MISA 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "SANTA MISA 8:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-10",
+          "start_time": "17:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Advent Penance Thursday, December 10, 2026 Time: 5:30PM to 7:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Advent Penance Thursday, December 10, 2026 Time: 5:30PM to 7:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "corpus-christi-carneys-point",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "HORA SANTA & ROSARIO 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "HORA SANTA & ROSARIO 7:00 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "064f16f77d41f6956a38a041150dc94fcf4f267fd18d92c570fdd2ec93b710aa",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o26"
+        ],
+        "slots": [
+          "s28"
+        ],
+        "opinion_said": "mass 2026-12-08 08:30 @corpus-christi-carneys-point",
+        "seed_said": "mass 2026-12-08 08:30 @corpus-christi-carneys-point",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "cec2e810",
+              "page": 1,
+              "said": "WEEKDAY MASSES Monday - Saturday - 8:30am-CC Chapel"
+            }
+          ],
+          "why": "POLICY, Weekly or dated rules 6-7: the Dec 8 8:30 AM feast Mass (p7 table) is the weekly Tuesday 8:30 AM Mass at Corpus Christi, already a weekly slot; it is not duplicated as a dated entry.",
+          "at": "2026-12-06T22:07:18Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o14"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "confession Thu 19:00-20:00 @corpus-christi-carneys-point",
+        "seed_said": "confession Thu 19:00 @corpus-christi-carneys-point",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o21"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "adoration Wed 09:00-19:00 @corpus-christi-carneys-point",
+        "seed_said": "adoration Wed 09:00-15:00 @corpus-christi-carneys-point",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o22"
+        ],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "adoration Thu 19:00-20:00 @corpus-christi-carneys-point",
+        "seed_said": "adoration Thu 19:00 @corpus-christi-carneys-point",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o29"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-12 20:00 @corpus-christi-carneys-point",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o31"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-12-12 19:00 @corpus-christi-carneys-point",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o21"
+        ],
+        "slots": [
+          "s21"
+        ],
+        "opinion_said": "adoration Wed 09:00-19:00 @corpus-christi-carneys-point",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}
