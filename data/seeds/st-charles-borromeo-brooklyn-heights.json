@@ -1,0 +1,828 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-charles-borromeo-brooklyn-heights",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:10Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:22:51Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:52Z",
+  "summary": "One church. All three November issues print the same weekly schedule: Sunday 9 AM and 7 PM Masses, Mon/Thu 12:10 PM Mass with Confession 11:45-noon, Tue/Wed/Fri 12:10 Communion Services (excluded), and Wednesday Adoration after the service, timed 12:45-1:45 PM from the parish's Mass Schedule page (R6). No Saturday Mass; no Advent/Christmas times printed yet. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "9067883a6c7275ed0403a9d88d13481f2d40b03ac15df58aaad9f0a765f1c262",
+      "fetched_at": "2026-11-29T17:14:10Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3f70ac2937d00b312509778ef5bafa6eaa5cd8398fca278a5d8a10bf3191e135",
+      "fetched_at": "2026-11-24T00:14:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a89f80183ae944562dfe476f1e345c685792e6e2d8fde9c02d33f51de1c06db9",
+      "fetched_at": "2026-11-15T16:29:37Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "9067883a6c7275ed0403a9d88d13481f2d40b03ac15df58aaad9f0a765f1c262",
+      "bulletins": [
+        "9067883a6c7275ed0403a9d88d13481f2d40b03ac15df58aaad9f0a765f1c262",
+        "3f70ac2937d00b312509778ef5bafa6eaa5cd8398fca278a5d8a10bf3191e135",
+        "a89f80183ae944562dfe476f1e345c685792e6e2d8fde9c02d33f51de1c06db9"
+      ],
+      "cached": false,
+      "cost_usd": 0.00293,
+      "at": "2026-12-04T03:25:24.475110+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-brooklyn-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9067883a",
+          "page": 2,
+          "said": "Sunday ... 9 AM – Morning Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f70ac29",
+          "page": 2,
+          "said": "Sunday ... 9 AM – Morning Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a89f8018",
+          "page": 2,
+          "said": "Sunday ... 9 AM – Morning Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9067883a6c7275ed0403a9d88d13481f2d40b03ac15df58aaad9f0a765f1c262",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, November 29 – First Sunday of Advent; 9 AM – Morning Mass”"
+        }
+      ],
+      "rationale": "R1: the Parish Weekly Schedule of all three issues prints it each Sunday; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-brooklyn-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9067883a",
+          "page": 2,
+          "said": "Sunday ... 7 PM – Evening Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f70ac29",
+          "page": 2,
+          "said": "Sunday ... 7 PM – Evening Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a89f8018",
+          "page": 2,
+          "said": "Sunday ... 7 PM – Evening Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9067883a6c7275ed0403a9d88d13481f2d40b03ac15df58aaad9f0a765f1c262",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, November 29 – First Sunday of Advent; 7 PM – Evening Mass”"
+        }
+      ],
+      "rationale": "R1: the Parish Weekly Schedule of all three issues prints it each Sunday; the website's Mass Times agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-brooklyn-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9067883a",
+          "page": 2,
+          "said": "Monday ... 12:10 PM – Weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f70ac29",
+          "page": 2,
+          "said": "Monday ... 12:10 PM – Weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a89f8018",
+          "page": 2,
+          "said": "Monday ... 12:10 PM – Weekday Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9067883a6c7275ed0403a9d88d13481f2d40b03ac15df58aaad9f0a765f1c262",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, November 30 – St. Andrew; 12:10 PM – Weekday Mass”"
+        }
+      ],
+      "rationale": "R1, R35: printed for Monday in all three weeks' schedules; the website gives 'Monday, Thursday 12:10 PM Mass'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-brooklyn-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9067883a",
+          "page": 2,
+          "said": "Thursday ... 12:10 PM – Weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a89f8018",
+          "page": 2,
+          "said": "Thursday ... 12:10 PM – Weekday Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f70ac29",
+          "page": 2,
+          "said": "Thursday, November 26 – Thanskgiving 9 AM – Thanksgiving Day Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "9067883a6c7275ed0403a9d88d13481f2d40b03ac15df58aaad9f0a765f1c262",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, December 3 – St. Francis Xavier; 12:10 PM – Weekday Mass”"
+        }
+      ],
+      "rationale": "R1, R35: printed for Thursday Dec 3 and Nov 19; Thanksgiving week had a 9 AM holiday Mass instead (past, R16). The website gives 'Monday, Thursday 12:10 PM Mass'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-brooklyn-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Liturgy of the Word with Holy Communion"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9067883a",
+          "page": 2,
+          "said": "12:10 PM – Liturgy of the Word with Holy Communion"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f70ac29",
+          "page": 2,
+          "said": "12:10 PM – Liturgy of the Word with Holy Communion"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a89f8018",
+          "page": 2,
+          "said": "12:10 PM – Liturgy of the Word with Holy Communion"
+        }
+      ],
+      "rationale": "R25, POLICY (What to extract): a Communion Service is not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-brooklyn-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Liturgy of the Word with Holy Communion"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9067883a",
+          "page": 2,
+          "said": "12:10 PM – Liturgy of the Word with Holy Communion"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f70ac29",
+          "page": 2,
+          "said": "12:10 PM – Liturgy of the Word with Holy Communion"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a89f8018",
+          "page": 2,
+          "said": "12:10 PM – Liturgy of the Word with Holy Communion"
+        }
+      ],
+      "rationale": "R25, POLICY (What to extract): a Communion Service is not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-brooklyn-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Liturgy of the Word with Holy Communion"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9067883a",
+          "page": 2,
+          "said": "12:10 PM – Liturgy of the Word with Holy Communion"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f70ac29",
+          "page": 2,
+          "said": "12:10 PM – Liturgy of the Word with Holy Communion"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a89f8018",
+          "page": 2,
+          "said": "12:10 PM – Liturgy of the Word with Holy Communion"
+        }
+      ],
+      "rationale": "R25, POLICY (What to extract): a Communion Service is not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-brooklyn-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9067883a",
+          "page": 2,
+          "said": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f70ac29",
+          "page": 2,
+          "said": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a89f8018",
+          "page": 2,
+          "said": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9067883a6c7275ed0403a9d88d13481f2d40b03ac15df58aaad9f0a765f1c262",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory.”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments section of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-brooklyn-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9067883a",
+          "page": 2,
+          "said": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f70ac29",
+          "page": 2,
+          "said": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a89f8018",
+          "page": 2,
+          "said": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9067883a6c7275ed0403a9d88d13481f2d40b03ac15df58aaad9f0a765f1c262",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory.”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments section of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-charles-borromeo-brooklyn-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:45",
+        "end_time": "13:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with Exposition, after the Communion Service"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9067883a",
+          "page": 2,
+          "said": "Wednesday ... 12:10 PM – Liturgy of the Word with Holy Communion followed by Eucharistic Adoration (church open until 2 PM)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f70ac29",
+          "page": 2,
+          "said": "Wednesday ... 12:10 PM – Liturgy of the Word with Holy Communion followed by Eucharistic Adoration (church open until 2 PM)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a89f8018",
+          "page": 2,
+          "said": "Wednesday ... 12:10 PM – Liturgy of the Word with Holy Communion followed by Eucharistic Adoration (church open until 2 PM)"
+        },
+        {
+          "source": "website",
+          "url": "https://www.stcharlesbklyn.org/quick-info/mass-schedule/",
+          "said": "Wednesday 12:10 PM – Liturgy of the Word with Holy Communion 12:45 PM – 1:45 PM Holy Hour with Exposition of the Blessed Sacrament",
+          "schedule_check": {
+            "checked_at": "2026-12-04T03:25:01Z",
+            "current_because": "The weekly-services page matches every other line of the three November bulletins' weekly schedule (Sun 9 AM/7 PM Masses, Mon/Thu 12:10 Mass, Tue/Wed/Fri Communion Service, Tue 6 PM Vespers, Fri 5 PM Evening Prayer).",
+            "bulletin": "9067883a",
+            "fits_because": "The newest bulletin (p2) prints Wednesday Adoration following the 12:10 Communion Service with no clock time; 12:45-1:45 PM follows that service and ends before the church closes at 2 PM."
+          }
+        }
+      ],
+      "rationale": "R6: the bulletins print Wednesday Adoration after the Communion Service without a clock time (R10 covers only Mass); the parish's current Mass Schedule page supplies 12:45-1:45 PM, which fits.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "81fd49801f1263a3984978b27c22d68a",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:25:24.475110+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "9067883a6c7275ed0403a9d88d13481f2d40b03ac15df58aaad9f0a765f1c262",
+        "fetched_at": "2026-11-29T17:14:10Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3f70ac2937d00b312509778ef5bafa6eaa5cd8398fca278a5d8a10bf3191e135",
+        "fetched_at": "2026-11-24T00:14:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "a89f80183ae944562dfe476f1e345c685792e6e2d8fde9c02d33f51de1c06db9",
+        "fetched_at": "2026-11-15T16:29:37Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00293,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-charles-borromeo-brooklyn-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 29 – First Sunday of Advent; 9 AM – Morning Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 22 – Christ the King; 9 AM – Morning Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday, November 15 – 33rd Sunday in Ordinary Time; 9 AM – Morning Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-charles-borromeo-brooklyn-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 29 – First Sunday of Advent; 7 PM – Evening Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 22 – Christ the King; 7 PM – Evening Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday, November 15 – 33rd Sunday in Ordinary Time; 7 PM – Evening Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-charles-borromeo-brooklyn-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, November 30 – St. Andrew; 12:10 PM – Weekday Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, November 23 – Pope St. Clement I; 12:10 PM – Weekday Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday, November 16 – St. Margaret of Scotland; 12:10 PM – Weekday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-charles-borromeo-brooklyn-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, December 3 – St. Francis Xavier; 12:10 PM – Weekday Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday, November 19; 12:10 PM – Weekday Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-charles-borromeo-brooklyn-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-charles-borromeo-brooklyn-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Reconciliation: Monday and Thursday from 11:45 AM to noon or call the rectory."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "21e7a825926a2f0922a70d49acdf30e5f052d4f096b8498fbf4d46580fb51859",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s10"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Wed 12:45-13:45 @st-charles-borromeo-brooklyn-heights",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

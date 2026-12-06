@@ -1,0 +1,1679 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-robert-bellarmine-bayside-hills",
+  "status": "approved",
+  "as_of": "2026-11-29T17:26:26Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T14:28:46Z",
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:54:05Z",
+  "summary": "One church, St. Robert Bellarmine. Weekend (Sat 9 AM and 5 PM, Sun 9:15 Korean and 11 AM), Mon-Fri 9 AM Masses, Saturday Confession and second-Friday Exposition agree in all three bulletins; Christmas and New Year Masses are dated. The generic holy-day vigil line (7:30 PM the night before) is left out because no read bulletin dates the Dec 8 holy day. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+      "fetched_at": "2026-11-29T17:26:26Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "84f5143255eca456139820064c763b23fceabbabd473501d3405d12e2e275fb9",
+      "fetched_at": "2026-11-24T00:14:44Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f416bd8b4429b77e4ac1851f07b46c935a9aa2197bda9eed1061bf55cc322c1d",
+      "fetched_at": "2026-11-15T16:30:57Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+      "bulletins": [
+        "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+        "84f5143255eca456139820064c763b23fceabbabd473501d3405d12e2e275fb9",
+        "f416bd8b4429b77e4ac1851f07b46c935a9aa2197bda9eed1061bf55cc322c1d"
+      ],
+      "cached": false,
+      "cost_usd": 0.002949,
+      "at": "2026-12-03T14:30:59.402260+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 9:00 AM (English) and 5:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 9:00 AM (English) and 5:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 9:00 AM (English) and 5:00 PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 9:00 AM (English) and 5:00 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list a 9:00 Saturday Mass each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 9:00 AM (English) and 5:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 9:00 AM (English) and 5:00 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 1,
+          "said": "Mass Schedule Saturday: 9:00 AM (English) and 5:00 PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 9:00 AM (English) and 5:00 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Korean"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 1,
+          "said": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 1,
+          "said": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:15 AM (Korean) and 11:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 1,
+          "said": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 1,
+          "said": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:15 AM (Korean) and 11:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:15",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Confessions Saturdays: 4:15 - 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 1,
+          "said": "Confessions Saturdays: 4:15 - 4:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 1,
+          "said": "Confessions Saturdays: 4:15 - 4:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays: 4:15 - 4:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 2,
+          "said": "Exposition and Benediction of the Blessed Sacrament second Friday of Each month 7:00 – 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 2,
+          "said": "Exposition and Benediction of the Blessed Sacrament second Friday of Each month 7:00 – 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 2,
+          "said": "Exposition and Benediction of the Blessed Sacrament second Friday of Each month 7:00 – 8:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Exposition and Benediction of the Blessed Sacrament second Friday of Each month 7:00 – 8:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in all three bulletins; POLICY records Benediction as Adoration, weeks_of_month second.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 3,
+          "said": "Christmas Eve Masses Thursday - December 24, 2026 5:00 PM Vigil Mass [English]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 7,
+          "said": "Thursday, December 24, 2026 5:00 PM Vigil Mass [English]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Thursday - December 24, 2026\n5:00 PM Vigil Mass [English]”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass after as_of; the weekly Thursday 9 AM is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass, English/Korean"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 3,
+          "said": "10:30 PM Midnight Mass Begins [English/Korean]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 9,
+          "said": "Christmas Midnight Mass starts at 10:30 pm ( 12/24/2026 Thursday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Thursday - December 24, 2026\n10:30 PM Midnight Mass Begins [English/Korean]”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass; the clock time 10:30 PM is printed (carols start at 10:00 PM).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, Korean"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 3,
+          "said": "Christmas Day Masses Friday - December 25, 2026 10:00 AM Mass [Korean]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Friday - December 25, 2026\n10:00 AM Mass [Korean]”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass. 'No Evening Mass on Christmas Day' cancels nothing in the weekly schedule; the Friday 9 AM is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 3,
+          "said": "Christmas Day Masses Friday - December 25, 2026 12:00 PM Mass [English]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Friday - December 25, 2026\n12:00 PM Mass [English]”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve, English"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 7,
+          "said": "New Year's Eve Mass Thursday, December 31, 2026 5:00 PM Vigil Mass [English]"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 8,
+          "said": "New Year's Eve Mass 5:00 PM Vigil Mass [English]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84f5143255eca456139820064c763b23fceabbabd473501d3405d12e2e275fb9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “New Year’s Eve Mass\nThursday, December 31, 2026\n5:00 PM Vigil Mass [English]”"
+        }
+      ],
+      "rationale": "R19: announced in the two older bulletins' Christmas schedule; the newest does not repeat that page and nothing contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day, Korean"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 7,
+          "said": "New Year's Day Masses Friday, January 1, 2027 10:00 AM [Korean]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84f5143255eca456139820064c763b23fceabbabd473501d3405d12e2e275fb9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “New Year’s Day Masses\nFriday, January 1, 2027\n10:00 AM [Korean]”"
+        }
+      ],
+      "rationale": "R19: announced in the older bulletins' Christmas schedule; nothing newer contradicts it. The weekly Friday 9 AM is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day, English"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84f51432",
+          "page": 7,
+          "said": "New Year's Day Masses Friday, January 1, 2027 12:00 PM [English]"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84f5143255eca456139820064c763b23fceabbabd473501d3405d12e2e275fb9",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B2 p7 “New Year’s Day Masses\nFriday, January 1, 2027\n12:00 PM [English]”"
+        }
+      ],
+      "rationale": "R19: announced in the older bulletins' Christmas schedule; nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-robert-bellarmine-bayside-hills",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 1,
+          "said": "Holy Day of Obligation Vigil Mass: 7:30 PM the night before Holy Day Masses: 9:00 AM"
+        }
+      ],
+      "rationale": "POLICY, Dates: the generic holy-day line names no date and no bulletin read names the Dec 8 holy day, so its date can't be projected; the 9:00 AM holy-day Mass coincides with the weekly Tuesday 9 AM anyway. Update mode will read a bulletin that dates it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f416bd8b",
+          "page": 2,
+          "said": "Immediately following 9:00 AM Mass: MONDAY - Our Lady of Miraculous Medal Novena TUESDAY - The Rosary WEDNESDAY - Lectio Divina FRIDAY - A Chaplet of Divine Mercy"
+        }
+      ],
+      "rationale": "R24: devotions after the weekday Mass are not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "86ae3773",
+          "page": 5,
+          "said": "Please reach out to the rectory office to request for the Anointing of the Sick."
+        }
+      ],
+      "rationale": "R24, R26: Anointing by request, no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "6ecffef7ea961f913d0edb77ec8df59c",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T14:30:59.402260+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "86ae37732750b0a35d46f81bc31bc4b1f426af57b700e0d8e670fa5934bf9b50",
+        "fetched_at": "2026-11-29T17:26:26Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "84f5143255eca456139820064c763b23fceabbabd473501d3405d12e2e275fb9",
+        "fetched_at": "2026-11-24T00:14:44Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "f416bd8b4429b77e4ac1851f07b46c935a9aa2197bda9eed1061bf55cc322c1d",
+        "fetched_at": "2026-11-15T16:30:57Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002949,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 9:00 AM (English) and 5:00 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 9:00 AM (English) and 5:00 PM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 9:00 AM (English) and 5:00 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 9:00 AM (English) and 5:00 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 9:00 AM (English) and 5:00 PM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 9:00 AM (English) and 5:00 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Korean",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:15 AM (Korean) and 11:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:15",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays: 4:15 - 4:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays: 4:15 - 4:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays: 4:15 - 4:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "second"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Exposition and Benediction of the Blessed Sacrament second Friday of Each month 7:00 – 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Exposition and Benediction of the Blessed Sacrament second Friday of Each month 7:00 – 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Exposition and Benediction of the Blessed Sacrament second Friday of Each month 7:00 – 8:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday - December 24, 2026\n5:00 PM Vigil Mass [English]"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Thursday, December 24, 2026\n5:00 PM Vigil Mass [English]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Thursday, December 24, 2026\n5:00 PM Vigil Mass [English]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English/Korean",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday - December 24, 2026\n10:30 PM Midnight Mass Begins [English/Korean]"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Thursday, December 24, 2026\n10:30 PM Midnight Mass Begins [English/Korean]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Thursday, December 24, 2026\n10:30 PM Midnight Mass Begins [English/Korean]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Korean",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday - December 25, 2026\n10:00 AM Mass [Korean]"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Friday, December 25, 2026\n10:00 AM Mass [Korean]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Friday, December 25, 2026\n10:00 AM Mass [Korean]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday - December 25, 2026\n12:00 PM Mass [English]"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "Friday, December 25, 2026\n12:00 PM Mass [English]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "Friday, December 25, 2026\n12:00 PM Mass [English]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "New Year’s Eve Mass\nThursday, December 31, 2026\n5:00 PM Vigil Mass [English]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "New Year’s Eve Mass\nThursday, December 31, 2026\n5:00 PM Vigil Mass [English]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Korean",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "New Year’s Day Masses\nFriday, January 1, 2027\n10:00 AM [Korean]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "New Year’s Day Masses\nFriday, January 1, 2027\n10:00 AM [Korean]"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-robert-bellarmine-bayside-hills",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "New Year’s Day Masses\nFriday, January 1, 2027\n12:00 PM [English]"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "New Year’s Day Masses\nFriday, January 1, 2027\n12:00 PM [English]"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "6b195a48fb4b70d5f473edcb71a5b518506696aca273e9a1666e78f4e75812ce",
+    "differences": []
+  }
+}

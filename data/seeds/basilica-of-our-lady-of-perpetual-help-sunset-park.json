@@ -1,0 +1,4222 @@
+{
+  "schema_version": 1,
+  "parish_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+  "status": "approved",
+  "as_of": "2026-11-24T00:31:52Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:51:28Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:40:13Z",
+  "summary": "One church (Lower and Upper Church, plus the Rectory Chapel at the same address). Both bulletins (Nov 15, Nov 29) print the same schedule box in English and Spanish, matching the website's Our Masses table and the Chinese page. Open: whether the Spanish-only 'Hora Santa 2 pm' under Primer Sábado is a first-Saturday Holy Hour (s30), and whether weekday Exposition starts at 9:15 (R10) or 9:20 (Chinese page's Mass end; group expo-start).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+      "fetched_at": "2026-11-24T00:31:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b07dcc7b8feaba2407c2fab74392fa59df68406f0a9edf53c4e212daa323532f",
+      "fetched_at": "2026-11-15T16:25:40Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+      "bulletins": [
+        "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+        "b07dcc7b8feaba2407c2fab74392fa59df68406f0a9edf53c4e212daa323532f"
+      ],
+      "cached": false,
+      "cost_usd": 0.005674,
+      "at": "2026-12-04T03:56:07.223690+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Saturday: (LC) 8:45 am (Chi)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Saturday: (LC) 8:45 am (Chi)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: (LC) 8:45 am (Chi)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read (English and Spanish columns) and the Chinese page.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Saturday: (LC) 8:45 am (Chi) 12:10 pm (Eng)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Saturday: (LC) 8:45 am (Chi) 12:10 pm (Eng)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “12:10 pm (Eng)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions (p5) list Sat Dec 5 12:10 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Saturday: (LC) ... 5 pm (Eng), & 7 pm (Sp)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Saturday: (LC) ... 5 pm (Eng), & 7 pm (Sp)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “5 pm (Eng), & 7 pm (Sp)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions list Sat 5:00 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Saturday: (LC) ... 5 pm (Eng), & 7 pm (Sp)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Saturday: (LC) ... 5 pm (Eng), & 7 pm (Sp)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “5 pm (Eng), & 7 pm (Sp)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions list Sat 7:00 pm (SP).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English in the Lower Church and Spanish in the Upper Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Domingo Iglesia de Abajo: 8:00 am, 10:00 am (Ingles) ... Domingo Iglesia de Arriba: (Español): 8:00 am, 10:00 am y 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Domingo Iglesia de Abajo: 8:00 am, 10:00 am (Ingles) ... Domingo Iglesia de Arriba: (Español): 8:00 am, 10:00 am y 12:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: (LC) 8 am, 10 am, 11:45 am (Chi), 2:00 pm (Viet)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the website agrees. Two simultaneous Masses in the same listed church (Lower and Upper Church) are one slot, as the file allows one per church, day and time; the note names both.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English in the Lower Church and Spanish in the Upper Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Domingo Iglesia de Abajo: 8:00 am, 10:00 am (Ingles) ... Domingo Iglesia de Arriba: (Español): 8:00 am, 10:00 am y 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Domingo Iglesia de Abajo: 8:00 am, 10:00 am (Ingles) ... Domingo Iglesia de Arriba: (Español): 8:00 am, 10:00 am y 12:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Domingo Iglesia de Abajo: 8:00 am, 10:00 am (Ingles), 11:45 (Chino), 2 pm (Vietnamita)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read. Two simultaneous Masses (Lower and Upper Church) are one slot; the note names both.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Sunday: (LC) 8 am, 10 am, 11:45 am (Chi)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Sunday: (LC) 8 am, 10 am, 11:45 am (Chi)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周天(主日弥撒) 11:45am-01:00pm(下圣堂)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: (LC) 8 am, 10 am, 11:45 am (Chi), 2:00 pm (Viet)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read and on the Chinese page.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Sunday: (LC) ... 2:00 pm (Viet)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Sunday: (LC) ... 2:00 pm (Viet)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 5,
+          "said": "2:00 PM - THÁNH LỄ TIẾNG VIỆT (tại nhà thờ dưới)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: (LC) 8 am, 10 am, 11:45 am (Chi), 2:00 pm (Viet)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read and the Vietnamese notice.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Upper Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Domingo Iglesia de Arriba: (Español): 8:00 am, 10:00 am y 12:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Domingo Iglesia de Arriba: (Español): 8:00 am, 10:00 am y 12:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Domingo Iglesia de Arriba:\n(Español): 8:00 am, 10:00 am y 12:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese in the Lower Church and English in the Rectory Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in both schedule boxes and the Chinese page; the intentions list 8:45 am each weekday. Two simultaneous Masses are one slot; the note names both. POLICY, Churches and chapels: the Rectory Chapel is at the parish address (526 59th St).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese in the Lower Church and English in the Rectory Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in both schedule boxes and the Chinese page; the intentions list 8:45 am each weekday. Two simultaneous Masses are one slot; the note names both. POLICY, Churches and chapels: the Rectory Chapel is at the parish address (526 59th St).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese in the Lower Church and English in the Rectory Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in both schedule boxes and the Chinese page; the intentions list 8:45 am each weekday. Two simultaneous Masses are one slot; the note names both. POLICY, Churches and chapels: the Rectory Chapel is at the parish address (526 59th St).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese in the Lower Church and English in the Rectory Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in both schedule boxes and the Chinese page; the intentions list 8:45 am each weekday. Two simultaneous Masses are one slot; the note names both. POLICY, Churches and chapels: the Rectory Chapel is at the parish address (526 59th St).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese in the Lower Church and English in the Rectory Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel”"
+        }
+      ],
+      "rationale": "R1: printed in both schedule boxes and the Chinese page; the intentions list 8:45 am each weekday. Two simultaneous Masses are one slot; the note names both. POLICY, Churches and chapels: the Rectory Chapel is at the parish address (526 59th St).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "12:10 pm Bilingual on Mon & Fri"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "12:10 pm Bilingual on Mon & Fri"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “12:10 pm Bilingual on Mon & Fri”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions list 12:10 pm each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "12:10 pm Bilingual on Mon & Fri"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "12:10 pm Bilingual on Mon & Fri"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “12:10 pm Bilingual on Mon & Fri”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions list 12:10 pm each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "12:10 pm ... English on Tues, Wed & Thurs"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "12:10 pm ... English on Tues, Wed & Thurs"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “English on Tues, Wed & Thurs”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions list 12:10 pm each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "12:10 pm ... English on Tues, Wed & Thurs"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "12:10 pm ... English on Tues, Wed & Thurs"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “English on Tues, Wed & Thurs”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions list 12:10 pm each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "12:10 pm ... English on Tues, Wed & Thurs"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "12:10 pm ... English on Tues, Wed & Thurs"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “English on Tues, Wed & Thurs”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions list 12:10 pm each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Tuesdays & Thursdays: 7:00 pm (Sp)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Tuesdays & Thursdays: 7:00 pm (Sp)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesdays & Thursdays: 7:00 pm (Sp)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions list Tue and Thu 7:00 pm (SP); the website places it in the Lower Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Tuesdays & Thursdays: 7:00 pm (Sp)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Tuesdays & Thursdays: 7:00 pm (Sp)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesdays & Thursdays: 7:00 pm (Sp)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions list Tue and Thu 7:00 pm (SP); the website places it in the Lower Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, with the Novena; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Wednesdays: Spanish Mass & Novena at 7:00 pm in the LC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Wednesdays: Spanish Mass & Novena at 7:00 pm in the LC"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesdays: Spanish Mass & Novena at 7:00 pm in the LC”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both bulletins read; the intentions list Wed 7:00 pm (SP).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Holy Days: 8:45 AM, 12:10 & 5 & 7 pm (Sp)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Holy Days: 8:45 AM, 12:10 & 5 & 7 pm (Sp)"
+        }
+      ],
+      "rationale": "R33 and POLICY, Dates: a generic holy-day schedule names no date, and the file can't express 'holy days'; projecting it onto Dec 8 would be a projected date. Update mode will read the holy-day notices.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the Novena; Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "RECONCILIATION: Wednesday: 12:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "RECONCILIATION: Wednesday: 12:45 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://www.olphbkny.org/reconciliation",
+          "said": "Wednesday at 12:45 pm (after the Novena)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday: 12:45 pm”"
+        }
+      ],
+      "rationale": "R1: printed in both bulletins' Sacraments box; no end time given, so none recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower Church"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Saturday: 4:00 - 4:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Saturday: 4:00 - 4:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday: 4:00 - 4:45 pm”"
+        }
+      ],
+      "rationale": "R1: printed in both bulletins' Sacraments box; the website gives the same in the Lower Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "11:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Rectory"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in both bulletins (English and Spanish). POLICY, Churches and chapels: the rectory is at the parish's own address (526 59th St).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "11:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Rectory"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in both bulletins (English and Spanish). POLICY, Churches and chapels: the rectory is at the parish's own address (526 59th St).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "11:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Rectory"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in both bulletins (English and Spanish). POLICY, Churches and chapels: the rectory is at the parish's own address (526 59th St).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:15",
+        "end_time": "11:40",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese; before the 11:45 AM Mass; Lower Church"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "告解圣事 主日弥撒前11:15-11:40(下圣堂)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 6,
+          "said": "告解圣事 主日弥撒前11:15-11:40(下圣堂)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “主日弥撒前11:15-11:40(下圣堂)”"
+        }
+      ],
+      "rationale": "R1: printed on the Chinese page of both bulletins read: confession before the Sunday Mass 11:15-11:40, Lower Church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "告解圣事 平日弥撒前后(下圣堂)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 6,
+          "said": "告解圣事 平日弥撒前后(下圣堂)"
+        }
+      ],
+      "rationale": "R26: confession 'before and after weekday Masses' gives no clock time or duration, so there is nothing to record.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "12:10",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT (LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT (LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        }
+      ],
+      "rationale": "R30: p2 says exposition runs in the LC 'after the 8:45 am Mass until the 12:10 pm Mass' with no clock time, so R10 gives 9:15. But p6 (Chinese page, both issues) prints the LC 8:45 weekday Mass as 08:45am-09:20am, which suggests exposition starts about 9:20. gpt-6-luna read 9:20. Leaning 9:15 because R10 sets the time when the exposition itself has no clock time; 9:20 is an end time printed for the Mass, not a start printed for the exposition.",
+      "question": "Weekday Exposition 'after the 8:45 am Mass': start at 9:15 (R10) or 9:20 (the Chinese page's end of the 8:45 Lower Church Mass)?",
+      "options": [
+        {
+          "label": "9:15 AM-12:10 PM (R10)",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:15",
+            "end_time": "12:10",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+          },
+          "leaning": true
+        },
+        {
+          "label": "9:20 AM-12:10 PM",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "09:20",
+            "end_time": "12:10",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:40:13Z"
+      },
+      "group": "expo-start"
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "12:10",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT (LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT (LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        }
+      ],
+      "rationale": "R30: p2 says exposition runs in the LC 'after the 8:45 am Mass until the 12:10 pm Mass' with no clock time, so R10 gives 9:15. But p6 (Chinese page, both issues) prints the LC 8:45 weekday Mass as 08:45am-09:20am, which suggests exposition starts about 9:20. gpt-6-luna read 9:20. Leaning 9:15 because R10 sets the time when the exposition itself has no clock time; 9:20 is an end time printed for the Mass, not a start printed for the exposition.",
+      "question": "Weekday Exposition 'after the 8:45 am Mass': start at 9:15 (R10) or 9:20 (the Chinese page's end of the 8:45 Lower Church Mass)?",
+      "options": [
+        {
+          "label": "9:15 AM-12:10 PM (R10)",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:15",
+            "end_time": "12:10",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+          },
+          "leaning": true
+        },
+        {
+          "label": "9:20 AM-12:10 PM",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "09:20",
+            "end_time": "12:10",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:40:13Z"
+      },
+      "group": "expo-start"
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "12:10",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT (LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT (LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        }
+      ],
+      "rationale": "R30: p2 says exposition runs in the LC 'after the 8:45 am Mass until the 12:10 pm Mass' with no clock time, so R10 gives 9:15. But p6 (Chinese page, both issues) prints the LC 8:45 weekday Mass as 08:45am-09:20am, which suggests exposition starts about 9:20. gpt-6-luna read 9:20. Leaning 9:15 because R10 sets the time when the exposition itself has no clock time; 9:20 is an end time printed for the Mass, not a start printed for the exposition.",
+      "question": "Weekday Exposition 'after the 8:45 am Mass': start at 9:15 (R10) or 9:20 (the Chinese page's end of the 8:45 Lower Church Mass)?",
+      "options": [
+        {
+          "label": "9:15 AM-12:10 PM (R10)",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:15",
+            "end_time": "12:10",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+          },
+          "leaning": true
+        },
+        {
+          "label": "9:20 AM-12:10 PM",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:20",
+            "end_time": "12:10",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:40:13Z"
+      },
+      "group": "expo-start"
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "12:10",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT (LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT (LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        }
+      ],
+      "rationale": "R30: p2 says exposition runs in the LC 'after the 8:45 am Mass until the 12:10 pm Mass' with no clock time, so R10 gives 9:15. But p6 (Chinese page, both issues) prints the LC 8:45 weekday Mass as 08:45am-09:20am, which suggests exposition starts about 9:20. gpt-6-luna read 9:20. Leaning 9:15 because R10 sets the time when the exposition itself has no clock time; 9:20 is an end time printed for the Mass, not a start printed for the exposition.",
+      "question": "Weekday Exposition 'after the 8:45 am Mass': start at 9:15 (R10) or 9:20 (the Chinese page's end of the 8:45 Lower Church Mass)?",
+      "options": [
+        {
+          "label": "9:15 AM-12:10 PM (R10)",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:15",
+            "end_time": "12:10",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+          },
+          "leaning": true
+        },
+        {
+          "label": "9:20 AM-12:10 PM",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:20",
+            "end_time": "12:10",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:40:13Z"
+      },
+      "group": "expo-start"
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "12:10",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT (LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT (LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 6,
+          "said": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+        }
+      ],
+      "rationale": "R30: p2 says exposition runs in the LC 'after the 8:45 am Mass until the 12:10 pm Mass' with no clock time, so R10 gives 9:15. But p6 (Chinese page, both issues) prints the LC 8:45 weekday Mass as 08:45am-09:20am, which suggests exposition starts about 9:20. gpt-6-luna read 9:20. Leaning 9:15 because R10 sets the time when the exposition itself has no clock time; 9:20 is an end time printed for the Mass, not a start printed for the exposition.",
+      "question": "Weekday Exposition 'after the 8:45 am Mass': start at 9:15 (R10) or 9:20 (the Chinese page's end of the 8:45 Lower Church Mass)?",
+      "options": [
+        {
+          "label": "9:15 AM-12:10 PM (R10)",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:15",
+            "end_time": "12:10",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+          },
+          "leaning": true
+        },
+        {
+          "label": "9:20 AM-12:10 PM",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:20",
+            "end_time": "12:10",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Lower Church; after the 8:45 AM Mass until the 12:10 PM Mass; not on days with a morning funeral"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:40:13Z"
+      },
+      "group": "expo-start"
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "PRIMER SABADO: El Rosario en honor a la Virgen de Fatima se reza después de la Misa de las 12:10 pm Hora Santa 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "PRIMER SABADO: El Rosario en honor a la Virgen de Fatima se reza después de la Misa de las 12:10 pm Hora Santa 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "FIRST SATURDAY: The Fatima Rosary is recited at 12:45 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 2,
+          "said": "FIRST SATURDAY: The Fatima Rosary is recited at 12:45 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “PRIMER SABADO:\nEl Rosario en honor a la Virgen de Fatima se reza después de la Misa de las 12:10 pm\nHora Santa 2 pm”"
+        }
+      ],
+      "rationale": "R30: printed clearly in the Spanish Devociones box of both bulletins as the last line of the Primer Sábado block, so it reads as a first-Saturday Holy Hour (Adoration per POLICY). The parallel English box omits it, and the place (Upper or Lower Church) and end are not given. Leaning first Saturdays.",
+      "question": "Add the 'Hora Santa 2 pm' (Spanish column, under Primer Sábado) as a first-Saturday 2:00 PM Holy Hour?",
+      "options": [
+        {
+          "label": "First Saturdays 2:00 PM",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "14:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Every Saturday 2:00 PM",
+          "entry": {
+            "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "14:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:40:13Z"
+      }
+    },
+    {
+      "id": "s37",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Perpetual Help Novena"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "OUR LADY OF PERPETUAL HELP NOVENA: Wednesday after 8:45 am and 12:10 pm Masses. Spanish Novena after 7:00 pm in the LC"
+        }
+      ],
+      "rationale": "R24: the Perpetual Help Novena is a devotion, not Mass, Confession or Adoration; the Masses it follows are recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 2,
+          "said": "FIRST SATURDAY: The Fatima Rosary is recited at 12:45 pm"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Novena, followed by Mass; Lower Church"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Novena de Nuestra Señora de Guadalupe Del 3 de Diciembre al 11 de Diciembre en la Iglesia de Abajo a las 6:00 de la tarde, seguida de la misa."
+        }
+      ],
+      "rationale": "R24 and POLICY, Times: the 6:00 PM novena is a devotion, and the Mass that follows it has no printed start time. Unlike st-matthias-ridgewood s31, no time is printed for the Mass. The intentions (p5) show no extra evening Mass Dec 3-5 beyond the regular 7 PM Spanish Masses (Thu, Sat); the Tue-Thu 7 PM Masses already cover those nights.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Novena, followed by Mass; Lower Church"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Novena de Nuestra Señora de Guadalupe Del 3 de Diciembre al 11 de Diciembre en la Iglesia de Abajo a las 6:00 de la tarde, seguida de la misa."
+        }
+      ],
+      "rationale": "R24 and POLICY, Times: the 6:00 PM novena is a devotion, and the Mass that follows it has no printed start time. Unlike st-matthias-ridgewood s31, no time is printed for the Mass. The intentions (p5) show no extra evening Mass Dec 3-5 beyond the regular 7 PM Spanish Masses (Thu, Sat); the Tue-Thu 7 PM Masses already cover those nights.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Novena, followed by Mass; Lower Church"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Novena de Nuestra Señora de Guadalupe Del 3 de Diciembre al 11 de Diciembre en la Iglesia de Abajo a las 6:00 de la tarde, seguida de la misa."
+        }
+      ],
+      "rationale": "R24 and POLICY, Times: the 6:00 PM novena is a devotion, and the Mass that follows it has no printed start time. Unlike st-matthias-ridgewood s31, no time is printed for the Mass. The intentions (p5) show no extra evening Mass Dec 3-5 beyond the regular 7 PM Spanish Masses (Thu, Sat); the Tue-Thu 7 PM Masses already cover those nights.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s42",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Novena, followed by Mass; Lower Church"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Novena de Nuestra Señora de Guadalupe Del 3 de Diciembre al 11 de Diciembre en la Iglesia de Abajo a las 6:00 de la tarde, seguida de la misa."
+        }
+      ],
+      "rationale": "R24 and POLICY, Times: the 6:00 PM novena is a devotion, and the Mass that follows it has no printed start time. Unlike st-matthias-ridgewood s31, no time is printed for the Mass. The intentions (p5) show no extra evening Mass Dec 3-5 beyond the regular 7 PM Spanish Masses (Thu, Sat); the Tue-Thu 7 PM Masses already cover those nights.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s43",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Novena, followed by Mass; Lower Church"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Novena de Nuestra Señora de Guadalupe Del 3 de Diciembre al 11 de Diciembre en la Iglesia de Abajo a las 6:00 de la tarde, seguida de la misa."
+        }
+      ],
+      "rationale": "R24 and POLICY, Times: the 6:00 PM novena is a devotion, and the Mass that follows it has no printed start time. Unlike st-matthias-ridgewood s31, no time is printed for the Mass. The intentions (p5) show no extra evening Mass Dec 3-5 beyond the regular 7 PM Spanish Masses (Thu, Sat); the Tue-Thu 7 PM Masses already cover those nights.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s44",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Novena, followed by Mass; Lower Church"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Novena de Nuestra Señora de Guadalupe Del 3 de Diciembre al 11 de Diciembre en la Iglesia de Abajo a las 6:00 de la tarde, seguida de la misa."
+        }
+      ],
+      "rationale": "R24 and POLICY, Times: the 6:00 PM novena is a devotion, and the Mass that follows it has no printed start time. Unlike st-matthias-ridgewood s31, no time is printed for the Mass. The intentions (p5) show no extra evening Mass Dec 3-5 beyond the regular 7 PM Spanish Masses (Thu, Sat); the Tue-Thu 7 PM Masses already cover those nights.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s45",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Novena, followed by Mass; Lower Church"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Novena de Nuestra Señora de Guadalupe Del 3 de Diciembre al 11 de Diciembre en la Iglesia de Abajo a las 6:00 de la tarde, seguida de la misa."
+        }
+      ],
+      "rationale": "R24 and POLICY, Times: the 6:00 PM novena is a devotion, and the Mass that follows it has no printed start time. Unlike st-matthias-ridgewood s31, no time is printed for the Mass. The intentions (p5) show no extra evening Mass Dec 3-5 beyond the regular 7 PM Spanish Masses (Thu, Sat); the Tue-Thu 7 PM Masses already cover those nights.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s46",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Novena, followed by Mass; Lower Church"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Novena de Nuestra Señora de Guadalupe Del 3 de Diciembre al 11 de Diciembre en la Iglesia de Abajo a las 6:00 de la tarde, seguida de la misa."
+        }
+      ],
+      "rationale": "R24 and POLICY, Times: the 6:00 PM novena is a devotion, and the Mass that follows it has no printed start time. Unlike st-matthias-ridgewood s31, no time is printed for the Mass. The intentions (p5) show no extra evening Mass Dec 3-5 beyond the regular 7 PM Spanish Masses (Thu, Sat); the Tue-Thu 7 PM Masses already cover those nights.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s47",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Novena, followed by Mass; Lower Church"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Novena de Nuestra Señora de Guadalupe Del 3 de Diciembre al 11 de Diciembre en la Iglesia de Abajo a las 6:00 de la tarde, seguida de la misa."
+        }
+      ],
+      "rationale": "R24 and POLICY, Times: the 6:00 PM novena is a devotion, and the Mass that follows it has no printed start time. Unlike st-matthias-ridgewood s31, no time is printed for the Mass. The intentions (p5) show no extra evening Mass Dec 3-5 beyond the regular 7 PM Spanish Masses (Thu, Sat); the Tue-Thu 7 PM Masses already cover those nights.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s48",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Terminando con la Gran Vigilia el 11 de Diciembre a las 9:00 de la noche en adelante."
+        }
+      ],
+      "rationale": "R24: a vigil of prayer; the flyer names no Mass, Confession or Adoration at 9 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s49",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe; Upper Church"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5467be90",
+          "page": 4,
+          "said": "Y les invita a la misa el 12 de Diciembre a las 7:00 de la noche Iglesia de Arriba."
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: Dec 12 is a Saturday, and the weekly Saturday 7 PM Spanish Mass is at that time in the same listed church (Upper rather than Lower Church that night). The feast is celebrated at the regular weekly Mass, so no separate dated slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s50",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day; only Mass this day; Lower Church"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 3,
+          "said": "Thursday, the 26th of this month, is THANKSGIVING DAY. There will be only ONE Mass this day – at 10 AM in the lower church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b07dcc7b8feaba2407c2fab74392fa59df68406f0a9edf53c4e212daa323532f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Thursday, the 26th of this month, is THANKSGIVING DAY. There will be only ONE Mass this day – at 10 AM in the lower church.”"
+        }
+      ],
+      "rationale": "R19, R16: the Nov 15 bulletin announces it; Nov 26 is after as_of (Nov 24) and nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s51",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day: only one Mass, at 10 AM"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 3,
+          "said": "There will be only ONE Mass this day – at 10 AM in the lower church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b07dcc7b8feaba2407c2fab74392fa59df68406f0a9edf53c4e212daa323532f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “There will be only ONE Mass this day – at 10 AM in the lower church.”"
+        }
+      ],
+      "rationale": "R19, R16: 'only ONE Mass this day' states the regular Thursday Masses (8:45 Chinese and English, 12:10, 7 PM Spanish) do not take place on Nov 26.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s52",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day: only one Mass, at 10 AM"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 3,
+          "said": "There will be only ONE Mass this day – at 10 AM in the lower church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b07dcc7b8feaba2407c2fab74392fa59df68406f0a9edf53c4e212daa323532f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “There will be only ONE Mass this day – at 10 AM in the lower church.”"
+        }
+      ],
+      "rationale": "R19, R16: 'only ONE Mass this day' states the regular Thursday Masses (8:45 Chinese and English, 12:10, 7 PM Spanish) do not take place on Nov 26.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s53",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day: only one Mass, at 10 AM"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 3,
+          "said": "There will be only ONE Mass this day – at 10 AM in the lower church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b07dcc7b8feaba2407c2fab74392fa59df68406f0a9edf53c4e212daa323532f",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “There will be only ONE Mass this day – at 10 AM in the lower church.”"
+        }
+      ],
+      "rationale": "R19, R16: 'only ONE Mass this day' states the regular Thursday Masses (8:45 Chinese and English, 12:10, 7 PM Spanish) do not take place on Nov 26.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s54",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-28",
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Memorial Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b07dcc7b",
+          "page": 3,
+          "said": "a special memorial mass on Saturday, November 28th at 12:10 pm for Father John McGowan, C.Ss.R."
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: a memorial at the regular Saturday 12:10 Mass, which the weekly slot covers.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "a9502333a1e286110c47331fc149a7de",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T03:56:07.223690+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5467be903137ab55e7f62397b907ee76340ce147c074a3cd14929dd37ad4c5e6",
+        "fetched_at": "2026-11-24T00:31:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "b07dcc7b8feaba2407c2fab74392fa59df68406f0a9edf53c4e212daa323532f",
+        "fetched_at": "2026-11-15T16:25:40Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005674,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church; Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Rectory Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church; Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Rectory Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church; Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Rectory Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church; Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Rectory Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church; Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Rectory Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Weekdays: (LC) 8:45 am (Chi), 8:45 am (Eng) in Rectory Chapel"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 pm Bilingual on Mon & Fri"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 pm Bilingual on Mon & Fri"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 pm Bilingual on Mon & Fri"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 pm Bilingual on Mon & Fri"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "English on Tues, Wed & Thurs"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "English on Tues, Wed & Thurs"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "English on Tues, Wed & Thurs"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "English on Tues, Wed & Thurs"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "English on Tues, Wed & Thurs"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "English on Tues, Wed & Thurs"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesdays & Thursdays: 7:00 pm (Sp)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesdays & Thursdays: 7:00 pm (Sp)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesdays & Thursdays: 7:00 pm (Sp)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesdays & Thursdays: 7:00 pm (Sp)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesdays: Spanish Mass & Novena at 7:00 pm in the LC"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesdays: Spanish Mass & Novena at 7:00 pm in the LC"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church; Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: (LC) 8:45 am (Chi)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: (LC) 8:45 am (Chi)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 pm (Eng)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 pm (Eng)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "5 pm (Eng), & 7 pm (Sp)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "5 pm (Eng), & 7 pm (Sp)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "5 pm (Eng), & 7 pm (Sp)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "5 pm (Eng), & 7 pm (Sp)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: (LC) 8 am, 10 am, 11:45 am (Chi), 2:00 pm (Viet)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: (LC) 8 am, 10 am, 11:45 am (Chi), 2:00 pm (Viet)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Domingo Iglesia de Abajo: 8:00 am, 10:00 am (Ingles), 11:45 (Chino), 2 pm (Vietnamita)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Domingo Iglesia de Abajo: 8:00 am, 10:00 am (Ingles), 11:45 (Chino), 2 pm (Vietnamita)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chinese; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: (LC) 8 am, 10 am, 11:45 am (Chi), 2:00 pm (Viet)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: (LC) 8 am, 10 am, 11:45 am (Chi), 2:00 pm (Viet)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: (LC) 8 am, 10 am, 11:45 am (Chi), 2:00 pm (Viet)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: (LC) 8 am, 10 am, 11:45 am (Chi), 2:00 pm (Viet)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; upper church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Domingo Iglesia de Arriba:\n(Español): 8:00 am, 10:00 am y 12:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Domingo Iglesia de Arriba:\n(Español): 8:00 am, 10:00 am y 12:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; upper church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Domingo Iglesia de Arriba:\n(Español): 8:00 am, 10:00 am y 12:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Domingo Iglesia de Arriba:\n(Español): 8:00 am, 10:00 am y 12:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; upper church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Domingo Iglesia de Arriba:\n(Español): 8:00 am, 10:00 am y 12:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Domingo Iglesia de Arriba:\n(Español): 8:00 am, 10:00 am y 12:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday: 12:45 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday: 12:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday: 4:00 - 4:45 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday: 4:00 - 4:45 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "11:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rectory",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "11:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rectory",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "11:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Rectory",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions are available in the Rectory: Tuesday, Thursdays and Fridays 9:30 - 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:15",
+          "end_time": "11:40",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "主日弥撒前11:15-11:40(下圣堂)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "主日弥撒前11:15-11:40(下圣堂)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:20",
+          "end_time": "12:10",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "(LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:20",
+          "end_time": "12:10",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "(LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:20",
+          "end_time": "12:10",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "(LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o39",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:20",
+          "end_time": "12:10",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "(LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o40",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:20",
+          "end_time": "12:10",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+          },
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "(LC) Mondays - Fridays after the 8:45 am Mass until the 12:10 pm Mass with exception of days with morning funeral services."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "周一到周六(平日弥撒) 08:45am-09:20am(下圣堂)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o41",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "PRIMER SABADO:\nEl Rosario en honor a la Virgen de Fatima se reza después de la Misa de las 12:10 pm\nHora Santa 2 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "PRIMER SABADO:\nEl Rosario en honor a la Virgen de Fatima se reza después de la Misa de las 12:10 pm\nHora Santa 2 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o42",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving; lower church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Thursday, the 26th of this month, is THANKSGIVING DAY. There will be only ONE Mass this day – at 10 AM in the lower church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o43",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe; Spanish; upper church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Y les invita a la misa el 12 de Diciembre a las 7:00 de la noche Iglesia de Arriba"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o44",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "There will be only ONE Mass this day – at 10 AM in the lower church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o45",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "There will be only ONE Mass this day – at 10 AM in the lower church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o46",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "There will be only ONE Mass this day – at 10 AM in the lower church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o47",
+        "entry": {
+          "church_slug": "basilica-of-our-lady-of-perpetual-help-sunset-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "There will be only ONE Mass this day – at 10 AM in the lower church."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "f77773a5b89b5f7bfd25df80f18d0f2bff615b515d03d136d924b3e6770366e9",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o43"
+        ],
+        "slots": [
+          "s49"
+        ],
+        "opinion_said": "mass 2026-12-12 19:00 @basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "seed_said": "mass 2026-12-12 19:00 @basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "5467be90",
+              "page": 4,
+              "said": "Y les invita a la misa el 12 de Diciembre a las 7:00 de la noche Iglesia de Arriba"
+            }
+          ],
+          "why": "POLICY, Weekly or dated rule 7: Dec 12, 2026 is a Saturday; the schedule box (5467be90 p2) gives the weekly Saturday 7 pm Spanish Mass at this listed church (s4). The feast is celebrated at that regular 7 PM Mass, held upstairs that night, so the weekly slot covers it and a dated slot would duplicate it.",
+          "at": "2026-12-04T03:56:30Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "differs",
+        "fields": [
+          "start time"
+        ],
+        "opinion": [
+          "o36",
+          "o37",
+          "o38",
+          "o39",
+          "o40"
+        ],
+        "slots": [
+          "s31",
+          "s32",
+          "s33",
+          "s34",
+          "s35"
+        ],
+        "opinion_said": "adoration Mon,Tue,Wed,Thu,Fri 09:20-12:10 @basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "seed_said": "adoration Mon,Tue,Wed,Thu,Fri 09:15-12:10 @basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o36",
+          "o37",
+          "o38",
+          "o39",
+          "o40"
+        ],
+        "slots": [
+          "s31",
+          "s32",
+          "s33",
+          "s34",
+          "s35"
+        ],
+        "opinion_said": "adoration Mon,Tue,Wed,Thu,Fri 09:20-12:10 @basilica-of-our-lady-of-perpetual-help-sunset-park",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2407 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-fortunata-east-new-york",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:37Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T03:29:47Z",
+  "reviewer": "agent:seed-review@d84817cf68b5",
+  "approved_at": "2026-12-05T03:56:43Z",
+  "summary": "One church. The schedule box is identical in all three issues (Nov 1, Nov 22, Nov 29) and matches the website: weekend, daily 8 AM, Tuesday 7:30 PM prayer-group Mass, Thursday 4-7 PM Adoration, Saturday 4:30 Confession, first-Saturday 7 PM Mass, first-Friday 7:30 PM Adoration; plus a Dec 10 7 PM Cursillo Mass and the Christmas/New Year schedule. Open: whether the first-Friday 7:30 PM line is also a Mass (leaning no), and the African Community's Dec 13 9:00 AM basement Mass beside the 9:15 (leaning include).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+      "fetched_at": "2026-11-29T17:57:37Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9c02884a3d64c6e2d5e010201241b5382569640275f76d2be27931765e65558d",
+      "fetched_at": "2026-11-24T00:17:27Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "66fd0b3fa998d1635780acbdecbda973ee993f23ae8b9fc8cc57f3bd00f9a3b5",
+      "fetched_at": "2026-11-15T16:56:52Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+      "bulletins": [
+        "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+        "9c02884a3d64c6e2d5e010201241b5382569640275f76d2be27931765e65558d",
+        "66fd0b3fa998d1635780acbdecbda973ee993f23ae8b9fc8cc57f3bd00f9a3b5"
+      ],
+      "cached": false,
+      "cost_usd": 0.0092,
+      "at": "2026-12-05T03:32:17.012529+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "SATURDAY/SÁBADO 8:00 am-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "SATURDAY/SÁBADO 8:00 am-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "SATURDAY/SÁBADO 8:00 am-English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY/SÁBADO 8:00 am-English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the weekday line 'Tuesday & Saturday ... 8:00 am: English' is the same Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "SATURDAY/SÁBADO 5:30 pm-Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "SATURDAY/SÁBADO 5:30 pm-Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "SATURDAY/SÁBADO 5:30 pm-Bilingual"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:30 pm-Bilingual”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "SUNDAY/DOMINGO 9:15 am: English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "SUNDAY/DOMINGO 9:15 am: English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "SUNDAY/DOMINGO 9:15 am: English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:15 am: English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "10:45 am: Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "10:45 am: Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "10:45 am: Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:45 am: Español”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English and Igbo"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "1:00 pm: English-Igbo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "1:00 pm: English-Igbo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "1:00 pm: English-Igbo"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:00 pm: English-Igbo”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions. Thanksgiving (Nov 26) and its Friday are past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions. Thanksgiving (Nov 26) and its Friday are past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions. Thanksgiving (Nov 26) and its Friday are past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions. Thanksgiving (Nov 26) and its Friday are past.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "Tuesday & Saturday/ Martes Sabado: 8:00 am: English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "Tuesday & Saturday/ Martes Sabado: 8:00 am: English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "Tuesday & Saturday/ Martes Sabado: 8:00 am: English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday & Saturday/ Martes Sabado: 8:00 am: English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, with the prayer group; church basement"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "MARTES 7:30 PM Misa y Grupo de Oración-Sótano de la Iglesia en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "MARTES 7:30 PM Misa y Grupo de Oración-Sótano de la Iglesia en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "MARTES 7:30 PM Misa y Grupo de Oración-Sótano de la Iglesia en español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 2,
+          "said": "7:30 pm: Prayer Group Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 2,
+          "said": "7:30 pm: Prayer Group Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 2,
+          "said": "7:30 pm: Prayer Group Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MARTES 7:30 PM Misa y Grupo de Oración-Sótano de la Iglesia en español”"
+        }
+      ],
+      "rationale": "R1: in the schedule box and the intentions of all three issues; the basement is in the church (POLICY, Churches and chapels), and nothing limits who may attend (as st-josaphat-bayside s36).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "THURSDAY/JUEVES 4:00-7:00 pm: Blessed Sacrament Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "THURSDAY/JUEVES 4:00-7:00 pm: Blessed Sacrament Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "THURSDAY/JUEVES 4:00-7:00 pm: Blessed Sacrament Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 2,
+          "said": "Thursday, December 3rd ... 4:00-7:00 pm: Blessed Sacrament Adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “THURSDAY/JUEVES 4:00-7:00 pm: Blessed Sacrament Adoration/Adoración al Santísimo”"
+        }
+      ],
+      "rationale": "R1: schedule box and intentions of all three issues; the website gives the same 4-7pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday at 4:30 p.m. in the church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday at 4:30 p.m. in the church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday at 4:30 p.m. in the church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS: Saturday at 4:30 p.m. in the church.”"
+        }
+      ],
+      "rationale": "R1: schedule box of all three issues; no end printed (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Misa del Divino Niño Viajero Rey de Reyes (Ecuadorian community)"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "1st SATURDAY/ 1er SABADO 7:00 PM: Misa del Divino Niño Viajero Rey de Reyes"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "1st SATURDAY/ 1er SABADO 7:00 PM: Misa del Divino Niño Viajero Rey de Reyes"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "1st SATURDAY/ 1er SABADO 7:00 PM: Misa del Divino Niño Viajero Rey de Reyes"
+        },
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 2,
+          "said": "Saturday, December 5th ... 7:00 pm: Ecuadorian Mas, Rey de Reyes"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 2,
+          "said": "Saturday, November 7th ... 7:00 pm: Ecuadorian Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1st SATURDAY/ 1er SABADO 7:00 PM: Misa del Divino Niño Viajero Rey de Reyes”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: a named first-Saturday Mass in the box of all three issues, and in the intentions of both first Saturdays read (Nov 7, Dec 5).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "MONTHLY MASSES/ MISAS MESUAL 1st FRIDAY/1er VIERNES BLESSED SACRAMENT 8:00 am & 7:30 pm Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "MONTHLY MASSES/ MISAS MESUAL 1st FRIDAY/1er VIERNES BLESSED SACRAMENT 8:00 am & 7:30 pm Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "MONTHLY MASSES/ MISAS MESUAL 1st FRIDAY/1er VIERNES BLESSED SACRAMENT 8:00 am & 7:30 pm Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 2,
+          "said": "Friday, December 4th ... 7:30 pm: Blessed Sacrament Adoration—Adoración al Santísimo Sacramento"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 2,
+          "said": "Friday, November 6th ... 7:30 pm: Blessed Sacrament Adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1st FRIDAY/1er VIERNES BLESSED SACRAMENT 8:00 am & 7:30 pm Bilingual”"
+        }
+      ],
+      "rationale": "R1, R35: the box's first-Friday 'Blessed Sacrament' line at 7:30 pm is called Adoration in the intentions of both first Fridays read. No end printed. The box's 8:00 am is the weekly Friday Mass (the intentions show only that Mass at 8). Whether a Mass is also held at 7:30 is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 1,
+          "said": "MONTHLY MASSES/ MISAS MESUAL 1st FRIDAY/1er VIERNES BLESSED SACRAMENT 8:00 am & 7:30 pm Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 1,
+          "said": "MONTHLY MASSES/ MISAS MESUAL 1st FRIDAY/1er VIERNES BLESSED SACRAMENT 8:00 am & 7:30 pm Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 1,
+          "said": "MONTHLY MASSES/ MISAS MESUAL 1st FRIDAY/1er VIERNES BLESSED SACRAMENT 8:00 am & 7:30 pm Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 2,
+          "said": "Friday, December 4th ... 7:30 pm: Blessed Sacrament Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "66fd0b3f",
+          "page": 2,
+          "said": "Friday, November 6th ... 7:30 pm: Blessed Sacrament Adoration"
+        }
+      ],
+      "rationale": "R28/R30: the box puts the line under 'Monthly Masses' but names only 'Blessed Sacrament'. The intentions of both first Fridays read (Nov 6, Dec 4) call 7:30 pm Adoration, while they name other evening Masses ('Prayer Group Mass', 'Ecuadorian Mass', 'All Souls-Mass'). The website lists no first-Friday service. Leaning leave out: Adoration (settled) is what the intentions print.",
+      "question": "Add a first-Friday 7:30 PM Mass (box lists it under 'Monthly Masses')?",
+      "options": [
+        {
+          "label": "First Fridays 7:30 PM Mass",
+          "entry": {
+            "church_slug": "st-fortunata-east-new-york",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Bilingual"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:43Z"
+      }
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve Family Mass and Children's Pageant; bilingual"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 3,
+          "said": "Christmas Eve Thursday, December 24th 6:00 p.m. – Family Mass & Children's Christmas Pageant (Bilingual: English & Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Thursday, December 24th\n• 6:00 p.m. – Family Mass\n  & Children’s Christmas Pageant\n  (Bilingual: English & Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas schedule, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; bilingual"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 3,
+          "said": "10:00 p.m. – Christmas Eve Mass (Bilingual: English & Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “10:00 p.m. – Christmas Eve Mass\n  (Bilingual: English & Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas schedule. The 9:00 p.m. Christmas Carols are not a Mass (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas; English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 3,
+          "said": "Christmas Day Friday, December 25th 10:00 a.m. – Mass (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Friday, December 25th\n• 10:00 a.m. – Mass (English)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas schedule. No cancellation of the Friday 8 AM is printed, so none is recorded (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas; Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 3,
+          "said": "12:00 p.m. – Mass (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “12:00 p.m. – Mass (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas; Igbo"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 3,
+          "said": "1:30 p.m. – Mass (Igbo)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “1:30 p.m. – Mass (Igbo)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve; bilingual"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 3,
+          "said": "New Year's Eve Thursday, December 31st 8:00 p.m. – Mass (Bilingual: English & Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Thursday, December 31st\n• 8:00 p.m. – Mass\n  (Bilingual: English & Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day; English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 3,
+          "said": "New Year's Day Friday, January 1st 2027 10:00 a.m. – Mass (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Friday, January 1st 2027\n• 10:00 a.m. – Mass (English)”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass. No cancellation of the Friday 8 AM is printed (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day; Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 3,
+          "said": "12:00 p.m. – Mass (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “12:00 p.m. – Mass (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Day; Igbo"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 3,
+          "said": "1:30 p.m. – Mass (Igbo)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “1:30 p.m. – Mass (Igbo)”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 7,
+          "said": "Sabado, 12 de Diciembre de 2026 Comenzaremos a las 4:30 p.m. Santísimo Rosario, seguida de la Santa Misa a las 5:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 7,
+          "said": "Sabado, 12 de Diciembre de 2026 Comenzaremos a las 4:30 p.m. Santísimo Rosario, seguida de la Santa Misa a las 5:30 p.m."
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: the Guadalupe feast is celebrated at the regular Saturday 5:30 PM Mass, so only the weekly slot is kept. The 4:30 Rosary is a devotion (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Tarde de Reflexión (Cursillo); Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 3,
+          "said": "Santa Fortunata y el Cursillo de Cristiandad los invitan a una Tarde de Reflexión ... Jueves 10 de Diciembre ... Exposición del Santísimo 4:00 PM ... Santa Misa 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 3,
+          "said": "Jueves 10 de Diciembre ... Santa Misa 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Jueves 10 de Diciembre ... Santa Misa 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: a dated public invitation (image flyer) in the two newest issues; Thursday has no weekly evening Mass. Its 4:00 PM Exposition is the weekly Thursday 4-7 PM Adoration, so no extra Adoration slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-fortunata-east-new-york",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Thanksgiving Mass, African Community; church basement"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "878b2310",
+          "page": 6,
+          "said": "CHRISTMAS THANKSGIVING MASS/PARTY Date: Sunday December 13, 2026 9.00am—THANKSGIVING MASS 12.00 NOON—CHILDREN'S CHRISTMAS PARTY Venue: Church Basement Sponsored by: The African Community of St Fortunata Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9c02884a",
+          "page": 6,
+          "said": "Sunday December 13, 2026 9.00am—THANKSGIVING MASS Venue: Church Basement"
+        },
+        {
+          "source": "c1",
+          "bulletin": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+          "page": 6,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p6 “Date: Sunday December 13, 2026\n9.00am—THANKSGIVING MASS\nVenue: Church Basement”"
+        }
+      ],
+      "rationale": "R17 leans include: a dated Mass at a time the weekly schedule lacks, with no cancellation of the 9:15 printed, and nothing limits who may attend. Doubt (R30): the African community attends the 9:15 English Mass (its intentions are there), so the 9:00 in the basement may be that Mass moved for the day, not a second Mass 15 minutes earlier.",
+      "question": "Add the African Community's Christmas Thanksgiving Mass, Sun Dec 13 9:00 AM in the church basement, besides the weekly 9:15 AM?",
+      "options": [
+        {
+          "label": "Dec 13 9:00 AM (basement); keep the 9:15",
+          "entry": {
+            "church_slug": "st-fortunata-east-new-york",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-13",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Thanksgiving Mass, African Community; church basement"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (the weekly 9:15 covers it)",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:43Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "58cf2573c08a0f1717f8e8c181b066d2",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T03:32:17.012529+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "878b231020aab3f35fb88f28ebdd18b7d83b56ed075c1d73eb9005af815a2257",
+        "fetched_at": "2026-11-29T17:57:37Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "9c02884a3d64c6e2d5e010201241b5382569640275f76d2be27931765e65558d",
+        "fetched_at": "2026-11-24T00:17:27Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "66fd0b3fa998d1635780acbdecbda973ee993f23ae8b9fc8cc57f3bd00f9a3b5",
+        "fetched_at": "2026-11-15T16:56:52Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.0092,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-01",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY/SÁBADO 8:00 am-English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY/SÁBADO 8:00 am-English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY/SÁBADO 8:00 am-English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:30 pm-Bilingual"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:30 pm-Bilingual"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5:30 pm-Bilingual"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:15 am: English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:15 am: English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:15 am: English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:45 am: Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:45 am: Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:45 am: Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English-Igbo",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:00 pm: English-Igbo"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:00 pm: English-Igbo"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1:00 pm: English-Igbo"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday & Saturday/ Martes Sabado: 8:00 am: English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday & Saturday/ Martes Sabado: 8:00 am: English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday & Saturday/ Martes Sabado: 8:00 am: English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; church basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MARTES 7:30 PM Misa y Grupo de Oración-Sótano de la Iglesia en español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MARTES 7:30 PM Misa y Grupo de Oración-Sótano de la Iglesia en español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MARTES 7:30 PM Misa y Grupo de Oración-Sótano de la Iglesia en español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday,Wednesday, Thurday, & Friday: 8:00 am: Bilingual"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Misa del Divino Niño Viajero Rey de Reyes",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1st SATURDAY/ 1er SABADO 7:00 PM: Misa del Divino Niño Viajero Rey de Reyes"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1st SATURDAY/ 1er SABADO 7:00 PM: Misa del Divino Niño Viajero Rey de Reyes"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1st SATURDAY/ 1er SABADO 7:00 PM: Misa del Divino Niño Viajero Rey de Reyes"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In the church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS: Saturday at 4:30 p.m. in the church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS: Saturday at 4:30 p.m. in the church."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS: Saturday at 4:30 p.m. in the church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "THURSDAY/JUEVES 4:00-7:00 pm: Blessed Sacrament Adoration/Adoración al Santísimo"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "THURSDAY/JUEVES 4:00-7:00 pm: Blessed Sacrament Adoration/Adoración al Santísimo"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "THURSDAY/JUEVES 4:00-7:00 pm: Blessed Sacrament Adoration/Adoración al Santísimo"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1st FRIDAY/1er VIERNES BLESSED SACRAMENT 8:00 am & 7:30 pm Bilingual"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "7:30 pm: Blessed Sacrament Adoration—Adoración al Santísimo Sacramento"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1st FRIDAY/1er VIERNES BLESSED SACRAMENT 8:00 am & 7:30 pm Bilingual"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1st FRIDAY/1er VIERNES BLESSED SACRAMENT 8:00 am & 7:30 pm Bilingual"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "7:30 pm: Blessed Sacrament Adoration—Adoración al Santísimo Sacramento"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-10",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Tarde de Reflexión",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Jueves 10 de Diciembre ... Santa Misa 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-13",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Mass; church basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Date: Sunday December 13, 2026\n9.00am—THANKSGIVING MASS\nVenue: Church Basement"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Family Mass and children's Christmas pageant; bilingual English and Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday, December 24th\n• 6:00 p.m. – Family Mass\n  & Children’s Christmas Pageant\n  (Bilingual: English & Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve Mass; bilingual English and Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "10:00 p.m. – Christmas Eve Mass\n  (Bilingual: English & Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday, December 25th\n• 10:00 a.m. – Mass (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "12:00 p.m. – Mass (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "13:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Igbo",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "1:30 p.m. – Mass (Igbo)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "New Year's Eve Mass; bilingual English and Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday, December 31st\n• 8:00 p.m. – Mass\n  (Bilingual: English & Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday, January 1st 2027\n• 10:00 a.m. – Mass (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "12:00 p.m. – Mass (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-fortunata-east-new-york",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "13:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Igbo",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "1:30 p.m. – Mass (Igbo)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "23fabd295058d27ae4c212fe3b49646652eebc4a83ef4616eb1293f1a8cbdaac",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-10 19:00 @st-fortunata-east-new-york",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-13 09:00 @st-fortunata-east-new-york",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1403 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-francis-de-sales-belle-harbor",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:28Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T00:38:15Z",
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:42Z",
+  "summary": "One church. All three issues (Nov 15-29) print the same box: Mon-Sat 9 AM, Sat 4:30 PM Vigil, Sun 8, 10, 12; Saturday Confession 3:30 PM. Added the Advent Friday Adoration, Noon-4 PM on Dec 4, 11 and 18 (p4 flyer). No open questions; Reconciliation Monday Dec 21 hours are not yet posted.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+      "fetched_at": "2026-11-29T17:14:28Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7e8453c9fd44dfacf5ce1f2d96bf1626c90466431196ea318dfe8d23ff416ebd",
+      "fetched_at": "2026-11-24T00:14:16Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "030653a6065529ef68a68e4ff422357c47e05cc29d1814d741da42e016de0a88",
+      "fetched_at": "2026-11-15T16:29:55Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+      "bulletins": [
+        "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+        "7e8453c9fd44dfacf5ce1f2d96bf1626c90466431196ea318dfe8d23ff416ebd",
+        "030653a6065529ef68a68e4ff422357c47e05cc29d1814d741da42e016de0a88"
+      ],
+      "cached": false,
+      "cost_usd": 0.003116,
+      "at": "2026-12-04T00:40:43.092048+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 3,
+          "said": "Monday 9:00 AM ... Friday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 3,
+          "said": "Monday 9:00 AM ... Friday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 3,
+          "said": "Monday 9:00 AM ... Friday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 3,
+          "said": "Monday 9:00 AM ... Friday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "WEEKDAY MASS SCHEDULE Monday to Friday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 3,
+          "said": "Monday 9:00 AM ... Friday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "Saturday: 9:00 am and 4:30pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "Saturday: 9:00 am and 4:30pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "Saturday: 9:00 am and 4:30pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 3,
+          "said": "Saturday 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 9:00 am and 4:30pm (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "Saturday: 9:00 am and 4:30pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "Saturday: 9:00 am and 4:30pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "Saturday: 9:00 am and 4:30pm (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 3,
+          "said": "Saturday ... 4:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 9:00 am and 4:30pm (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 3,
+          "said": "Sunday 8:00 AM ... 10:00 AM ... 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 am; 10:00 am and 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 3,
+          "said": "Sunday 8:00 AM ... 10:00 AM ... 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 am; 10:00 am and 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "SUNDAY MASS SCHEDULE 8:00 am; 10:00 am and 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 3,
+          "said": "Sunday 8:00 AM ... 10:00 AM ... 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 am; 10:00 am and 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "CONFESSION/SACRAMENT OF PENANCE Saturdays at 3:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "CONFESSION/SACRAMENT OF PENANCE Saturdays at 3:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "CONFESSION/SACRAMENT OF PENANCE Saturdays at 3:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays at 3:30PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues read; no end time is given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "12:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Fridays in Advent"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 4,
+          "said": "EUCHARISTIC ADORATION IN ADVENT ... Fridays in Advent Noon - 4:00 PM DECEMBER 4, 11, AND 18"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Fridays in Advent Noon – 4:00 PM DECEMBER 4, 11, AND 18”"
+        }
+      ],
+      "rationale": "R1, R16: a St. Francis de Sales Parish flyer (image on p4) gives three dated Advent Fridays; the parish has one church. Dated, not weekly (POLICY, Weekly or dated rule 3); all three dates are after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "12:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Fridays in Advent"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 4,
+          "said": "EUCHARISTIC ADORATION IN ADVENT ... Fridays in Advent Noon - 4:00 PM DECEMBER 4, 11, AND 18"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Fridays in Advent Noon – 4:00 PM DECEMBER 4, 11, AND 18”"
+        }
+      ],
+      "rationale": "R1, R16: a St. Francis de Sales Parish flyer (image on p4) gives three dated Advent Fridays; the parish has one church. Dated, not weekly (POLICY, Weekly or dated rule 3); all three dates are after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-francis-de-sales-belle-harbor",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-18",
+        "start_time": "12:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Fridays in Advent"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 4,
+          "said": "EUCHARISTIC ADORATION IN ADVENT ... Fridays in Advent Noon - 4:00 PM DECEMBER 4, 11, AND 18"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Fridays in Advent Noon – 4:00 PM DECEMBER 4, 11, AND 18”"
+        }
+      ],
+      "rationale": "R1, R16: a St. Francis de Sales Parish flyer (image on p4) gives three dated Advent Fridays; the parish has one church. Dated, not weekly (POLICY, Weekly or dated rule 3); all three dates are after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "HOLY DAY SCHEDULE Holy Day at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7e8453c9",
+          "page": 1,
+          "said": "HOLY DAY SCHEDULE Holy Day at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "030653a6",
+          "page": 1,
+          "said": "HOLY DAY SCHEDULE Holy Day at 9:00am"
+        }
+      ],
+      "rationale": "POLICY, Dates: no holy day is dated; Dec 8 (a Tuesday) would coincide with the weekly 9 AM Mass anyway.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 1,
+          "said": "Seasonal Penance Services during Advent and Lent"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 4,
+          "said": "Advent Reconciliation Monday ... December 21, 2026 ... We will post the exact hours for Reconciliation at SFDS in the coming days"
+        }
+      ],
+      "rationale": "R26: no time given yet for the Advent penance service or Reconciliation Monday; update mode will read the hours when posted.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7fc5312a",
+          "page": 2,
+          "said": "The rosary is prayed every morning at 8:40AM before the 9:00AM Mass and every Monday at 7:00PM"
+        }
+      ],
+      "rationale": "R24: the Rosary is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "a2798d705a832b4ea2eafde0f3f66b50",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T00:40:43.092048+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7fc5312a349dc86950979772535ab972588fafab5aadcf622b100dfe7446d314",
+        "fetched_at": "2026-11-29T17:14:28Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "7e8453c9fd44dfacf5ce1f2d96bf1626c90466431196ea318dfe8d23ff416ebd",
+        "fetched_at": "2026-11-24T00:14:16Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "030653a6065529ef68a68e4ff422357c47e05cc29d1814d741da42e016de0a88",
+        "fetched_at": "2026-11-15T16:29:55Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003116,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 9:00 am and 4:30pm (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 9:00 am and 4:30pm (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 9:00 am and 4:30pm (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 9:00 am and 4:30pm (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 9:00 am and 4:30pm (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 9:00 am and 4:30pm (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 am; 10:00 am and 12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 am; 10:00 am and 12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 am; 10:00 am and 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 am; 10:00 am and 12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 am; 10:00 am and 12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 am; 10:00 am and 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 am; 10:00 am and 12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 am; 10:00 am and 12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 am; 10:00 am and 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays at 3:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays at 3:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays at 3:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "12:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Fridays in Advent Noon – 4:00 PM DECEMBER 4, 11, AND 18"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "12:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Fridays in Advent Noon – 4:00 PM DECEMBER 4, 11, AND 18"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-francis-de-sales-belle-harbor",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-18",
+          "start_time": "12:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Fridays in Advent Noon – 4:00 PM DECEMBER 4, 11, AND 18"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7bc6004f74e688fa0a5a715fb327eb2d89bafc589a77d20420a24bb17be6f1c2",
+    "differences": []
+  }
+}

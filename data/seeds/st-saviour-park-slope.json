@@ -1,0 +1,1049 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-saviour-park-slope",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:58Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:38:28Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:40:04Z",
+  "summary": "One church. The schedule box (Sat 5 PM; Sun 9:30, 11:30 AM; Mon-Thu 8:30 AM; first-Saturday Confession 4:00-4:30 PM) is the same in all three issues. Dec 7 7 PM vigil Mass added; the Dec 8 8:30 is the weekly Tuesday Mass. Open: the Dec 3 10:00 AM intentions line, which looks carried over from Thanksgiving.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+      "fetched_at": "2026-11-29T17:14:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5e9e0caf0f29fe6acab14629338cbb01903faa65a54f33e13eeb0877f4a2125e",
+      "fetched_at": "2026-11-24T00:14:46Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "547b9cdd359efe682bfc6e26a825ff0cd4519fe6d7135fd0de893a63fe993916",
+      "fetched_at": "2026-11-15T16:31:05Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+      "bulletins": [
+        "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+        "5e9e0caf0f29fe6acab14629338cbb01903faa65a54f33e13eeb0877f4a2125e",
+        "547b9cdd359efe682bfc6e26a825ff0cd4519fe6d7135fd0de893a63fe993916"
+      ],
+      "cached": false,
+      "cost_usd": 0.002812,
+      "at": "2026-12-04T03:40:30.909633+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 2,
+          "said": "WEEKEND MASSES 5:00 pm: Saturday Evening"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e9e0caf",
+          "page": 2,
+          "said": "WEEKEND MASSES 5:00 pm: Saturday Evening"
+        },
+        {
+          "source": "agent",
+          "bulletin": "547b9cdd",
+          "page": 2,
+          "said": "WEEKEND MASSES 5:00 pm: Saturday Evening"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “5:00 pm: Saturday Evening”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list Sat 5:00 p.m. each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 2,
+          "said": "9:30 am: Sunday Morning 11:30 am: Sunday Morning"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e9e0caf",
+          "page": 2,
+          "said": "9:30 am: Sunday Morning 11:30 am: Sunday Morning"
+        },
+        {
+          "source": "agent",
+          "bulletin": "547b9cdd",
+          "page": 2,
+          "said": "9:30 am: Sunday Morning 11:30 am: Sunday Morning"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:30 am: Sunday Morning”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 2,
+          "said": "9:30 am: Sunday Morning 11:30 am: Sunday Morning"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e9e0caf",
+          "page": 2,
+          "said": "9:30 am: Sunday Morning 11:30 am: Sunday Morning"
+        },
+        {
+          "source": "agent",
+          "bulletin": "547b9cdd",
+          "page": 2,
+          "said": "9:30 am: Sunday Morning 11:30 am: Sunday Morning"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:30 am: Sunday Morning”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e9e0caf",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "547b9cdd",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 am Monday, Tuesday, Wednesday & Thursday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; Dec 8's 8:30 a.m. holy-day Mass (latest p6) is this weekly Tuesday Mass (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e9e0caf",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "547b9cdd",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 am Monday, Tuesday, Wednesday & Thursday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; Dec 8's 8:30 a.m. holy-day Mass (latest p6) is this weekly Tuesday Mass (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e9e0caf",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "547b9cdd",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 am Monday, Tuesday, Wednesday & Thursday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; Dec 8's 8:30 a.m. holy-day Mass (latest p6) is this weekly Tuesday Mass (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e9e0caf",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "547b9cdd",
+          "page": 2,
+          "said": "WEEKDAY MASSES 8:30 am Monday, Tuesday, Wednesday & Thursday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 am Monday, Tuesday, Wednesday & Thursday”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; Dec 8's 8:30 a.m. holy-day Mass (latest p6) is this weekly Tuesday Mass (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 2,
+          "said": "Confessions First Saturday of the month in the church from 4:00-4:30 PM. By appointment for all other times."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e9e0caf",
+          "page": 2,
+          "said": "Confessions First Saturday of the month in the church from 4:00-4:30 PM. By appointment for all other times."
+        },
+        {
+          "source": "agent",
+          "bulletin": "547b9cdd",
+          "page": 2,
+          "said": "Confessions First Saturday of the month in the church from 4:00-4:30 PM. By appointment for all other times."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions First Saturday of the month in the church from 4:00-4:30 PM.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the newest week holds first Saturday Dec 5.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 2,
+          "said": "By appointment for all other times."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 6,
+          "said": "FEAST DAY MASS SCHEDULE Monday, December 7th 7:00 p.m. Tuesday, December 8th 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “FEAST DAY MASS SCHEDULE\nMonday, December 7th\n7:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule, dated on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 6,
+          "said": "Friday ... 8:30 a.m. NO MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e9e0caf",
+          "page": 6,
+          "said": "Friday ... 8:30 a.m. NO MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "547b9cdd",
+          "page": 6,
+          "said": "Friday, November 20, Weekday 8:30 a.m. NO MASS"
+        }
+      ],
+      "rationale": "R25: the intentions print a Friday 8:30 line marked NO MASS every week; the schedule box gives weekday Mass Mon-Thu only, so there is no Friday Mass and nothing to cancel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-saviour-park-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f89e37d1",
+          "page": 6,
+          "said": "Thursday, December 3, Saint Francis Xavier 10:00 a.m. Bob Duffy"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5e9e0caf",
+          "page": 6,
+          "said": "Thursday, November 26,Weekday 10:00 a.m. Joseph Campesi ... a special Mass at 10:00 a.m. ... no 8:30 a.m. Mass on Thanksgiving Day"
+        }
+      ],
+      "rationale": "R39/C1: only the intentions print it; the box gives Thursday 8:30 and nothing announces a change. The Nov 22 issue's Thanksgiving line (Thu Nov 26 10:00, announced as a special Mass replacing the 8:30) reads as carried over. Leaning per precedent blessed-sacrament-jackson-heights s38 and sacred-heart-of-jesus-glendale s21. Hard: it carries its own intention, Bob Duffy.",
+      "question": "Add a one-day 10:00 AM Mass on Thursday Dec 3 (intentions), in place of the weekly 8:30 AM?",
+      "options": [
+        {
+          "label": "Thu Dec 3 10:00 AM",
+          "entry": {
+            "church_slug": "st-saviour-park-slope",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out (keep the weekly Thu 8:30 AM)",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:40:04Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "000719abd521c7cafdb872e219cf045b",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:40:30.909633+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "f89e37d1101f786d931f69bf5945a7c1fafd1383e7fc6cc5961e668d54719935",
+        "fetched_at": "2026-11-29T17:14:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5e9e0caf0f29fe6acab14629338cbb01903faa65a54f33e13eeb0877f4a2125e",
+        "fetched_at": "2026-11-24T00:14:46Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "547b9cdd359efe682bfc6e26a825ff0cd4519fe6d7135fd0de893a63fe993916",
+        "fetched_at": "2026-11-15T16:31:05Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002812,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-saviour-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "5:00 pm: Saturday Evening"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "5:00 pm: Saturday Evening"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "5:00 pm: Saturday Evening"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-saviour-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:30 am: Sunday Morning"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:30 am: Sunday Morning"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:30 am: Sunday Morning"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-saviour-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:30 am: Sunday Morning"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:30 am: Sunday Morning"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11:30 am: Sunday Morning"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-saviour-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-saviour-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-saviour-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-saviour-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:30 am Monday, Tuesday, Wednesday & Thursday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-saviour-park-slope",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions First Saturday of the month in the church from 4:00-4:30 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions First Saturday of the month in the church from 4:00-4:30 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions First Saturday of the month in the church from 4:00-4:30 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-saviour-park-slope",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Saint Francis Xavier",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Thursday, December 3, Saint Francis Xavier\n10:00 a.m. Bob Duffy"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-saviour-park-slope",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "FEAST DAY MASS SCHEDULE\nMonday, December 7th\n7:00 p.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "3f9989c4e9dcd51cb872aafe5d0ba8c580fd44825c81906a033e3b6d422c6aa8",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o9"
+        ],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "mass 2026-12-03 10:00 @st-saviour-park-slope",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

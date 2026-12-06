@@ -1,0 +1,1498 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-family-st-thomas-aquinas-park-slope",
+  "status": "approved",
+  "as_of": "2026-11-24T00:12:54Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:32:15Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:59Z",
+  "summary": "One church (249 9th Street). Both issues (Nov 22, Nov 29) agree: Mon-Sat 12:15 PM (Friday bilingual), Sat 5:30 PM vigil, Sun 10 AM Spanish and 12 PM English; Confession Sat 4-5 PM and Tue 7:30-8:30 PM with a Holy Hour; Friday Holy Hour 1-2 PM; first-Friday Adoration 1 PM-midnight. Dated: Thanksgiving Eve Mass Nov 25 7:30 PM and Immaculate Conception Mass Dec 8 7:30 PM; the Guadalupe novena nights are left out as non-Mass devotions. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+      "fetched_at": "2026-11-24T00:12:54Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "053fa83c9bfdba1644760a77b1e1ec5aade34e5325cfe1dea2a113faf4eec147",
+      "fetched_at": "2026-11-15T16:27:07Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+      "bulletins": [
+        "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+        "053fa83c9bfdba1644760a77b1e1ec5aade34e5325cfe1dea2a113faf4eec147"
+      ],
+      "cached": false,
+      "cost_usd": 0.003299,
+      "at": "2026-12-04T03:35:04.360421+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "MASS SCHEDULE: MONDAY - SATURDAY: 12:15PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "MASS SCHEDULE: MONDAY - SATURDAY: 12:15PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "Mass intentions Nov 30-Dec 5 each at 12:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY - SATURDAY: 12:15PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each day's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "MASS SCHEDULE: MONDAY - SATURDAY: 12:15PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "MASS SCHEDULE: MONDAY - SATURDAY: 12:15PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "Mass intentions Nov 30-Dec 5 each at 12:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY - SATURDAY: 12:15PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each day's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "MASS SCHEDULE: MONDAY - SATURDAY: 12:15PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "MASS SCHEDULE: MONDAY - SATURDAY: 12:15PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "Mass intentions Nov 30-Dec 5 each at 12:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY - SATURDAY: 12:15PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each day's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "MASS SCHEDULE: MONDAY - SATURDAY: 12:15PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "MASS SCHEDULE: MONDAY - SATURDAY: 12:15PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "Mass intentions Nov 30-Dec 5 each at 12:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY - SATURDAY: 12:15PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each day's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "MASS SCHEDULE: MONDAY - SATURDAY: 12:15PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "MASS SCHEDULE: MONDAY - SATURDAY: 12:15PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "Mass intentions Nov 30-Dec 5 each at 12:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY - SATURDAY: 12:15PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each day's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "MONDAY - SATURDAY: 12:15PM; EVERY FRIDAY: BILINGUAL MASS AT 12:15PM MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "MONDAY - SATURDAY: 12:15PM; EVERY FRIDAY: BILINGUAL MASS AT 12:15PM MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY - SATURDAY: 12:15PM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of both issues; Friday's 12:15 Mass is bilingual.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "SATURDAY'S VIGIL: 5:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "SATURDAY'S VIGIL: 5:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "SATURDAY, NOVEMBER 28 5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY’S VIGIL: 5:30PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "SUNDAY: 10:00AM SPANISH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "SUNDAY: 10:00AM SPANISH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "NOVEMBER 29 10:00am Descanso Eterno"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00AM SPANISH”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "SUNDAY: 12:00PM ENGLISH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "SUNDAY: 12:00PM ENGLISH"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "NOVEMBER 29 12:00pm Eternal Rest"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00PM ENGLISH”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "CONFESSIONS: SATURDAY: 4:00PM TO 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "CONFESSIONS: SATURDAY: 4:00PM TO 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 3,
+          "said": "Saturday / Sábado 4:00PM TO 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 3,
+          "said": "Saturday / Sábado 4:00PM TO 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday / Sábado 4:00PM TO 5:00PM”"
+        }
+      ],
+      "rationale": "R1: printed on p1 and p3 of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": "20:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "TUESDAY: 7:30PM TO 8:30PM + HOLY HOUR"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "TUESDAY: 7:30PM TO 8:30PM + HOLY HOUR"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "TUESDAY, DECEMBER 1 7:30pm Holy Hour & Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday / Martes 7:30PM TO 8:30PM”"
+        }
+      ],
+      "rationale": "R1: printed on p1, p2 and p3 of both issues, with its own clock times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": "20:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 3,
+          "said": "Holy Hour - Hora Santa Tuesday - Martes 7:30pm to 8:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 3,
+          "said": "Holy Hour - Hora Santa Tuesday - Martes 7:30pm to 8:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "7:30pm Holy Hour & Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday - Martes 7:30pm to 8:30pm”"
+        }
+      ],
+      "rationale": "R1, POLICY (a Holy Hour is Adoration): printed in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "third",
+          "fourth",
+          "fifth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "EVERY FRIDAY: HOLY HOUR FROM 1PM TO 2PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "EVERY FRIDAY: HOLY HOUR FROM 1PM TO 2PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 3,
+          "said": "Friday - Viernes 1:00pm to 2:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 3,
+          "said": "Friday - Viernes 1:00pm to 2:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Friday - Viernes 1:00pm to 2:00pm”"
+        }
+      ],
+      "rationale": "R1: every Friday in both issues. On first Fridays it falls inside the 1 PM-midnight Adoration, so per R37 the longer first-Friday period stands then and this slot keeps the other Fridays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "23:59",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "FIRST FRIDAY: EUCHARISTIC ADORATION 1PM TO MIDNIGHT"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 3,
+          "said": "Every First Friday from 1:00pm to Midnight"
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "FIRST FRIDAY, DECEMBER 4 Extended Eucharistic Adoration - 1pm to midnight"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 1,
+          "said": "FIRST FRIDAY: EUCHARISTIC ADORATION 1PM TO MIDNIGHT"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Every First Friday from 1:00pm to Midnight”"
+        }
+      ],
+      "rationale": "R1: named first-Friday service in both issues; midnight written as 23:59.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Guadalupe novena"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 7,
+          "said": "FIESTA DE LA INMACULADA CONCEPCIÓN DE MARÍA MARTES 8 DIC ... Rosario: 6:30PM Misa: 7:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 7,
+          "said": "Rosario: 6:30PM Misa: 7:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “FIESTA DE LA INMACULADA CONCEPCIÓN DE MARÍA MARTES 8 DIC. Rosario: 6:30PM Misa: 7:30PM”"
+        }
+      ],
+      "rationale": "R1, POLICY rule 7: a holy-day Mass outside the weekly schedule, printed in the novena flyer of both issues. No other Dec 8 Mass time is printed; the weekly 12:15 stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Eve, English/Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 6,
+          "said": "THANKSGIVING EVE FAMILY MASS Wednesday, November 25, 2026 7:30pm English/Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "053fa83c",
+          "page": 2,
+          "said": "Thanksgiving Eve Family Mass at 7:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "053fa83c9bfdba1644760a77b1e1ec5aade34e5325cfe1dea2a113faf4eec147",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B2 p6 “THANKSGIVING EVE FAMILY MASS Wednesday, November 25, 2026 7:30pm English/Spanish”"
+        }
+      ],
+      "rationale": "R19, R16: announced in the Nov 22 issue for a date after as_of (Nov 24); the newest issue's intentions start Nov 28 and don't contradict it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe novena"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 7,
+          "said": "LA NOVENA SE REZARÁ DE 7PM A 9PM EN LA IGLESIA. INICIAMOS CON EL SANTO ROSARIO."
+        },
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 2,
+          "said": "7:00pm Novena a Nuestra Señora de Guadalupe - Día 1"
+        }
+      ],
+      "rationale": "R24: the Guadalupe novena nights Dec 3-11, 7-9 PM, are a novena with Rosary, preaching and music; neither the flyer nor the intentions name a Mass except Dec 8 (Misa 7:30PM, its own slot). Unlike st-matthias-ridgewood s31, no program names a nightly Mass, as in our-lady-of-lourdes-queens-village s36.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "91303142",
+          "page": 1,
+          "said": "CHURCH OPEN FOR PRAYER MONDAY TO FRIDAY FROM 8AM TO 3PM"
+        }
+      ],
+      "rationale": "R38, R26: the church open for prayer is not an Adoration schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "9be2901c63b81bf3e642cca5acb3721a",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T03:35:04.360421+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "91303142835ea1d10fcbbbeb63a289cace90fb3455f7a6b9d3cd1265cfeecc1d",
+        "fetched_at": "2026-11-24T00:12:54Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "053fa83c9bfdba1644760a77b1e1ec5aade34e5325cfe1dea2a113faf4eec147",
+        "fetched_at": "2026-11-15T16:27:07Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003299,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "EVERY FRIDAY: BILINGUAL MASS AT 12:15PM MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "EVERY FRIDAY: BILINGUAL MASS AT 12:15PM MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY - SATURDAY: 12:15PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY’S VIGIL: 5:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY’S VIGIL: 5:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00AM SPANISH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00AM SPANISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00PM ENGLISH"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00PM ENGLISH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday / Sábado 4:00PM TO 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday / Sábado 4:00PM TO 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": "20:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday / Martes 7:30PM TO 8:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Tuesday / Martes 7:30PM TO 8:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": "20:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday - Martes 7:30pm to 8:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Tuesday - Martes 7:30pm to 8:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "third",
+            "fourth",
+            "fifth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday - Viernes 1:00pm to 2:00pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Every First Friday from 1:00pm to Midnight"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Friday - Viernes 1:00pm to 2:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Every First Friday from 1:00pm to Midnight"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "00:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Includes Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Every First Friday from 1:00pm to Midnight"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Every First Friday from 1:00pm to Midnight"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Eve Family Mass; English/Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "THANKSGIVING EVE FAMILY MASS Wednesday, November 25, 2026 7:30pm English/Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "holy-family-st-thomas-aquinas-park-slope",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "FIESTA DE LA INMACULADA CONCEPCIÓN DE MARÍA MARTES 8 DIC. Rosario: 6:30PM Misa: 7:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "FIESTA DE LA INMACULADA CONCEPCIÓN DE MARÍA MARTES 8 DIC. Rosario: 6:30PM Misa: 7:30PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7f407adb51666c82d730c4daee6edeccc2805cc84479c75680fb60d48e9d1b06",
+    "differences": []
+  }
+}

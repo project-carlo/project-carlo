@@ -1,0 +1,1470 @@
+{
+  "schema_version": 1,
+  "parish_slug": "good-shepherd-resurrection-marine-park",
+  "status": "approved",
+  "as_of": "2026-11-24T00:12:47Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T08:46:05Z",
+  "reviewer": "agent:seed-review@d84817cf68b5",
+  "approved_at": "2026-12-05T03:56:26Z",
+  "summary": "Two churches, Good Shepherd and Resurrection, each with its own schedule box; both issues (Nov 22 and Nov 29) print identical boxes, and the intentions match them. No Adoration, holy-day or Advent services are printed; the Wednesday 7 PM item is a Bible study. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+      "fetched_at": "2026-11-24T00:12:47Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "573f46535baae097dcd5be89bbf7ae7b2c1afefffeddc93967f484db17322c3e",
+      "fetched_at": "2026-11-15T16:26:52Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+      "bulletins": [
+        "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+        "573f46535baae097dcd5be89bbf7ae7b2c1afefffeddc93967f484db17322c3e"
+      ],
+      "cached": false,
+      "cost_usd": 0.002052,
+      "at": "2026-12-04T08:48:00.806401+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-marine-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Mass Schedule at Good Shepherd Saturday Vigil - 5:15 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Mass Schedule at Good Shepherd Saturday Vigil - 5:15 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil - 5:15 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd schedule box of both issues; the intentions list 5:15 each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-marine-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Mass Schedule at Good Shepherd Sunday - 7:30 a.m. & 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Mass Schedule at Good Shepherd Sunday - 7:30 a.m. & 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 7:30 a.m. & 12:00 noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd schedule box of both issues; the intentions list 7:30 and 12:00 each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-marine-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Mass Schedule at Good Shepherd Sunday - 7:30 a.m. & 12:00 noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Mass Schedule at Good Shepherd Sunday - 7:30 a.m. & 12:00 noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 7:30 a.m. & 12:00 noon”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd schedule box of both issues; the intentions list 7:30 and 12:00 each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-marine-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass Monday through Friday - 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass Monday through Friday - 9:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 9:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd schedule box of both issues; the p2 intentions list 9:30 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-marine-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass Monday through Friday - 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass Monday through Friday - 9:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 9:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd schedule box of both issues; the p2 intentions list 9:30 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-marine-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass Monday through Friday - 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass Monday through Friday - 9:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 9:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd schedule box of both issues; the p2 intentions list 9:30 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-marine-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass Monday through Friday - 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass Monday through Friday - 9:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 9:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd schedule box of both issues; the p2 intentions list 9:30 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-marine-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass Monday through Friday - 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass Monday through Friday - 9:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 9:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd schedule box of both issues; the p2 intentions list 9:30 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-marine-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass ... Saturday - 9:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Good Shepherd Weekday Mass ... Saturday - 9:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 9:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd schedule box of both issues; the intentions list Saturday 9:00. Resurrection's box has no Saturday morning Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "good-shepherd-marine-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Confessions at Good Shepherd Saturday - 3:30 p.m. to 4:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Confessions at Good Shepherd Saturday - 3:30 p.m. to 4:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 3:30 p.m. to 4:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Good Shepherd box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-gerritsen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Saturday Vigil - 4:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Saturday Vigil - 4:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil - 4:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Resurrection schedule box of both issues; p4 also names the 4:00 Saturday Mass at Resurrection.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-gerritsen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Sunday - 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Sunday - 10:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 10:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Resurrection schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-gerritsen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Monday through Friday - 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Monday through Friday - 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Resurrection schedule box of both issues; the p2 intentions list 8:30 each weekday. The Thanksgiving Nov 26 8:30 (573f4653 p3) is this weekly slot (POLICY, Weekly or dated 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-gerritsen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Monday through Friday - 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Monday through Friday - 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Resurrection schedule box of both issues; the p2 intentions list 8:30 each weekday. The Thanksgiving Nov 26 8:30 (573f4653 p3) is this weekly slot (POLICY, Weekly or dated 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-gerritsen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Monday through Friday - 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Monday through Friday - 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Resurrection schedule box of both issues; the p2 intentions list 8:30 each weekday. The Thanksgiving Nov 26 8:30 (573f4653 p3) is this weekly slot (POLICY, Weekly or dated 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-gerritsen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Monday through Friday - 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Monday through Friday - 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Resurrection schedule box of both issues; the p2 intentions list 8:30 each weekday. The Thanksgiving Nov 26 8:30 (573f4653 p3) is this weekly slot (POLICY, Weekly or dated 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-gerritsen-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Monday through Friday - 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Mass Schedule at Resurrection Monday through Friday - 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday - 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Resurrection schedule box of both issues; the p2 intentions list 8:30 each weekday. The Thanksgiving Nov 26 8:30 (573f4653 p3) is this weekly slot (POLICY, Weekly or dated 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "resurrection-gerritsen-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c99fcc64",
+          "page": 1,
+          "said": "Confessions at Resurrection Saturday - 3:00 p.m. to 3:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "573f4653",
+          "page": 1,
+          "said": "Confessions at Resurrection Saturday - 3:00 p.m. to 3:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 3:00 p.m. to 3:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Resurrection box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "5feda3f5ede0b9d0b268f3ca78b59400",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T08:48:00.806401+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c99fcc64c723193a5d2c327973691271750c88d7571c24c3a451af2ca13dc9f9",
+        "fetched_at": "2026-11-24T00:12:47Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "573f46535baae097dcd5be89bbf7ae7b2c1afefffeddc93967f484db17322c3e",
+        "fetched_at": "2026-11-15T16:26:52Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002052,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "good-shepherd-marine-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil - 5:15 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil - 5:15 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "good-shepherd-marine-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 7:30 a.m. & 12:00 noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 7:30 a.m. & 12:00 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "good-shepherd-marine-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 7:30 a.m. & 12:00 noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 7:30 a.m. & 12:00 noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "good-shepherd-marine-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 9:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 9:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "good-shepherd-marine-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 9:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 9:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "good-shepherd-marine-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 9:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 9:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "good-shepherd-marine-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 9:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 9:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "good-shepherd-marine-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 9:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 9:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "good-shepherd-marine-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 9:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 9:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "resurrection-gerritsen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil - 4:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil - 4:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "resurrection-gerritsen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 10:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "resurrection-gerritsen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "resurrection-gerritsen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "resurrection-gerritsen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "resurrection-gerritsen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "resurrection-gerritsen-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday - 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday - 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "good-shepherd-marine-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 3:30 p.m. to 4:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 3:30 p.m. to 4:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "resurrection-gerritsen-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 3:00 p.m. to 3:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday - 3:00 p.m. to 3:30 p.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4311b1c425f050c3b650a816596e4a549fdcacfad65897f4ce5052bbeded3fb7",
+    "differences": []
+  }
+}

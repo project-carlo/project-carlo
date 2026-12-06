@@ -1,0 +1,2676 @@
+{
+  "schema_version": 1,
+  "parish_slug": "marys-nativity-st-ann-flushing",
+  "status": "approved",
+  "as_of": "2026-11-29T17:13:38Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T14:10:26Z",
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:53:55Z",
+  "summary": "Two churches, Mary's Nativity and St. Ann; the schedule box is identical in all three bulletins (Nov 15-29) and matches the website's Mass Times page. Open: the Dec 12 Guadalupe 7:30 AM Mass's church (no church printed), the Dec 5 Advent Reflection Mass (paid registered event), and whether the 2nd-Saturday Tagalog 5 PM is a separate Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+      "fetched_at": "2026-11-29T17:13:38Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "c8314101d4d4d773cc0d057bb990b7240f9e4de863ac10b395adc4cfc4c26621",
+      "fetched_at": "2026-11-24T00:13:14Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f21c44b06a43fa4479c7a20d01199eec332416461af88bc36d1ef00b1979ce88",
+      "fetched_at": "2026-11-15T16:27:44Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+      "bulletins": [
+        "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+        "c8314101d4d4d773cc0d057bb990b7240f9e4de863ac10b395adc4cfc4c26621",
+        "f21c44b06a43fa4479c7a20d01199eec332416461af88bc36d1ef00b1979ce88"
+      ],
+      "cached": false,
+      "cost_usd": 0.004669,
+      "at": "2026-12-03T14:14:15.000828+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 2,
+          "said": "9:00 - SYLVIA DAVID (Tue Dec 1, etc.)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 am - English”"
+        }
+      ],
+      "rationale": "R1: Mary's Nativity schedule box of all three bulletins; the intentions list each weekday 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 2,
+          "said": "9:00 - SYLVIA DAVID (Tue Dec 1, etc.)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 am - English”"
+        }
+      ],
+      "rationale": "R1: Mary's Nativity schedule box of all three bulletins; the intentions list each weekday 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 2,
+          "said": "9:00 - SYLVIA DAVID (Tue Dec 1, etc.)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 am - English”"
+        }
+      ],
+      "rationale": "R1: Mary's Nativity schedule box of all three bulletins; the intentions list each weekday 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 2,
+          "said": "9:00 - SYLVIA DAVID (Tue Dec 1, etc.)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 am - English”"
+        }
+      ],
+      "rationale": "R1: Mary's Nativity schedule box of all three bulletins; the intentions list each weekday 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Mary's Nativity Church MASSES Monday - Friday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 2,
+          "said": "9:00 - SYLVIA DAVID (Tue Dec 1, etc.)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 am - English”"
+        }
+      ],
+      "rationale": "R1: Mary's Nativity schedule box of all three bulletins; the intentions list each weekday 9:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "星期一 11:00 am - 中文"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "星期一 11:00 am - 中文"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "星期一 11:00 am - 中文"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 2,
+          "said": "MONDAY, NOVEMBER 30 (中文) 11:00 am - 个人意向"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “星期一 11:00 am - 中文”"
+        }
+      ],
+      "rationale": "R1: Monday (星期一) 11 AM Chinese Mass in the Mary's Nativity box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 2,
+          "said": "THURSDAY, DECEMBER 3 - St. Francis Xavier 9:00 am - MARCELLA KELLHER (中文) 11:00 am - 个人意向"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 2,
+          "said": "THURSDAY, NOVEMBER 26 (Thanksgiving) (中文) 11:00 am - 个人意向"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “THURSDAY, DECEMBER 3 - St. Francis Xavier”"
+        }
+      ],
+      "rationale": "R1, R16; POLICY Weekly or dated rule 3: a dated extra Thursday Chinese Mass in the Mary's Nativity intentions. Not weekly: the box gives Monday only and the Nov 19 intentions have no Thursday 11:00, so the two Thursday sightings (Nov 26 Thanksgiving, Dec 3) are dated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Saturday 9:00 am, 5:00 pm - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Saturday 9:00 am, 5:00 pm - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Saturday 9:00 am, 5:00 pm - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 9:00 am, 5:00 pm - English”"
+        }
+      ],
+      "rationale": "R1: Mary's Nativity box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Saturday 9:00 am, 5:00 pm - English / 5:00 pm - Tagalog (2nd Saturday of the month)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Saturday 9:00 am, 5:00 pm - English / 5:00 pm - Tagalog (2nd Saturday of the month)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Saturday 9:00 am, 5:00 pm - English / 5:00 pm - Tagalog (2nd Saturday of the month)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5 ... 5:00 pm - GOOD HEALTH for MANUEL ROMERO"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 9:00 am, 5:00 pm - English”"
+        }
+      ],
+      "rationale": "R1: a Saturday 5 PM Mass every week at Mary's Nativity (English; on 2nd Saturdays the box also names a 5 PM Tagalog Mass, asked separately). No language note since it differs on 2nd Saturdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Sunday 10:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Sunday 10:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Sunday 10:30 am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 10:30 am - English”"
+        }
+      ],
+      "rationale": "R1: Mary's Nativity box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Domingo 12:00 pm - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Domingo 12:00 pm - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Domingo 12:00 pm - Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00 pm - Español”"
+        }
+      ],
+      "rationale": "R1: Mary's Nativity box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "主日 3:00 pm - 中文"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "主日 3:00 pm - 中文"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "主日 3:00 pm - 中文"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “3:00 pm - 中文”"
+        }
+      ],
+      "rationale": "R1: Mary's Nativity box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "CONFESSIONS Saturday: 4:00 - 4:45 pm; by appointment for all other times"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "CONFESSIONS Saturday: 4:00 - 4:45 pm; by appointment for all other times"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "CONFESSIONS Saturday: 4:00 - 4:45 pm; by appointment for all other times"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS Saturday: 4:00 - 4:45 pm;”"
+        }
+      ],
+      "rationale": "R1: under Mary's Nativity Church in the box of all three bulletins; the website lists it under Mary's Nativity too.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "by appointment for all other times"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "DEVOTIONS Holy Hour with Exposition: 2nd Wednesday of every month - 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "DEVOTIONS Holy Hour with Exposition: 2nd Wednesday of every month - 9:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "DEVOTIONS Holy Hour with Exposition: 2nd Wednesday of every month - 9:30 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Hour with Exposition: 2nd Wednesday of every month - 9:30 am”"
+        }
+      ],
+      "rationale": "R1: Mary's Nativity box of all three bulletins; website 'Holy Hour w/ Exposition - MN Church' monthly 2nd Wednesday. No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8:30 am - English”"
+        }
+      ],
+      "rationale": "R1: St. Ann box of all three bulletins; the intentions list each weekday 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8:30 am - English”"
+        }
+      ],
+      "rationale": "R1: St. Ann box of all three bulletins; the intentions list each weekday 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8:30 am - English”"
+        }
+      ],
+      "rationale": "R1: St. Ann box of all three bulletins; the intentions list each weekday 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8:30 am - English”"
+        }
+      ],
+      "rationale": "R1: St. Ann box of all three bulletins; the intentions list each weekday 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "St. Ann Church MASSES Monday - Friday 8:30 am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 8:30 am - English”"
+        }
+      ],
+      "rationale": "R1: St. Ann box of all three bulletins; the intentions list each weekday 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Saturday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Saturday 8:30 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Saturday 8:30 am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:30 am - English”"
+        }
+      ],
+      "rationale": "R1: St. Ann box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "主日 7:00 am - 中文"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "主日 7:00 am - 中文"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "主日 7:00 am - 中文"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 am - 中文”"
+        }
+      ],
+      "rationale": "R1: St. Ann box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Sunday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Sunday 9:00 am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Sunday 9:00 am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 9:00 am - English”"
+        }
+      ],
+      "rationale": "R1: St. Ann box of all three bulletins and the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first",
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Urdu"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "5:00 pm - Urdu (1st & 3rd Sunday of the month)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "5:00 pm - Urdu (1st & 3rd Sunday of the month)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "5:00 pm - Urdu (1st & 3rd Sunday of the month)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:00 pm - Urdu (1st & 3rd Sunday of the month)”"
+        }
+      ],
+      "rationale": "R1: St. Ann box of all three bulletins and the website. The Dec 6 intentions list no 5 PM, but R39: a missing intention proves nothing against the standing box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ann-flushing",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Holy Hour with Exposition: 3rd Thursday of every month - 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Holy Hour with Exposition: 3rd Thursday of every month - 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Holy Hour with Exposition: 3rd Thursday of every month - 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 3,
+          "said": "HOLY HOUR WITH EXPOSITION OF THE BLESSED SACRAMENT ending with Benediction ST. ANN CHURCH November 19, 2026 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Hour with Exposition: 3rd Thursday of every month - 9:00 am”"
+        }
+      ],
+      "rationale": "R1: St. Ann box of all three bulletins; the Nov 19 notice (a 3rd Thursday) says it ends with Benediction. No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Miraculous Medal Novena and Novena to St. Ann on Monday following the 8:30 am Mass"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Día Santo de Precepto: 6:00 pm / 当守瞻礼之日: 7:30 pm - Chinese; St. Ann: Holy Day of Obligation: Vigil Mass – 6:00 pm - English"
+        }
+      ],
+      "rationale": "POLICY Dates: standing holy-day times with no date. No read bulletin names the Dec 8 holy day or dates these Masses, so nothing can be recorded; update mode will read the issue that dates them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 3,
+          "said": "OUR LADY OF GUADALUPE FEAST DAY SATURDAY, DECEMBER 12 RECITATION OF THE ROSARY - 6:30 am MASS - 7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 3,
+          "said": "OUR LADY OF GUADALUPE FEAST DAY SATURDAY, DECEMBER 12 ... MASS - 7:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 3,
+          "said": "OUR LADY OF GUADALUPE FEAST DAY SATURDAY, DECEMBER 12 ... MASS - 7:30 am"
+        }
+      ],
+      "rationale": "R32: all three bulletins print the Mass but name no church. Leaning Mary's Nativity, which holds the parish's Spanish Mass (Sun 12:00 Español) and the Spanish community's events; the website has no notice.",
+      "question": "Add the Dec 12 Our Lady of Guadalupe 7:30 AM Mass, and at which church?",
+      "options": [
+        {
+          "label": "Mary's Nativity",
+          "entry": {
+            "church_slug": "marys-nativity-flushing",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-12",
+            "start_time": "07:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe"
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Ann",
+          "entry": {
+            "church_slug": "st-ann-flushing",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-12",
+            "start_time": "07:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:53:55Z"
+      }
+    },
+    {
+      "id": "s29",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Reflection"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 3,
+          "said": "SATURDAY, DECEMBER 5 ADVENT REFLECTION - PARISH CTR (Consult Ad for times)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 3,
+          "said": "ADVENT REFLECTION 2026 ... Saturday, December 5, 2026 - Mary's Nativity Church Registration Fee: $5 (2 LLF credits) ... 10:00-11:00 am Mass followed by a light breakfast"
+        }
+      ],
+      "rationale": "R30: the Mass is part of a paid, registered formation day (LLF credits), which may limit it to registrants (POLICY, closed Masses); the bulletin doesn't say whether the public may attend. The regular Sat 9:00 Mass is still in the Dec 5 intentions. Leaning leave out.",
+      "question": "Add the Dec 5 Advent Reflection's 10:00 AM Mass at Mary's Nativity?",
+      "options": [
+        {
+          "label": "Dec 5 10:00 AM",
+          "entry": {
+            "church_slug": "marys-nativity-flushing",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Advent Reflection"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:53:55Z"
+      }
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "marys-nativity-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Tagalog"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f962f58e",
+          "page": 1,
+          "said": "Saturday 9:00 am, 5:00 pm - English / 5:00 pm - Tagalog (2nd Saturday of the month)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c8314101",
+          "page": 1,
+          "said": "Saturday 9:00 am, 5:00 pm - English / 5:00 pm - Tagalog (2nd Saturday of the month)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f21c44b0",
+          "page": 1,
+          "said": "Saturday 9:00 am, 5:00 pm - English / 5:00 pm - Tagalog (2nd Saturday of the month)"
+        },
+        {
+          "source": "website",
+          "url": "https://marynatstann.org/mass-and-sacraments-folder/mass-times",
+          "said": "Saturday 5:00pm (Tagalog second Saturday of the month)"
+        }
+      ],
+      "rationale": "R30: the box lists a 5 PM English Mass every Saturday and a 5 PM Tagalog one on 2nd Saturdays at the same church. Two Masses at one time in one church is unlikely; it most likely means the 2nd-Saturday 5 PM Mass is in Tagalog, which the weekly Sat 5 PM slot already covers. Leaning leave out (no duplicate slot).",
+      "question": "Add a separate 2nd-Saturday 5 PM Tagalog Mass at Mary's Nativity?",
+      "options": [
+        {
+          "label": "2nd Saturdays 5 PM Tagalog",
+          "entry": {
+            "church_slug": "marys-nativity-flushing",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "17:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "second"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Tagalog"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:53:55Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "be156ab90c850ae9cbfe1de38d7fe70e",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T14:14:15.000828+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "f962f58e4ad12b218269546ffc74718b3506cecb4585cbe6c93c1dcaa740505f",
+        "fetched_at": "2026-11-29T17:13:38Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "c8314101d4d4d773cc0d057bb990b7240f9e4de863ac10b395adc4cfc4c26621",
+        "fetched_at": "2026-11-24T00:13:14Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "f21c44b06a43fa4479c7a20d01199eec332416461af88bc36d1ef00b1979ce88",
+        "fetched_at": "2026-11-15T16:27:44Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004669,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "星期一 11:00 am - 中文"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "星期一 11:00 am - 中文"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "星期一 11:00 am - 中文"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 9:00 am, 5:00 pm - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 9:00 am, 5:00 pm - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 9:00 am, 5:00 pm - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 9:00 am, 5:00 pm - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 9:00 am, 5:00 pm - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 9:00 am, 5:00 pm - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Tagalog",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:00 pm - Tagalog (2nd Saturday of the month)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:00 pm - Tagalog (2nd Saturday of the month)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5:00 pm - Tagalog (2nd Saturday of the month)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 10:30 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 10:30 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 10:30 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00 pm - Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00 pm - Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:00 pm - Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "3:00 pm - 中文"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "3:00 pm - 中文"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "3:00 pm - 中文"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-ann-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-ann-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-ann-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-ann-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-ann-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday 8:30 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-ann-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:30 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:30 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:30 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-ann-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 am - 中文"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 am - 中文"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00 am - 中文"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-ann-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 9:00 am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 9:00 am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday 9:00 am - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-ann-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first",
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Urdu",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:00 pm - Urdu (1st & 3rd Sunday of the month)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:00 pm - Urdu (1st & 3rd Sunday of the month)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5:00 pm - Urdu (1st & 3rd Sunday of the month)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS Saturday: 4:00 - 4:45 pm;"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS Saturday: 4:00 - 4:45 pm;"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS Saturday: 4:00 - 4:45 pm;"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour with Exposition: 2nd Wednesday of every month - 9:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour with Exposition: 2nd Wednesday of every month - 9:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Hour with Exposition: 2nd Wednesday of every month - 9:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-ann-flushing",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour with Exposition: 3rd Thursday of every month - 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour with Exposition: 3rd Thursday of every month - 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Hour with Exposition: 3rd Thursday of every month - 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "ending with Benediction"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THURSDAY, DECEMBER 3 - St. Francis Xavier"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "(中文) 11:00 am - 个人意向"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "marys-nativity-flushing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Reflection",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday, December 5, 2026 - Mary’s Nativity Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "10:00-11:00 am    Mass followed by a light breakfast"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Saturday, December 5, 2026 - Mary’s Nativity Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "10:00-11:00 am   Mass followed by a light breakfast"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b906591834992e9d5f57d23b0d8deb7f8ff8ae14617a7f70f92e6bdba9fab8e7",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o9"
+        ],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "mass Sat 17:00 @marys-nativity-flushing second",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o26"
+        ],
+        "slots": [
+          "s29"
+        ],
+        "opinion_said": "mass 2026-12-05 10:00 @marys-nativity-flushing",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

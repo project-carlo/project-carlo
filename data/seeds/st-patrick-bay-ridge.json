@@ -1,0 +1,1939 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-patrick-bay-ridge",
+  "status": "approved",
+  "as_of": "2026-11-24T00:18:26Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T05:51:21Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:13Z",
+  "summary": "One church. Both issues read (Nov 8 and Nov 22 weeks) print the same schedule box: Sat 4:30 PM vigil, Sun 8/10/12/5, Mon-Fri 8:15 and Noon, Sat Noon, Sat 12:30 PM Penance, and Sunday Exposition after the Noon Mass to 4:30 PM Benediction. Thanksgiving week changes are recorded as dated entries. Open: whether to add Dec 7-8 Immaculate Conception Masses from the standing holy-day box.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+      "fetched_at": "2026-11-24T00:18:26Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e1526f4ecd4d8633693ada534466d82165bfae82b134640825e7cf49bce296a0",
+      "fetched_at": "2026-11-15T16:57:40Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+      "bulletins": [
+        "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+        "e1526f4ecd4d8633693ada534466d82165bfae82b134640825e7cf49bce296a0"
+      ],
+      "cached": false,
+      "cost_usd": 0.002574,
+      "at": "2026-12-04T05:53:42.818874+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "SUNDAY MASSES Saturday: 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "SUNDAY MASSES Saturday: 4:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions list a 4:30 pm vigil each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 8:15 AM and 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Nov 9-13 intentions list 8:15 am and 12 Noon each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 8:15 AM and 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Nov 9-13 intentions list 8:15 am and 12 Noon each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 8:15 AM and 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Nov 9-13 intentions list 8:15 am and 12 Noon each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 8:15 AM and 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Nov 9-13 intentions list 8:15 am and 12 Noon each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 8:15 AM and 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Nov 9-13 intentions list 8:15 am and 12 Noon each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 8:15 AM and 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Nov 9-13 intentions list 8:15 am and 12 Noon each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 8:15 AM and 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Nov 9-13 intentions list 8:15 am and 12 Noon each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 8:15 AM and 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Nov 9-13 intentions list 8:15 am and 12 Noon each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 8:15 AM and 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Nov 9-13 intentions list 8:15 am and 12 Noon each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday—Friday: 8:15 AM and 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday—Friday: 8:15 AM and 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the Nov 9-13 intentions list 8:15 am and 12 Noon each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "Saturday: 12 NOON"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "Saturday: 12 NOON"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 12 NOON”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues and in each Saturday's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "PENANCE: Saturday 12:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "PENANCE: Saturday 12:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “PENANCE: Saturday 12:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; no end time given, so none recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 12 Noon Mass; Benediction"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT Sundays following the 12 Noon Mass followed by Benediction at 4:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT Sundays following the 12 Noon Mass followed by Benediction at 4:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sundays following the 12 Noon Mass followed by Benediction at 4:30 PM”"
+        }
+      ],
+      "rationale": "R1, R10: printed in both issues; after a Sunday Mass starts one hour after it (12 Noon -> 1:00 PM), ending at the 4:30 PM Benediction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 4,
+          "said": "THANKSGIVING DAY MASS All are invited to join us for a special 9:00 am Mass on Thanksgiving Day, November 26th"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 4,
+          "said": "Thanksgiving Day Mass November 26th 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “All are invited to join us for a special 9:00 am Mass on Thanksgiving Day, November 26th”"
+        }
+      ],
+      "rationale": "R1, R16: a dated special Mass on or after as_of, printed in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 4,
+          "said": "the Rectory will be closed on Thursday, November 26th (9am only Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 3,
+          "said": "November 26th, Thursday, Thanksgiving Day 9:00 am People of the Parish (no 8:15 or Noon listed)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “In celebration of Thanksgiving the Rectory will be closed on Thursday, November 26th (9am only Mass) and Friday, November 27th (12 Noon only Mass).”"
+        }
+      ],
+      "rationale": "R1, R16: the notice says the 9am Mass is the only Mass that day, so the weekly 8:15 and Noon do not take place; the intentions agree. Dates on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 4,
+          "said": "the Rectory will be closed on Thursday, November 26th (9am only Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 3,
+          "said": "November 26th, Thursday, Thanksgiving Day 9:00 am People of the Parish (no 8:15 or Noon listed)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “In celebration of Thanksgiving the Rectory will be closed on Thursday, November 26th (9am only Mass) and Friday, November 27th (12 Noon only Mass).”"
+        }
+      ],
+      "rationale": "R1, R16: the notice says the 9am Mass is the only Mass that day, so the weekly 8:15 and Noon do not take place; the intentions agree. Dates on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-27",
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Day after Thanksgiving"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 4,
+          "said": "Friday, November 27 (12 Noon only Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 3,
+          "said": "November 27th, Friday, Weekday 12 Noon Michael Zraick (no 8:15 listed)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “In celebration of Thanksgiving the Rectory will be closed on Thursday, November 26th (9am only Mass) and Friday, November 27th (12 Noon only Mass).”"
+        }
+      ],
+      "rationale": "R1, R16: the notice says Noon is the only Mass that day, so the weekly 8:15 does not take place; the intentions agree. The Noon Mass stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "HOLY DAY MASSES 4:30 PM Vigil 8:15 AM, 12 NOON and 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "HOLY DAY MASSES 4:30 PM Vigil 8:15 AM, 12 NOON and 7:00 PM"
+        }
+      ],
+      "rationale": "R30: the box gives standing holy-day times but no dates; neither issue prints Dec 8 (they cover through Nov 29). Dec 8, 2026 is a Tuesday holy day of obligation; its 8:15 and Noon are already the weekly Tuesday Masses. Leaning per precedent our-lady-of-mount-carmel-astoria s23 (Dec 8 evening Mass from the standing holy-day box), though here no Dec 8 notice corroborates it. Update mode would read the Dec 8 schedule when printed.",
+      "question": "Add the Dec 7 4:30 PM vigil and Dec 8 7:00 PM Immaculate Conception Masses from the standing holy-day schedule?",
+      "options": [
+        {
+          "label": "Include Dec 7 4:30 PM and Dec 8 7:00 PM",
+          "entry": {
+            "church_slug": "st-patrick-bay-ridge",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "16:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Vigil of the Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:13Z"
+      },
+      "group": "holyday"
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-patrick-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "HOLY DAY MASSES 4:30 PM Vigil 8:15 AM, 12 NOON and 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "HOLY DAY MASSES 4:30 PM Vigil 8:15 AM, 12 NOON and 7:00 PM"
+        }
+      ],
+      "rationale": "R30: the box gives standing holy-day times but no dates; neither issue prints Dec 8 (they cover through Nov 29). Dec 8, 2026 is a Tuesday holy day of obligation; its 8:15 and Noon are already the weekly Tuesday Masses. Leaning per precedent our-lady-of-mount-carmel-astoria s23 (Dec 8 evening Mass from the standing holy-day box), though here no Dec 8 notice corroborates it. Update mode would read the Dec 8 schedule when printed.",
+      "question": "Add the Dec 7 4:30 PM vigil and Dec 8 7:00 PM Immaculate Conception Masses from the standing holy-day schedule?",
+      "options": [
+        {
+          "label": "Include Dec 7 4:30 PM and Dec 8 7:00 PM",
+          "entry": {
+            "church_slug": "st-patrick-bay-ridge",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:13Z"
+      },
+      "group": "holyday"
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 1,
+          "said": "Federal Holidays: 12 NOON only"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e1526f4e",
+          "page": 1,
+          "said": "Federal Holidays: 12 NOON only"
+        }
+      ],
+      "rationale": "R33: a federal-holiday pattern the file can't express; dated holiday notices (Nov 26-27) are recorded where printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e524c781",
+          "page": 2,
+          "said": "Advent Reflections with Fr. Peter WEDNESDAY EVENINGS AT 7 P.M. ArchwayRoom; ROSARY (IN CHURCH) after 8:15 and Noon Masses"
+        }
+      ],
+      "rationale": "R24: reflections and the Rosary are not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "76d7ba890f9f124e913625003294c44a",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T05:53:42.818874+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "e524c781ab1afea8b9c7f4616d3eff99771403af97f071c491cecfc3c4ec1327",
+        "fetched_at": "2026-11-24T00:18:26Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e1526f4ecd4d8633693ada534466d82165bfae82b134640825e7cf49bce296a0",
+        "fetched_at": "2026-11-15T16:57:40Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002574,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 AM, 10:00 AM, 12 NOON and 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday—Friday: 8:15 AM and 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 12 NOON"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 12 NOON"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "PENANCE: Saturday 12:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "PENANCE: Saturday 12:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 12 Noon Mass; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sundays following the 12 Noon Mass followed by Benediction at 4:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sundays following the 12 Noon Mass followed by Benediction at 4:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "All are invited to join us for a special 9:00 am Mass on Thanksgiving Day, November 26th"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Thanksgiving Day Mass November 26th 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "In celebration of Thanksgiving the Rectory will be closed on Thursday, November 26th (9am only Mass) and Friday, November 27th (12 Noon only Mass)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "In celebration of Thanksgiving the Rectory will be closed on Thursday, November 26th (9am only Mass) and Friday, November 27th (12 Noon only Mass)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-patrick-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-27",
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "In celebration of Thanksgiving the Rectory will be closed on Thursday, November 26th (9am only Mass) and Friday, November 27th (12 Noon only Mass)."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "239d7f6f455212f74262c13b0ac0a1cd699bb9cd3e302006ae885fc806301f41",
+    "differences": []
+  }
+}

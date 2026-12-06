@@ -1,0 +1,5045 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-stanislaus-kostka-greenpoint",
+  "status": "approved",
+  "as_of": "2026-11-29T17:15:06Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T03:37:39Z",
+  "reviewer": "agent:seed-review@d84817cf68b5",
+  "approved_at": "2026-12-05T03:56:47Z",
+  "summary": "One church, Polish and English. Weekend, weekday, Confession and Adoration times agree in the schedule box of both readable issues and the intentions of all three (all pages are images). Open: an 8:15 first-Friday English Mass, extra 7:30 AM intentions Masses Dec 2-5, and the children's Advent Friday 6 PM Roraty.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+      "fetched_at": "2026-11-29T17:15:06Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "411d8b295972d4ea6bef4b4cec44643205d60933237dd311497915681e07d5c7",
+      "fetched_at": "2026-11-24T00:14:53Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2444f9248282d5fc53bb5222aac8e2e3ea2a25dc3073e98269af67b4a98d61e7",
+      "fetched_at": "2026-11-15T16:31:20Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+      "bulletins": [
+        "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+        "411d8b295972d4ea6bef4b4cec44643205d60933237dd311497915681e07d5c7",
+        "2444f9248282d5fc53bb5222aac8e2e3ea2a25dc3073e98269af67b4a98d61e7"
+      ],
+      "cached": false,
+      "cost_usd": 0.006145,
+      "at": "2026-12-05T03:42:48.359951+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "SUNDAY MASSES: in English: Saturday: 5:30 PM; Sunday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "SUNDAY MASSES: in English: Saturday: 5:30 PM; Sunday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 2,
+          "said": "Saturday, November 28 ... 5:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “in English: Saturday: 5:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of the newest and Nov 22 issues; every week's intentions list Saturday 5:30pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "in Polish: Saturday: 7:00 PM; Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "in Polish: Saturday: 7:00 PM; Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 2,
+          "said": "Saturday, December 5 ... 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “in Polish: Saturday: 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read and in every week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "in Polish: Saturday: 7:00 PM; Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "in Polish: Saturday: 7:00 PM; Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; Sunday intentions list 7:30am each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "in English: Saturday: 5:30 PM; Sunday: 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "in English: Saturday: 5:30 PM; Sunday: 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “in English: Saturday: 5:30 PM; Sunday: 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; Sunday intentions list 9:00am each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish, children's Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "w j. polskim: sobota: 19:00; niedziela: 7:30, 10:30(dzieci), 12:00(suma), 20:00."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; Sunday intentions list 10:30am each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "in Polish: ... Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "in Polish: ... Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; Sunday intentions list 12:00pm PARISHIONERS each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "in Polish: ... Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "in Polish: ... Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; Sunday intentions list 8:00pm each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "special Marian Mass Roraty from Monday to Saturday at 6:30AM in Polish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues. In Advent this Mass is the Roraty (p3, p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "special Marian Mass Roraty from Monday to Saturday at 6:30AM in Polish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues. In Advent this Mass is the Roraty (p3, p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "special Marian Mass Roraty from Monday to Saturday at 6:30AM in Polish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues. In Advent this Mass is the Roraty (p3, p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "special Marian Mass Roraty from Monday to Saturday at 6:30AM in Polish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues. In Advent this Mass is the Roraty (p3, p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "special Marian Mass Roraty from Monday to Saturday at 6:30AM in Polish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues. In Advent this Mass is the Roraty (p3, p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "special Marian Mass Roraty from Monday to Saturday at 6:30AM in Polish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues. In Advent this Mass is the Roraty (p3, p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every day's intentions in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish, Novena to Our Lady of the Miraculous Medal"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "Novena Mass - Mon: 9 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "Novena Mass - Mon: 9 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Msza św. i Nowenna do Matki Bożej od Cudownego Medalika o godz. 9:00."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, November 30 - poniedziałek, 30 listopada; 9:00am ZBIOROWA”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; Monday intentions list 9:00am in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English, Novena to Our Lady of the Miraculous Medal"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM and Novena Mass on Monday: 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM and Novena Mass on Monday: 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "Mass and Novena to Our Lady of the Miraculous Medal at 7pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “and Novena Mass on Monday: 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; Monday intentions list 7:00pm in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In English: Tue-Sat: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and the intentions of all three issues (Friday is asked separately with the first-Friday 8:15 Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In English: Tue-Sat: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and the intentions of all three issues (Friday is asked separately with the first-Friday 8:15 Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In English: Tue-Sat: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and the intentions of all three issues (Friday is asked separately with the first-Friday 8:15 Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In English: Tue-Sat: 8:00 AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and the intentions of all three issues (Friday is asked separately with the first-Friday 8:15 Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Msza Św. i Nowenna do M. B. Nieust. Pomocy o 19:00 (Wednesday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every Tue-Fri in the intentions of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Msza Św. i Nowenna do M. B. Nieust. Pomocy o 19:00 (Wednesday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every Tue-Fri in the intentions of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Msza Św. i Nowenna do M. B. Nieust. Pomocy o 19:00 (Wednesday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every Tue-Fri in the intentions of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Msza Św. i Nowenna do M. B. Nieust. Pomocy o 19:00 (Wednesday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and every Tue-Fri in the intentions of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": true,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "In English: Tue-Sat: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "FIRST FRIDAY OF THE MONTH: ... After the 8:15am Mass, Exposition of the Blessed Sacrament"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 2,
+          "said": "Friday, December 4 ... 7:30am ... 8:15am † Hania Goscicki"
+        }
+      ],
+      "rationale": "R30, leaning per C4: the newest issue's standing FIRST FRIDAY OF THE MONTH paragraph (p3, also p4 Polish 'Po Mszy św. o godz. 8:15') names an 8:15 Mass, and the Dec 4 intentions give 8:15 and no 8:00. The box gives Tue-Sat 8:00. The Academy's Thanksgiving Mass was also 8:15 (411d8b29 p2/p4), so it may be a school Mass. No older issue's week holds a first Friday (R11).",
+      "question": "Does the Friday 8:00 AM English Mass skip first Fridays (when an 8:15 Mass is printed)?",
+      "options": [
+        {
+          "label": "8:00 except first Fridays",
+          "entry": {
+            "church_slug": "st-stanislaus-kostka-greenpoint",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": true,
+            "season": null,
+            "note": "English"
+          },
+          "leaning": true
+        },
+        {
+          "label": "8:00 every Friday",
+          "entry": {
+            "church_slug": "st-stanislaus-kostka-greenpoint",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "English"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:47Z"
+      }
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "FIRST FRIDAY OF THE MONTH: ... After the 8:15am Mass, Exposition of the Blessed Sacrament and Adoration until 6:50pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 2,
+          "said": "Friday, December 4 ... 8:15am † Hania Goscicki-S. & C. Cieloszczyk"
+        }
+      ],
+      "rationale": "R30, leaning per C4: decide together with the Friday 8:00 question (answer both alike). The 8:15 is printed in the standing first-Friday paragraph and in the Dec 4 intentions; the box gives only 8:00.",
+      "question": "Add a first-Friday 8:15 AM English Mass?",
+      "options": [
+        {
+          "label": "First Fridays 8:15 AM",
+          "entry": {
+            "church_slug": "st-stanislaus-kostka-greenpoint",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "English"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Dec 4 only, 8:15 AM",
+          "entry": {
+            "church_slug": "st-stanislaus-kostka-greenpoint",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "08:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "English, first Friday"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:47Z"
+      }
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 2,
+          "said": "Wednesday, December 2 ... 7:30am † Ewa Lusińska"
+        }
+      ],
+      "rationale": "C1/R39: 7:30am appears in the intentions on Dec 2-5 (and once, Fri Nov 20, in 2444f924 p2) but not in the schedule box. Dated intentions lines are dated Masses (POLICY, Weekly or dated, rule 3); the parish has three priests (p2), and the line sits between the 7:00 and 8:00 Masses, so it does not contradict the box. Leaning include, as st-athanasius-st-dominic-bensonhurst s27. Doubt: it may be a private Mass for a Gregorian series (Ewa Lusińska recurs daily).",
+      "question": "Add the extra 7:30 AM Masses listed only in the intentions for Wed Dec 2 - Sat Dec 5?",
+      "options": [
+        {
+          "label": "Include each date 7:30 AM",
+          "entry": {
+            "church_slug": "st-stanislaus-kostka-greenpoint",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-02",
+            "start_time": "07:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:47Z"
+      },
+      "group": "extra730"
+    },
+    {
+      "id": "s33",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 2,
+          "said": "Thursday, December 3 ... 7:30am † Ewa Lusińska"
+        }
+      ],
+      "rationale": "C1/R39: see the Dec 2 slot of this group.",
+      "question": "Add the extra 7:30 AM Masses listed only in the intentions for Wed Dec 2 - Sat Dec 5?",
+      "options": [
+        {
+          "label": "Include each date 7:30 AM",
+          "entry": {
+            "church_slug": "st-stanislaus-kostka-greenpoint",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "07:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:47Z"
+      },
+      "group": "extra730"
+    },
+    {
+      "id": "s34",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 2,
+          "said": "Friday, December 4 ... 7:30am † Barbara Jurkiewicz"
+        }
+      ],
+      "rationale": "C1/R39: see the Dec 2 slot of this group.",
+      "question": "Add the extra 7:30 AM Masses listed only in the intentions for Wed Dec 2 - Sat Dec 5?",
+      "options": [
+        {
+          "label": "Include each date 7:30 AM",
+          "entry": {
+            "church_slug": "st-stanislaus-kostka-greenpoint",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "07:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:47Z"
+      },
+      "group": "extra730"
+    },
+    {
+      "id": "s35",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 2,
+          "said": "Saturday, December 5 ... 7:30am † Barbara Jurkiewicz"
+        }
+      ],
+      "rationale": "C1/R39: see the Dec 2 slot of this group.",
+      "question": "Add the extra 7:30 AM Masses listed only in the intentions for Wed Dec 2 - Sat Dec 5?",
+      "options": [
+        {
+          "label": "Include each date 7:30 AM",
+          "entry": {
+            "church_slug": "st-stanislaus-kostka-greenpoint",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "07:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:47Z"
+      },
+      "group": "extra730"
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 24
+        },
+        "note": "Roraty for children (Polish)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Roraty dla dzieci w Adwencie w piątki o g. 18:00."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "RORATY - Od poniedziałku do soboty w Adwencie jest odprawiana Msza św. Maryjna czyli Roraty o g. 6:30."
+        }
+      ],
+      "rationale": "R30: the same page defines Roraty as a Mass (Msza św. Maryjna), and the children's Roraty is on Advent Fridays at 18:00, printed only in Polish and only in the newest issue. Season as holy-family-fresh-meadows s23 (Advent weeknights). Doubt: on first Friday Dec 4 the same page has exposition until 18:50 and Confession 18:00-19:30, which sits oddly with a 6 PM Mass; it may be a children's service in another room.",
+      "question": "Add the children's Roraty (Advent Marian Mass) on Advent Fridays at 6:00 PM?",
+      "options": [
+        {
+          "label": "Fridays 6:00 PM, Nov 29 - Dec 24",
+          "entry": {
+            "church_slug": "st-stanislaus-kostka-greenpoint",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 24
+            },
+            "note": "Roraty for children (Polish)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@d84817cf68b5",
+        "at": "2026-12-05T03:56:47Z"
+      }
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "18:55",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:30 PM - 6:55 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s42",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "18:55",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:30 PM - 6:55 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s43",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "18:55",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:30 PM - 6:55 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s44",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "18:55",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:30 PM - 6:55 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s45",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": true,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM; ... First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM; ... First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the same box gives first Fridays their own longer hours, which replace the regular Friday ones that week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s46",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "18:55",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": true,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: ... 6:30 PM- 6:55 PM; ... First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "CONFESSIONS: Mon-Fri: ... 6:30 PM- 6:55 PM; ... First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: first Fridays have their own longer hours in the same box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s47",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:30",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "Opportunity for Confession from 6:30 to 8:00am and 6:00 to 7:30pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Opportunity for Confession from 6:30 to 8:00am and 6:00 to 7:30pm.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and the newest first-Friday paragraph.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s48",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "Opportunity for Confession from 6:30 to 8:00am and 6:00 to 7:30pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Opportunity for Confession from 6:30 to 8:00am and 6:00 to 7:30pm.”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues and the newest first-Friday paragraph.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s49",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": "08:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "Saturday: 7:00AM - 8:00 AM; 4:00 PM - 5:25 PM & 6:30 PM - 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "Saturday: 7:00AM - 8:00 AM; 4:00 PM - 5:25 PM & 6:30 PM - 7:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 7:00AM - 8:00AM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same three Saturday windows.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s50",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:25",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "Saturday: 7:00AM - 8:00 AM; 4:00 PM - 5:25 PM & 6:30 PM - 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "Saturday: 7:00AM - 8:00 AM; 4:00 PM - 5:25 PM & 6:30 PM - 7:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “4:00 PM - 5:25 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same three Saturday windows.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s51",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": "19:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 1,
+          "said": "Saturday: 7:00AM - 8:00 AM; 4:00 PM - 5:25 PM & 6:30 PM - 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 1,
+          "said": "Saturday: 7:00AM - 8:00 AM; 4:00 PM - 5:25 PM & 6:30 PM - 7:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:30 PM - 7:30 PM”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the website gives the same three Saturday windows.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s52",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "On Wednesday after the 8:00 am Mass, Exposition of the Blessed Sacrament and Adoration until 6:30pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 3,
+          "said": "On Wednesday after the 8:00 am Mass, Exposition of the Blessed Sacrament and Adoration until 6:30pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “On Wednesday after the 8:00 am Mass, Exposition of the Blessed Sacrament and Adoration until 6:30pm.”"
+        }
+      ],
+      "rationale": "R1, R10: printed in both issues read; after a weekday 8:00 Mass starts at 8:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s53",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "18:50",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "First Friday: Adoration of the Blessed Sacrament 8:30 AM– 6:50 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "After the 8:15am Mass, Exposition of the Blessed Sacrament and Adoration until 6:50pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “First Friday: Adoration of the Blessed Sacrament 8:30 AM– 6:50 PM”"
+        }
+      ],
+      "rationale": "R1, POLICY Times: the calendar prints 8:30 AM-6:50 PM (Polish too, 8:30 – 18:50); a printed clock time wins over the relative 'after the 8:15 Mass'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s54",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": "21:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 7:00 PM Polish Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "1st Saturday Devotion and Adoration - at 8 PM / Pierwsza sobota - Adoracja NS - 20:00-21:30"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 3,
+          "said": "monthly night vigil on Saturday immediately following the 7:00pm Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “1st Saturday Devotion and Adoration - at 8 PM”"
+        }
+      ],
+      "rationale": "R1: the calendar prints the start and the Polish column the end (also 411d8b29 p4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s55",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "15:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Reconciliation Monday (3:00PM-8:00PM) December 21"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 4,
+          "said": "Reconciliation Monday (3:00PM-8:00PM) December 21"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Reconciliation Monday (3:00PM-8:00PM) December 21”"
+        }
+      ],
+      "rationale": "R1, R16: dated in the calendar of both issues, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s56",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Last confessions before Christmas"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Last opportunity for Confession before Christmas: 6-7 PM December 23 / Ostatni dzień Spowiedzi przed świętami g. 18-19"
+        },
+        {
+          "source": "agent",
+          "bulletin": "411d8b29",
+          "page": 4,
+          "said": "Last opportunity for Confession before Christmas: 6-7 PM December 23 / Ostatni dzień Spowiedzi przed świętami g. 18-19"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Last opportunity for Confession before Christmas: 6-7 PM December 23”"
+        }
+      ],
+      "rationale": "R1, R16: dated in the calendar of both issues, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s57",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-stanislaus-kostka-greenpoint",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hour of Grace"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Hour of Grace 12 noon-1:00pm December 8"
+        }
+      ],
+      "rationale": "R24: a Marian prayer hour, not called Adoration; as our-lady-of-grace-howard-beach s20.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s58",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Advent Retreat program in Polish Dec.14,15,16 / Rekolekcje Adwentowe po polsku 9:00 i 19:00"
+        }
+      ],
+      "rationale": "R24: retreat sessions are not called Mass; no Mass time is printed for them (the weekly Masses stand).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s59",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Advent Liturgy & Christmas Tree Lightning Ceremony 5pm December 20 / Nabożeństwo Adwentowe"
+        }
+      ],
+      "rationale": "R24: an Advent service (nabożeństwo), not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s60",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ce8e3f5c",
+          "page": 4,
+          "said": "Immaculate Conception – Holy Day of Obligation December 8"
+        }
+      ],
+      "rationale": "R26: no Mass times are printed for the holy day; the weekly Tuesday Masses stand.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c019879cbc3e32d5578d27838fb6a2df",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T03:42:48.359951+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "ce8e3f5c8101d5e460765f9e7a7ac10686267434e10bdd0ed57711c26d940649",
+        "fetched_at": "2026-11-29T17:15:06Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "411d8b295972d4ea6bef4b4cec44643205d60933237dd311497915681e07d5c7",
+        "fetched_at": "2026-11-24T00:14:53Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "2444f9248282d5fc53bb5222aac8e2e3ea2a25dc3073e98269af67b4a98d61e7",
+        "fetched_at": "2026-11-15T16:31:20Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.006145,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In English: Tue-Sat: 8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, November 30 - poniedziałek, 30 listopada; 9:00am ZBIOROWA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, November 23 - poniedziałek, 23 listopada; 9:00am ZBIOROWA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday, November 16 - poniedziałek, 16 listopada; 9:00 ZBIOROWA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; Novena Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "and Novena Mass on Monday: 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "and Novena Mass on Monday: 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "and Novena Mass on Monday: 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "In Polish: Mon-Sat: 6:30 & 7:00AM & T-F 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "in English: Saturday: 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "in English: Saturday: 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "in English: Saturday: 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "in Polish: Saturday: 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "in Polish: Saturday: 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "in Polish: Saturday: 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "in English: Saturday: 5:30 PM; Sunday: 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "in English: Saturday: 5:30 PM; Sunday: 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "in English: Saturday: 5:30 PM; Sunday: 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "in Polish: Sunday: 7:30, 10:30 AM, 12:00 PM & 8:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "18:55",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "18:55",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "18:55",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o39",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "18:55",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o40",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "18:55",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:30 PM - 6:55 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o41",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 7:00AM - 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 7:00AM - 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o42",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:25",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "4:00 PM - 5:25 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "4:00 PM - 5:25 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "4:00 PM - 5:25 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o43",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:30 PM - 7:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:30 PM - 7:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:30 PM - 7:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o44",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "06:30",
+          "end_time": "08:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Opportunity for Confession from 6:30 to 8:00am and 6:00 to 7:30pm."
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday: 5:30 PM & 6:30 PM - 7:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o45",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday: 5:30 PM & 6:30 PM - 7:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday: 5:30 PM & 6:30 PM - 7:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday: 5:30 PM & 6:30 PM - 7:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o46",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Opportunity for Confession from 6:30 to 8:00am and 6:00 to 7:30pm."
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "PIERWSZY PIĄTEK MIESIĄCA: Okazja do Spowiedzi świętej rano od g. 6:30 do 8:00 i wieczorem od g. 18:00 do 19:30."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o47",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "On Wednesday after the 8:00 am Mass, Exposition of the Blessed Sacrament and Adoration until 6:30pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "On Wednesday after the 8:00 am Mass, Exposition of the Blessed Sacrament and Adoration until 6:30pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "On Wednesday after the 8:00 am Mass, Exposition of the Blessed Sacrament and Adoration until 6:30pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o48",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "18:50",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "First Friday: Adoration of the Blessed Sacrament 8:30 AM– 6:50 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "First Friday: Adoration of the Blessed Sacrament 8:30 AM– 6:50 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "First Friday: Adoration of the Blessed Sacrament 8:30 AM– 6:50 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o49",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "20:00",
+          "end_time": "21:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "1st Saturday Devotion and Adoration - at 8 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Pierwsza sobota - Adoracja NS - 20:00-21:30"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "1st Saturday Devotion and Adoration - at 8 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Pierwsza sobota - Adoracja NS - 20:00-21:30"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "1st Saturday Devotion and Adoration - at 8 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Pierwsza sobota - Adoracja NS - 20:00-21:30"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o50",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "First Friday",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, December 4 - piątek, 4 grudnia: 8:15am † Hania Goscicki - S. Cieloszczyk"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "After the 8:15am Mass, Exposition of the Blessed Sacrament and Adoration until 6:50pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o51",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "15:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Reconciliation Monday (3:00PM-8:00PM) December 21"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Reconciliation Monday (3:00PM-8:00PM) December 21"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Reconciliation Monday (3:00PM-8:00PM) December 21"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o52",
+        "entry": {
+          "church_slug": "st-stanislaus-kostka-greenpoint",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-23",
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Last opportunity for Confession before Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Last opportunity for Confession before Christmas: 6-7 PM December 23"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Last opportunity for Confession before Christmas: 6-7 PM December 23"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Last opportunity for Confession before Christmas: 6-7 PM December 23"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "d70038f25237ee4e56e835229fa1d639323639a6002a231a0a9263ac96a3f179",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "mass Fri 08:00 @st-stanislaus-kostka-greenpoint",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o35"
+        ],
+        "slots": [
+          "s45"
+        ],
+        "opinion_said": "confession Fri 07:00-08:00 @st-stanislaus-kostka-greenpoint",
+        "seed_said": "confession Fri 07:00-08:00 @st-stanislaus-kostka-greenpoint except=first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "ce8e3f5c",
+              "page": 1,
+              "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM; ... First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+            }
+          ],
+          "why": "POLICY Weekly qualifiers: the same box gives first Fridays longer hours that contain the regular Friday windows, so the regular slots skip first Fridays rather than duplicate overlapping Confession entries; first Fridays are covered by s47/s48.",
+          "at": "2026-12-05T03:43:32Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o40"
+        ],
+        "slots": [
+          "s46"
+        ],
+        "opinion_said": "confession Fri 18:30-18:55 @st-stanislaus-kostka-greenpoint",
+        "seed_said": "confession Fri 18:30-18:55 @st-stanislaus-kostka-greenpoint except=first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "ce8e3f5c",
+              "page": 1,
+              "said": "CONFESSIONS: Mon-Fri: 7:00AM - 8:00 AM; 6:30 PM- 6:55 PM; ... First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+            }
+          ],
+          "why": "POLICY Weekly qualifiers: the same box gives first Fridays longer hours that contain the regular Friday windows, so the regular slots skip first Fridays rather than duplicate overlapping Confession entries; first Fridays are covered by s47/s48.",
+          "at": "2026-12-05T03:43:36Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o45"
+        ],
+        "slots": [],
+        "opinion_said": "confession Fri 17:30 @st-stanislaus-kostka-greenpoint first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "ce8e3f5c",
+              "page": 1,
+              "said": "First Friday: 6:30 AM - 8:00 AM & 6:00 PM - 7:30 PM"
+            }
+          ],
+          "why": "R1: re-read at 300 dpi, the box prints 6:30 AM-8:00 AM and 6:00 PM-7:30 PM (no 5:30 PM), as p3 'Opportunity for Confession from 6:30 to 8:00am and 6:00 to 7:30pm' confirms; both are slots s47/s48.",
+          "at": "2026-12-05T03:43:28Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o50"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-04 08:15 @st-stanislaus-kostka-greenpoint",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o50"
+        ],
+        "slots": [
+          "s31"
+        ],
+        "opinion_said": "mass 2026-12-04 08:15 @st-stanislaus-kostka-greenpoint",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

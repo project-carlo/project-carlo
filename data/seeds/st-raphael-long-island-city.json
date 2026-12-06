@@ -1,0 +1,1099 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-raphael-long-island-city",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:57Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:02:54Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:42Z",
+  "summary": "One church. All three issues (Nov 15-29) print the same box: Sat 4 PM English, Sun 9:30 Korean, 11:30 English, 1 PM Spanish, Mon-Fri 9 AM; Saturday 3:30 PM Confessions recur in each week's list (R35). Dated: the Dec 11 7 PM Guadalupe Mass with Mariachi. No Adoration is printed; no open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+      "fetched_at": "2026-11-29T17:14:57Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a1720a38217925b14f75ead2a28d3912e5931ca2884e4365ac422486cc0b9a1f",
+      "fetched_at": "2026-11-24T00:14:41Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4dd2050d1c9b5a2b1de7be70be4a7da9a21046ad7011c84e71005676b8f2eca6",
+      "fetched_at": "2026-11-15T16:30:53Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+      "bulletins": [
+        "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+        "a1720a38217925b14f75ead2a28d3912e5931ca2884e4365ac422486cc0b9a1f",
+        "4dd2050d1c9b5a2b1de7be70be4a7da9a21046ad7011c84e71005676b8f2eca6"
+      ],
+      "cached": false,
+      "cost_usd": 0.002962,
+      "at": "2026-12-04T03:04:48.551511+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday/Sábado 4:00pm - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a1720a38",
+          "page": 1,
+          "said": "MASS SCHEDULE Saturday/Sábado 4:00pm - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 1,
+          "said": "Saturday/Sábado 4:00pm - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday/Sábado\n4:00pm - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Korean"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 1,
+          "said": "Sunday/Domingo 9:30am - Korean"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a1720a38",
+          "page": 1,
+          "said": "Sunday/Domingo 9:30am - Korean"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 1,
+          "said": "9:30am - Korean"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30am - Korean”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 1,
+          "said": "Sunday/Domingo 11:30am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a1720a38",
+          "page": 1,
+          "said": "Sunday/Domingo 11:30am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 1,
+          "said": "11:30am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30am - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 1,
+          "said": "Sunday/Domingo 1:00pm - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a1720a38",
+          "page": 1,
+          "said": "Sunday/Domingo 1:00pm - Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 1,
+          "said": "1:00pm - Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:00pm - Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 1,
+          "said": "Weekdays/Dias de Semana Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a1720a38",
+          "page": 1,
+          "said": "Weekdays/Dias de Semana Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 1,
+          "said": "Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday | 9:00am - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the weekly intentions (p3) list 9:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 1,
+          "said": "Weekdays/Dias de Semana Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a1720a38",
+          "page": 1,
+          "said": "Weekdays/Dias de Semana Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 1,
+          "said": "Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday | 9:00am - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the weekly intentions (p3) list 9:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 1,
+          "said": "Weekdays/Dias de Semana Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a1720a38",
+          "page": 1,
+          "said": "Weekdays/Dias de Semana Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 1,
+          "said": "Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday | 9:00am - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the weekly intentions (p3) list 9:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 1,
+          "said": "Weekdays/Dias de Semana Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a1720a38",
+          "page": 1,
+          "said": "Weekdays/Dias de Semana Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 1,
+          "said": "Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday | 9:00am - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the weekly intentions (p3) list 9:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 1,
+          "said": "Weekdays/Dias de Semana Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a1720a38",
+          "page": 1,
+          "said": "Weekdays/Dias de Semana Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 1,
+          "said": "Monday - Friday | 9:00am - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday | 9:00am - English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the weekly intentions (p3) list 9:00am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 3,
+          "said": "Saturday, December 5 th ... 3:30 pm | Confessions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a1720a38",
+          "page": 3,
+          "said": "Saturday, November 28 th ... 3:30 pm | Confessions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 3,
+          "said": "Sat., November 21st: ... 3:30 pm - Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “3:30 pm | Confessions”"
+        }
+      ],
+      "rationale": "R35: the same Saturday 3:30 PM Confessions line appears in the Happening This Week list of three issues covering different weeks, never marked special; no end time is printed, so none is given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, with Mariachi (Spanish)"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 5,
+          "said": "Celebración a la Virgen de Guadalupe 11 DE DICIEMBRE 2026 6:30 PM Introduccion y Danza 7:00 PM Misa con Mariachi"
+        },
+        {
+          "source": "c1",
+          "bulletin": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Celebración a la Virgen de Guadalupe\n11 DE DICIEMBRE 2026\n7:00 PM Misa con Mariachi”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass outside the weekly schedule, on or after as_of; the parish has one church, and the reception is 'en el sotano de la iglesia'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-raphael-long-island-city",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-21",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Memorial Mass with Ashes"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4dd2050d",
+          "page": 3,
+          "said": "Sat., November 21st: 10:00 am - Memorial Mass with Ashes"
+        }
+      ],
+      "rationale": "R16, R24: a memorial Mass before as_of; out of scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "db3e65fe",
+          "page": 1,
+          "said": "Office Hours/Horario ... Saturday/Sábado By appointment / Mediante cita"
+        }
+      ],
+      "rationale": "R26: office hours by appointment; nothing to record. No Adoration or Holy Hour is printed in any of the three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "79c1be893e7b11efa5f017160c38a7f9",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:04:48.551511+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "db3e65fe0d69c259cbc89a77a735d51ed7786b11a59725caf8a80811584f2d50",
+        "fetched_at": "2026-11-29T17:14:57Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a1720a38217925b14f75ead2a28d3912e5931ca2884e4365ac422486cc0b9a1f",
+        "fetched_at": "2026-11-24T00:14:41Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "4dd2050d1c9b5a2b1de7be70be4a7da9a21046ad7011c84e71005676b8f2eca6",
+        "fetched_at": "2026-11-15T16:30:53Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002962,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday/Sábado\n4:00pm - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday/Sábado\n4:00pm - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Saturday, November 14th: 4:00 pm - In Thanksgiving by Lopez Family"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Korean",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30am - Korean"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30am - Korean"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "9:30 am - Korean Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "11:30 am - Linda Fedrizzi, B’day Remb. (Jim & Gloria Buckley)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:00pm - Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:00pm - Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "1:00 pm - Alcibiades y Federico Destruge, Dora Saquicela Destruge (Fam. Destruge)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday | 9:00am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday | 9:00am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Monday, November 16th:\n9:00 am -"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday | 9:00am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday | 9:00am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Tuesday, November 17th:\n9:00 am - Enrique Zotelo y Mercedes Mitre (Hijas)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday | 9:00am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday | 9:00am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Wednesday, November 18th:\n9:00 am - James & Winifred Buckley (Jim & Gloria Buckley)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday | 9:00am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday | 9:00am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Thursday, November 19th:\n9:00 am - Esther Byrne, 1st Anniv. Remb. (Maureen & Richard O’Connor)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday | 9:00am - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday | 9:00am - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Friday, November 20th:\n9:00 am - Emilio Ruperty, B’day Anniv.(Mother)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "3:30 pm | Confessions"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "3:30 pm | Confessions"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "3:30 pm - Confessions"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-raphael-long-island-city",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe; with mariachi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Celebración a la Virgen de Guadalupe\n11 DE DICIEMBRE 2026\n7:00 PM Misa con Mariachi"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4f3e6961d017a1eb88bdd6553abfa7e59f6d66d28ffe55a5090ed236cb99fe82",
+    "differences": []
+  }
+}

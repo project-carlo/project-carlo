@@ -1,0 +1,2231 @@
+{
+  "schema_version": 1,
+  "parish_slug": "ascension-elmhurst",
+  "status": "approved",
+  "as_of": "2026-11-29T17:56:15Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T14:48:13Z",
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:54:16Z",
+  "summary": "One church. Mass, Saturday confession, First Thursday Adoration and the First Friday 7 PM Mass agree in all three bulletins (Nov 15-29). Dated Guadalupe novena, vigil and feast Masses Dec 3-12 are included. Open: the First Friday 8:30 AM Holy Hour, printed as '1st Friday @ 8:30 AM Mass' though the Friday Mass is 8:00 AM.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+      "fetched_at": "2026-11-29T17:56:15Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4fbc888524cb1a248a406f7fc0a8be6b0c9b51f78499ac3faa12f6a4f08e55ba",
+      "fetched_at": "2026-11-24T00:14:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "1fd3c52ca9c5fd9cde70fbb45bb9a0380f7b8af8f77f79745c2017f64a20762c",
+      "fetched_at": "2026-11-15T16:55:05Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+      "bulletins": [
+        "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+        "4fbc888524cb1a248a406f7fc0a8be6b0c9b51f78499ac3faa12f6a4f08e55ba",
+        "1fd3c52ca9c5fd9cde70fbb45bb9a0380f7b8af8f77f79745c2017f64a20762c"
+      ],
+      "cached": false,
+      "cost_usd": 0.003336,
+      "at": "2026-12-03T14:50:57.049906+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday:        8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass schedule box of all three bulletins; the intentions list 8:00 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday:        8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass schedule box of all three bulletins; the intentions list 8:00 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday:        8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass schedule box of all three bulletins; the intentions list 8:00 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday:        8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass schedule box of all three bulletins; the intentions list 8:00 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 1,
+          "said": "MASS SCHEDULE Monday - Friday: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday:        8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass schedule box of all three bulletins; the intentions list 8:00 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 1,
+          "said": "Saturday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 1,
+          "said": "Saturday: 8:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 1,
+          "said": "Saturday: 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday:               8:00 AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 1,
+          "said": "Saturday: ... 5:00 PM (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 1,
+          "said": "Saturday: ... 5:00 PM (Vigil Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 1,
+          "said": "Saturday: ... 5:00 PM (Vigil Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5:00 PM (Vigil Mass)”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass schedule box of all three bulletins; the 1st-4th Saturday devotions with choirs are held at this same Mass, not separate Masses.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 1,
+          "said": "Sunday: 9:30 AM & 11:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 1,
+          "said": "Sunday: 9:30 AM & 11:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 1,
+          "said": "Sunday: 9:30 AM & 11:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday:                 9:30 AM & 11:30AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 1,
+          "said": "Sunday: 9:30 AM & 11:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 1,
+          "said": "Sunday: 9:30 AM & 11:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 1,
+          "said": "Sunday: 9:30 AM & 11:30AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday:                 9:30 AM & 11:30AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 1,
+          "said": "1:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 1,
+          "said": "1:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 1,
+          "said": "1:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:40",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 2,
+          "said": "Confession Saturday @ 4:00 – 4:40 PM and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 2,
+          "said": "Confession Saturday @ 4:00 – 4:40 PM and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 2,
+          "said": "Confession Saturday @ 4:00 – 4:40 PM and by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday @ 4:00 – 4:40 PM and by appointment”"
+        }
+      ],
+      "rationale": "R1: printed under Sacraments in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 2,
+          "said": "Confession ... and by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Thursday: Eucharistic Adoration 1st Thursday @ 6:00 PM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "Thursday: Eucharistic Adoration 1st Thursday @ 6:00 PM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 4,
+          "said": "Thursday: Eucharistic Adoration 1st Thursday @ 6:00 PM to 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Eucharistic Adoration\n1st Thursday @ 6:00 PM to 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R11: in the Prayer Groups & Devotions box of all three bulletins; the newest bulletin's week holds the first Thursday (Dec 3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "First Friday devotion to Our Lady of Fatima, Sacred Heart and Black Nazarene"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Our Lady of Fatima | Most Sacred Heart of Jesus & Black Nazarene 1st Friday – Angelus | Rosary | Novena to Our Lady of Fatima @ 6:00 PM & Mass @ 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "Our Lady of Fatima | Most Sacred Heart of Jesus & Black Nazarene 1st Friday – Angelus | Rosary | Novena to Our Lady of Fatima @ 6:00 PM & Mass @ 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 4,
+          "said": "Our Lady of Fatima | Most Sacred Heart of Jesus & Black Nazarene 1st Friday – Angelus | Rosary | Novena to Our Lady of Fatima @ 6:00 PM & Mass @ 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 3,
+          "said": "Friday, December 4th ... 7:00 PM In Honor of Our Lady of Guadalupe"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “1st Friday – Angelus | Rosary | Novena to Our Lady of Fatima @ 6:00 PM & Mass @ 7:00 PM”"
+        }
+      ],
+      "rationale": "R1, R11: named First Friday Mass in the devotions box of all three bulletins; the newest week's first Friday (Dec 4) has a 7:00 PM Mass in the intentions, which is also the Guadalupe novena night, so no separate Dec 4 entry (POLICY, Weekly or dated, rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 8:00 AM Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Friday: Holy Hour / Exposition & Benediction 1st Friday @ 8:30 AM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "Friday: Holy Hour / Exposition & Benediction 1st Friday @ 8:30 AM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1fd3c52c",
+          "page": 4,
+          "said": "Friday: Holy Hour / Exposition & Benediction 1st Friday @ 8:30 AM Mass"
+        }
+      ],
+      "rationale": "R30, R28: p4 prints 'Holy Hour / Exposition & Benediction' over '1st Friday @ 8:30 AM Mass' in all three bulletins. gpt-6-luna reads it as an 8:30 AM First Friday Mass. Leaning to a Holy Hour: the heading names a Holy Hour, the schedule box (p1) gives Fridays only an 8:00 AM Mass, the newest intentions for First Friday Dec 4 (p3) list only 8:00 AM and 7:00 PM, and the same box's Monday and Wednesday novenas are '@ 8:30 AM', after the 8:00 Mass. No end time is printed, so none is given.",
+      "question": "Add the first-Friday line 'Holy Hour / Exposition & Benediction, 1st Friday @ 8:30 AM Mass'?",
+      "options": [
+        {
+          "label": "First Friday 8:30 AM Holy Hour",
+          "entry": {
+            "church_slug": "ascension-elmhurst",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction; after the 8:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Friday 8:30 AM Mass",
+          "entry": {
+            "church_slug": "ascension-elmhurst",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:54:16Z"
+      }
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Wednesday: Our Lady of Perpetual Help Novena @ 8:30 AM | Novena Mass"
+        }
+      ],
+      "rationale": "R24: the novena is a devotion; the 'Novena Mass' has no time of its own and is the weekly 8:00 AM Wednesday Mass already included.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe novena (Spanish)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 3,
+          "said": "Thursday, December 3rd ... 7:00 PM In honor of Our Lady Of Gaudalupe"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: the Spanish Corner gives a 7:00 PM Mass each night of the Dec 3-10 novena (also in the Nov 22 issue); the intentions confirm Dec 3. Dec 4 is covered by the weekly First Friday 7:00 PM Mass. Dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe novena (Spanish)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 3,
+          "said": "Thursday, December 3rd ... 7:00 PM In honor of Our Lady Of Gaudalupe"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: the Spanish Corner gives a 7:00 PM Mass each night of the Dec 3-10 novena (also in the Nov 22 issue); the intentions confirm Dec 3. Dec 4 is covered by the weekly First Friday 7:00 PM Mass. Dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe novena (Spanish)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 3,
+          "said": "Thursday, December 3rd ... 7:00 PM In honor of Our Lady Of Gaudalupe"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: the Spanish Corner gives a 7:00 PM Mass each night of the Dec 3-10 novena (also in the Nov 22 issue); the intentions confirm Dec 3. Dec 4 is covered by the weekly First Friday 7:00 PM Mass. Dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe novena (Spanish)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 3,
+          "said": "Thursday, December 3rd ... 7:00 PM In honor of Our Lady Of Gaudalupe"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: the Spanish Corner gives a 7:00 PM Mass each night of the Dec 3-10 novena (also in the Nov 22 issue); the intentions confirm Dec 3. Dec 4 is covered by the weekly First Friday 7:00 PM Mass. Dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe novena (Spanish)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 3,
+          "said": "Thursday, December 3rd ... 7:00 PM In honor of Our Lady Of Gaudalupe"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: the Spanish Corner gives a 7:00 PM Mass each night of the Dec 3-10 novena (also in the Nov 22 issue); the intentions confirm Dec 3. Dec 4 is covered by the weekly First Friday 7:00 PM Mass. Dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe novena (Spanish)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 3,
+          "said": "Thursday, December 3rd ... 7:00 PM In honor of Our Lady Of Gaudalupe"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: the Spanish Corner gives a 7:00 PM Mass each night of the Dec 3-10 novena (also in the Nov 22 issue); the intentions confirm Dec 3. Dec 4 is covered by the weekly First Friday 7:00 PM Mass. Dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe novena (Spanish)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "Celebración en Honor a Nuestra Señora de Guadalupe NOVENA 3 – 10 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 3,
+          "said": "Thursday, December 3rd ... 7:00 PM In honor of Our Lady Of Gaudalupe"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: the Spanish Corner gives a 7:00 PM Mass each night of the Dec 3-10 novena (also in the Nov 22 issue); the intentions confirm Dec 3. Dec 4 is covered by the weekly First Friday 7:00 PM Mass. Dated, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "22:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe vigil (Spanish)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "VIGILIA 11 de diciembre 7:00 PM - Procesión 9:00 PM - Santo Rosario 10:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "VIGILIA 11 de diciembre 7:00 PM - Procesión 9:00 PM - Santo Rosario 10:00 PM - Santa Misa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “11 de diciembre\n7:00 PM - Procesión\n9:00 PM - Santo Rosario\n10:00 PM - Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: dated vigil Mass of the Guadalupe celebration, printed in the newest and Nov 22 bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ascension-elmhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe feast (Spanish)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4706501e",
+          "page": 4,
+          "said": "FIESTA 12 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4fbc8885",
+          "page": 4,
+          "said": "FIESTA 12 de diciembre 6:00 PM - Santo Rosario 7:00 PM - Santa Misa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “12 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa”"
+        }
+      ],
+      "rationale": "R1, R16: dated feast-day Mass outside the weekly schedule (the Saturday 5:00 PM Mass stays).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c663d3a26e14130de6f82f278772cae2",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T14:50:57.049906+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "4706501ea30b40c8c4487aab3e8e5c8a4d069b7bb9db5edb0ec1047736742a94",
+        "fetched_at": "2026-11-29T17:56:15Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4fbc888524cb1a248a406f7fc0a8be6b0c9b51f78499ac3faa12f6a4f08e55ba",
+        "fetched_at": "2026-11-24T00:14:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "1fd3c52ca9c5fd9cde70fbb45bb9a0380f7b8af8f77f79745c2017f64a20762c",
+        "fetched_at": "2026-11-15T16:55:05Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003336,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday:        8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday:               8:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday:               8:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday:               8:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5:00 PM (Vigil Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5:00 PM (Vigil Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5:00 PM (Vigil Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday:                 9:30 AM & 11:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday:                 9:30 AM & 11:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday:                 9:30 AM & 11:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday:                 9:30 AM & 11:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday:                 9:30 AM & 11:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday:                 9:30 AM & 11:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "1st Friday @ 8:30 AM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "1st Friday @ 8:30 AM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "1st Friday @ 8:30 AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Fatima",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "1st Friday – Angelus | Rosary | Novena to Our Lady of Fatima @ 6:00 PM & Mass @ 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "1st Friday – Angelus | Rosary | Novena to Our Lady of Fatima @ 6:00 PM & Mass @ 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "1st Friday – Angelus | Rosary | Novena to Our Lady of Fatima @ 6:00 PM & Mass @ 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:40",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday @ 4:00 – 4:40 PM and by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday @ 4:00 – 4:40 PM and by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday @ 4:00 – 4:40 PM and by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Eucharistic Adoration\n1st Thursday @ 6:00 PM to 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Eucharistic Adoration\n1st Thursday @ 6:00 PM to 7:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Eucharistic Adoration\n1st Thursday @ 6:00 PM to 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-06",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-10",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Novena",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "3 – 10 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "22:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Vigil",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "11 de diciembre\n7:00 PM - Procesión\n9:00 PM - Santo Rosario\n10:00 PM - Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "11 de diciembre\n7:00 PM - Procesión\n9:00 PM - Santo Rosario\n10:00 PM - Santa Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "ascension-elmhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Fiesta",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "12 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "12 de diciembre\n6:00 PM - Santo Rosario\n7:00 PM - Santa Misa"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "152fd219fe627d85cac4af9dd924414b160cf71d5dd6ea27efbf21843c45d4cf",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o11"
+        ],
+        "slots": [],
+        "opinion_said": "mass Fri 08:30 @ascension-elmhurst first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o11"
+        ],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "mass Fri 08:30 @ascension-elmhurst first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

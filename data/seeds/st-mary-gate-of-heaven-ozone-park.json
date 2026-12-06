@@ -1,0 +1,2114 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-gate-of-heaven-ozone-park",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:45Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T20:07:10Z",
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:21Z",
+  "summary": "One church. Weekend and weekday Masses, Saturday Confession and the first-Sunday Filipino Mass agree across all three issues read (Nov 15-29). Open: whether the Thursday all-day Adoration (9:15 AM after the 8:45 Mass) ends at 7:00 PM with the Holy Hour and Benediction, and the paired Holy Hour slot.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+      "fetched_at": "2026-11-29T17:14:45Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d83db69f0fb17eae46b31adf37682beea86cf9b4f1f3f8938054ad05f93c3576",
+      "fetched_at": "2026-11-24T00:14:33Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "dabee91f45fffc00131d4688152794158a611a5fff43255d2253e67cc6668c99",
+      "fetched_at": "2026-11-15T16:30:38Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+      "bulletins": [
+        "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+        "d83db69f0fb17eae46b31adf37682beea86cf9b4f1f3f8938054ad05f93c3576",
+        "dabee91f45fffc00131d4688152794158a611a5fff43255d2253e67cc6668c99"
+      ],
+      "cached": false,
+      "cost_usd": 0.00399,
+      "at": "2026-12-03T20:10:09.537227+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Saturday: 5:00 pm (Vigil Mass English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Saturday: 5:00 pm (Vigil Mass English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Saturday: 5:00 pm (Vigil Mass English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 5:00 pm (Vigil Mass English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list it each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "7:00 pm (Misa de Vigilia Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "7:00 pm (Misa de Vigilia Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "7:00 pm (Misa de Vigilia Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 pm (Misa de Vigilia Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list it each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 10:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 10:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 10:30 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 am - 10:30 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list both each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 10:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 10:30 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Sunday: 8:30 am - 10:30 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 am - 10:30 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list both each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "12:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "12:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "12:30 pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 2,
+          "said": "intentions list 8:00AM every day but Wednesday Dec 2"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 8:00 am (Español, excepto el Miércoles)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all three issues; Wednesday is excepted, and the intentions of all three issues have no Wednesday 8:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 2,
+          "said": "intentions list 8:00AM every day but Wednesday Dec 2"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 8:00 am (Español, excepto el Miércoles)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all three issues; Wednesday is excepted, and the intentions of all three issues have no Wednesday 8:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 2,
+          "said": "intentions list 8:00AM every day but Wednesday Dec 2"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 8:00 am (Español, excepto el Miércoles)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all three issues; Wednesday is excepted, and the intentions of all three issues have no Wednesday 8:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 2,
+          "said": "intentions list 8:00AM every day but Wednesday Dec 2"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 8:00 am (Español, excepto el Miércoles)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all three issues; Wednesday is excepted, and the intentions of all three issues have no Wednesday 8:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 2,
+          "said": "intentions list 8:00AM every day but Wednesday Dec 2"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 8:00 am (Español, excepto el Miércoles)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all three issues; Wednesday is excepted, and the intentions of all three issues have no Wednesday 8:00.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:45 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:45AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:45 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:45AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:45 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:45AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:45 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:45AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:45 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:45AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Monday - Saturday: ... 8:45 am (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:45 am (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:45AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Wednesday: 7:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Wednesday: 7:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Wednesday: 7:30 pm (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday: 7:30 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list it each Wednesday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Confessions - Confesiones Saturday: 12:00 pm-1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Confessions - Confesiones Saturday: 12:00 pm-1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Confessions - Confesiones Saturday: 12:00 pm-1:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 4,
+          "said": "Saturdays | Sábados 12:00 - 1:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 12:00 pm-1:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the p4 box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Filipino"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 6,
+          "said": "FILIPINO MASS DECEMBER 6TH 3:30 pm Every First Sunday of the Month"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “FILIPINO MASS DECEMBER 6TH 3:30 pm Every First Sunday of the Month”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: named first-Sunday Mass. R11: the older issues (weeks of Nov 15 and Nov 22) hold no first Sunday, so their silence says nothing.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "All day; Holy Hour with Benediction 6:00-7:00 PM, bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Thursday: Exposition after the 8:45 am Mass / Holy Hour w/ Benediction 6:00 pm - 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Thursday: Exposition after the 8:45 am Mass / Holy Hour w/ Benediction 6:00 pm - 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Thursday: Exposition after the 8:45 am Mass / Holy Hour w/ Benediction 6:00 pm - 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 4,
+          "said": "All Day Eucaristic Adoration EVERY THURSDAY After 8:45 Mass ... Holy Hour| Hora Santa : 6:00 pm Bilingual"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Thursday: Exposition after the 8:45 am Mass Holy Hour w/ Benediction 6:00 pm - 7:00 pm”"
+        }
+      ],
+      "rationale": "R10: 'after the 8:45 am Mass' on a weekday is 9:15 AM. R30: no end is printed for the exposition, but the p4 box calls it 'All Day' and the Holy Hour 'w/ Benediction' ends 7:00 PM, which closes exposition; the church closes Thursday at 7:30 PM. Leaning to one 9:15 AM-7:00 PM period, with the Holy Hour inside it (R37); see the paired Holy Hour question.",
+      "question": "Thursday all-day Adoration: start 9:15 AM (after the 8:45 Mass); does it end at 7:00 PM with the Holy Hour and Benediction?",
+      "options": [
+        {
+          "label": "Thursdays 9:15 AM-7:00 PM",
+          "entry": {
+            "church_slug": "st-mary-gate-of-heaven-ozone-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:15",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "All day; Holy Hour with Benediction 6:00-7:00 PM, bilingual"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Thursdays 9:15 AM, no end time",
+          "entry": {
+            "church_slug": "st-mary-gate-of-heaven-ozone-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "09:15",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:45 AM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:21Z"
+      }
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with Benediction, bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 1,
+          "said": "Holy Hour w/ Benediction 6:00 pm - 7:00 pm Bilingual (English & Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d83db69f",
+          "page": 1,
+          "said": "Holy Hour w/ Benediction 6:00 pm - 7:00 pm Bilingual (English & Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dabee91f",
+          "page": 1,
+          "said": "Holy Hour w/ Benediction 6:00 pm - 7:00 pm Bilingual (English & Spanish)"
+        }
+      ],
+      "rationale": "R37: if the all-day Thursday Adoration runs to 7:00 PM (leaning of the paired question), this Holy Hour lies inside it and is noted there. If the reviewer gives the all-day Adoration no end time, include this slot instead.",
+      "question": "Add the Thursday 6:00-7:00 PM Holy Hour with Benediction as its own slot?",
+      "options": [
+        {
+          "label": "Leave out (inside the all-day Thursday Adoration)",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Thursdays 6:00-7:00 PM",
+          "entry": {
+            "church_slug": "st-mary-gate-of-heaven-ozone-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour with Benediction, bilingual"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:21Z"
+      }
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Misa Solemne"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 4,
+          "said": "12 de Diciembre ... 7:00 pm Misa Solemne"
+        }
+      ],
+      "rationale": "POLICY Weekly or dated rule 7: Dec 12 is a Saturday, and 7:00 PM is the weekly Spanish Saturday vigil Mass (p1); the feast is celebrated at that Mass, so no separate dated slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe novena, last day"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 4,
+          "said": "11 de Diciembre 7:00 pm Ultimo día de la novena en la Iglesia"
+        }
+      ],
+      "rationale": "R24: a novena, not called a Mass; the rest of the novena is in homes.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-gate-of-heaven-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hijos de Maria, Capilla de Nuestra Señora"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2eb30cfe",
+          "page": 4,
+          "said": "Los Hijos de Maria ... Invita Todos los 3ros Lunes de cada mes ... Lugar: Capilla de Nuestra Señora Hora: 7:00 pm"
+        }
+      ],
+      "rationale": "R24: a group's monthly invitation with no Mass, Confession or Adoration named (the Nov 15 issue's version of the same box is a Rosary).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e57d700a681ee1fa7bead64eed65683d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T20:10:09.537227+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2eb30cfe1868a23046265eea25139068250c17ecf50eff8c9b213f9c3163fb1a",
+        "fetched_at": "2026-11-29T17:14:45Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d83db69f0fb17eae46b31adf37682beea86cf9b4f1f3f8938054ad05f93c3576",
+        "fetched_at": "2026-11-24T00:14:33Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "dabee91f45fffc00131d4688152794158a611a5fff43255d2253e67cc6668c99",
+        "fetched_at": "2026-11-15T16:30:38Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00399,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 5:00 pm (Vigil Mass English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 5:00 pm (Vigil Mass English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 5:00 pm (Vigil Mass English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 pm (Misa de Vigilia Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 pm (Misa de Vigilia Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00 pm (Misa de Vigilia Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 10:30 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 10:30 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 10:30 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 10:30 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 10:30 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 am - 10:30 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30 pm (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:30 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:00 am (Español, excepto el Miércoles)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:45 am (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday: 7:30 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday: 7:30 pm (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday: 7:30 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Filipino",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "FILIPINO MASS DECEMBER 6TH 3:30 pm Every First Sunday of the Month"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 12:00 pm-1:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 12:00 pm-1:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 12:00 pm-1:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mary-gate-of-heaven-ozone-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction; bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday: Exposition after the 8:45 am Mass Holy Hour w/ Benediction 6:00 pm - 7:00 pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "All Day Eucaristic Adoration EVERY THURSDAY After 8:45 Mass Holy Hour| Hora Santa: 6:00 pm Bilingual/Bilingüe"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday: Exposition after the 8:45 am Mass Holy Hour w/ Benediction 6:00 pm - 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "All Day Eucaristic Adoration EVERY THURSDAY After 8:45 Mass Holy Hour| Hora Santa: 6:00 pm Bilingual/Bilingüe"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday: Exposition after the 8:45 am Mass Holy Hour w/ Benediction 6:00 pm - 7:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "All Day Eucaristic Adoration EVERY THURSDAY After 8:45 Mass Holy Hour| Hora Santa: 6:00 pm Bilingual/Bilingüe"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c8d2b882051cc5a0f1c35ed3c2d694228a576d009be54b39b5888471ea9d97df",
+    "differences": []
+  }
+}

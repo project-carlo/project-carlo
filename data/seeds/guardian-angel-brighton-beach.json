@@ -1,0 +1,1667 @@
+{
+  "schema_version": 1,
+  "parish_slug": "guardian-angel-brighton-beach",
+  "status": "approved",
+  "as_of": "2026-11-24T00:15:12Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T08:00:56Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:26Z",
+  "summary": "One church. Both issues read (Nov 8, Nov 22) print the same schedule box: Sunday 8:30/11:00/1:00 (English/Spanish/Polish), 3rd-Sunday 2 PM Filipino, weekday 9 AM, Thursday 7:30 PM Spanish, Saturday 6 PM Ukrainian, Sunday Confession 30 min before each Mass, Thursday and first-Tuesday exposition. Thanksgiving week adds a Nov 25 Spanish Mass and drops the Nov 26 evening Mass. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+      "fetched_at": "2026-11-24T00:15:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e0e29adf3225b03d850101aca9df2cea2a82cc0e05c3408d129d8cc14be56b3a",
+      "fetched_at": "2026-11-15T16:55:17Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+      "bulletins": [
+        "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+        "e0e29adf3225b03d850101aca9df2cea2a82cc0e05c3408d129d8cc14be56b3a"
+      ],
+      "cached": false,
+      "cost_usd": 0.002086,
+      "at": "2026-12-04T08:02:57.763109+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "SUNDAY 8:30 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "SUNDAY 8:30 am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 8:30 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; the intentions (p2) give Sunday 8:30am. The collections table's '8:10 AM' is a typo against the box and intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "11:00 am Spanish/Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "11:00 am Spanish/Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 am Spanish/Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "1:00 pm Polish/ Po polsku"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "1:00 pm Polish/ Po polsku"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:00 pm Polish/ Po polsku”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Filipino"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "3rd Sunday of the month at 2:00 pm Filipino"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "3rd Sunday of the month at 2:00 pm Filipino"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “3rd Sunday of the month at 2:00 pm Filipino”"
+        }
+      ],
+      "rationale": "R12: a third-Sunday Mass; neither issue's week (Nov 8-14, Nov 22-28) holds a third Sunday, and both boxes print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; the intentions (p2) list 9:00 am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; the intentions (p2) list 9:00 am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; the intentions (p2) list 9:00 am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; the intentions (p2) list 9:00 am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; the intentions (p2) list 9:00 am each day.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "THURSDAY 9:00am English -7:30 pm Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "THURSDAY 9:00am English -7:30 pm Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “THURSDAY 9:00am English -7:30 pm Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "THURSDAY 9:00am English -7:30 pm Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "THURSDAY 9:00am English -7:30 pm Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 2,
+          "said": "THURSDAY NOVEMBER 12, 2026 ... 7:30 pm— Por la salud de Fidelia Durango"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “THURSDAY 9:00am English -7:30 pm Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; the Nov 12 intentions confirm it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Ukrainian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "SATURDAY : UKRAINIAN LANGUAGE MASS 6pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "SATURDAY : UKRAINIAN LANGUAGE MASS 6pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY :\nUKRAINIAN LANGUAGE MASS 6pm.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues; the intentions (p2) list Saturday 6:00 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, Thanksgiving Eve"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 2,
+          "said": "On Wednesday, November 25, 2026 Spanish Thanksgiving Day Eve Mass we will celebrate at 7:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “On Wednesday, November 25, 2026 Spanish Thanksgiving Day Eve Mass we will celebrate at 7:30pm”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday-eve Mass after as_of (fetched Nov 24), also in the intentions and p3.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 2,
+          "said": "On Thursday, November 26, 2026. We have only the morning English Mass at 9:00 am."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “On Thursday, November 26, 2026. We have only the morning English Mass at 9:00 am.”"
+        }
+      ],
+      "rationale": "R18, R16: the newest bulletin says only the 9 AM Mass on Thanksgiving, so the weekly Thursday 7:30 PM Spanish Mass does not take place Nov 26.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "08:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "SUNDAY 30 minutes BEFORE EVERY MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "SUNDAY 30 minutes BEFORE EVERY MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 30 minutes BEFORE EVERY MASS”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: 30 minutes before the 8:30 AM Sunday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "SUNDAY 30 minutes BEFORE EVERY MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "SUNDAY 30 minutes BEFORE EVERY MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 30 minutes BEFORE EVERY MASS”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: 30 minutes before the 11:00 AM Sunday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "SUNDAY 30 minutes BEFORE EVERY MASS"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "SUNDAY 30 minutes BEFORE EVERY MASS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY 30 minutes BEFORE EVERY MASS”"
+        }
+      ],
+      "rationale": "R10, POLICY Times: 30 minutes before the 1:00 PM Sunday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:30",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "SUNDAY 30 minutes BEFORE EVERY MASS"
+        }
+      ],
+      "rationale": "POLICY Times: a general 'before every Mass' line covers the regular weekly Masses, not a Mass in another language once a month; the third-Sunday Filipino Mass gets no Confession of its own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT THURSDAY 6:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT THURSDAY 6:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “THURSDAY 6:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in both issues' sacraments column; no end time given (before the 7:30 PM Mass).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e0e29adf",
+          "page": 1,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT First TUESDAY 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 1,
+          "said": "First TUESDAY 7:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First TUESDAY 7:00 pm”"
+        }
+      ],
+      "rationale": "R12: a first-Tuesday exposition; neither issue's week holds a first Tuesday, and both print it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "guardian-angel-brighton-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Novena Guadalupana"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7ccdc5a7",
+          "page": 3,
+          "said": "La Novena Guadalupana empezara el día jueves 3 de diciembre de 2026 a las 6:30 y terminará el 11 de diciembre antes de la misa de vísperas."
+        }
+      ],
+      "rationale": "R24: a novena, not called a Mass; the Dec 11 vigil Mass ('misa de vísperas') has no time printed, and the Dec 12 mañanitas (5 am) and procession (6:30pm) are devotions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "4a158ef4b6218fe5f3917cb4dd09ce50",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T08:02:57.763109+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7ccdc5a70302375a1bef417f99ec7d4dffff4c6eede3f4457244c22731d12392",
+        "fetched_at": "2026-11-24T00:15:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e0e29adf3225b03d850101aca9df2cea2a82cc0e05c3408d129d8cc14be56b3a",
+        "fetched_at": "2026-11-15T16:55:17Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002086,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 8:30 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 8:30 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 am Spanish/Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 am Spanish/Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:00 pm Polish/ Po polsku"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:00 pm Polish/ Po polsku"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Filipino",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "3rd Sunday of the month at 2:00 pm Filipino"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "3rd Sunday of the month at 2:00 pm Filipino"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "THURSDAY 9:00am English -7:30 pm Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "THURSDAY 9:00am English -7:30 pm Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "THURSDAY 9:00am English -7:30 pm Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "THURSDAY 9:00am English -7:30 pm Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY /TUESDAY /WEDNESDAY / FRIDAY/ SATURDAY 9:00am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Ukrainian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY :\nUKRAINIAN LANGUAGE MASS 6pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY :\nUKRAINIAN LANGUAGE MASS 6pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 30 minutes BEFORE EVERY MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 30 minutes BEFORE EVERY MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 30 minutes BEFORE EVERY MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 30 minutes BEFORE EVERY MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 30 minutes BEFORE EVERY MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 30 minutes BEFORE EVERY MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:30",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY 30 minutes BEFORE EVERY MASS"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY 30 minutes BEFORE EVERY MASS"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "THURSDAY 6:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "THURSDAY 6:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First TUESDAY 7:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First TUESDAY 7:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish Thanksgiving Eve Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "On Wednesday, November 25, 2026 Spanish Thanksgiving Day Eve Mass we will celebrate at 7:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "guardian-angel-brighton-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "On Thursday, November 26, 2026. We have only the morning English Mass at 9:00 am."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "84266d3912f4e857b3de1ad15380492904a9cac89f9646127fa3eb315971a7d5",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o16"
+        ],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "confession Sun 13:30-14:00 @guardian-angel-brighton-beach third",
+        "seed_said": "confession Sun 13:30-14:00 @guardian-angel-brighton-beach third",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "7ccdc5a7",
+              "page": 1,
+              "said": "SUNDAY 30 minutes BEFORE EVERY MASS"
+            }
+          ],
+          "why": "POLICY Times: a general 'before every Mass' line covers the regular weekly Masses, not a Mass in another language once a month, unless the bulletin gives that Mass a Confession of its own. Both issues give the third-Sunday 2:00 pm Filipino Mass none (p1).",
+          "at": "2026-12-04T08:03:21Z"
+        }
+      }
+    ]
+  }
+}

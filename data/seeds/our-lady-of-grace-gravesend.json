@@ -1,0 +1,2120 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-grace-gravesend",
+  "status": "approved",
+  "as_of": "2026-11-29T17:13:40Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T08:04:09Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:28Z",
+  "summary": "One church. Weekly Masses (Mon-Fri 9 AM, Sat 4 PM, Sun 10 AM and 12:30 PM Spanish), Saturday 3:30 PM Confession and the daily 6 AM-9 PM Chapel of Adoration agree in all three issues and on the website. Dated: the Dec 5 Radio Maria day (11:15 Mass, 2:30-3:30 Adoration), Dec 8 7:30 PM and Dec 12 noon memorial Mass. The Dec 12 Guadalupe Mass has no start time and is left out.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+      "fetched_at": "2026-11-29T17:13:40Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "123bf101b6ef11ee1c2b714664a56a041744af760c6bd880fa96835a78d7b113",
+      "fetched_at": "2026-11-24T00:13:19Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "69fd601f9ddc396010f1d5424b726ab6f77879e275ba086b5d1eaca97e07729e",
+      "fetched_at": "2026-11-15T16:27:56Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+      "bulletins": [
+        "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+        "123bf101b6ef11ee1c2b714664a56a041744af760c6bd880fa96835a78d7b113",
+        "69fd601f9ddc396010f1d5424b726ab6f77879e275ba086b5d1eaca97e07729e"
+      ],
+      "cached": false,
+      "cost_usd": 0.004481,
+      "at": "2026-12-04T08:07:56.283461+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 2,
+          "said": "Mon 11/30 ... Fri 12/4 9:00 AM intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 2,
+          "said": "11/23 Monday 9:00 AM ... 11/27 Friday 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 2,
+          "said": "11/16 Monday 9:00AM ... 11/20 Friday 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Monday-Friday, 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: the newest schedule box prints Mon-Fri 9:00 AM; the intentions of all three issues and the website agree. The older issues' devotion line 'After the 8:30 AM Mass Tuesdays' is stale wording (R7): their own intentions give 9:00 AM, and the newest issue drops '8:30'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 2,
+          "said": "Mon 11/30 ... Fri 12/4 9:00 AM intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 2,
+          "said": "11/23 Monday 9:00 AM ... 11/27 Friday 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 2,
+          "said": "11/16 Monday 9:00AM ... 11/20 Friday 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Monday-Friday, 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: the newest schedule box prints Mon-Fri 9:00 AM; the intentions of all three issues and the website agree. The older issues' devotion line 'After the 8:30 AM Mass Tuesdays' is stale wording (R7): their own intentions give 9:00 AM, and the newest issue drops '8:30'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 2,
+          "said": "Mon 11/30 ... Fri 12/4 9:00 AM intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 2,
+          "said": "11/23 Monday 9:00 AM ... 11/27 Friday 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 2,
+          "said": "11/16 Monday 9:00AM ... 11/20 Friday 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Monday-Friday, 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: the newest schedule box prints Mon-Fri 9:00 AM; the intentions of all three issues and the website agree. The older issues' devotion line 'After the 8:30 AM Mass Tuesdays' is stale wording (R7): their own intentions give 9:00 AM, and the newest issue drops '8:30'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 2,
+          "said": "Mon 11/30 ... Fri 12/4 9:00 AM intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 2,
+          "said": "11/23 Monday 9:00 AM ... 11/27 Friday 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 2,
+          "said": "11/16 Monday 9:00AM ... 11/20 Friday 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Monday-Friday, 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: the newest schedule box prints Mon-Fri 9:00 AM; the intentions of all three issues and the website agree. The older issues' devotion line 'After the 8:30 AM Mass Tuesdays' is stale wording (R7): their own intentions give 9:00 AM, and the newest issue drops '8:30'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 2,
+          "said": "Mon 11/30 ... Fri 12/4 9:00 AM intentions"
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 2,
+          "said": "11/23 Monday 9:00 AM ... 11/27 Friday 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 2,
+          "said": "11/16 Monday 9:00AM ... 11/20 Friday 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Monday-Friday, 9am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: the newest schedule box prints Mon-Fri 9:00 AM; the intentions of all three issues and the website agree. The older issues' devotion line 'After the 8:30 AM Mass Tuesdays' is stale wording (R7): their own intentions give 9:00 AM, and the newest issue drops '8:30'.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Saturday Vigil 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 2,
+          "said": "11/15 Sunday ... 4:00 PM Living and Deceased - Holy Name"
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Saturday: 4pm (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil 4:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the newest schedule box; the intentions list the vigil's 4:00 PM under the Sunday heading, and the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Sunday 10:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 2,
+          "said": "11/22 Sunday ... 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 2,
+          "said": "11/15 Sunday 10:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 10:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest schedule box and in the intentions of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Sunday 12:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 2,
+          "said": "11/22 Sunday 12:30 PM - Por el Cumpleanos"
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 2,
+          "said": "11/15 Sunday 12:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the newest schedule box (Spanish) and in the intentions of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Confessions take place on Saturdays at 3:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 1,
+          "said": "Confessions take place on Saturdays at 3:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 1,
+          "said": "Confessions take place on Saturdays at 3:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Confessions are heard on Saturdays at 3:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions take place on Saturdays at 3:30 PM.”"
+        }
+      ],
+      "rationale": "R1: printed on the front page of all three issues; no end time given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Adoration, enter on E. 4th St."
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Adoration Hours Chapel of Adoration: Open 6am-9pm daily. Enter on E. 4th St."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St.”"
+        }
+      ],
+      "rationale": "R38: the parish names it the Chapel of Adoration and gives its daily hours in all three issues; its entrance is on E. 4th St., the side street of the church's own block (the tree flyer p9 puts the church on Ave. W between E. 3rd and E. 4th St.). Exposition is not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Adoration, enter on E. 4th St."
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Adoration Hours Chapel of Adoration: Open 6am-9pm daily. Enter on E. 4th St."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St.”"
+        }
+      ],
+      "rationale": "R38: the parish names it the Chapel of Adoration and gives its daily hours in all three issues; its entrance is on E. 4th St., the side street of the church's own block (the tree flyer p9 puts the church on Ave. W between E. 3rd and E. 4th St.). Exposition is not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Adoration, enter on E. 4th St."
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Adoration Hours Chapel of Adoration: Open 6am-9pm daily. Enter on E. 4th St."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St.”"
+        }
+      ],
+      "rationale": "R38: the parish names it the Chapel of Adoration and gives its daily hours in all three issues; its entrance is on E. 4th St., the side street of the church's own block (the tree flyer p9 puts the church on Ave. W between E. 3rd and E. 4th St.). Exposition is not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Adoration, enter on E. 4th St."
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Adoration Hours Chapel of Adoration: Open 6am-9pm daily. Enter on E. 4th St."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St.”"
+        }
+      ],
+      "rationale": "R38: the parish names it the Chapel of Adoration and gives its daily hours in all three issues; its entrance is on E. 4th St., the side street of the church's own block (the tree flyer p9 puts the church on Ave. W between E. 3rd and E. 4th St.). Exposition is not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Adoration, enter on E. 4th St."
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Adoration Hours Chapel of Adoration: Open 6am-9pm daily. Enter on E. 4th St."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St.”"
+        }
+      ],
+      "rationale": "R38: the parish names it the Chapel of Adoration and gives its daily hours in all three issues; its entrance is on E. 4th St., the side street of the church's own block (the tree flyer p9 puts the church on Ave. W between E. 3rd and E. 4th St.). Exposition is not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Adoration, enter on E. 4th St."
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Adoration Hours Chapel of Adoration: Open 6am-9pm daily. Enter on E. 4th St."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St.”"
+        }
+      ],
+      "rationale": "R38: the parish names it the Chapel of Adoration and gives its daily hours in all three issues; its entrance is on E. 4th St., the side street of the church's own block (the tree flyer p9 puts the church on Ave. W between E. 3rd and E. 4th St.). Exposition is not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "06:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of Adoration, enter on E. 4th St."
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "123bf101",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "agent",
+          "bulletin": "69fd601f",
+          "page": 1,
+          "said": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+        },
+        {
+          "source": "website",
+          "url": "https://ourladyofgrace-brooklyn.org/mass-times",
+          "said": "Adoration Hours Chapel of Adoration: Open 6am-9pm daily. Enter on E. 4th St."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St.”"
+        }
+      ],
+      "rationale": "R38: the parish names it the Chapel of Adoration and gives its daily hours in all three issues; its entrance is on E. 4th St., the side street of the church's own block (the tree flyer p9 puts the church on Ave. W between E. 3rd and E. 4th St.). Exposition is not claimed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "11:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Italian; Radio Maria Advent day of prayer"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 8,
+          "said": "Siete tutti invitati ad una GIORNATA DI SPIRITUALITA' ... SABATO 5 DICEMBRE, 2026 ... 11:15 am - Santo Messa ... Our Lady of Grace 430 Avenue W"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 3,
+          "said": "December 5: Italian Advent Day of Prayer, hosted by our parish in collaboration with Radio Maria."
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “11:15 am - Santo Messa”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass at the church on or after as_of, in a program to which all are invited.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Radio Maria Advent day of prayer"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 8,
+          "said": "SABATO 5 DICEMBRE, 2026 ... 2:30 - 3:30 pm - Adorazione Eucaristica"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “2:30 - 3:30 pm - Adorazione Eucaristica”"
+        }
+      ],
+      "rationale": "R1, R16: dated Eucharistic Adoration at the church during the open Radio Maria day of prayer.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 3,
+          "said": "December 8: Solemnity of the Immaculate Conception, followed by our parish Christmas Tree Lighting after the 7:30 p.m. Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 7,
+          "said": "Christmas Tree Lighting NEW DATE December 8, 2026 After the 7:30 PM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “December 8: Solemnity of the Immaculate Conception, followed by our parish Christmas Tree Lighting after the 7:30 p.m. Mass.”"
+        }
+      ],
+      "rationale": "R1, R16: the holy-day evening Mass is printed three times (p3, p7, p9); the morning is the weekly Tuesday 9:00 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas in Heaven Memorial Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 3,
+          "said": "December 12, at 12 noon: Christmas in Heaven Memorial Mass, sponsored by Scarpaci Funeral Home, remembering those who passed away ... I encourage everyone to participate in these celebrations"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “December 12, at 12 noon: Christmas in Heaven Memorial Mass, sponsored by Scarpaci Funeral Home, remembering those who passed away and whose funeral services were entrusted to the funeral home during the past year.”"
+        }
+      ],
+      "rationale": "R1, POLICY (closed Masses): a memorial for all the year's deceased, not one person, and the pastor invites everyone to it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 3,
+          "said": "December 12, beginning at 6:00 p.m.: Celebration of Our Lady of Guadalupe, beginning with a procession around the block, followed immediately by Holy Mass."
+        }
+      ],
+      "rationale": "R24, POLICY (What to extract): the Guadalupe Mass has no definite start time; 6:00 PM is the procession's start. Update mode may read a time in a later issue.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Memorial Mass for one person"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 2,
+          "said": "Fri 12/4 ... 11:00 AM: Memorial Mass Mimma Cangialosi"
+        }
+      ],
+      "rationale": "R24: a memorial Mass for one person, with no invitation to all.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "15 Años celebration"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 2,
+          "said": "Sat 12/5 ... 1:00 PM: 15 Años Alexa Vavala"
+        }
+      ],
+      "rationale": "R24, POLICY (closed Masses): a private quinceañera for one family.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-gravesend",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Baptism"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 2,
+          "said": "Sat 12/5 ... 9:00 AM: Baptism Adams"
+        }
+      ],
+      "rationale": "R39: the intentions line names a baptism, not a public Mass; the schedule box has no Saturday morning Mass and no other Saturday in the issues read lists one.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 1,
+          "said": "Confessions are also available at other reasonable times by making an appointment at the Parish Office."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 8,
+          "said": "Durante la celebrazione ci saranno sacerdoti a disposizione per le confessioni."
+        }
+      ],
+      "rationale": "R26: Confession during the Dec 5 Radio Maria day has no time of its own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7043870c",
+          "page": 3,
+          "said": "December 3: Beginning of the Novena in honor of Our Lady of Guadalupe, leading to her feast on December 12."
+        }
+      ],
+      "rationale": "R24: a novena with no Mass or time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c956871e1c1ddaea248e6a79d2b648dc",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T08:07:56.283461+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7043870ced159b4809ebafbef106f135936cde02305b1e9091431573a4c97ee9",
+        "fetched_at": "2026-11-29T17:13:40Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "123bf101b6ef11ee1c2b714664a56a041744af760c6bd880fa96835a78d7b113",
+        "fetched_at": "2026-11-24T00:13:19Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "69fd601f9ddc396010f1d5424b726ab6f77879e275ba086b5d1eaca97e07729e",
+        "fetched_at": "2026-11-15T16:27:56Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004481,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11/23 Monday ... 9:00 AM - Frances Labista ($15)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11/16 Monday ... 9:00AM Gina & Angelo Sedita ($15)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11/24 Tuesday ... 9:00AM - Lisa Romeo ($15)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11/17 Tuesday ... 9:00AM Pamela Shiells ($15)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11/18 Wednesday ... 9:00AM Leonardo & Giovanna Mancini ($15)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11/26 Thursday ... 9:00am - Alina Jadenowska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11/19 Thursday ... 9:00 AM Vincent Brace ($15)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11/27 Friday ... 9:00AM - Hannah Macomber"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11/20 Friday ... 9:00 AM Salvatore Garafolo ($15)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 10:00 AM (English)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:00 AM: †John Colozzo ($15), †Anna Sohiano ($15), †Jane Weaver, †Loriann Sotilotta"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "10:00 AM Louis john Vingelli III ($15), Gloria Isabella ($15) ,Mary Torme ($15), Estelita Emralino ($15) and Angie & Arthur Donatella ($15)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "10:00AM Futshko & Safian Family ($15), Ralph Parisi ($15), Claire Del Gaudio($15), Vickie Palmieri ($15), Alicia Holmes ($15) Celestina Gonsalves ($15)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:30 PM: Por la salud de la familia Xochimil Pajarito ($15)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:30 PM - Por el Cumpleanos de Moises Toxqui"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "12:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions take place on Saturdays at 3:30 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions take place on Saturdays at 3:30 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions Saturdays at 3:30 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Adoration; enter on E. 4th St.",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Adoration; enter on E. 4th St.",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Adoration; enter on E. 4th St.",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Adoration; enter on E. 4th St.",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Adoration; enter on E. 4th St.",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Adoration; enter on E. 4th St.",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "06:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel of Adoration; enter on E. 4th St.",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Chapel of Adoration: Open 6:00 AM - 9:00 PM daily. Enter on E. 4th St."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-29",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "4:00 PM: †Raffaele Persechino, †Angelina Mansusi, †Albert Mansusi, †Joseph P. Bilella & †Lilas Behmke ($15), †Stanislawa Siebor."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "11:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "11:15 am - Santo Messa"
+          },
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "SABATO 5 DICEMBRE, 2026"
+          },
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Our Lady of Grace 430 Avenue W (entrance near 4th St)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "December 8: Solemnity of the Immaculate Conception, followed by our parish Christmas Tree Lighting after the 7:30 p.m. Mass."
+          },
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "December 8, 2026 After the 7:30 PM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas in Heaven Memorial Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "December 12, at 12 noon: Christmas in Heaven Memorial Mass, sponsored by Scarpaci Funeral Home, remembering those who passed away and whose funeral services were entrusted to the funeral home during the past year."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "our-lady-of-grace-gravesend",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "14:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian Advent Day of Prayer",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "2:30 - 3:30 pm - Adorazione Eucaristica"
+          },
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Our Lady of Grace 430 Avenue W (entrance near 4th St)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "ebc6a422138954c7aba239f4bf44b2f1c4918ee8e88e2a9ea226b200d5ac4aab",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-29 16:00 @our-lady-of-grace-gravesend",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "7043870c",
+              "page": 2,
+              "said": "Sun 11/29 First Sunday of Advent ... 4:00 PM: †Raffaele Persechino ..."
+            }
+          ],
+          "why": "R39, R1: the intentions list the Saturday vigil's 4:00 PM under the Sunday heading (69fd601f p2 puts '4:00 PM Living and Deceased - Holy Name' first under 11/15 Sunday, and the Saturdays carry no Mass). The p1 box gives only 'Saturday Vigil 4:00 PM' and Sunday 10:00 AM and 12:30 PM, so this is the Sat Nov 28 vigil, which the weekly Sat 4:00 PM slot covers. There is no Sunday 4 PM Mass.",
+          "at": "2026-12-04T08:08:18Z"
+        }
+      }
+    ]
+  }
+}

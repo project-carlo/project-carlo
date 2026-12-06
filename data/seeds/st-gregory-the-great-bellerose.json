@@ -1,0 +1,1711 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-gregory-the-great-bellerose",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:46Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T14:45:42Z",
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:54:14Z",
+  "summary": "One church. The Mass Schedule box (Sat 5 PM vigil; Sun 8:30, 10:30, 12:30; Mon-Sat 9 AM), Saturday 4 PM Penance, Tuesday and first-Friday Adoration 9:30-10:30 agree in all three bulletins read (Nov 15, 22, 29). Dated: the Dec 7 7:30 PM Immaculate Conception vigil and the Advent Wednesday 7:30 PM Adoration evenings. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+      "fetched_at": "2026-11-29T17:57:46Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4a95b273ffba4efd655ae82c25c0fe7203745c2b378a542ae6b78e5747448e44",
+      "fetched_at": "2026-11-24T00:17:37Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "068bcb603a3612ea1253410ce70e83bb7b8e529d9a6a94d9abd1fc5c0064a7d0",
+      "fetched_at": "2026-11-15T16:56:57Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+      "bulletins": [
+        "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+        "4a95b273ffba4efd655ae82c25c0fe7203745c2b378a542ae6b78e5747448e44",
+        "068bcb603a3612ea1253410ce70e83bb7b8e529d9a6a94d9abd1fc5c0064a7d0"
+      ],
+      "cached": false,
+      "cost_usd": 0.003721,
+      "at": "2026-12-03T14:47:57.442780+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Saturday Vigil Mass: 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Saturday Vigil Mass: 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Saturday Vigil Mass: 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil Mass: 5:00PM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all three bulletins read; the intentions list a 5PM Mass each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:30AM; 10:30AM; 12:30PM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all three bulletins read. The first-Sunday Mass for individuals with special needs (p5, Dec 6 10:30AM) is the regular 10:30 Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:30AM; 10:30AM; 12:30PM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all three bulletins read. The first-Sunday Mass for individuals with special needs (p5, Dec 6 10:30AM) is the regular 10:30 Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday: 8:30AM; 10:30AM; 12:30PM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all three bulletins read. The first-Sunday Mass for individuals with special needs (p5, Dec 6 10:30AM) is the regular 10:30 Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday: 9:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all three bulletins read; the intentions list a 9AM Mass each weekday. The Friday 'ACADEMY MASS 9:00 AM C' on the p3 calendar is this regular Mass, not limited to students (POLICY, What to extract).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday: 9:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all three bulletins read; the intentions list a 9AM Mass each weekday. The Friday 'ACADEMY MASS 9:00 AM C' on the p3 calendar is this regular Mass, not limited to students (POLICY, What to extract).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday: 9:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all three bulletins read; the intentions list a 9AM Mass each weekday. The Friday 'ACADEMY MASS 9:00 AM C' on the p3 calendar is this regular Mass, not limited to students (POLICY, What to extract).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday: 9:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all three bulletins read; the intentions list a 9AM Mass each weekday. The Friday 'ACADEMY MASS 9:00 AM C' on the p3 calendar is this regular Mass, not limited to students (POLICY, What to extract).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Monday - Friday: 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Friday: 9:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all three bulletins read; the intentions list a 9AM Mass each weekday. The Friday 'ACADEMY MASS 9:00 AM C' on the p3 calendar is this regular Mass, not limited to students (POLICY, What to extract).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Saturday Morning: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Saturday Morning: 9:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Saturday Morning: 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Morning: 9:00AM”"
+        }
+      ],
+      "rationale": "R1, R35: printed in the Mass Schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "The Sacrament of Penance is offered each Saturday at 4:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "The Sacrament of Penance is offered each Saturday at 4:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "The Sacrament of Penance is offered each Saturday at 4:00PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 3,
+          "said": "PENANCE 4:00 PM C"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “The Sacrament of Penance is offered each Saturday at 4:00PM.”"
+        }
+      ],
+      "rationale": "R1: printed in all three bulletins; no end time given, so none recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "and at other times by appointment with one of our priests."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament will take place every Tuesday from the conclusion of the 9:00AM Mass until 10:30AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament will take place every Tuesday from the conclusion of the 9:00AM Mass until 10:30AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Exposition of the Blessed Sacrament will take place every Tuesday from the conclusion of the 9:00AM Mass until 10:30AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 3,
+          "said": "TUESDAY ADORATION 9:30 AM C"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Exposition of the Blessed Sacrament will take place every Tuesday from the conclusion of the 9:00AM Mass until 10:30AM.”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all three bulletins; the weekly calendar gives the clock start 9:30 AM, which also matches 30 minutes after the 9:00 weekday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Every First Friday of the month, there will be Eucharistic Adoration from the conclusion of the 9:00AM Mass until 10:30AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 2,
+          "said": "Every First Friday of the month, there will be Eucharistic Adoration from the conclusion of the 9:00AM Mass until 10:30AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "068bcb60",
+          "page": 2,
+          "said": "Every First Friday of the month, there will be Eucharistic Adoration from the conclusion of the 9:00AM Mass until 10:30AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 3,
+          "said": "FIRST FRIDAY ADORATION 9:30 AM C"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Every First Friday of the month, there will be Eucharistic Adoration from the conclusion of the 9:00AM Mass until 10:30AM.”"
+        }
+      ],
+      "rationale": "R1, R10, POLICY Weekly or dated rule 2: a named first-Friday slot; the newest bulletin's week holds Friday Dec 4 (a first Friday) and its calendar gives 9:30 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 5,
+          "said": "Vigil Mass: Monday, December 7, at 7:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 2,
+          "said": "Holydays: Vigil Mass: 7:30PM 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “THE SOLEMNITY OF THE IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY is a Holy Day of Obligation. Masses will be celebrated as follows: Vigil Mass: Monday, December 7, at 7:30 PM”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule, dated (POLICY, Weekly or dated rule 7). The Dec 8 9:00 AM holy-day Mass coincides with the weekly Tuesday 9:00 AM Mass and gets no separate slot (rule 6/7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Evening of Prayer; Benediction"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 5,
+          "said": "solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 3,
+          "said": "WEDNESDAY ADVENT EVENING OF PRAYER 7:30 PM C"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 5,
+          "said": "on Wednesdays during advent, December 2, 9, 16 & 23."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Please join us for a solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM.”"
+        }
+      ],
+      "rationale": "R1, R16: Adoration with Benediction (POLICY, What to extract) on four printed dates, all on or after as_of; dated, not weekly (POLICY, Weekly or dated rule 3). No end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Evening of Prayer; Benediction"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 5,
+          "said": "solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 3,
+          "said": "WEDNESDAY ADVENT EVENING OF PRAYER 7:30 PM C"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 5,
+          "said": "on Wednesdays during advent, December 2, 9, 16 & 23."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Please join us for a solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM.”"
+        }
+      ],
+      "rationale": "R1, R16: Adoration with Benediction (POLICY, What to extract) on four printed dates, all on or after as_of; dated, not weekly (POLICY, Weekly or dated rule 3). No end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Evening of Prayer; Benediction"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 5,
+          "said": "solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 3,
+          "said": "WEDNESDAY ADVENT EVENING OF PRAYER 7:30 PM C"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 5,
+          "said": "on Wednesdays during advent, December 2, 9, 16 & 23."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Please join us for a solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM.”"
+        }
+      ],
+      "rationale": "R1, R16: Adoration with Benediction (POLICY, What to extract) on four printed dates, all on or after as_of; dated, not weekly (POLICY, Weekly or dated rule 3). No end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-bellerose",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Evening of Prayer; Benediction"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 5,
+          "said": "solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e11ab3d8",
+          "page": 3,
+          "said": "WEDNESDAY ADVENT EVENING OF PRAYER 7:30 PM C"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4a95b273",
+          "page": 5,
+          "said": "on Wednesdays during advent, December 2, 9, 16 & 23."
+        },
+        {
+          "source": "c1",
+          "bulletin": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Please join us for a solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM.”"
+        }
+      ],
+      "rationale": "R1, R16: Adoration with Benediction (POLICY, What to extract) on four printed dates, all on or after as_of; dated, not weekly (POLICY, Weekly or dated rule 3). No end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "efdc07cee53caa193d71e8adcbbe8fa9",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T14:47:57.442780+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "e11ab3d8e48bba461fb4cd2ad01ecb1ef6b30576b2f44cf1632115769e8cb693",
+        "fetched_at": "2026-11-29T17:57:46Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4a95b273ffba4efd655ae82c25c0fe7203745c2b378a542ae6b78e5747448e44",
+        "fetched_at": "2026-11-24T00:17:37Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "068bcb603a3612ea1253410ce70e83bb7b8e529d9a6a94d9abd1fc5c0064a7d0",
+        "fetched_at": "2026-11-15T16:56:57Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003721,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil Mass: 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil Mass: 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil Mass: 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday: 8:30AM; 10:30AM; 12:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Friday: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Morning: 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Morning: 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Morning: 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "The Sacrament of Penance is offered each Saturday at 4:00PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "The Sacrament of Penance is offered each Saturday at 4:00PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "The Sacrament of Penance is offered each Saturday at 4:00PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament will take place every Tuesday from the conclusion of the 9:00AM Mass until 10:30AM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "ADORATION 9:30 AM C"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament will take place every Tuesday from the conclusion of the 9:00AM Mass until 10:30AM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "ADORATION 9:30 AM C"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Exposition of the Blessed Sacrament will take place every Tuesday from the conclusion of the 9:00AM Mass until 10:30AM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "ADORATION 9:30 AM C"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Every First Friday of the month, there will be Eucharistic Adoration from the conclusion of the 9:00AM Mass until 10:30AM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "FIRST FRIDAY ADORATION 9:30 AM C"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Every First Friday of the month, there will be Eucharistic Adoration from the conclusion of the 9:00AM Mass until 10:30AM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Every First Friday of the month, there will be Eucharistic Adoration from the conclusion of the 9:00AM Mass until 10:30AM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "THE SOLEMNITY OF THE IMMACULATE CONCEPTION OF THE BLESSED VIRGIN MARY is a Holy Day of Obligation. Masses will be celebrated as follows: Vigil Mass: Monday, December 7, at 7:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Please join us for a solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "ADVENT EVENING OF PRAYER 7:30 PM C"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Please join us for a solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "ADVENT EVENING OF PRAYER 7:30 PM C"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Please join us for a solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "ADVENT EVENING OF PRAYER 7:30 PM C"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-gregory-the-great-bellerose",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-23",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Please join us for a solemn evening of prayer with Exposition, Adoration and Benediction of the Blessed Sacrament on Wednesdays during advent, December 2, 9, 16 & 23 at 7:30 PM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "ADVENT EVENING OF PRAYER 7:30 PM C"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "eb286fe240b62ce48acc36383cf6840304305d0ee76c44333d077c2a7346c839",
+    "differences": []
+  }
+}

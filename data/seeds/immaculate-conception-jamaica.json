@@ -1,0 +1,2740 @@
+{
+  "schema_version": 1,
+  "parish_slug": "immaculate-conception-jamaica",
+  "status": "approved",
+  "as_of": "2026-11-29T17:13:32Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T19:54:53Z",
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:15Z",
+  "summary": "One church on the Passionist campus at 86-45 Edgerton Blvd. Weekend, weekday (incl. Tue 7:30 PM Spanish and the Wed 7 PM Perpetual Help Novena Mass) and Saturday confessions agree in all three issues and on the website; the Monastery's Mon-Fri confessions are printed in the directory. Open: first-Friday Adoration hours (bulletin 8:30-4:30 vs website 9-5) and the website-only Mon-Fri 11 AM Monastery Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+      "fetched_at": "2026-11-29T17:13:32Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "23c6c4a224619bf4691df0469f5203898a54f59c533041279731693800ec194f",
+      "fetched_at": "2026-11-24T00:13:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "18ba7ea90555be43170c24c56b035d10ce1685562c60799d6069452a47f997ae",
+      "fetched_at": "2026-11-15T16:27:33Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+      "bulletins": [
+        "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+        "23c6c4a224619bf4691df0469f5203898a54f59c533041279731693800ec194f",
+        "18ba7ea90555be43170c24c56b035d10ce1685562c60799d6069452a47f997ae"
+      ],
+      "cached": false,
+      "cost_usd": 0.004489,
+      "at": "2026-12-03T19:58:56.031278+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday 8:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday 8:30 am & 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday 8:30 am & 5:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Saturday: 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:30 am & 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions list Sat 5:00 p.m. each week; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "Sunday: 9:00 am 11:30 am (Español) 1:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "Sunday: 9:00 am 11:30 am (Español) 1:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "Sunday: 9:00 am 11:30 am (Español) 1:15 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Sunday: 9:00 AM and 1:15 PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday : 9:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "Sunday: 9:00 am 11:30 am (Español) 1:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "Sunday: 9:00 am 11:30 am (Español) 1:15 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "Sunday: 9:00 am 11:30 am (Español) 1:15 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Sunday: 9:00 AM and 1:15 PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:15 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "Sunday: ... 11:30 am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "Sunday: ... 11:30 am (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "Sunday: ... 11:30 am (Español)"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "11:30 AM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 am (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Saturday: 8:30 AM, followed by the Rosary"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues (Saturday also under WEEKEND MASS 8:30 am); the intentions list 8:30 a.m. daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Saturday: 8:30 AM, followed by the Rosary"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues (Saturday also under WEEKEND MASS 8:30 am); the intentions list 8:30 a.m. daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Saturday: 8:30 AM, followed by the Rosary"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues (Saturday also under WEEKEND MASS 8:30 am); the intentions list 8:30 a.m. daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Saturday: 8:30 AM, followed by the Rosary"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues (Saturday also under WEEKEND MASS 8:30 am); the intentions list 8:30 a.m. daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Saturday: 8:30 AM, followed by the Rosary"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues (Saturday also under WEEKEND MASS 8:30 am); the intentions list 8:30 a.m. daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday - Saturday: 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Saturday: 8:30 AM, followed by the Rosary"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:30 am & 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues (Saturday also under WEEKEND MASS 8:30 am); the intentions list 8:30 a.m. daily.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "Martes: 7:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "Martes: 7:30 pm (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "Martes: 7:30 pm (Español)"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Tuesday: 7:30 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Martes: 7:30 pm (Español)”"
+        }
+      ],
+      "rationale": "R1: under WEEKDAY MASS in the box of all three issues; the intentions list Tuesday 7:30 pm each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Perpetual Help Novena Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "WEEKDAY MASS ... Wednesday Novena: 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "WEEKDAY MASS ... Wednesday Novena: 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "WEEKDAY MASS ... Wednesday Novena: 7 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 3,
+          "said": "WEDNESDAY, NOVEMBER 18 ... 7:00 p.m. † Rosario Garofalo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 3,
+          "said": "WEDNESDAY, DECEMBER 2 8:30 a.m ... 7:00 p.m."
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Our Lady of Perpetual Help - Novena Mass Wednesday: 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday Novena: 7 PM”"
+        }
+      ],
+      "rationale": "R1, R35: the novena is listed under WEEKDAY MASS in all three boxes, the intentions give it a Mass intention (Nov 18, Nov 25) every Wednesday, and the website calls it the Novena Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "Confessions 1 pm — 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "Confessions 1 pm — 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "Confessions 1 pm — 2 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Confession Saturday: 1 - 2 PM (English & Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions 1 pm — 2 pm”"
+        }
+      ],
+      "rationale": "R1: under WEEKEND MASS beside Saturday in all three boxes; the website gives Saturday 1-2 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery ... Confession 10:00 AM to 12:00 PM 2:00 PM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p2 directory of all three issues and on the parish's Mass Times page; the Passionist Monastery is on the parish campus at 86-45 Edgerton Blvd (web https://iccjamaica.org/campus-map lists the Monastery among the campus buildings), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery ... Confession 10:00 AM to 12:00 PM 2:00 PM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p2 directory of all three issues and on the parish's Mass Times page; the Passionist Monastery is on the parish campus at 86-45 Edgerton Blvd (web https://iccjamaica.org/campus-map lists the Monastery among the campus buildings), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery ... Confession 10:00 AM to 12:00 PM 2:00 PM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p2 directory of all three issues and on the parish's Mass Times page; the Passionist Monastery is on the parish campus at 86-45 Edgerton Blvd (web https://iccjamaica.org/campus-map lists the Monastery among the campus buildings), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery ... Confession 10:00 AM to 12:00 PM 2:00 PM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p2 directory of all three issues and on the parish's Mass Times page; the Passionist Monastery is on the parish campus at 86-45 Edgerton Blvd (web https://iccjamaica.org/campus-map lists the Monastery among the campus buildings), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery ... Confession 10:00 AM to 12:00 PM 2:00 PM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p2 directory of all three issues and on the parish's Mass Times page; the Passionist Monastery is on the parish campus at 86-45 Edgerton Blvd (web https://iccjamaica.org/campus-map lists the Monastery among the campus buildings), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery ... Confession 10:00 AM to 12:00 PM 2:00 PM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p2 directory of all three issues and on the parish's Mass Times page; the Passionist Monastery is on the parish campus at 86-45 Edgerton Blvd (web https://iccjamaica.org/campus-map lists the Monastery among the campus buildings), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery ... Confession 10:00 AM to 12:00 PM 2:00 PM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p2 directory of all three issues and on the parish's Mass Times page; the Passionist Monastery is on the parish campus at 86-45 Edgerton Blvd (web https://iccjamaica.org/campus-map lists the Monastery among the campus buildings), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery ... Confession 10:00 AM to 12:00 PM 2:00 PM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p2 directory of all three issues and on the parish's Mass Times page; the Passionist Monastery is on the parish campus at 86-45 Edgerton Blvd (web https://iccjamaica.org/campus-map lists the Monastery among the campus buildings), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery ... Confession 10:00 AM to 12:00 PM 2:00 PM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p2 directory of all three issues and on the parish's Mass Times page; the Passionist Monastery is on the parish campus at 86-45 Edgerton Blvd (web https://iccjamaica.org/campus-map lists the Monastery among the campus buildings), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "14:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 2,
+          "said": "Passionist Monastery (718) 739-6502 Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery ... Confession 10:00 AM to 12:00 PM 2:00 PM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm”"
+        }
+      ],
+      "rationale": "R1, POLICY Churches and chapels: printed in the p2 directory of all three issues and on the parish's Mass Times page; the Passionist Monastery is on the parish campus at 86-45 Edgerton Blvd (web https://iccjamaica.org/campus-map lists the Monastery among the campus buildings), so it is recorded at the church with a note.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "ROSARY AFTER THE 8:30 am (MONDAY - SATURDAY)"
+        }
+      ],
+      "rationale": "R24: a Rosary is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Confession ... Or by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Monastery Public Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c53ce0a0",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament every First Friday: 8:30 am — 4:30 pm Monastery Public Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "23c6c4a2",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament every First Friday: 8:30 am — 4:30 pm Monastery Public Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "18ba7ea9",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament every First Friday: 8:30 am — 4:30 pm Monastery Public Chapel"
+        },
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Immaculate Conception Monastery Adoration of the Blessed Sacrament First Friday at the Monastery 9:00 AM to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Adoration of the Blessed Sacrament every First Friday: 8:30 am — 4:30 pm Monastery Public Chapel”"
+        }
+      ],
+      "rationale": "R6/R28: the website conflicts with the bulletins by 30 minutes. Leaning to the bulletin: printed identically in the box of all three issues, including the newest, whose week holds first Friday Dec 4. The chapel is on the parish campus (campus map lists the Monastery), so POLICY places it at the church with a note.",
+      "question": "First-Friday Adoration in the Monastery Public Chapel: the bulletins' 8:30 AM-4:30 PM or the website's 9:00 AM-5:00 PM?",
+      "options": [
+        {
+          "label": "8:30 AM-4:30 PM (bulletin)",
+          "entry": {
+            "church_slug": "immaculate-conception-jamaica",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": "16:30",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Monastery Public Chapel"
+          },
+          "leaning": true
+        },
+        {
+          "label": "9:00 AM-5:00 PM (website)",
+          "entry": {
+            "church_slug": "immaculate-conception-jamaica",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": "17:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Monastery Public Chapel"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:15Z"
+      }
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery Mass 11:00 AM"
+        }
+      ],
+      "rationale": "R6/R29: only the parish's Mass Times page gives it; no bulletin prints it (the p2 directory gives only the Monastery's confession hours, and the box gives only the first-Friday Adoration there). The page is otherwise current: every other time on it matches the Nov 29 bulletin, though its first-Friday Adoration hours differ by 30 minutes. Leaning include because the parish publishes it as a public schedule on its own campus; doubt is whether the community Mass is open and current.",
+      "question": "Add the website's Monday-Friday 11:00 AM Mass at the Passionist Monastery?",
+      "options": [
+        {
+          "label": "Mon-Fri 11:00 AM",
+          "entry": {
+            "church_slug": "immaculate-conception-jamaica",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "At the Passionist Monastery"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:15Z"
+      },
+      "group": "monastery-mass"
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery Mass 11:00 AM"
+        }
+      ],
+      "rationale": "R6/R29: only the parish's Mass Times page gives it; no bulletin prints it (the p2 directory gives only the Monastery's confession hours, and the box gives only the first-Friday Adoration there). The page is otherwise current: every other time on it matches the Nov 29 bulletin, though its first-Friday Adoration hours differ by 30 minutes. Leaning include because the parish publishes it as a public schedule on its own campus; doubt is whether the community Mass is open and current.",
+      "question": "Add the website's Monday-Friday 11:00 AM Mass at the Passionist Monastery?",
+      "options": [
+        {
+          "label": "Mon-Fri 11:00 AM",
+          "entry": {
+            "church_slug": "immaculate-conception-jamaica",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "At the Passionist Monastery"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:15Z"
+      },
+      "group": "monastery-mass"
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery Mass 11:00 AM"
+        }
+      ],
+      "rationale": "R6/R29: only the parish's Mass Times page gives it; no bulletin prints it (the p2 directory gives only the Monastery's confession hours, and the box gives only the first-Friday Adoration there). The page is otherwise current: every other time on it matches the Nov 29 bulletin, though its first-Friday Adoration hours differ by 30 minutes. Leaning include because the parish publishes it as a public schedule on its own campus; doubt is whether the community Mass is open and current.",
+      "question": "Add the website's Monday-Friday 11:00 AM Mass at the Passionist Monastery?",
+      "options": [
+        {
+          "label": "Mon-Fri 11:00 AM",
+          "entry": {
+            "church_slug": "immaculate-conception-jamaica",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "At the Passionist Monastery"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:15Z"
+      },
+      "group": "monastery-mass"
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery Mass 11:00 AM"
+        }
+      ],
+      "rationale": "R6/R29: only the parish's Mass Times page gives it; no bulletin prints it (the p2 directory gives only the Monastery's confession hours, and the box gives only the first-Friday Adoration there). The page is otherwise current: every other time on it matches the Nov 29 bulletin, though its first-Friday Adoration hours differ by 30 minutes. Leaning include because the parish publishes it as a public schedule on its own campus; doubt is whether the community Mass is open and current.",
+      "question": "Add the website's Monday-Friday 11:00 AM Mass at the Passionist Monastery?",
+      "options": [
+        {
+          "label": "Mon-Fri 11:00 AM",
+          "entry": {
+            "church_slug": "immaculate-conception-jamaica",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "At the Passionist Monastery"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:15Z"
+      },
+      "group": "monastery-mass"
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-conception-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At the Passionist Monastery"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://iccjamaica.org/mass-times",
+          "said": "Monday to Friday at the Monastery Mass 11:00 AM"
+        }
+      ],
+      "rationale": "R6/R29: only the parish's Mass Times page gives it; no bulletin prints it (the p2 directory gives only the Monastery's confession hours, and the box gives only the first-Friday Adoration there). The page is otherwise current: every other time on it matches the Nov 29 bulletin, though its first-Friday Adoration hours differ by 30 minutes. Leaning include because the parish publishes it as a public schedule on its own campus; doubt is whether the community Mass is open and current.",
+      "question": "Add the website's Monday-Friday 11:00 AM Mass at the Passionist Monastery?",
+      "options": [
+        {
+          "label": "Mon-Fri 11:00 AM",
+          "entry": {
+            "church_slug": "immaculate-conception-jamaica",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "At the Passionist Monastery"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:15Z"
+      },
+      "group": "monastery-mass"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "23f628645d3991371a8dc3ffb1b93fa6",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T19:58:56.031278+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c53ce0a04b7abd972e343983c58f2bbca1f3d53a347333744f321d40c75ba6f9",
+        "fetched_at": "2026-11-29T17:13:32Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "23c6c4a224619bf4691df0469f5203898a54f59c533041279731693800ec194f",
+        "fetched_at": "2026-11-24T00:13:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "18ba7ea90555be43170c24c56b035d10ce1685562c60799d6069452a47f997ae",
+        "fetched_at": "2026-11-15T16:27:33Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004489,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Martes: 7:30 pm (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Martes: 7:30 pm (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Martes: 7:30 pm (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday Novena: 7 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday Novena: 7 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "7:00 p.m. Juliete Petian, living 20th Birthday, health & God’s guidance"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday Novena: 7 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "7:00 p.m. † Rosario Garofalo"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Saturday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:30 am & 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:30 am & 5:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 8:30 am & 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday : 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday : 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday : 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 am (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 am (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:30 am (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:15 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:15 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1:15 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions 1 pm — 2 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions 1 pm — 2 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions 1 pm — 2 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Passionist Monastery",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Passionist Monastery",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Passionist Monastery",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Passionist Monastery",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Passionist Monastery",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Passionist Monastery",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Passionist Monastery",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Passionist Monastery",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Passionist Monastery",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "14:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Passionist Monastery",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Confessions Monday—Friday 10 am—12 Noon & 2 pm—5 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "immaculate-conception-jamaica",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Monastery Public Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament every First Friday: 8:30 am — 4:30 pm Monastery Public Chapel"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament every First Friday: 8:30 am — 4:30 pm Monastery Public Chapel"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament every First Friday: 8:30 am — 4:30 pm Monastery Public Chapel"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "64eb991832fd52690198da1e7590d306ce8ef73f107650f3b71dbd3993261be9",
+    "differences": []
+  }
+}

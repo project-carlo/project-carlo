@@ -1,0 +1,3323 @@
+{
+  "schema_version": 1,
+  "parish_slug": "co-cathedral-st-joseph-prospect-heights",
+  "status": "approved",
+  "as_of": "2026-11-29T17:56:19Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T08:30:02Z",
+  "reviewer": "agent:seed-review@55a172b886d3",
+  "approved_at": "2026-12-05T08:57:03Z",
+  "summary": "Two churches: the Co-Cathedral (Sunday 9, 11, 1:30, 6; Mon-Fri 8, 9, 10; Sunday Confessions; Friday Adoration) and St. Teresa of Avila (Sunday 9:30 and an 11:00 Creole first / Spanish second Sunday; Monday 8 AM; Monday Adoration). The boxes match in all three issues and the website, except that the website swaps St. Teresa's 11:00 languages (bulletin kept). Dated: the Advent Sunday 5 PM Holy Hours, and the Guadalupe triduum's Dec 9 Mass (St. Teresa), Dec 11 Hora Santa and Dec 12 Mass (Co-Cathedral). No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+      "fetched_at": "2026-11-29T17:56:19Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e7fb8e033b8ae79a46097aed0fb8ab1ff39d1a952d64b946540fa385a8c7294a",
+      "fetched_at": "2026-11-24T00:15:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "def1137b5e5eb7684721192b4c456d51931fe3f8ec4bc364bdbcbc9a550e1af1",
+      "fetched_at": "2026-11-15T16:55:10Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+      "bulletins": [
+        "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+        "e7fb8e033b8ae79a46097aed0fb8ab1ff39d1a952d64b946540fa385a8c7294a",
+        "def1137b5e5eb7684721192b4c456d51931fe3f8ec4bc364bdbcbc9a550e1af1"
+      ],
+      "cached": false,
+      "cost_usd": 0.004016,
+      "at": "2026-12-05T08:33:10.667004+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "THE CO-CATHEDRAL OF ST. JOSEPH MASS SCHEDULE Sunday 9:00 AM- Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "THE CO-CATHEDRAL OF ST. JOSEPH MASS SCHEDULE Sunday 9:00 AM- Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "THE CO-CATHEDRAL OF ST. JOSEPH MASS SCHEDULE Sunday 9:00 AM- Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 AM- Creole”"
+        }
+      ],
+      "rationale": "R1: printed in the Co-Cathedral's schedule box of all three issues; the intentions and attendance lists name the 9:00 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Sunday ... 11:00 AM- English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Sunday ... 11:00 AM- English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Sunday ... 11:00 AM- English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 AM- English”"
+        }
+      ],
+      "rationale": "R1: printed in the Co-Cathedral's schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Sunday ... 1:30 PM- Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Sunday ... 1:30 PM- Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Sunday ... 1:30 PM- Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:30 PM- Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the Co-Cathedral's schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Sunday ... 6:00 PM- English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Sunday ... 6:00 PM- English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Sunday ... 6:00 PM- English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:00 PM- English”"
+        }
+      ],
+      "rationale": "R1: printed in the Co-Cathedral's schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 8:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Co-Cathedral of St. Joseph Monday-Friday 8:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM-English”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 8:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Co-Cathedral of St. Joseph Monday-Friday 8:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM-English”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 8:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Co-Cathedral of St. Joseph Monday-Friday 8:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM-English”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 8:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Co-Cathedral of St. Joseph Monday-Friday 8:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM-English”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 8:00 AM-English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 8:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Co-Cathedral of St. Joseph Monday-Friday 8:00 AM - English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM-English”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Monday-Friday ... 9:00 AM - Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 AM-Spanish”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Monday-Friday ... 9:00 AM - Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 AM-Spanish”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Monday-Friday ... 9:00 AM - Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 AM-Spanish”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Monday-Friday ... 9:00 AM - Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 AM-Spanish”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 9:00 AM-Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 9:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Monday-Friday ... 9:00 AM - Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 AM-Spanish”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 10:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Monday-Friday ... 10:00 AM - Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 AM-Creole”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 10:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Monday-Friday ... 10:00 AM - Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 AM-Creole”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 10:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Monday-Friday ... 10:00 AM - Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 AM-Creole”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 10:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Monday-Friday ... 10:00 AM - Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 AM-Creole”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Weekday 10:00 AM-Creole"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "MONDAY 30 ... FRIDAY 4 - 10:00 AM"
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Monday-Friday ... 10:00 AM - Creole"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 AM-Creole”"
+        }
+      ],
+      "rationale": "R1: the Co-Cathedral box's 'Weekday' line in all three issues; the intentions list it Monday to Friday and no Saturday, and the website says Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": "09:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Confessions on Sundays: 8:30 AM TO 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Confessions on Sundays: 8:30 AM TO 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Confessions on Sundays: 8:30 AM TO 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions on Sundays: 8:30 AM TO 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Co-Cathedral's box of all three issues. The website omits this window; a missing mention is not a conflict, and the newest bulletin wins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Confessions on Sundays: 10:30 AM TO 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Confessions on Sundays: 10:30 AM TO 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "Confessions on Sundays: 10:30 AM TO 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30 AM TO 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Co-Cathedral's box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:15",
+        "end_time": "13:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Confessions on Sundays: 12:15 PM TO 1:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "Confessions on Sundays: 12:15 PM TO 1:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "12:15 PM TO 12:45 PM / 12:45 PM TO 1:15 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:15 PM TO 1:15 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Co-Cathedral's box; the Nov 15 issue split the same hour into two half-hours, which is one continuous window.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 10:00 AM Mass; Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION Co-Cathedral of St. Joseph Every Friday After the 10:00am Mass, ending with Benediction at 7:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION Co-Cathedral of St. Joseph Every Friday After the 10:00am Mass, ending with Benediction at 7:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "EUCHARISTIC ADORATION Co-Cathedral of St. Joseph Every Friday After the 10:00am Mass, ending with Benediction at 7:00 pm."
+        },
+        {
+          "source": "website",
+          "url": "https://brooklyncocathedral.org/mass-times",
+          "said": "Every Friday after 10:00 am Creole Mass to 7:00 pm at St. Joseph."
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Every Friday After the 10:00am Mass, ending with Benediction at 7:00 pm.”"
+        }
+      ],
+      "rationale": "R1, R10: in all three issues; after a weekday Mass starts 30 minutes after it, and Benediction at 7:00 PM ends it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-crown-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "St. Teresa of Avila Every Monday At 8:45 am Adoration, ending with Benediction at 12:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "St. Teresa of Avila Every Monday At 8:45 am Adoration, ending with Benediction at 12:00 pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "St. Teresa of Avila Every Monday At 8:45 am Adoration, ending with Benediction at 12:00 pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Every Monday At 8:45 am Adoration, ending with Benediction at 12:00 pm.”"
+        }
+      ],
+      "rationale": "R1: printed in the Eucharistic Adoration box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "ST. TERESA OF AVILA MASS SCHEDULE Sunday 9:30 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "ST. TERESA OF AVILA MASS SCHEDULE Sunday 9:30 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "ST. TERESA OF AVILA MASS SCHEDULE Sunday 9:30 AM - English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "9:30 AM (St. Teresa)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM - English”"
+        }
+      ],
+      "rationale": "R1: printed in St. Teresa's schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "11: 00 AM- Creole (1st Sunday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "11: 00 AM- Creole (1st Sunday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "11: 00 AM- Creole (1st Sunday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "Mès an Kreyòl nan St. Teresa a 11:00 nan maten, chak premye dimanch nan mwa a."
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11: 00 AM- Creole (1st Sunday)”"
+        }
+      ],
+      "rationale": "R1: St. Teresa's box in all three issues, and the newest issue's Creole reminder says the first Sunday. The website swaps the two languages (first Sunday Spanish); the bulletin's box and its own reminders agree, so the bulletin wins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "11:00 AM- Spanish (2nd Sunday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "11:00 AM- Spanish (2nd Sunday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "11:00 AM- Spanish (2nd Sunday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "Misa en Espanol a las 11:00 AM cada segundo domingo de cada mes en St. Teresa de Avila"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 AM- Spanish (2nd Sunday)”"
+        }
+      ],
+      "rationale": "R1: St. Teresa's box in all three issues and the newest issue's Spanish reminder. The website's 'Second Sunday(Creole)' swaps the languages; the bulletin wins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "St. Teresa ... Monday 8:00 AM- English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "St. Teresa ... Monday 8:00 AM- English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "St. Teresa ... Monday 8:00 AM- English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "8:00 AM (St. Teresa): Carla Bredy"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM- English”"
+        }
+      ],
+      "rationale": "R1: St. Teresa's box in all three issues; the Monday intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-crown-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "09:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "St. Teresa Confessions on Sundays: 9:00 AM - 9:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "St. Teresa Confessions on Sundays: 9:00 AM - 9:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "def1137b",
+          "page": 1,
+          "said": "St. Teresa Confessions on Sundays: 9:00 AM - 9:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions on Sundays: 9:00 AM - 9:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in St. Teresa's box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 20
+        },
+        "note": "Advent Holy Hour, before the 6:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "EVERY SUNDAY OF ADVENT AT THE CO-CATHEDRAL OF SAINT JOSEPH Advent HOLY HOUR SUNDAY BEFORE 6PM MASS November 29, December 6, December 13 & December 20"
+        },
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 2,
+          "said": "join us on the Sundays of Advent for a Holy Hour at 5:00pm at the Co-Cathedral of Saint Joseph"
+        }
+      ],
+      "rationale": "R1: the flyer and the rector's letter give the Advent Sundays and the 5:00 PM start; a Holy Hour lasts an hour (POLICY, Times) and ends at the 6:00 PM Mass. Season Nov 29-Dec 20 is the four dates printed, as st-edmund-homecrest s12.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-crown-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Mass in celebration of St. Juan Diego (Guadalupe triduum)"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Triduum St. Teresa de Avila Dirrecion: 777 Classon Ave ... Mie. 09 DIC. 7 PM - MISA EN CELEBRACION A SAN JUAN DIEGO"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e7fb8e03",
+          "page": 1,
+          "said": "TRIDUUM - ST. TERESA DE AVILA Dirrecion: 777 Classon ave"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mié. 09 DIC. 7 PM - MISA EN CELEBRACIÓN A SAN JUAN DIEGO”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass at St. Teresa's address, after as_of; outside the weekly schedule (POLICY, Weekly or dated 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Jue. 10 DIC. 6 PM - ROSARIO 7 PM - CATEQUESIS (Con Padre Vicente Villamil)"
+        }
+      ],
+      "rationale": "R24: a Rosary and a catechesis are not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "21:00",
+        "end_time": "22:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hora Santa (Guadalupe vigil)"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Viernes 11 de Diciembre, 2026 DIRECCION: 856 Pacific Street ... 9 PM - HORA SANTA 10 PM - ROSARIO 11 PM - LAS MANANITAS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Vier. 11 DIC. 9 PM - HORA SANTA; 10 PM - ROSARIO”"
+        }
+      ],
+      "rationale": "R1, R16: a Holy Hour is Adoration (POLICY, What to extract), dated, at the Co-Cathedral's address; it lasts an hour, and the Rosary follows at 10 PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "10 PM - ROSARIO 11 PM - LAS MANANITAS"
+        }
+      ],
+      "rationale": "R24: the Rosary and Las Mañanitas (songs to Our Lady) are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "co-cathedral-st-joseph-prospect-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; Our Lady of Guadalupe, after the 6 PM procession"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "873a635a",
+          "page": 1,
+          "said": "Sabado 12 de Diciembre, 2026 DIRECCION: 856 Pacific Street, Brooklyn, NY 11238 6 PM - PROCESION ... 7 PM - LA SANTA MISA"
+        },
+        {
+          "source": "c1",
+          "bulletin": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7 PM - LA SANTA MISA”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass at the Co-Cathedral's address, after as_of, outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "4c79aa1ca7098ef5d5f6dbe9b1a15bf0",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T08:33:10.667004+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "873a635a85d1ff333bbab115bad3956245a1cb64df70cd9df7136d372a7bb28a",
+        "fetched_at": "2026-11-29T17:56:19Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "e7fb8e033b8ae79a46097aed0fb8ab1ff39d1a952d64b946540fa385a8c7294a",
+        "fetched_at": "2026-11-24T00:15:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "def1137b5e5eb7684721192b4c456d51931fe3f8ec4bc364bdbcbc9a550e1af1",
+        "fetched_at": "2026-11-15T16:55:10Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004016,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 AM- Creole"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 AM- Creole"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 AM- Creole"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 AM- English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 AM- English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:00 AM- English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:30 PM- Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:30 PM- Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1:30 PM- Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:00 PM- English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:00 PM- English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:00 PM- English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM-English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 AM-Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00 AM-Creole"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM - English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM - English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30 AM - English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11: 00 AM- Creole (1st Sunday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11: 00 AM- Creole (1st Sunday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11: 00 AM- Creole (1st Sunday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 AM- Spanish (2nd Sunday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 AM- Spanish (2nd Sunday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:00 AM- Spanish (2nd Sunday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM- English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM- English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM- English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": "09:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions on Sundays: 8:30 AM TO 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions on Sundays: 8:30 AM TO 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions on Sundays: 8:30 AM TO 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30 AM TO 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30 AM TO 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:30 AM TO 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:15",
+          "end_time": "13:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:15 PM TO 1:15 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:15 PM TO 1:15 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-crown-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "09:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions on Sundays: 9:00 AM - 9:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions on Sundays: 9:00 AM - 9:30 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions on Sundays: 9:00 AM - 9:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 10:00 AM Mass; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Every Friday After the 10:00am Mass, ending with Benediction at 7:00 pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Every Friday After the 10:00am Mass, ending with Benediction at 7:00 pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Every Friday After the 10:00am Mass, ending with Benediction at 7:00 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-crown-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Every Monday At 8:45 am Adoration, ending with Benediction at 12:00 pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Every Monday At 8:45 am Adoration, ending with Benediction at 12:00 pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Every Monday At 8:45 am Adoration, ending with Benediction at 12:00 pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-crown-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "San Juan Diego celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mié. 09 DIC. 7 PM - MISA EN CELEBRACIÓN A SAN JUAN DIEGO"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mié. 09 DIC. 7 PM - MISA EN CELEBRACIÓN A SAN JUAN DIEGO"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mié. 09 DIC. 7 PM - MISA EN CELEBRACIÓN A SAN JUAN DIEGO"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7 PM - LA SANTA MISA"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7 PM - LA SANTA MISA"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7 PM - LA SANTA MISA"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-29",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "EVERY SUNDAY OF ADVENT AT THE CO-CATHEDRAL OF SAINT JOSEPH; SUNDAY BEFORE 6PM MASS NOVEMBER 29, December 6, December 13 & December 20"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "I invite you to join us on the Sundays of Advent for a Holy Hour at 5:00pm at the Co-Cathedral of Saint Joseph."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-06",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "EVERY SUNDAY OF ADVENT AT THE CO-CATHEDRAL OF SAINT JOSEPH; SUNDAY BEFORE 6PM MASS NOVEMBER 29, December 6, December 13 & December 20"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "I invite you to join us on the Sundays of Advent for a Holy Hour at 5:00pm at the Co-Cathedral of Saint Joseph."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "21:00",
+          "end_time": "22:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Vier. 11 DIC. 9 PM - HORA SANTA; 10 PM - ROSARIO"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Vier. 11 DIC. 9 PM - HORA SANTA; 10 PM - ROSARIO"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Vier. 11 DIC. 9 PM - HORA SANTA; 10 PM - ROSARIO"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-13",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "EVERY SUNDAY OF ADVENT AT THE CO-CATHEDRAL OF SAINT JOSEPH; SUNDAY BEFORE 6PM MASS NOVEMBER 29, December 6, December 13 & December 20"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "I invite you to join us on the Sundays of Advent for a Holy Hour at 5:00pm at the Co-Cathedral of Saint Joseph."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "co-cathedral-st-joseph-prospect-heights",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-20",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "EVERY SUNDAY OF ADVENT AT THE CO-CATHEDRAL OF SAINT JOSEPH; SUNDAY BEFORE 6PM MASS NOVEMBER 29, December 6, December 13 & December 20"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "I invite you to join us on the Sundays of Advent for a Holy Hour at 5:00pm at the Co-Cathedral of Saint Joseph."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "150223a36744f51afeb779eaf04b0f5abf1f3f0b62eb9b022e01851484c3db11",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s30"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Sun 17:00-18:00 @co-cathedral-st-joseph-prospect-heights season=11-12",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "873a635a",
+              "page": 1,
+              "said": "EVERY SUNDAY OF ADVENT AT THE CO-CATHEDRAL OF SAINT JOSEPH Advent HOLY HOUR SUNDAY BEFORE 6PM MASS ... November 29, December 6, December 13 & December 20"
+            }
+          ],
+          "why": "R1, POLICY What to extract (a Holy Hour is Adoration): the flyer (monstrance, 'the Most Holy Sacrament of the Eucharist') names the church and the four Advent Sundays, and the rector's letter on p2 gives 'a Holy Hour at 5:00pm at the Co-Cathedral', so 5:00-6:00 PM, Nov 29-Dec 20.",
+          "at": "2026-12-05T08:33:36Z"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,3258 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-sebastian-woodside",
+  "status": "approved",
+  "as_of": "2026-11-29T17:15:02Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:12:31Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:48Z",
+  "summary": "One church, St. Sebastian (merged with Corpus Christi, a separate listed parish whose events are left out). The weekend, weekday, monthly 1st-Wednesday and 3rd-Thursday Masses, 3rd-Thursday Adoration and Saturday Confession agree in all three image-only issues and the website. Open: the Immaculate Conception novena's weekday 7 PM Masses, and Christmas times known only from a music-sponsor flyer.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+      "fetched_at": "2026-11-29T17:15:02Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6968f9cf5d35ecca56af9c61eff70a9803769762bde5324f99f37be6084916ab",
+      "fetched_at": "2026-11-24T00:14:49Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "dfbab8118eeee6eb858954f1f75ae346f3cb19aa34a5f28bde8fbd85b74e941c",
+      "fetched_at": "2026-11-15T16:31:12Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+      "bulletins": [
+        "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+        "6968f9cf5d35ecca56af9c61eff70a9803769762bde5324f99f37be6084916ab",
+        "dfbab8118eeee6eb858954f1f75ae346f3cb19aa34a5f28bde8fbd85b74e941c"
+      ],
+      "cached": false,
+      "cost_usd": 0.005444,
+      "at": "2026-12-04T03:18:06.323862+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Sunday Mass Schedule Saturday/Sabado 5:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Sunday Mass Schedule Saturday/Sabado 5:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Sunday Mass Schedule Saturday/Sabado 5:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday/Sabado\n5:00pm— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Saturday/Sabado 6:30pm— Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Saturday/Sabado 6:30pm— Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Saturday/Sabado 6:30pm— Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday/Sabado\n6:30pm— Español”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday/Domingo\n8:30am— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the Dec 6 intentions (p3) list the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30am— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the Dec 6 intentions (p3) list the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:30pm— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the Dec 6 intentions (p3) list the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Sunday/Domingo 8:30am— English 10:30am— English 12:00pm— Español 1:30pm— English 6:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:00pm— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the Dec 6 intentions (p3) list the same times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Sunday/Domingo ... 12:00pm— Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Sunday/Domingo ... 12:00pm— Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Sunday/Domingo ... 12:00pm— Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00pm— Español”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday/\nLunes a Viernes\n9:00am—English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions (p3). The website puts weekday Masses in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday/\nLunes a Viernes\n12:00pm— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions (p3). The website puts weekday Masses in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday/\nLunes a Viernes\n9:00am—English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions (p3). The website puts weekday Masses in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday/\nLunes a Viernes\n12:00pm— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions (p3). The website puts weekday Masses in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday/\nLunes a Viernes\n9:00am—English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions (p3). The website puts weekday Masses in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday/\nLunes a Viernes\n12:00pm— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions (p3). The website puts weekday Masses in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday/\nLunes a Viernes\n9:00am—English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions (p3). The website puts weekday Masses in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday/\nLunes a Viernes\n12:00pm— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions (p3). The website puts weekday Masses in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday/\nLunes a Viernes\n9:00am—English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions (p3). The website puts weekday Masses in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monday to Friday/ Lunes a Viernes 9:00am—English 12:00pm— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Friday/\nLunes a Viernes\n12:00pm— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions (p3). The website puts weekday Masses in the Chapel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Saturday/Sabado 9:00am— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Saturday/Sabado 9:00am— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Saturday/Sabado 9:00am— English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday/Sabado\n9:00am— English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Saturday/Sabado ... 12:00pm— Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Saturday/Sabado ... 12:00pm— Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Saturday/Sabado ... 12:00pm— Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday/Sabado\n12:00pm— Español”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Perpetual Help Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monthly/Mensual 1st Wednesday 7:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monthly/Mensual 1st Wednesday 7:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monthly/Mensual 1st Wednesday 7:00pm— English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 3,
+          "said": "Wednesday December 2, 2026 ... 7:00pm Our Lady of Perpetual Help Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monthly/Mensual\n1st Wednesday\n7:00pm— English”"
+        }
+      ],
+      "rationale": "R1: the box names the week (POLICY, Weekly or dated rule 2); the Dec 2 intentions confirm it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Monthly/Mensual ... 3er jueves del mes 7:00pm— Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 1,
+          "said": "Monthly/Mensual ... 3er jueves del mes 7:00pm— Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 1,
+          "said": "Monthly/Mensual ... 3er jueves del mes 7:00pm— Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 3,
+          "said": "Thursday November 19, 2026 ... 7:00pm (SP)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “3er jueves del mes\n7:00pm— Español”"
+        }
+      ],
+      "rationale": "R1: the box names the week; the Nov 19 (third Thursday) intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel of the church, after the 7:00 PM Spanish Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 7,
+          "said": "EL GRUPO DE ORACIÓN CRISTO ES LUZ Y VERDAD Cada Tercer Jueves | 7 PM | Capilla de la Iglesia Adoración al Santisimo después de la misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 7,
+          "said": "EL GRUPO DE ORACIÓN CRISTO ES LUZ Y VERDAD Cada Tercer Jueves | 7 PM | Capilla de la Iglesia Adoración al Santisimo después de la misa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 7,
+          "said": "EL GRUPO DE ORACIÓN CRISTO ES LUZ Y VERDAD Cada Tercer Jueves | 7 PM | Capilla de la Iglesia Adoración al Santisimo después de la misa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “Cada Tercer Jueves | 7 PM | Capilla de la Iglesia\nAdoración al Santisimo después de la misa”"
+        }
+      ],
+      "rationale": "R10: Adoration after the third-Thursday 7 PM weekday Mass starts 30 minutes after it; no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 2,
+          "said": "RECONCILIATION | RECONCILIACIÓN Is every Saturday at 4:00 PM to 4:45 PM or by appointment in the rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 2,
+          "said": "RECONCILIATION | RECONCILIACIÓN Is every Saturday at 4:00 PM to 4:45 PM or by appointment in the rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "dfbab811",
+          "page": 2,
+          "said": "RECONCILIATION | RECONCILIACIÓN Is every Saturday at 4:00 PM to 4:45 PM or by appointment in the rectory."
+        },
+        {
+          "source": "website",
+          "url": "https://saintsebastianwoodside.org/mass-sacrament-schedule-2/",
+          "said": "Sacrament of Reconciliation Saturdays from 4 PM to 4:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “RECONCILIATION | RECONCILIACIÓN\nIs every Saturday at 4:00 PM to 4:45 PM or by appointment in the rectory.”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments column of all three issues; 'in the rectory' reads with 'by appointment', and the website gives the same hours without a place.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Youth & Young Adult Ministry Night"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 1,
+          "said": "Youth & Young Adult Ministry Night ... Friday, December 4 7 PM- Mass 8 PM- Talk ... St. Sebastian Church 58-02 Roosevelt Ave"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 5,
+          "said": "Friday, December 4 7PM- Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday, December 4\n7 PM- Mass”"
+        }
+      ],
+      "rationale": "R1, R16: a dated public Mass at the church, outside the weekly schedule. The Dec 4 intentions omit it, which proves nothing (R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, bilingual"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 3,
+          "said": "Mass Schedule Tuesday, December 8th 9:00am—English 12:00pm—English 7:00pm —Bilingual"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 4,
+          "said": "Immacualte Conception Eucharistic Celebration Tuesday, Dec 8, 2026 at 7:00 PM. Presided by Very Rev. Patrick J. West."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday,\nDecember 8th\n9:00am—English\n12:00pm—English\n7:00pm—Bilingual”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule; the 9 AM and 12 PM are the weekly Tuesday slots (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 7,
+          "said": "SANTO ROSARIO Primer Sabado | Despues de la misa de 6:30 PM | En la Iglesia"
+        }
+      ],
+      "rationale": "R24: a Rosary is a devotion, not Mass, Confession or Adoration. Likewise the convent-chapel Legion of Mary, Devotion to God Our Father, 2000 Hail Mary and charismatic prayer meetings (p7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 7,
+          "said": "THE ALLIANCE OF THE HOLY FAMILY 3rd Saturday | After 5 PM Mass | Chapel COR ... CARE (Confession, Adoration, Rosary & Eucharist)"
+        }
+      ],
+      "rationale": "R24, POLICY Final source checks: a group's program that lists Adoration and Confession among its themes gives them no time of their own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour, Chapel of Our Lady of Woodside"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://saintsebastianwoodside.org/schedule-of-devotions/",
+          "said": "Holy Hour First Friday of the Month at 7 PM in the Chapel of Our Lady of Woodside"
+        }
+      ],
+      "rationale": "R6: the devotions page is stale: it says devotions are on hold due to the pandemic and gives a 7 AM weekday Mass the bulletins don't have. No read bulletin prints a first-Friday Holy Hour, and Dec 4 (first Friday) has the 7 PM youth Mass instead.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 2,
+          "said": "Anointing of the Sick | Anytime"
+        }
+      ],
+      "rationale": "R24, R26: not Mass, Confession or Adoration, and no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-30",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception novena"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 4,
+          "said": "Novena Daily Intentions: 9 days of prayers, rosary, and reflections at 6:15 PM, mass at 7:00 PM. (Saturday mass 5PM, Sunday 6pm followed by the novena) ... November 29 Sunday ... December 7 Monday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 9,
+          "said": "Novena Daily Intentions: ... mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “November 30\nMonday”"
+        }
+      ],
+      "rationale": "R30: the novena program names a 7 PM Mass each night, so leaning per precedent st-matthias-ridgewood s31 (program names a Mass each night). Dec 2 is the first-Wednesday 7 PM Mass, Dec 4 the youth 7 PM Mass, Dec 5-6 the weekend Masses; Dec 7 is also the Immaculate Conception vigil, and the website gives holy days an 'Evening before at 7 PM (English)'. Against: the p3 intentions list no 7 PM Mass Nov 30, Dec 1 or 3 (though they also omit the Dec 4 7 PM Mass), and no place is printed (Sisters' convent chapel or the church?).",
+      "question": "Add the Sisters of Mary Immaculate's Immaculate Conception novena Mass at 7:00 PM on the remaining weekday novena nights (Nov 30, Dec 1, 3, 7)?",
+      "options": [
+        {
+          "label": "Each night 7:00 PM",
+          "entry": {
+            "church_slug": "st-sebastian-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-30",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception novena"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:48Z"
+      },
+      "group": "novena"
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-01",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception novena"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 4,
+          "said": "Novena Daily Intentions: 9 days of prayers, rosary, and reflections at 6:15 PM, mass at 7:00 PM. (Saturday mass 5PM, Sunday 6pm followed by the novena) ... November 29 Sunday ... December 7 Monday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 9,
+          "said": "Novena Daily Intentions: ... mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “December 1\nTuesday”"
+        }
+      ],
+      "rationale": "R30: the novena program names a 7 PM Mass each night, so leaning per precedent st-matthias-ridgewood s31 (program names a Mass each night). Dec 2 is the first-Wednesday 7 PM Mass, Dec 4 the youth 7 PM Mass, Dec 5-6 the weekend Masses; Dec 7 is also the Immaculate Conception vigil, and the website gives holy days an 'Evening before at 7 PM (English)'. Against: the p3 intentions list no 7 PM Mass Nov 30, Dec 1 or 3 (though they also omit the Dec 4 7 PM Mass), and no place is printed (Sisters' convent chapel or the church?).",
+      "question": "Add the Sisters of Mary Immaculate's Immaculate Conception novena Mass at 7:00 PM on the remaining weekday novena nights (Nov 30, Dec 1, 3, 7)?",
+      "options": [
+        {
+          "label": "Each night 7:00 PM",
+          "entry": {
+            "church_slug": "st-sebastian-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-01",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception novena"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:48Z"
+      },
+      "group": "novena"
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception novena"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 4,
+          "said": "Novena Daily Intentions: 9 days of prayers, rosary, and reflections at 6:15 PM, mass at 7:00 PM. (Saturday mass 5PM, Sunday 6pm followed by the novena) ... November 29 Sunday ... December 7 Monday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 9,
+          "said": "Novena Daily Intentions: ... mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “December 3\nThursday”"
+        }
+      ],
+      "rationale": "R30: the novena program names a 7 PM Mass each night, so leaning per precedent st-matthias-ridgewood s31 (program names a Mass each night). Dec 2 is the first-Wednesday 7 PM Mass, Dec 4 the youth 7 PM Mass, Dec 5-6 the weekend Masses; Dec 7 is also the Immaculate Conception vigil, and the website gives holy days an 'Evening before at 7 PM (English)'. Against: the p3 intentions list no 7 PM Mass Nov 30, Dec 1 or 3 (though they also omit the Dec 4 7 PM Mass), and no place is printed (Sisters' convent chapel or the church?).",
+      "question": "Add the Sisters of Mary Immaculate's Immaculate Conception novena Mass at 7:00 PM on the remaining weekday novena nights (Nov 30, Dec 1, 3, 7)?",
+      "options": [
+        {
+          "label": "Each night 7:00 PM",
+          "entry": {
+            "church_slug": "st-sebastian-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception novena"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:48Z"
+      },
+      "group": "novena"
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception novena"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 4,
+          "said": "Novena Daily Intentions: 9 days of prayers, rosary, and reflections at 6:15 PM, mass at 7:00 PM. (Saturday mass 5PM, Sunday 6pm followed by the novena) ... November 29 Sunday ... December 7 Monday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6968f9cf",
+          "page": 9,
+          "said": "Novena Daily Intentions: ... mass at 7:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “December 7\nMonday”"
+        }
+      ],
+      "rationale": "R30: the novena program names a 7 PM Mass each night, so leaning per precedent st-matthias-ridgewood s31 (program names a Mass each night). Dec 2 is the first-Wednesday 7 PM Mass, Dec 4 the youth 7 PM Mass, Dec 5-6 the weekend Masses; Dec 7 is also the Immaculate Conception vigil, and the website gives holy days an 'Evening before at 7 PM (English)'. Against: the p3 intentions list no 7 PM Mass Nov 30, Dec 1 or 3 (though they also omit the Dec 4 7 PM Mass), and no place is printed (Sisters' convent chapel or the church?).",
+      "question": "Add the Sisters of Mary Immaculate's Immaculate Conception novena Mass at 7:00 PM on the remaining weekday novena nights (Nov 30, Dec 1, 3, 7)?",
+      "options": [
+        {
+          "label": "Each night 7:00 PM",
+          "entry": {
+            "church_slug": "st-sebastian-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception novena"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:48Z"
+      },
+      "group": "novena"
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 6,
+          "said": "La Comunidad Hispana de Corpus Christi ... Novenas de Navidad Con Misas y Aguinaldos Del 15 al 23 de diciembre 7:00 PM Salón Carlo Acutis (Sótano de la Rectoría) 31-30 61 calle Woodside"
+        }
+      ],
+      "rationale": "R22: Masses at Corpus Christi's rectory basement, the address of another listed parish (corpus-christi-woodside); its events belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 10,
+          "said": "Looking for Sponsors for Christmas Eve & Day ... Christmas Eve 6:30pm–Trumpet and Timpani $250 Midnight– Trumpet and Timpani $250"
+        }
+      ],
+      "rationale": "R30: the flyer lists music-sponsorship slots and never says Mass; the times look like Masses but the parish has not printed its Christmas schedule, and update mode will read it.",
+      "question": "Add Christmas Eve and Christmas Day Masses from the music-sponsor flyer (Dec 24 6:30 PM and Midnight; Dec 25 8:30, 10:30 AM, 12:00, 1:30 PM)?",
+      "options": [
+        {
+          "label": "Include those times",
+          "entry": {
+            "church_slug": "st-sebastian-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-24",
+            "start_time": "18:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas Eve"
+          }
+        },
+        {
+          "label": "Leave out until the Christmas schedule is printed",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:48Z"
+      },
+      "group": "christmas"
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 10,
+          "said": "Christmas Day 8:30am– Trumpet and Timpani $250 10:30am– Trumpet and Timpani $250 12:00pm– Trumpet and Timpani $250 1:30pm–Trumpet and Timpani $250; Midnight– Trumpet and Timpani $250"
+        }
+      ],
+      "rationale": "R30: the flyer lists music-sponsorship slots and never says Mass; the times look like Masses (Midnight read as 12:00 AM Dec 25) but the parish has not printed its Christmas schedule, and update mode will read it. Dec 25 is a Friday; 12:00 matches the weekly Friday Mass.",
+      "question": "Add Christmas Eve and Christmas Day Masses from the music-sponsor flyer (Dec 24 6:30 PM and Midnight; Dec 25 8:30, 10:30 AM, 12:00, 1:30 PM)?",
+      "options": [
+        {
+          "label": "Include those times",
+          "entry": {
+            "church_slug": "st-sebastian-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "00:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          }
+        },
+        {
+          "label": "Leave out until the Christmas schedule is printed",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:48Z"
+      },
+      "group": "christmas"
+    },
+    {
+      "id": "s29",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 10,
+          "said": "Christmas Day 8:30am– Trumpet and Timpani $250 10:30am– Trumpet and Timpani $250 12:00pm– Trumpet and Timpani $250 1:30pm–Trumpet and Timpani $250; Midnight– Trumpet and Timpani $250"
+        }
+      ],
+      "rationale": "R30: the flyer lists music-sponsorship slots and never says Mass; the times look like Masses (Midnight read as 12:00 AM Dec 25) but the parish has not printed its Christmas schedule, and update mode will read it. Dec 25 is a Friday; 12:00 matches the weekly Friday Mass.",
+      "question": "Add Christmas Eve and Christmas Day Masses from the music-sponsor flyer (Dec 24 6:30 PM and Midnight; Dec 25 8:30, 10:30 AM, 12:00, 1:30 PM)?",
+      "options": [
+        {
+          "label": "Include those times",
+          "entry": {
+            "church_slug": "st-sebastian-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          }
+        },
+        {
+          "label": "Leave out until the Christmas schedule is printed",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:48Z"
+      },
+      "group": "christmas"
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 10,
+          "said": "Christmas Day 8:30am– Trumpet and Timpani $250 10:30am– Trumpet and Timpani $250 12:00pm– Trumpet and Timpani $250 1:30pm–Trumpet and Timpani $250; Midnight– Trumpet and Timpani $250"
+        }
+      ],
+      "rationale": "R30: the flyer lists music-sponsorship slots and never says Mass; the times look like Masses (Midnight read as 12:00 AM Dec 25) but the parish has not printed its Christmas schedule, and update mode will read it. Dec 25 is a Friday; 12:00 matches the weekly Friday Mass.",
+      "question": "Add Christmas Eve and Christmas Day Masses from the music-sponsor flyer (Dec 24 6:30 PM and Midnight; Dec 25 8:30, 10:30 AM, 12:00, 1:30 PM)?",
+      "options": [
+        {
+          "label": "Include those times",
+          "entry": {
+            "church_slug": "st-sebastian-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "10:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          }
+        },
+        {
+          "label": "Leave out until the Christmas schedule is printed",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:48Z"
+      },
+      "group": "christmas"
+    },
+    {
+      "id": "s39",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 10,
+          "said": "Christmas Day 8:30am– Trumpet and Timpani $250 10:30am– Trumpet and Timpani $250 12:00pm– Trumpet and Timpani $250 1:30pm–Trumpet and Timpani $250; Midnight– Trumpet and Timpani $250"
+        }
+      ],
+      "rationale": "R30: the flyer lists music-sponsorship slots and never says Mass; the times look like Masses (Midnight read as 12:00 AM Dec 25) but the parish has not printed its Christmas schedule, and update mode will read it. Dec 25 is a Friday; 12:00 matches the weekly Friday Mass.",
+      "question": "Add Christmas Eve and Christmas Day Masses from the music-sponsor flyer (Dec 24 6:30 PM and Midnight; Dec 25 8:30, 10:30 AM, 12:00, 1:30 PM)?",
+      "options": [
+        {
+          "label": "Include those times",
+          "entry": {
+            "church_slug": "st-sebastian-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          }
+        },
+        {
+          "label": "Leave out until the Christmas schedule is printed",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:48Z"
+      },
+      "group": "christmas"
+    },
+    {
+      "id": "s40",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1f6142cf",
+          "page": 10,
+          "said": "Christmas Day 8:30am– Trumpet and Timpani $250 10:30am– Trumpet and Timpani $250 12:00pm– Trumpet and Timpani $250 1:30pm–Trumpet and Timpani $250; Midnight– Trumpet and Timpani $250"
+        }
+      ],
+      "rationale": "R30: the flyer lists music-sponsorship slots and never says Mass; the times look like Masses (Midnight read as 12:00 AM Dec 25) but the parish has not printed its Christmas schedule, and update mode will read it. Dec 25 is a Friday; 12:00 matches the weekly Friday Mass.",
+      "question": "Add Christmas Eve and Christmas Day Masses from the music-sponsor flyer (Dec 24 6:30 PM and Midnight; Dec 25 8:30, 10:30 AM, 12:00, 1:30 PM)?",
+      "options": [
+        {
+          "label": "Include those times",
+          "entry": {
+            "church_slug": "st-sebastian-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-25",
+            "start_time": "13:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Christmas"
+          }
+        },
+        {
+          "label": "Leave out until the Christmas schedule is printed",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:48Z"
+      },
+      "group": "christmas"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e9a7660c113d4292725d2ee959f15a56",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:18:06.323862+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "1f6142cf5e760ea4bca3a0fb03804400ef3e42359c0c960ae17db729651d0361",
+        "fetched_at": "2026-11-29T17:15:02Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "6968f9cf5d35ecca56af9c61eff70a9803769762bde5324f99f37be6084916ab",
+        "fetched_at": "2026-11-24T00:14:49Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "dfbab8118eeee6eb858954f1f75ae346f3cb19aa34a5f28bde8fbd85b74e941c",
+        "fetched_at": "2026-11-15T16:31:12Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005444,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday/Sabado\n5:00pm— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday/Sabado\n5:00pm— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday/Sabado\n5:00pm— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday/Sabado\n6:30pm— Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday/Sabado\n6:30pm— Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday/Sabado\n6:30pm— Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday/Sabado\n9:00am— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday/Sabado\n9:00am— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday/Sabado\n9:00am— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday/Sabado\n12:00pm— Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday/Sabado\n12:00pm— Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday/Sabado\n12:00pm— Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday/Domingo\n8:30am— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday/Domingo\n8:30am— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday/Domingo\n8:30am— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30am— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30am— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:30am— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00pm— Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00pm— Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:00pm— Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:30pm— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:30pm— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1:30pm— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:00pm— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:00pm— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:00pm— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n9:00am—English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Friday/\nLunes a Viernes\n12:00pm— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monthly/Mensual\n1st Wednesday\n7:00pm— English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monthly/Mensual\n1st Wednesday\n7:00pm— English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monthly/Mensual\n1st Wednesday\n7:00pm— English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "3er jueves del mes\n7:00pm— Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "3er jueves del mes\n7:00pm— Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "3er jueves del mes\n7:00pm— Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "RECONCILIATION | RECONCILIACIÓN\nIs every Saturday at 4:00 PM to 4:45 PM or by appointment in the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "RECONCILIATION | RECONCILIACIÓN\nIs every Saturday at 4:00 PM to 4:45 PM or by appointment in the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "RECONCILIATION | RECONCILIACIÓN\nIs every Saturday at 4:00 PM to 4:45 PM or by appointment in the rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel; after the 5:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "3rd Saturday | After 5 PM Mass | Chapel\nCOR (Consecration, Oblation, Reparation)\nCARE (Confession, Adoration, Rosary & Eucharist)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "3rd Saturday | After 5 PM Mass | Chapel\nCOR (Consecration, Oblation, Reparation)\nCARE (Confession, Adoration, Rosary & Eucharist)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "3rd Saturday | After 5 PM Mass | Chapel\nCOR (Consecration, Oblation, Reparation)\nCARE (Confession, Adoration, Rosary & Eucharist)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Church chapel; after the 7:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "Cada Tercer Jueves | 7 PM | Capilla de la Iglesia\nAdoración al Santisimo después de la misa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Cada Tercer Jueves | 7 PM | Capilla de la Iglesia\nAdoración al Santisimo después de la misa"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Cada Tercer Jueves | 7 PM | Capilla de la Iglesia\nAdoración al Santisimo después de la misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-30",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Novena Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "November 30\nMonday"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Novena Daily Intentions: 9 days of prayers, rosary, and reflections at 6:15 PM, mass at 7:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Novena Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "December 1\nTuesday"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Novena Daily Intentions: 9 days of prayers, rosary, and reflections at 6:15 PM, mass at 7:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Novena Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "December 3\nThursday"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Novena Daily Intentions: 9 days of prayers, rosary, and reflections at 6:15 PM, mass at 7:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Youth & Young Adult Ministry Night",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday, December 4\n7 PM- Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Novena Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "December 7\nMonday"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Novena Daily Intentions: 9 days of prayers, rosary, and reflections at 6:15 PM, mass at 7:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "st-sebastian-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday,\nDecember 8th\n9:00am—English\n12:00pm—English\n7:00pm—Bilingual"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Tuesday, Dec 8, 2026 at 7:00 PM."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "cde7e820a1aa30aeaa8fdf1f5cffe2899ca553389d73f970b881f436ed166416",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o23"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Sat 18:00 @st-sebastian-woodside third",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "1f6142cf",
+              "page": 7,
+              "said": "THE ALLIANCE OF THE HOLY FAMILY 3rd Saturday | After 5 PM Mass | Chapel COR (Consecration, Oblation, Reparation) CARE (Confession, Adoration, Rosary & Eucharist) Contact: Karin ... for more info."
+            }
+          ],
+          "why": "R24, POLICY Final source checks: this is a lay group's monthly meeting listed under Ministries & Events; COR and CARE are its spirituality acronyms, not a schedule. Nothing says the Blessed Sacrament is exposed after the Mass or gives Adoration a time of its own; the meeting is recorded as excluded slot s32.",
+          "at": "2026-12-04T03:18:19Z"
+        }
+      }
+    ]
+  }
+}

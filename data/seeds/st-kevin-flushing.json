@@ -1,0 +1,1279 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-kevin-flushing",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:51Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T14:19:03Z",
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:53:59Z",
+  "summary": "One church. Mass, Confession and Exposition times agree in all three bulletins read (Nov 8, Nov 22, Nov 29); the Saturday 9 AM Mass comes from every week's intentions. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+      "fetched_at": "2026-11-29T17:57:51Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7782fd1325b903838f839f74ed1cac7a08160ef660d90f0369ea9ec12d5c53d7",
+      "fetched_at": "2026-11-24T00:17:52Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "feb5ad4e4bc60806f1c161e878115d42c80a109c71e23fea0f25182b132b6e22",
+      "fetched_at": "2026-11-15T16:57:09Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+      "bulletins": [
+        "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+        "7782fd1325b903838f839f74ed1cac7a08160ef660d90f0369ea9ec12d5c53d7",
+        "feb5ad4e4bc60806f1c161e878115d42c80a109c71e23fea0f25182b132b6e22"
+      ],
+      "cached": false,
+      "cost_usd": 0.003202,
+      "at": "2026-12-03T14:21:58.549801+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Mass Schedule Saturday Vigil - 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Mass Schedule Saturday Vigil - 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Mass Schedule Saturday Vigil - 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 4,
+          "said": "Saturday, December 5th 5:00PM: Morris Cagliuso"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil - 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Sunday - 9:00AM and 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Sunday - 9:00AM and 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Sunday - 9:00AM and 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 4,
+          "said": "Sunday, November 29 9:00AM ... 11:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 9:00AM and 11:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Sunday - 9:00AM and 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Sunday - 9:00AM and 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Sunday - 9:00AM and 11:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 4,
+          "said": "Sunday, November 29 9:00AM ... 11:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 9:00AM and 11:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 4,
+          "said": "Monday, November 30 9:00AM ... Friday, December 4 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday - 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekday - 9:00 AM' in the schedule box of all three bulletins; the newest intentions list 9:00AM Monday-Friday. The older issues' Friday '5:00AM' intention is a misprint (the newest has 9:00AM; box says 9:00).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 4,
+          "said": "Monday, November 30 9:00AM ... Friday, December 4 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday - 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekday - 9:00 AM' in the schedule box of all three bulletins; the newest intentions list 9:00AM Monday-Friday. The older issues' Friday '5:00AM' intention is a misprint (the newest has 9:00AM; box says 9:00).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 4,
+          "said": "Monday, November 30 9:00AM ... Friday, December 4 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday - 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekday - 9:00 AM' in the schedule box of all three bulletins; the newest intentions list 9:00AM Monday-Friday. The older issues' Friday '5:00AM' intention is a misprint (the newest has 9:00AM; box says 9:00).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 4,
+          "said": "Monday, November 30 9:00AM ... Friday, December 4 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday - 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekday - 9:00 AM' in the schedule box of all three bulletins; the newest intentions list 9:00AM Monday-Friday. The older issues' Friday '5:00AM' intention is a misprint (the newest has 9:00AM; box says 9:00).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Weekday - 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 4,
+          "said": "Monday, November 30 9:00AM ... Friday, December 4 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday - 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: 'Weekday - 9:00 AM' in the schedule box of all three bulletins; the newest intentions list 9:00AM Monday-Friday. The older issues' Friday '5:00AM' intention is a misprint (the newest has 9:00AM; box says 9:00).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 4,
+          "said": "Saturday, December 5th 9:00AM: St. Kevin Purgatorial Society"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 4,
+          "said": "Saturday, November 21st 9:00AM: Franco Picano; Saturday, November 28th 9:00AM: Joseph & Blanka Hoflinger"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 4,
+          "said": "Saturday, November 14 9:00AM: Violet Salvador"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday, December 5th 9:00AM”"
+        }
+      ],
+      "rationale": "R35: a Saturday 9:00AM Mass appears in the intentions of every week read (Nov 14, 21, 28, Dec 5), fitting the box's 'Weekday - 9:00 AM'; nothing marks it special.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturdays - 4:00 PM - 4:30 PM or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturdays - 4:00 PM - 4:30 PM or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturdays - 4:00 PM - 4:30 PM or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 5,
+          "said": "Saturday, November 28th 4:00PM: Confessions"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays - 4:00 PM - 4:30 PM or by appointment.”"
+        }
+      ],
+      "rationale": "R1: printed on p1 of all three bulletins and in the weekly calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Saturdays - 4:00 PM - 4:30 PM or by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every Wednesday at 7:00PM in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every Wednesday at 7:00PM in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every Wednesday at 7:00PM in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 5,
+          "said": "Wednesday, December 2nd 7:00PM: Eucharistic Adoration"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Exposition of the Blessed Sacrament Every Wednesday at 7:00PM in Church”"
+        }
+      ],
+      "rationale": "R1: printed under Devotions in all three bulletins and in each week's calendar; no end time given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-kevin-flushing",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament ... First Fridays at 7:00PM in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7782fd13",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament ... First Fridays at 7:00PM in Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "feb5ad4e",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament ... First Fridays at 7:00PM in Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Fridays at 7:00PM in Church”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: First Friday Exposition printed in all three bulletins; the newest week holds first Friday Dec 4. No end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 1,
+          "said": "Miraculous Medal Tuesdays at 9:30 AM"
+        }
+      ],
+      "rationale": "R24: a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7cc9b157",
+          "page": 6,
+          "said": "Catholic Young Adult Worship and Social 4 December, 2026 St. Kevin Church 7:00PM - 9:00PM"
+        }
+      ],
+      "rationale": "R24: a deanery young-adult worship and social, not called a Mass, Confession or Adoration; the First Friday 7 PM Exposition slot already covers that evening's Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c044bfe252bcb0a870d8f00c974e8fd9",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T14:21:58.549801+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "7cc9b15794b65d5a005a03ea1545984b61f4e8b7aab52c0910deba9efcb0de93",
+        "fetched_at": "2026-11-29T17:57:51Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "7782fd1325b903838f839f74ed1cac7a08160ef660d90f0369ea9ec12d5c53d7",
+        "fetched_at": "2026-11-24T00:17:52Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "feb5ad4e4bc60806f1c161e878115d42c80a109c71e23fea0f25182b132b6e22",
+        "fetched_at": "2026-11-15T16:57:09Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003202,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday - 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday, December 5th 9:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday, November 21st 9:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Saturday, November 14th 9:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil - 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil - 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil - 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 9:00AM and 11:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 9:00AM and 11:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 9:00AM and 11:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 9:00AM and 11:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 9:00AM and 11:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 9:00AM and 11:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays - 4:00 PM - 4:30 PM or by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays - 4:00 PM - 4:30 PM or by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays - 4:00 PM - 4:30 PM or by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every Wednesday at 7:00PM in Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every Wednesday at 7:00PM in Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every Wednesday at 7:00PM in Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-kevin-flushing",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "In church",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Fridays at 7:00PM in Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Fridays at 7:00PM in Church"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Fridays at 7:00PM in Church"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "1e23c9a6a87059641d19f1c922f799ecabf98daddc22516a0e70856997fbf319",
+    "differences": []
+  }
+}

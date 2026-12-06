@@ -1,0 +1,2107 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-grace-howard-beach",
+  "status": "approved",
+  "as_of": "2026-11-29T17:13:42Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T00:16:16Z",
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:31Z",
+  "summary": "One church. No issue prints a schedule box; weekly Masses come from three weeks of intentions (Nov 14-Dec 5), matching the website's Mass Schedule. Adoration Mon 9-10 and Fri 3-4 rest on the website and the Nov 15 info page (R6); first Fridays add 9:00-6:30 Adoration and a 6:30 PM Mass. Open: the Couples Mass pattern, Saturday Confession's end (3:45 bulletin vs 4:00 website), and the Dec 8 Hour of Grace.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "689ffbe813247183c6c379d523c64beab590998c6576ac895e0d1aee8067091b",
+      "fetched_at": "2026-11-29T17:13:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "1a852769b2f4da552daa0e95139497e9e86b0743b03ba9069731a283f97d4c59",
+      "fetched_at": "2026-11-24T00:13:23Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+      "fetched_at": "2026-11-15T16:27:59Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "689ffbe813247183c6c379d523c64beab590998c6576ac895e0d1aee8067091b",
+      "bulletins": [
+        "689ffbe813247183c6c379d523c64beab590998c6576ac895e0d1aee8067091b",
+        "1a852769b2f4da552daa0e95139497e9e86b0743b03ba9069731a283f97d4c59",
+        "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6"
+      ],
+      "cached": false,
+      "cost_usd": 0.005592,
+      "at": "2026-12-04T00:21:31.149787+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Mass Intentions: Saturday 4:00 pm (every Saturday listed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1a852769",
+          "page": 2,
+          "said": "Mass Intentions: Saturday 4:00 pm (every Saturday listed)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Mass Intentions: Saturday 4:00 pm (every Saturday listed)"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Saturday: 4:00 PM (Vigil Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “Saturday, November 14, 2026\n4:00 pm”"
+        }
+      ],
+      "rationale": "R35: the 4:00 pm Saturday Mass is in the intentions of all three issues (Nov 14, 21, 28, Dec 5); the website's Mass Schedule agrees. No issue prints a schedule box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Sunday: 8:30 am, 10:30 am, 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1a852769",
+          "page": 2,
+          "said": "Sunday: 8:30 am, 10:30 am, 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Sunday: 8:30 am, 10:30 am, 12:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Sunday: 8:30 AM, 10:30 AM & 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “Sunday, November 15, 2026\n8:30 am”"
+        }
+      ],
+      "rationale": "R35: the same three Sunday Masses are in the intentions of all three issues (Nov 15, 22, 29); the website's Mass Schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Sunday: 8:30 am, 10:30 am, 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1a852769",
+          "page": 2,
+          "said": "Sunday: 8:30 am, 10:30 am, 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Sunday: 8:30 am, 10:30 am, 12:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Sunday: 8:30 AM, 10:30 AM & 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “Sunday, November 15, 2026\n10:30 am”"
+        }
+      ],
+      "rationale": "R35: the same three Sunday Masses are in the intentions of all three issues (Nov 15, 22, 29); the website's Mass Schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Sunday: 8:30 am, 10:30 am, 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1a852769",
+          "page": 2,
+          "said": "Sunday: 8:30 am, 10:30 am, 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Sunday: 8:30 am, 10:30 am, 12:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Sunday: 8:30 AM, 10:30 AM & 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “Sunday, November 15, 2026\n12:00 pm”"
+        }
+      ],
+      "rationale": "R35: the same three Sunday Masses are in the intentions of all three issues (Nov 15, 22, 29); the website's Mass Schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Monday / Tuesday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1a852769",
+          "page": 2,
+          "said": "Monday / Tuesday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Monday / Tuesday 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Monday, Tuesday & Friday: 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “Monday, November 16, 2026\n8:30 am”"
+        }
+      ],
+      "rationale": "R35: 8:30 am on Mon Nov 16/23/30 and Tue Nov 17/24/Dec 1 in the intentions; the website's Mass Schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Monday / Tuesday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1a852769",
+          "page": 2,
+          "said": "Monday / Tuesday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Monday / Tuesday 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Monday, Tuesday & Friday: 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “Tuesday, November 17, 2026\n8:30 am”"
+        }
+      ],
+      "rationale": "R35: 8:30 am on Mon Nov 16/23/30 and Tue Nov 17/24/Dec 1 in the intentions; the website's Mass Schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Wednesday 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1a852769",
+          "page": 2,
+          "said": "Wednesday 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Wednesday 12:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Wednesday & Thursday: 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “Wednesday, November 18, 2026\n12:00 pm”"
+        }
+      ],
+      "rationale": "R35: 12:00 pm on Wed Nov 18, 25 and Dec 2 in the intentions; the website's Mass Schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Thursday 12:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Thursday 12:00 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Wednesday & Thursday: 12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “Thursday, November 19, 2026\n12:00 pm”"
+        }
+      ],
+      "rationale": "R35: 12:00 pm on Thu Nov 19 and Dec 3 in the intentions; Thanksgiving Nov 26 (1a852769 p2) had 10:00 am, a holiday before as_of. The website's Mass Schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Friday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 4,
+          "said": "Immediately following the 8:30 AM Mass Eucharistic Adoration until 6:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Monday, Tuesday & Friday: 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “Friday, November 20, 2026\n8:30 am”"
+        }
+      ],
+      "rationale": "R35: 8:30 am on Fri Nov 20 and Dec 4; the day after Thanksgiving (Nov 27, 1a852769 p2) had 12:00 pm, before as_of. The website's Mass Schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Saturday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1a852769",
+          "page": 2,
+          "said": "Saturday 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Saturday 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Saturday Morning: 8:30 AM"
+        }
+      ],
+      "rationale": "R35: 8:30 am on Sat Nov 21, 28 and Dec 5 in the intentions; the website's Mass Schedule agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "18:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 4,
+          "said": "First Friday of each month: The Adoration of the Holy Eucharist will be from 9:00 AM to 6:30 PM following by a Mass in honor of the Sacred Heart every First Friday of the month."
+        },
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Friday, December 4: 9am to 6:30pm Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1a852769",
+          "page": 3,
+          "said": "Starting First Friday on November ... from 9:00 AM to 6:30 PM"
+        }
+      ],
+      "rationale": "R1: the newest issue's flyer gives first Fridays 9:00 AM-6:30 PM (POLICY, Times: the clock time wins over 'immediately following the 8:30 AM Mass'). The Nov 22 issue's sub-box headed 'Every Friday' was corrected to 'First Friday of each month' in the newest; its own headline also says every first Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Sacred Heart Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 4,
+          "said": "followed by an evening Mass in honor of the Sacred Heart of Jesus ... every First Friday of the month"
+        },
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 2,
+          "said": "Friday, December 4, 2026: 6:30 pm Bobby & Eileen Connolly; 6:30 pm Stephanie Baio"
+        }
+      ],
+      "rationale": "R1: the flyer names a first-Friday evening Mass after Adoration ends at 6:30 PM, and the Dec 4 intentions give it 6:30 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Peregrine Mass for those suffering from cancer"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 4,
+          "said": "St. Peregrine Mass ... Wednesday December 16, 2026 Mass at 6:30 PM ... All are welcome"
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 2,
+          "said": "Wednesday, November 18, 2026: St. Peregrine Mass 6:30 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "St. Peregrine Third Wednesday of the month"
+        }
+      ],
+      "rationale": "R6, R35: the website names St. Peregrine Mass on the third Wednesday, and both third Wednesdays printed (Nov 18, Dec 16) give 6:30 PM. Open to all ('All are welcome').",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception Vigil"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 8,
+          "said": "Immaculate Conception Vigil Monday, December 7 6:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "689ffbe813247183c6c379d523c64beab590998c6576ac895e0d1aee8067091b",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Immaculate Conception Vigil Monday, December 7 6:30 PM”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day vigil Mass, dated, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 8,
+          "said": "Tuesday, December 8 A Holy Day of Obligation ... Mass at 1:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "689ffbe813247183c6c379d523c64beab590998c6576ac895e0d1aee8067091b",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “Following by MASS AT 1:00 PM”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule. The 8:30 AM holy-day Mass is the weekly Tuesday 8:30 (POLICY, Weekly or dated 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 8,
+          "said": "Mass at 6:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "689ffbe813247183c6c379d523c64beab590998c6576ac895e0d1aee8067091b",
+          "page": 8,
+          "said": "gpt-6-luna read the same: B1 p8 “MASS AT 6:30 PM”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe Solemn Mass"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 9,
+          "said": "Our Lady of Guadalupe Solemn Mass at 9:30 AM on Saturday, December 12, 2026"
+        },
+        {
+          "source": "c1",
+          "bulletin": "689ffbe813247183c6c379d523c64beab590998c6576ac895e0d1aee8067091b",
+          "page": 9,
+          "said": "gpt-6-luna read the same: B1 p9 “Solemn Mass at 9:30 AM on Saturday, December 12, 2026”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass. Nothing says the Saturday 8:30 AM Mass is cancelled that day, so the weekly slot stays (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Couples Mass"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 4,
+          "said": "Couples Mass ... Wednesday, December 2, 2026 7:00 PM All are welcome!"
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Couples Mass First Wednesday of the month"
+        }
+      ],
+      "rationale": "R30: the website lists the Couples Mass on the first Wednesday of the month, but only one occurrence (Dec 2, 7:00 PM) prints a time. Leaning monthly at 7:00 PM as R6 lets a current website give the monthly pattern; it is open to all.",
+      "question": "Add the Couples Mass as a first-Wednesday 7:00 PM Mass, or only Dec 2?",
+      "options": [
+        {
+          "label": "First Wednesdays 7:00 PM",
+          "entry": {
+            "church_slug": "our-lady-of-grace-howard-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Couples Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Only Wed Dec 2, 7:00 PM",
+          "entry": {
+            "church_slug": "our-lady-of-grace-howard-beach",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-02",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Couples Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:31Z"
+      }
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 1,
+          "said": "Confessions Saturday 3:00 pm-3:45 pm or by appointment. Call rectory."
+        },
+        {
+          "source": "website",
+          "url": "https://olghb.org/confession",
+          "said": "Every Saturday 3:00 PM - 4:00 PM OR By Appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B3 p1 “Saturday 3:00 pm — 3:45 pm or by appointment. Call rectory.”"
+        }
+      ],
+      "rationale": "R28, R29: the newest two issues print no Confession time; the Nov 15 issue's info page gives 3:00-3:45 and the website 3:00-4:00. Leaning 3:45 as the bulletin's own figure, ending before the 4:00 PM Mass (C8).",
+      "question": "Saturday Confession: 3:00-3:45 PM (bulletin) or 3:00-4:00 PM (website)?",
+      "options": [
+        {
+          "label": "Sat 3:00-3:45 PM",
+          "entry": {
+            "church_slug": "our-lady-of-grace-howard-beach",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": "15:45",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sat 3:00-4:00 PM",
+          "entry": {
+            "church_slug": "our-lady-of-grace-howard-beach",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:31Z"
+      }
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hour of Grace"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 8,
+          "said": "Hour of Grace 12:00 PM to 1:00 PM Following by Mass at 1:00 PM"
+        }
+      ],
+      "rationale": "R30: the Hour of Grace is a Marian prayer hour; the bulletin never calls it Adoration or a Holy Hour, though its panel shows a monstrance. Leaning leave out per R24.",
+      "question": "Add the Dec 8 'Hour of Grace' 12:00-1:00 PM as Adoration?",
+      "options": [
+        {
+          "label": "Dec 8 12:00-1:00 PM Adoration",
+          "entry": {
+            "church_slug": "our-lady-of-grace-howard-beach",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Hour of Grace"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:31Z"
+      }
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 3,
+          "said": "Our Lady of Sorrows Devotion Group First Tuesday of the month 7:00 PM"
+        }
+      ],
+      "rationale": "R24: a prayer group, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Devotion to the Holy Face"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "689ffbe8",
+          "page": 3,
+          "said": "Devotion to the Holy Face Every 3rd Sunday of the Month 3:00 PM ... spend time in prayer and reparation before the Holy Face of Jesus"
+        }
+      ],
+      "rationale": "R24: a devotion before the Holy Face image; not called Adoration or a Holy Hour.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 1,
+          "said": "The Flame of Love Rosary every Monday at 6:30 pm."
+        }
+      ],
+      "rationale": "R24: a Rosary.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Adoration of the Blessed Sacrament Monday 9:00am to 10:00am",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:20:33Z",
+            "current_because": "Checked 2026-12-03: the Mass page lists the Couples Mass (first Wednesday) and St. Peregrine (third Wednesday), both matching the Nov-Dec 2026 bulletins; the homepage dates December 2026 feasts. Its Mass times match the intentions.",
+            "bulletin": "689ffbe8",
+            "fits_because": "The newest issue (689ffbe8) has no info page; the Nov 15 issue's Devotion box (94f525ff p1) prints the same hours, and the newest's first-Friday flyer only adds a longer first-Friday period."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament every Monday 9:00 am - 10:00 am and Fridays 3:00 pm - 4:00 pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B3 p1 “Adoration of the Blessed Sacrament every Monday 9:00 am - 10:00 am”"
+        }
+      ],
+      "rationale": "R6: the parish's current website and the Nov 15 bulletin's Devotion box both give Monday 9:00-10:00 AM Adoration; the newest issue has no schedule page.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-grace-howard-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://olghb.org/mass",
+          "said": "Friday 3:00pm to 4:00pm",
+          "schedule_check": {
+            "checked_at": "2026-12-04T00:20:38Z",
+            "current_because": "Checked 2026-12-03: the Mass page lists the Couples Mass (first Wednesday) and St. Peregrine (third Wednesday), both matching the Nov-Dec 2026 bulletins; the homepage dates December 2026 feasts. Its Mass times match the intentions.",
+            "bulletin": "689ffbe8",
+            "fits_because": "The newest issue (689ffbe8) has no info page; the Nov 15 issue's Devotion box (94f525ff p1) prints the same hours, and the newest's first-Friday flyer only adds a longer first-Friday period."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "94f525ff",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament every Monday 9:00 am - 10:00 am and Fridays 3:00 pm - 4:00 pm."
+        }
+      ],
+      "rationale": "R6: the website and the Nov 15 bulletin's Devotion box both give Friday 3:00-4:00 PM Adoration. On first Fridays it falls within the 9:00-6:30 Adoration; kept as its own weekly slot since it runs every Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "498e5d8ddd3f5aca85a6da95dc8937a9",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T00:21:31.149787+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "689ffbe813247183c6c379d523c64beab590998c6576ac895e0d1aee8067091b",
+        "fetched_at": "2026-11-29T17:13:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "1a852769b2f4da552daa0e95139497e9e86b0743b03ba9069731a283f97d4c59",
+        "fetched_at": "2026-11-24T00:13:23Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "94f525ffd41b4d34a154c0dbeb41166b60d72eea941e7ac8c000d631c29275d6",
+        "fetched_at": "2026-11-15T16:27:59Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005592,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": null,
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": null,
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": null,
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday, November 14, 2026\n4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, November 21, 2026\n4:00 pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, November 28, 2026\n4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday, November 15, 2026\n8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 22, 2026\n8:30 am"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 29, 2026\n8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday, November 15, 2026\n10:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 22, 2026\n10:30 am"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 29, 2026\n10:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday, November 15, 2026\n12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday, November 22, 2026\n12:00 pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 29, 2026\n12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday, November 16, 2026\n8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, November 23, 2026\n8:30 am"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, November 30, 2026\n8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, November 17, 2026\n8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, November 24, 2026\n8:30 am"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, December 1, 2026\n8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday, November 18, 2026\n12:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday, November 25, 2026\n12:00 pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, December 2, 2026\n12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday, November 19, 2026\n12:00 pm"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, December 3, 2026\n12:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Friday, November 20, 2026\n8:30 am"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, December 4, 2026\n8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 3:00 pm — 3:45 pm or by appointment. Call rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament every Monday 9:00 am - 10:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "18:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Following the 8:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "EVERY FRIDAY: Immediately following the 8:30 AM Mass Eucharistic Adoration until 6:30 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "EVERY FRIDAY: Immediately following the 8:30 AM Mass Eucharistic Adoration until 6:30 PM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "The Adoration of the Holy Eucharist will be from 9:00 AM to 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Couples Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Couples Mass Wednesday, December 2, 2026 7:00 PM ... All are welcome!"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Padre Pio",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, December 5, 2026\n8:30 am Padre Pio"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception Vigil",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Immaculate Conception Vigil Monday, December 7 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Following by MASS AT 1:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "MASS AT 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe Solemn Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 9,
+            "quote": "Solemn Mass at 9:30 AM on Saturday, December 12, 2026"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Peregrine Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Wednesday December 16, 2026 MASS AT 6:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-of-grace-howard-beach",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Hour of Grace",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 8,
+            "quote": "Hour of Grace 12:00 PM to 1:00 PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7737f54bfab2514f8f36f52d8351b2cf806a4bbfb65ecd8108f2d008f38594ab",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [
+          "s18"
+        ],
+        "opinion_said": "mass 2026-12-02 19:00 @our-lady-of-grace-howard-beach",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o20"
+        ],
+        "slots": [
+          "s20"
+        ],
+        "opinion_said": "adoration 2026-12-08 12:00-13:00 @our-lady-of-grace-howard-beach",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [
+          "s11"
+        ],
+        "opinion_said": "adoration Fri 09:00-18:30 @our-lady-of-grace-howard-beach",
+        "seed_said": "adoration Fri 09:00-18:30 @our-lady-of-grace-howard-beach first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "689ffbe8",
+              "page": 4,
+              "said": "First Friday of each month: The Adoration of the Holy Eucharist will be from 9:00 AM to 6:30 PM following by a Mass in honor of the Sacred Heart every First Friday of the month"
+            }
+          ],
+          "why": "R1, R40: the newest issue relabels the older flyer's 'Every Friday' sub-box as 'First Friday of each month'; even the older flyers' headline says 'every First Friday of the month starting November'. The website gives ordinary Fridays only 3:00-4:00 PM Adoration.",
+          "at": "2026-12-04T00:21:53Z"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s10"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Sat 08:30 @our-lady-of-grace-howard-beach",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "689ffbe8",
+              "page": 2,
+              "said": "Saturday, December 5, 2026: 8:30 am Padre Pio"
+            }
+          ],
+          "why": "R35: 8:30 am Saturday Mass in the intentions of all three issues (Dec 5 B1 p2, Nov 28 B2 p2, Nov 21 B3 p2), never marked special; the website lists 'Saturday Morning: 8:30 AM'.",
+          "at": "2026-12-04T00:21:57Z"
+        }
+      },
+      {
+        "id": "d5",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s25"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Fri 15:00-16:00 @our-lady-of-grace-howard-beach",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d6",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Fri 18:30 @our-lady-of-grace-howard-beach first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "689ffbe8",
+              "page": 4,
+              "said": "Immediately following the 8:30 AM Mass Eucharistic Adoration until 6:30 PM, followed by an evening Mass in honor of the Sacred Heart of Jesus"
+            }
+          ],
+          "why": "R1: the first-Friday flyer names the evening Mass after Adoration ends at 6:30, and the Dec 4 (first Friday) intentions on 689ffbe8 p2 list two 6:30 pm intentions.",
+          "at": "2026-12-04T00:22:01Z"
+        }
+      },
+      {
+        "id": "d7",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Wed 18:30 @our-lady-of-grace-howard-beach third",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

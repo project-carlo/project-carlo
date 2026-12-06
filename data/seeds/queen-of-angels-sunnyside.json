@@ -1,0 +1,1386 @@
+{
+  "schema_version": 1,
+  "parish_slug": "queen-of-angels-sunnyside",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:08Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:00:28Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:40Z",
+  "summary": "One church. Weekend, weekday and Saturday Confession times agree in the schedule box of all three issues (Nov 15-29); a Friday 9:30 AM Holy Hour appears in each week's Church Events. Dated: Dec 4 7:30 PM Hora Santa and the Dec 12 7 PM Guadalupe Mass. Open: the intentions-only Saturday 9 AM Mass (leaning leave out, per C1).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+      "fetched_at": "2026-11-29T17:57:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "17e1ff27a3f9c458a30e1f416bf72ae27483ae04bb4e1d7c39f65ab08345ce81",
+      "fetched_at": "2026-11-24T00:16:36Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4525b2b645f9b100984fbe614cf9eedd801d7633377f9bbac702abbbfa9e39bb",
+      "fetched_at": "2026-11-15T16:56:15Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+      "bulletins": [
+        "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+        "17e1ff27a3f9c458a30e1f416bf72ae27483ae04bb4e1d7c39f65ab08345ce81",
+        "4525b2b645f9b100984fbe614cf9eedd801d7633377f9bbac702abbbfa9e39bb"
+      ],
+      "cached": false,
+      "cost_usd": 0.002861,
+      "at": "2026-12-04T03:02:37.111247+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "Saturday Vigil- Sabado 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 2,
+          "said": "Saturday Vigil- Sabado 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 2,
+          "said": "Saturday Vigil- Sabado 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Vigil- Sabado      5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "Sunday- Domingos 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 2,
+          "said": "Sunday- Domingos 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 2,
+          "said": "Sunday- Domingos 9:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday- Domingos            9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "10:30 AM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 2,
+          "said": "10:30 AM (Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 2,
+          "said": "10:30 AM (Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “10:30 AM (Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 2,
+          "said": "12:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 2,
+          "said": "12:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “12:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 7,
+          "said": "Mass intentions Nov 30-Dec 4, 9:00 AM each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday through Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 7,
+          "said": "Mass intentions Nov 30-Dec 4, 9:00 AM each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday through Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 7,
+          "said": "Mass intentions Nov 30-Dec 4, 9:00 AM each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday through Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 7,
+          "said": "Mass intentions Nov 30-Dec 4, 9:00 AM each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday through Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 2,
+          "said": "Monday through Friday 9:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 7,
+          "said": "Mass intentions Nov 30-Dec 4, 9:00 AM each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday through Friday 9:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "Saturdays in the Church from 3:30PM to 4:30PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 2,
+          "said": "Saturdays in the Church from 3:30PM to 4:30PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 2,
+          "said": "Saturdays in the Church from 3:30PM to 4:30PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturdays in the Church from 3:30PM to 4:30PM.”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 2,
+          "said": "Private reception of Penance at anytime may be arranged with a priest."
+        }
+      ],
+      "rationale": "R26: by arrangement, no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 7,
+          "said": "FRIDAY DECEMBER 4 9:30 AM Holy Hour (CH)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 7,
+          "said": "FRIDAY NOVEMBER 27 9:30 AM Holy Hour (CH)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 7,
+          "said": "FRIDAY NOVEMBER 20 9:30 AM Holy Hour (CH)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “9:30 AM Holy Hour (CH)”"
+        }
+      ],
+      "rationale": "R35, POLICY What to extract: a Holy Hour in the Church (CH) every Friday at 9:30 AM in the Church Events of all three weeks read, after the 9 AM Mass; never marked special. No end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hora Santa"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 7,
+          "said": "FRIDAY DECEMBER 4 ... 7:30 PM Hora Santa (CH)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “7:30 PM Hora Santa (CH)”"
+        }
+      ],
+      "rationale": "R13, R16: printed only dated, on Fri Dec 4 (a first Friday, but not called one), on or after as_of. Neither older week holds it (Nov 20 and 27 list no evening Hora Santa).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 7,
+          "said": "December 5 Saturday 9:00 AM Personal Prayer"
+        },
+        {
+          "source": "agent",
+          "bulletin": "17e1ff27",
+          "page": 7,
+          "said": "November 28 Saturday 9:00 AM Personal Prayer"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4525b2b6",
+          "page": 7,
+          "said": "Saturday 9:00 AM Personal Prayer"
+        }
+      ],
+      "rationale": "Leaning per C1 and per precedent st-elizabeth-ozone-park s14: the intentions list 9:00 AM each Saturday, always 'Personal Prayer', but the Mass Schedule box of all three issues gives weekdays as 'Monday through Friday 9:00 AM' and Saturday only the 5:00 PM Vigil. Hard: it repeats every week (R35).",
+      "question": "Add a Saturday 9:00 AM Mass (listed only in the Mass intentions)?",
+      "options": [
+        {
+          "label": "Saturdays 9:00 AM",
+          "entry": {
+            "church_slug": "queen-of-angels-sunnyside",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:40Z"
+      }
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe novena"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 6,
+          "said": "Comenzando el dia 3 de Diciembre hasta el dia 11 con la novena en la Iglesia a las 7pm."
+        }
+      ],
+      "rationale": "R24: a novena, not called a Mass; per precedent our-lady-of-lourdes-queens-village s36 (a novena each night with no Mass named is left out).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 6,
+          "said": "Diciembre 12 a las 7pm La santa Misa ofrecida por Rev. Ambiorix D. Osorio."
+        },
+        {
+          "source": "c1",
+          "bulletin": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “Diciembre 12 a las 7pm La santa Misa ofrecida por Rev. Ambiorix D. Osorio.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast-day Mass in the newest bulletin, on or after as_of, outside the weekly schedule (Saturday has only the 5 PM Vigil).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-angels-sunnyside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Mañanitas"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fdd7b81b",
+          "page": 6,
+          "said": "Diciembre 12 a las 6am las Mañanitas con Mariachi"
+        }
+      ],
+      "rationale": "R24: Las Mañanitas is a Marian serenade, not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f3d37e9c5bce34b8ab8dcecf9c71e7d4",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:02:37.111247+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "fdd7b81bc1d81b71c2ad6f69c5eb185c165a99bf9b2c6c78d8525aff41adef59",
+        "fetched_at": "2026-11-29T17:57:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "17e1ff27a3f9c458a30e1f416bf72ae27483ae04bb4e1d7c39f65ab08345ce81",
+        "fetched_at": "2026-11-24T00:16:36Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "4525b2b645f9b100984fbe614cf9eedd801d7633377f9bbac702abbbfa9e39bb",
+        "fetched_at": "2026-11-15T16:56:15Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002861,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Vigil- Sabado      5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Vigil- Sabado      5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday Vigil- Sabado      5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday- Domingos            9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday- Domingos            9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday- Domingos            9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:30 AM (Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "10:30 AM (Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "10:30 AM (Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday through Friday 9:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays in the Church from 3:30PM to 4:30PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturdays in the Church from 3:30PM to 4:30PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturdays in the Church from 3:30PM to 4:30PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "9:30 AM Holy Hour (CH)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "9:30 AM Holy Hour (CH)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 7,
+            "quote": "9:30 AM Holy Hour (CH)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "Diciembre 12 a las 7pm La santa Misa ofrecida por Rev. Ambiorix D. Osorio."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "queen-of-angels-sunnyside",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "7:30 PM Hora Santa (CH)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "f4732bb0d18943153ce3b271a739366b79ef3ccfa9ab82fc72a3d63d509e2aa3",
+    "differences": []
+  }
+}

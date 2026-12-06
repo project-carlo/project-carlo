@@ -1,0 +1,1582 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-mother-of-jesus-bensonhurst",
+  "status": "approved",
+  "as_of": "2026-11-24T00:18:10Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T06:12:17Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:24Z",
+  "summary": "One church. The schedule box is identical in both issues read (Nov 1 and Nov 22): Sat 5 PM vigil, Sun 8:30 (English/Italian), 11, 12:30, 7 PM Spanish; Mon-Fri 7:30 AM, Sat 8:30 AM; Sat Confession 3:45-4:30; Wed 7-8 PM Holy Hour with Benediction. Dated: Thanksgiving week 8:30 AM Masses and the Immaculate Conception Masses Dec 7-8. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+      "fetched_at": "2026-11-24T00:18:10Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "87631455879b8727931ab33b41347b6ecfc9dfb7e43c0d3fc45d01de88d484bc",
+      "fetched_at": "2026-11-15T16:57:22Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+      "bulletins": [
+        "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+        "87631455879b8727931ab33b41347b6ecfc9dfb7e43c0d3fc45d01de88d484bc"
+      ],
+      "cached": false,
+      "cost_usd": 0.002048,
+      "at": "2026-12-04T06:13:56.562912+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Saturday Evening 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Saturday Evening 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday Evening 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of both issues read; intentions list 5:00 each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English/Italian bilingual"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Sunday 8:30 AM (English/Italian Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Sunday 8:30 AM (English/Italian Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday 8:30 AM (English/Italian Bilingual)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Sunday 8:30 AM (English/Italian Bilingual) 11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Sunday 8:30 AM (English/Italian Bilingual) 11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:00 AM, 12:30 PM, 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Sunday 8:30 AM (English/Italian Bilingual) 11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Sunday 8:30 AM (English/Italian Bilingual) 11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:00 AM, 12:30 PM, 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:00 AM, 12:30 PM, 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; intentions list '7:00 PM Spanish Mass' each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Monday – Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Monday – Friday 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday – Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions list 7:30 on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Monday – Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Monday – Friday 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday – Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions list 7:30 on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Monday – Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Monday – Friday 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday – Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions list 7:30 on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Monday – Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Monday – Friday 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday – Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions list 7:30 on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Monday – Friday 7:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Monday – Friday 7:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday – Friday 7:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions list 7:30 on weekdays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Saturday 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Saturday 8:30 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 8:30 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:45",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Confessions Saturday 3:45 PM – 4:30 PM or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Confessions Saturday 3:45 PM – 4:30 PM or by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 3:45 PM – 4:30 PM or by appointment.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with Benediction"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Eucharistic Adoration Wednesday Evenings 7 PM – 8 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 2,
+          "said": "Eucharistic Adoration Wednesday Evenings 7 PM – 8 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Eucharistic Holy Hour Wednesday evening at 7:00 PM, with Exposition, Adoration and Benediction of the Blessed Sacrament."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration Wednesday Evenings 7 PM – 8 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; POLICY records Benediction as a note on one Adoration event.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 3,
+          "said": "Thanksgiving Morning (Thursday, November 26, 2026) Mass is at 8:30 AM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Thursday, November 26, 2026 (Thanksgiving Day) 8:30 Patti Family"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Thanksgiving Morning (Thursday, November 26, 2026) Mass is at 8:30 AM.”"
+        }
+      ],
+      "rationale": "R1, R16, R17: dated holiday Mass after as_of; the weekly 7:30 is left alone since no cancellation is stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-27",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 3,
+          "said": "Friday Morning, November 27, 2026, Mass is at 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Friday, November 27, 2026 8:30 Bob Napoli"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Friday Morning, November 27, 2026, Mass is at 8:30 AM”"
+        }
+      ],
+      "rationale": "R1, R16, R17: dated Mass after as_of; the weekly 7:30 is left alone since no cancellation is stated.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil, English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 3,
+          "said": "Monday, December 7, 2026 at 7:30 PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday, December 7, 2026 at 7:30 PM (English)”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day vigil Mass in the newest issue's Immaculate Conception schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, English-Italian"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 3,
+          "said": "Tuesday, December 8, 2026 7:30 AM English 9:30 AM English – Italian 7:30 PM English - Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday, December 8, 2026\n7:30 AM      English\n9:30 AM      English – Italian\n7:30 PM      English - Spanish”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass outside the weekly schedule. The 7:30 AM is the weekly Tuesday Mass (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, English-Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 3,
+          "said": "Tuesday, December 8, 2026 ... 7:30 PM English - Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 3,
+          "said": "Christmas Tree Lighting on Tuesday evening, December 8, 2026 after the 7:30 PM bilingual (English and Spanish) Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday, December 8, 2026\n7:30 AM      English\n9:30 AM      English – Italian\n7:30 PM      English - Spanish”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass, printed twice in the newest issue.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Coronilla de la divina misericordia - cada secondo sabado del mes a las 7:30 PM"
+        }
+      ],
+      "rationale": "R24: the Divine Mercy Chaplet is a devotion.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "TELEPHONE ROSARY - Monday Evenings at 8:30 PM"
+        }
+      ],
+      "rationale": "R24: a rosary by telephone is a devotion, not a service at the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Confessions ... or by appointment."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "87631455",
+          "page": 3,
+          "said": "Our annual Mass for the Year's Deceased will be on Tuesday, November 17, 2026, at 7:00 PM."
+        }
+      ],
+      "rationale": "R16: dated before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3c974c71",
+          "page": 2,
+          "said": "Novena Prayers to Our Lady of the Miraculous Medal after Saturday morning Mass"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "d44b1bf7c9f339e93609313677291fe5",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T06:13:56.562912+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3c974c71401fe1e249717d1dea395ccb01e1dba58c53c107f96312e9699f2111",
+        "fetched_at": "2026-11-24T00:18:10Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "87631455879b8727931ab33b41347b6ecfc9dfb7e43c0d3fc45d01de88d484bc",
+        "fetched_at": "2026-11-15T16:57:22Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002048,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-01",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday Evening 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday Evening 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 8:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 8:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English/Italian Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday 8:30 AM (English/Italian Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday 8:30 AM (English/Italian Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:00 AM, 12:30 PM, 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday – Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday – Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday – Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday – Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday – Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday – Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday – Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday – Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday – Friday 7:30 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday – Friday 7:30 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:45",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 3:45 PM – 4:30 PM or by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 3:45 PM – 4:30 PM or by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration Wednesday Evenings 7 PM – 8 PM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Holy Hour Wednesday evening at 7:00 PM, with Exposition, Adoration and Benediction of the Blessed Sacrament."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration Wednesday Evenings 7 PM – 8 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Holy Hour Wednesday evening at 7:00 PM, with Exposition, Adoration and Benediction of the Blessed Sacrament."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thanksgiving Morning (Thursday, November 26, 2026) Mass is at 8:30 AM."
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, November 26, 2026 (Thanksgiving Day) 8:30 Patti Family - Sally Patti"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-27",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday Morning, November 27, 2026, Mass is at 8:30 AM"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, November 27, 2026 8:30 Bob Napoli - Carol & Dominick Carielli"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday, December 7, 2026 at 7:30 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, December 8, 2026\n7:30 AM      English\n9:30 AM      English – Italian\n7:30 PM      English - Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English – Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, December 8, 2026\n7:30 AM      English\n9:30 AM      English – Italian\n7:30 PM      English - Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mary-mother-of-jesus-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English - Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, December 8, 2026\n7:30 AM      English\n9:30 AM      English – Italian\n7:30 PM      English - Spanish"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4d17d63d619e29ec214f2543b41126a60f31f94ae126c03651a010ea4012f09b",
+    "differences": []
+  }
+}

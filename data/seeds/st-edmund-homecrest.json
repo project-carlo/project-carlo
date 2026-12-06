@@ -1,0 +1,1591 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-edmund-homecrest",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:29Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T08:19:28Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:34Z",
+  "summary": "One church. Sunday 8:30 and 11:30, Mon-Sat 9:00 Masses, Saturday 9:30-10:00 and Sunday-after-8:30 Confession agree in all three bulletins (no Saturday vigil is printed). Open: the end of first-Friday Exposition (box: Benediction 11:00; calendar: 11:00 Holy Hour & Benediction), and the Advent Sunday Exposition half an hour before each Sunday Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+      "fetched_at": "2026-11-29T17:57:29Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "101148b70e6d6e3a888061ed073cc92dd9902f434cfaf629f2ca9b20e2e89bfc",
+      "fetched_at": "2026-11-24T00:17:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "04aa1e262de141c9c5269ca069a10f3d5aa18cee41320157fb3b7b9564908f87",
+      "fetched_at": "2026-11-15T16:56:42Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+      "bulletins": [
+        "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+        "101148b70e6d6e3a888061ed073cc92dd9902f434cfaf629f2ca9b20e2e89bfc",
+        "04aa1e262de141c9c5269ca069a10f3d5aa18cee41320157fb3b7b9564908f87"
+      ],
+      "cached": false,
+      "cost_usd": 0.003377,
+      "at": "2026-12-04T08:22:02.207695+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "SUNDAY MASSES: Sunday 8:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 1,
+          "said": "SUNDAY MASSES: Sunday 8:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 1,
+          "said": "SUNDAY MASSES: Sunday 8:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Sunday December 6th 8:30AM Mass ... 11:30AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday     8:30 am & 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the newest calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "SUNDAY MASSES: Sunday 8:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 1,
+          "said": "SUNDAY MASSES: Sunday 8:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 1,
+          "said": "SUNDAY MASSES: Sunday 8:30 am & 11:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Sunday December 6th 8:30AM Mass ... 11:30AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday     8:30 am & 11:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the newest calendar.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Monday November 30th 9:00AM Mass ... Friday December 4th 9:00AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 9:00 am, and the newest calendar lists a 9:00AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Monday November 30th 9:00AM Mass ... Friday December 4th 9:00AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 9:00 am, and the newest calendar lists a 9:00AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Monday November 30th 9:00AM Mass ... Friday December 4th 9:00AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 9:00 am, and the newest calendar lists a 9:00AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Monday November 30th 9:00AM Mass ... Friday December 4th 9:00AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 9:00 am, and the newest calendar lists a 9:00AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Monday November 30th 9:00AM Mass ... Friday December 4th 9:00AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “WEEKDAYS: 9:00 am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 9:00 am, and the newest calendar lists a 9:00AM Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Saturday December 5th 9:00AM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 4,
+          "said": "Saturday November 28th 9:00AM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 4,
+          "said": "Saturday November 21st 9:00AM Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "WEEKDAYS: 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “9:00AM Mass”"
+        }
+      ],
+      "rationale": "R35, R1: the parish calendar of all three issues (three different weeks) lists Saturday 9:00AM Mass, matching the box's 'WEEKDAYS: 9:00 am'. The first-Saturday Purgatorial Society Mass (p3) is this same 9:00 Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION: Saturday, 9:30am to 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION: Saturday, 9:30am to 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 1,
+          "said": "SACRAMENT OF RECONCILIATION: Saturday, 9:30am to 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Saturday December 5th ... 9:30AM Confession after Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday, 9:30am to 10:00am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives the clock times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "Sunday, After the 8:30am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 1,
+          "said": "Sunday, After the 8:30am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 1,
+          "said": "Sunday, After the 8:30am Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Sunday December 6th ... 9:30AM Confession after Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday, After the 8:30am Mass”"
+        }
+      ],
+      "rationale": "R1, R10: the box says after the 8:30am Sunday Mass (an hour after a weekend Mass is 9:30), and the calendar of all three issues prints 9:30AM. No end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 1,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT: First Fridays, following the 9:00 am Mass. Angelus and Benediction at 11:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 1,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT: First Fridays, following the 9:00 am Mass. Angelus and Benediction at 11:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "04aa1e26",
+          "page": 1,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT: First Fridays, following the 9:00 am Mass. Angelus and Benediction at 11:00am."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 4,
+          "said": "Friday December 4th 9:00AM Mass 9:30AM Exposition of the Blessed Sacrament 11:00AM Holy Hour & Benediction"
+        },
+        {
+          "source": "c1",
+          "bulletin": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “EXPOSITION OF THE BLESSED SACRAMENT: First Fridays, following the 9:00 am Mass. Angelus and Benediction at 11:00am.”"
+        }
+      ],
+      "rationale": "R30: the start is clear (box: after the 9:00 am Mass, R10 9:30; the Dec 4 calendar prints 9:30AM). The box of all three issues puts Benediction, which closes exposition, at 11:00am, but the newest calendar lists '11:00AM Holy Hour & Benediction', which could mean an hour starting at 11. Leaning to the box's 11:00 end, printed three times; the calendar likely compresses 'Holy Hour' and Benediction into the closing line.",
+      "question": "First-Friday Exposition after the 9:00 AM Mass: does it end with Benediction at 11:00 AM, or run through an 11:00 AM Holy Hour?",
+      "options": [
+        {
+          "label": "First Fridays 9:30-11:00 AM",
+          "entry": {
+            "church_slug": "st-edmund-homecrest",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "11:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction"
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Fridays 9:30 AM-12:00 PM",
+          "entry": {
+            "church_slug": "st-edmund-homecrest",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "12:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour and Benediction at 11:00 AM"
+          }
+        },
+        {
+          "label": "First Fridays 9:30 AM, no end",
+          "entry": {
+            "church_slug": "st-edmund-homecrest",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:34Z"
+      }
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "08:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 20
+        },
+        "note": "Advent Exposition and Holy Hour before the 8:30 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 3,
+          "said": "During Advent Exposition of the Blessed Sacrament and a Holy Hour will be held each Sunday during Advent one-half hour prior to the Masses on Sunday Morning."
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 3,
+          "said": "During Advent Exposition of the Blessed Sacrament and a Holy Hour will be held each Sunday during Advent one-half hour prior to the Masses on Sunday Morning."
+        }
+      ],
+      "rationale": "R30: POLICY, Times gives 'N minutes before Mass' as running until the Mass starts, so 8:00-8:30 before the 8:30 Mass. Advent 2026 is Nov 29 (p3 'The First Sunday in Advent is November 29th') to Dec 20, the last Sunday before Christmas. Doubts: it is called a 'Holy Hour' though only half an hour is given, and the Dec 6 calendar (p4) does not list it. Leaning per precedent holy-family-fresh-meadows s23/s28 (Advent weeknight program kept as a season through the end of Advent).",
+      "question": "Add the Advent Sunday Exposition and Holy Hour 'one-half hour prior to the Masses on Sunday Morning' (8:00 and 11:00 AM), and for which Sundays?",
+      "options": [
+        {
+          "label": "Sundays 8:00-8:30 and 11:00-11:30 AM, Nov 29-Dec 20",
+          "entry": {
+            "church_slug": "st-edmund-homecrest",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "08:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": "Advent Exposition and Holy Hour before the 8:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sundays, no end time, Nov 29-Dec 20",
+          "entry": {
+            "church_slug": "st-edmund-homecrest",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": "Advent Exposition and Holy Hour before the 8:30 AM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:34Z"
+      },
+      "group": "advent-sun"
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "11:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 11,
+          "start_day": 29,
+          "end_month": 12,
+          "end_day": 20
+        },
+        "note": "Advent Exposition and Holy Hour before the 11:30 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 3,
+          "said": "During Advent Exposition of the Blessed Sacrament and a Holy Hour will be held each Sunday during Advent one-half hour prior to the Masses on Sunday Morning."
+        },
+        {
+          "source": "agent",
+          "bulletin": "101148b7",
+          "page": 3,
+          "said": "During Advent Exposition of the Blessed Sacrament and a Holy Hour will be held each Sunday during Advent one-half hour prior to the Masses on Sunday Morning."
+        }
+      ],
+      "rationale": "R30: POLICY, Times gives 'N minutes before Mass' as running until the Mass starts, so 11:00-11:30 before the 11:30 Mass. Advent 2026 is Nov 29 (p3 'The First Sunday in Advent is November 29th') to Dec 20, the last Sunday before Christmas. Doubts: it is called a 'Holy Hour' though only half an hour is given, and the Dec 6 calendar (p4) does not list it. Leaning per precedent holy-family-fresh-meadows s23/s28 (Advent weeknight program kept as a season through the end of Advent).",
+      "question": "Add the Advent Sunday Exposition and Holy Hour 'one-half hour prior to the Masses on Sunday Morning' (8:00 and 11:00 AM), and for which Sundays?",
+      "options": [
+        {
+          "label": "Sundays 8:00-8:30 and 11:00-11:30 AM, Nov 29-Dec 20",
+          "entry": {
+            "church_slug": "st-edmund-homecrest",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": "11:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": "Advent Exposition and Holy Hour before the 11:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sundays, no end time, Nov 29-Dec 20",
+          "entry": {
+            "church_slug": "st-edmund-homecrest",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": {
+              "start_month": 11,
+              "start_day": 29,
+              "end_month": 12,
+              "end_day": 20
+            },
+            "note": "Advent Exposition and Holy Hour before the 11:30 AM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:34Z"
+      },
+      "group": "advent-sun"
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-edmund-homecrest",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Parish Thanksgiving Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f525680c",
+          "page": 3,
+          "said": "On Wednesday, November 25th at 7:00PM we will have our Parish Thanksgiving Mass."
+        }
+      ],
+      "rationale": "R16: dated before as_of (Nov 29), so out of the seed's scope.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "51e0140177f775869b4cbf74b854a188",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T08:22:02.207695+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "f525680c331fd1da8082e3982ae87f55a5324519724a335da09b75c00a00dac4",
+        "fetched_at": "2026-11-29T17:57:29Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "101148b70e6d6e3a888061ed073cc92dd9902f434cfaf629f2ca9b20e2e89bfc",
+        "fetched_at": "2026-11-24T00:17:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "04aa1e262de141c9c5269ca069a10f3d5aa18cee41320157fb3b7b9564908f87",
+        "fetched_at": "2026-11-15T16:56:42Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003377,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday     8:30 am & 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday     8:30 am & 11:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday     8:30 am & 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday     8:30 am & 11:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday     8:30 am & 11:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday     8:30 am & 11:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "WEEKDAYS: 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:00AM Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "9:00AM Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "9:00AM Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday, 9:30am to 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday, 9:30am to 10:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday, 9:30am to 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday, After the 8:30am Mass"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:30AM Confession after Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday, After the 8:30am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "9:30AM Confession after Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday, After the 8:30am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "9:30AM Confession after Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "EXPOSITION OF THE BLESSED SACRAMENT: First Fridays, following the 9:00 am Mass. Angelus and Benediction at 11:00am."
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "9:30AM Exposition of the Blessed Sacrament"
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "11:00AM Holy Hour & Benediction"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "EXPOSITION OF THE BLESSED SACRAMENT: First Fridays, following the 9:00 am Mass. Angelus and Benediction at 11:00am."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "EXPOSITION OF THE BLESSED SACRAMENT: First Fridays, following the 9:00 am Mass. Angelus and Benediction at 11:00am."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-29",
+          "start_time": "08:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "During Advent Exposition of the Blessed Sacra- ment and a Holy Hour will be held each Sun- day during Advent one-half hour prior to the Masses on Sunday Morning."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "FIRST SUNDAY OF ADVENT Sunday November 29th"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "During Advent Exposition of the Blessed Sacra- ment and a Holy Hour will be held each Sun- day during Advent one-half hour prior to the Masses on Sunday Morning."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "FIRST SUNDAY OF ADVENT Sunday November 29th"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-edmund-homecrest",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-29",
+          "start_time": "11:00",
+          "end_time": "11:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "During Advent Exposition of the Blessed Sacra- ment and a Holy Hour will be held each Sun- day during Advent one-half hour prior to the Masses on Sunday Morning."
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "FIRST SUNDAY OF ADVENT Sunday November 29th"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "During Advent Exposition of the Blessed Sacra- ment and a Holy Hour will be held each Sun- day during Advent one-half hour prior to the Masses on Sunday Morning."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "FIRST SUNDAY OF ADVENT Sunday November 29th"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0f7e35de1d1abf6d9d880d054df1b6d359790bea1c78695a453f7da72171279b",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-11-29 08:00-08:30 @st-edmund-homecrest",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "f525680c",
+              "page": 3,
+              "said": "During Advent Exposition of the Blessed Sacrament and a Holy Hour will be held each Sunday during Advent one-half hour prior to the Masses on Sunday Morning."
+            }
+          ],
+          "why": "POLICY, Weekly or dated rule 1 and R30: the notice gives a recurring Advent schedule ('each Sunday during Advent'), not a one-date event; Nov 29 is named only as the First Sunday of Advent. The open question s12/s13 (group advent-sun) already offers it as Sundays 8:00-8:30 and 11:00-11:30 AM over Nov 29-Dec 20, which covers this Nov 29 occurrence; a Nov 29-only entry would drop Dec 6, 13 and 20.",
+          "at": "2026-12-04T08:22:16Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o13"
+        ],
+        "slots": [],
+        "opinion_said": "adoration 2026-11-29 11:00-11:30 @st-edmund-homecrest",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "f525680c",
+              "page": 3,
+              "said": "During Advent Exposition of the Blessed Sacrament and a Holy Hour will be held each Sunday during Advent one-half hour prior to the Masses on Sunday Morning."
+            }
+          ],
+          "why": "POLICY, Weekly or dated rule 1 and R30: the notice gives a recurring Advent schedule ('each Sunday during Advent'), not a one-date event; Nov 29 is named only as the First Sunday of Advent. The open question s12/s13 (group advent-sun) already offers it as Sundays 8:00-8:30 and 11:00-11:30 AM over Nov 29-Dec 20, which covers this Nov 29 occurrence; a Nov 29-only entry would drop Dec 6, 13 and 20.",
+          "at": "2026-12-04T08:22:20Z"
+        }
+      }
+    ]
+  }
+}

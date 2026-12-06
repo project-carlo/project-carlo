@@ -1,0 +1,2498 @@
+{
+  "schema_version": 1,
+  "parish_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+  "status": "approved",
+  "as_of": "2026-11-29T17:13:53Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T08:08:57Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:30Z",
+  "summary": "One church. Sunday, weekday, Saturday (incl. 10 AM French Creole), Saturday Confession, weekday chapel Adoration 9-4 and Tuesday/first-Friday 6 PM Exposition agree across all three issues and the website. Open: Wednesday Mass 9:00 vs 8:30, a one-off Dec 3 9:00 AM, and a Dec 4 6:00 PM Mass; the Guadalupe novena nights are left out, the Dec 12 6 PM feast Mass included.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+      "fetched_at": "2026-11-29T17:13:53Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d40489d7aa7179561303c29c5b96e05fe0b6a67a03ea2d640c962294c26d3115",
+      "fetched_at": "2026-11-24T00:13:44Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "906130b867a999c2d8052343c4232ee7fbb523baba6615cc0de295c541fc750c",
+      "fetched_at": "2026-11-15T16:28:39Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+      "bulletins": [
+        "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+        "d40489d7aa7179561303c29c5b96e05fe0b6a67a03ea2d640c962294c26d3115",
+        "906130b867a999c2d8052343c4232ee7fbb523baba6615cc0de295c541fc750c"
+      ],
+      "cached": false,
+      "cost_usd": 0.004726,
+      "at": "2026-12-04T08:14:22.468074+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "SUNDAY 9:30 AM and 12:30 PM Masses in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "SUNDAY 9:30 AM and 12:30 PM Masses in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "SUNDAY 9:30 AM and 12:30 PM Masses in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "Sunday 11/29 9:30 AM: Mass in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM and 12:30 PM Masses in English”"
+        }
+      ],
+      "rationale": "R1: schedule box of all three issues, the week at a glance and the website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "11:00 AM Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "11:00 AM Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "11:00 AM Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "11:00 AM: Misa en español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 AM Mass in Spanish”"
+        }
+      ],
+      "rationale": "R1: schedule box of all three issues, the week at a glance and the website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "SUNDAY 9:30 AM and 12:30 PM Masses in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "SUNDAY 9:30 AM and 12:30 PM Masses in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "SUNDAY 9:30 AM and 12:30 PM Masses in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "12:30 PM: Mass in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM and 12:30 PM Masses in English”"
+        }
+      ],
+      "rationale": "R1: schedule box of all three issues, the week at a glance and the website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Monday, November 30 8:30AM; Tuesday, December 1 8:30 AM; Thursday, December 3 8:30 AM; Friday, December 4 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 2,
+          "said": "Thursday 11/19 8:30 AM: Mass in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English”"
+        }
+      ],
+      "rationale": "R1: the box (all three issues), the website and the intentions give 8:30 AM. The Dec 3 9:00 AM of the week at a glance is a separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Monday, November 30 8:30AM; Tuesday, December 1 8:30 AM; Thursday, December 3 8:30 AM; Friday, December 4 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 2,
+          "said": "Thursday 11/19 8:30 AM: Mass in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English”"
+        }
+      ],
+      "rationale": "R1: the box (all three issues), the website and the intentions give 8:30 AM. The Dec 3 9:00 AM of the week at a glance is a separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Monday, November 30 8:30AM; Tuesday, December 1 8:30 AM; Thursday, December 3 8:30 AM; Friday, December 4 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 2,
+          "said": "Thursday 11/19 8:30 AM: Mass in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English”"
+        }
+      ],
+      "rationale": "R1: the box (all three issues), the website and the intentions give 8:30 AM. The Dec 3 9:00 AM of the week at a glance is a separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Monday, November 30 8:30AM; Tuesday, December 1 8:30 AM; Thursday, December 3 8:30 AM; Friday, December 4 8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 2,
+          "said": "Thursday 11/19 8:30 AM: Mass in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English”"
+        }
+      ],
+      "rationale": "R1: the box (all three issues), the website and the intentions give 8:30 AM. The Dec 3 9:00 AM of the week at a glance is a separate question.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "Wednesday 9:00 AM: Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 2,
+          "said": "Wednesday 9:00 AM: Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 2,
+          "said": "Wednesday 9:00 AM: Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 3,
+          "said": "Wednesday, November 25, 2026 9:00 AM Valeria Ossa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 3,
+          "said": "Wednesday 9:00 AM (intentions, Nov 18)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Wednesday, December 2, 2026 8:30 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+        },
+        {
+          "source": "website",
+          "url": "https://olsbrooklyn.com/masses.html",
+          "said": "8:30 AM (in English) Monday thru Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “9:00 AM: Mass in English”"
+        }
+      ],
+      "rationale": "R28: the box and website say Mon-Fri 8:30, but the week at a glance gives Wednesday 9:00 AM in all three issues (Nov 18, Nov 25, Dec 2) and the intentions give Wednesday 9:00 AM on Nov 18 and Nov 25; only the Dec 2 intentions say 8:30. Leaning 9:00 (R35): the dated listings repeat it every week; the box looks generic.",
+      "question": "Wednesday morning Mass: 9:00 AM (week at a glance, intentions) or 8:30 AM (schedule box)?",
+      "options": [
+        {
+          "label": "Wednesdays 9:00 AM",
+          "entry": {
+            "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Wednesdays 8:30 AM",
+          "entry": {
+            "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:30Z"
+      }
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "Thursday 12/03 9:00 AM: Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Thursday, December 3, 2026 8:30 AM In Memory of Christian Andres Villalona"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 2,
+          "said": "Thursday 11/26 THANKSGIVING DAY 9:00 AM: Mass in English"
+        }
+      ],
+      "rationale": "R40: leaning per precedent blessed-sacrament-jackson-heights s38 and sacred-heart-of-jesus-glendale s21. The Dec 3 9:00 AM line matches the Thanksgiving Day line it follows; the Dec 3 intentions and the box give 8:30, and nothing announces a change.",
+      "question": "Add a one-day 9:00 AM Mass on Thursday Dec 3 (week at a glance), in place of the usual 8:30?",
+      "options": [
+        {
+          "label": "Leave out (keep weekly 8:30 AM)",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Dec 3 9:00 AM",
+          "entry": {
+            "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:30Z"
+      }
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Tuesday, December 1, 2026 6:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 3,
+          "said": "Tuesday Nov 24 6:30 PM; Friday Nov 27 6:30 PM En Memoria de Francisco Lopez Rojas"
+        },
+        {
+          "source": "website",
+          "url": "https://olsbrooklyn.com/masses.html",
+          "said": "6:30 PM (in Spanish) Tuesday and Friday evenings"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish”"
+        }
+      ],
+      "rationale": "R1: the box of all three issues, the intentions (Nov 17, 20, 24, 27, Dec 1) and the website give 6:30 PM. The week at a glance writes '6:00 PM: Misa en español' every week, likely counting from the 6:00 PM Exposition that precedes it; the Dec 4 6:00 PM is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Tuesday, December 1, 2026 6:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 3,
+          "said": "Tuesday Nov 24 6:30 PM; Friday Nov 27 6:30 PM En Memoria de Francisco Lopez Rojas"
+        },
+        {
+          "source": "website",
+          "url": "https://olsbrooklyn.com/masses.html",
+          "said": "6:30 PM (in Spanish) Tuesday and Friday evenings"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish”"
+        }
+      ],
+      "rationale": "R1: the box of all three issues, the intentions (Nov 17, 20, 24, 27, Dec 1) and the website give 6:30 PM. The week at a glance writes '6:00 PM: Misa en español' every week, likely counting from the 6:00 PM Exposition that precedes it; the Dec 4 6:00 PM is asked separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, with the Guadalupe novena"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "Friday 12/04 6:00 PM: Misa en español y Novena De Nuestra Senora de Guadalupe"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Friday, December 4, 2026 6:00 PM In Memory of Jose Manuel Vasquez"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+        }
+      ],
+      "rationale": "R30: the Dec 4 intentions change from the usual 6:30 to 6:00 PM, but the week at a glance writes 6:00 for every Friday's Spanish Mass, and 6:00 is the first-Friday Exposition. Leaning leave out, as precedent st-matthias-ridgewood s38 had the novena night join the existing evening Mass. Nothing cancels the 6:30.",
+      "question": "Friday Dec 4 (novena night): add a 6:00 PM Spanish Mass (week at a glance and intentions), besides the weekly 6:30 PM?",
+      "options": [
+        {
+          "label": "Leave out (weekly 6:30 PM covers it)",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Dec 4 6:00 PM",
+          "entry": {
+            "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish, with the Guadalupe novena"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:30Z"
+      }
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://olsbrooklyn.com/masses.html",
+          "said": "EUCHARISTIC ADORATION (Monday thru Friday) 9:00 AM to 4:00 PM in the Adoration Chapel of the church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM”"
+        }
+      ],
+      "rationale": "R1, R38: the week at a glance prints it every weekday in all three issues; the website places the chapel in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://olsbrooklyn.com/masses.html",
+          "said": "EUCHARISTIC ADORATION (Monday thru Friday) 9:00 AM to 4:00 PM in the Adoration Chapel of the church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM”"
+        }
+      ],
+      "rationale": "R1, R38: the week at a glance prints it every weekday in all three issues; the website places the chapel in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://olsbrooklyn.com/masses.html",
+          "said": "EUCHARISTIC ADORATION (Monday thru Friday) 9:00 AM to 4:00 PM in the Adoration Chapel of the church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM”"
+        }
+      ],
+      "rationale": "R1, R38: the week at a glance prints it every weekday in all three issues; the website places the chapel in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://olsbrooklyn.com/masses.html",
+          "said": "EUCHARISTIC ADORATION (Monday thru Friday) 9:00 AM to 4:00 PM in the Adoration Chapel of the church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM”"
+        }
+      ],
+      "rationale": "R1, R38: the week at a glance prints it every weekday in all three issues; the website places the chapel in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 2,
+          "said": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://olsbrooklyn.com/masses.html",
+          "said": "EUCHARISTIC ADORATION (Monday thru Friday) 9:00 AM to 4:00 PM in the Adoration Chapel of the church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM”"
+        }
+      ],
+      "rationale": "R1, R38: the week at a glance prints it every weekday in all three issues; the website places the chapel in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+        },
+        {
+          "source": "website",
+          "url": "https://olsbrooklyn.com/masses.html",
+          "said": "6:00 PM Tuesdays and First Friday of each month"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)”"
+        }
+      ],
+      "rationale": "R1: the box of all three issues and the website. No end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+        },
+        {
+          "source": "website",
+          "url": "https://olsbrooklyn.com/masses.html",
+          "said": "6:00 PM Tuesdays and First Friday of each month"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)”"
+        }
+      ],
+      "rationale": "R1: the box of all three issues names First Friday; the newest week holds one (Dec 4). No end time given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "SATURDAY MORNINGS 9:00 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "SATURDAY MORNINGS 9:00 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "SATURDAY MORNINGS 9:00 AM Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Saturday, December 5, 2026 9:00 AM For the souls in Purgatory"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 AM Mass in English (preceded by Our Lady of Solace Novena at 8:30 AM)”"
+        }
+      ],
+      "rationale": "R1: box, week at a glance, intentions and website agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "French Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "French Creole Mass at 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "French Creole Mass at 10:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "French Creole Mass at 10:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “French Creole Mass at 10:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed under SATURDAY MORNINGS in the box of all three issues. The week at a glance and website omit it; a missing mention is no conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "CONFESSIONS IN THE CHURCH SATURDAY 10:00 AM to 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d40489d7",
+          "page": 1,
+          "said": "CONFESSIONS IN THE CHURCH SATURDAY 10:00 AM to 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "906130b8",
+          "page": 1,
+          "said": "CONFESSIONS IN THE CHURCH SATURDAY 10:00 AM to 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 2,
+          "said": "Confessions 10:00 AM to 11:00 AM in church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Saturday mornings from 10:00 AM to 11:00 AM or by appointment in the rectory"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Confessions are heard in the church Saturday mornings from 10:00 AM to 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: box, week at a glance and Sacraments column agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "or by appointment in the rectory"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 1,
+          "said": "preceded by Our Lady of Solace Novena at 8:30 AM"
+        }
+      ],
+      "rationale": "R24: a novena, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe novena"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 5,
+          "said": "The Novena to Our Lady of Guadalupe begins from 6:00 P.M. to 7:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Thursday Dec 3 / Saturday Dec 5 / Sunday Dec 6 6:00 PM Novena de Nuestra Senora de Guadalupe"
+        }
+      ],
+      "rationale": "R24: the novena (Dec 3-11, 6-7 PM) is never called a Mass; only Friday's line adds 'Misa en español'. It sits in the intentions list but with no intention. Decided alike with precedent our-lady-of-lourdes-queens-village s36 (st-matthias-ridgewood s31 named a Mass each night; this program does not).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe novena"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 5,
+          "said": "The Novena to Our Lady of Guadalupe begins from 6:00 P.M. to 7:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Thursday Dec 3 / Saturday Dec 5 / Sunday Dec 6 6:00 PM Novena de Nuestra Senora de Guadalupe"
+        }
+      ],
+      "rationale": "R24: the novena (Dec 3-11, 6-7 PM) is never called a Mass; only Friday's line adds 'Misa en español'. It sits in the intentions list but with no intention. Decided alike with precedent our-lady-of-lourdes-queens-village s36 (st-matthias-ridgewood s31 named a Mass each night; this program does not).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe novena"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 5,
+          "said": "The Novena to Our Lady of Guadalupe begins from 6:00 P.M. to 7:00 P.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 3,
+          "said": "Thursday Dec 3 / Saturday Dec 5 / Sunday Dec 6 6:00 PM Novena de Nuestra Senora de Guadalupe"
+        }
+      ],
+      "rationale": "R24: the novena (Dec 3-11, 6-7 PM) is never called a Mass; only Friday's line adds 'Misa en español'. It sits in the intentions list but with no intention. Decided alike with precedent our-lady-of-lourdes-queens-village s36 (st-matthias-ridgewood s31 named a Mass each night; this program does not).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 5,
+          "said": "Friday, December 11th from 11:00 PM to 1:00 A.M. Las Mañanitas in honor of Our Lady of Guadalupe"
+        }
+      ],
+      "rationale": "R24: Las Mañanitas is a devotion, not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe feast"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 5,
+          "said": "Saturday, December 12th Mass of the Feast of Our Lady of Guadalupe at 6:00 P.M. followed by a reception"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Saturday, December 12th Mass of the Feast of Our Lady of Guadalupe at 6:00 P.M.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast-day Mass outside the weekly schedule, on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ed86cf6a",
+          "page": 8,
+          "said": "Advent Retreat Nov 29 11 AM - 5:30 PM ... THERE WILL BE EUCHARISTIC ADORATION, ANOINTING OF THE SICK"
+        }
+      ],
+      "rationale": "R24, POLICY Final source checks: the retreat's Adoration has no time of its own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "7e407e04ac928ae1703f3165af26d848",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T08:14:22.468074+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "ed86cf6a008d2ac76b1946bb8c473e52ecbacc185230030948345c40632a0992",
+        "fetched_at": "2026-11-29T17:13:53Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d40489d7aa7179561303c29c5b96e05fe0b6a67a03ea2d640c962294c26d3115",
+        "fetched_at": "2026-11-24T00:13:44Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "906130b867a999c2d8052343c4232ee7fbb523baba6615cc0de295c541fc750c",
+        "fetched_at": "2026-11-15T16:28:39Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004726,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM and 12:30 PM Masses in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM and 12:30 PM Masses in English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30 AM and 12:30 PM Masses in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 AM Mass in Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 AM Mass in Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:00 AM Mass in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM and 12:30 PM Masses in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM and 12:30 PM Masses in English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30 AM and 12:30 PM Masses in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00 AM: Mass in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00 AM: Mass in English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00 AM: Mass in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:30 AM: Mass in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY THRU FRIDAY MORNINGS 8:30 AM Mass in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUESDAY AND FRIDAY EVENINGS 6:30 PM Mass in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 AM Mass in English (preceded by Our Lady of Solace Novena at 8:30 AM)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 AM Mass in English (preceded by Our Lady of Solace Novena at 8:30 AM)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00 AM Mass in English (preceded by Our Lady of Solace Novena at 8:30 AM)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "French Creole",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "French Creole Mass at 10:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "French Creole Mass at 10:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "French Creole Mass at 10:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Confessions are heard in the church Saturday mornings from 10:00 AM to 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Confessions are heard in the church Saturday mornings from 10:00 AM to 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Confessions are heard in the church Saturday mornings from 10:00 AM to 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Eucharistic Adoration in Chapel: 9:00 AM to 4:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:00 PM Exposition of The Blessed Sacrament and Benediction (Tuesdays and First Friday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "shrine-church-of-our-lady-of-solace-coney-island",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Feast of Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Saturday, December 12th Mass of the Feast of Our Lady of Guadalupe at 6:00 P.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 8,
+            "quote": "Saturday, December 12th Mass of the Feast of Our Lady of Guadalupe at 6:00 P.M."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "01426f8c1af00fb68324d623159b9c7ca1792ce4c2e2648157f27542fccff930",
+    "differences": []
+  }
+}

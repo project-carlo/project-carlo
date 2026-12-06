@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-john-the-baptist-olgc-bedford-stuyvesant",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:43Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T08:19:18Z",
+  "reviewer": "agent:seed-review@55a172b886d3",
+  "approved_at": "2026-12-05T08:56:55Z",
+  "summary": "Two churches. St. John the Baptist: Sunday 10 AM Spanish and 12 PM English; Our Lady of Good Counsel: Sunday 8:30 AM and Thursday 7 PM bilingual, the same in all three issues and the website (no weekday Masses at SJB; the OLGC Saturday 5 PM Mass has ended; Confession by appointment only). Dated: Dec 11 6:30 PM Guadalupe Mass at SJB. Open: which church holds the Dec 8 7 PM Immaculate Conception Mass (leaning SJB).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "bc024ebf5ad9ff014f77e8c621930668b0b8fcb47368d63c0cdbdd5403f72fab",
+      "fetched_at": "2026-11-29T17:57:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6ceddd860dcfc811a8ce4c45318d00a2e07598d040c89bcf3e5a03dbef0ff611",
+      "fetched_at": "2026-11-24T00:17:43Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9e017e9d4ee53c50ecf685da701052a0a868e175df735bb7a531bc076ac4d07d",
+      "fetched_at": "2026-11-15T16:57:01Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "bc024ebf5ad9ff014f77e8c621930668b0b8fcb47368d63c0cdbdd5403f72fab",
+      "bulletins": [
+        "bc024ebf5ad9ff014f77e8c621930668b0b8fcb47368d63c0cdbdd5403f72fab",
+        "6ceddd860dcfc811a8ce4c45318d00a2e07598d040c89bcf3e5a03dbef0ff611",
+        "9e017e9d4ee53c50ecf685da701052a0a868e175df735bb7a531bc076ac4d07d"
+      ],
+      "cached": false,
+      "cost_usd": 0.00165,
+      "at": "2026-12-05T08:21:13.056028+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-bedford-stuyvesant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc024ebf",
+          "page": 1,
+          "said": "ST. JOHN THE BAPTIST Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6ceddd86",
+          "page": 1,
+          "said": "ST. JOHN THE BAPTIST Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e017e9d",
+          "page": 1,
+          "said": "ST. JOHN THE BAPTIST Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+        },
+        {
+          "source": "website",
+          "url": "https://parishofsjbolgc.org/",
+          "said": "SUNDAYS: Spanish/Español: 10:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc024ebf5ad9ff014f77e8c621930668b0b8fcb47368d63c0cdbdd5403f72fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)”"
+        }
+      ],
+      "rationale": "R1: printed in the St. John the Baptist schedule box of all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-bedford-stuyvesant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc024ebf",
+          "page": 1,
+          "said": "ST. JOHN THE BAPTIST Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6ceddd86",
+          "page": 1,
+          "said": "ST. JOHN THE BAPTIST Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e017e9d",
+          "page": 1,
+          "said": "ST. JOHN THE BAPTIST Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+        },
+        {
+          "source": "website",
+          "url": "https://parishofsjbolgc.org/",
+          "said": "SUNDAYS: English/Inglese: 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc024ebf5ad9ff014f77e8c621930668b0b8fcb47368d63c0cdbdd5403f72fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)”"
+        }
+      ],
+      "rationale": "R1: printed in the St. John the Baptist schedule box of all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-bedford-stuyvesant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc024ebf",
+          "page": 1,
+          "said": "OUR LADY OF GOOD COUNSEL NEW MASS TIME: Sunday: 8:30 A.M. (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6ceddd86",
+          "page": 1,
+          "said": "OUR LADY OF GOOD COUNSEL NEW MASS TIME: Sunday: 8:30 A.M. (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e017e9d",
+          "page": 1,
+          "said": "OUR LADY OF GOOD COUNSEL NEW MASS TIME: Sunday: 8:30 A.M. (Bilingual)"
+        },
+        {
+          "source": "website",
+          "url": "https://parishofsjbolgc.org/",
+          "said": "SUNDAY/DOMINGO: 8:30 A.M. (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc024ebf5ad9ff014f77e8c621930668b0b8fcb47368d63c0cdbdd5403f72fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:30 A.M. (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: printed in the Our Lady of Good Counsel schedule box of all three issues; the website agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-bedford-stuyvesant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc024ebf",
+          "page": 1,
+          "said": "OUR LADY OF GOOD COUNSEL NEW MASS TIME: Thursday: 7:00 P.M. (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6ceddd86",
+          "page": 1,
+          "said": "OUR LADY OF GOOD COUNSEL NEW MASS TIME: Thursday: 7:00 P.M. (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e017e9d",
+          "page": 1,
+          "said": "OUR LADY OF GOOD COUNSEL NEW MASS TIME: Thursday: 7:00 P.M. (Bilingual)"
+        },
+        {
+          "source": "website",
+          "url": "https://parishofsjbolgc.org/",
+          "said": "THURSDAY/JUEVES: 7:00 P.M. (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc024ebf5ad9ff014f77e8c621930668b0b8fcb47368d63c0cdbdd5403f72fab",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday: 7:00 P.M. (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: printed in the Our Lady of Good Counsel schedule box of all three issues; the website agrees. It is the parish's only weekday Mass (website: 'THERE IS NO WEEKDAY MASSES UNTIL FURTHER NOTICE' at St. John the Baptist).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-good-counsel-bedford-stuyvesant",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc024ebf",
+          "page": 1,
+          "said": "We will no longer have the Saturday 5:00 PM Mass at OLGC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6ceddd86",
+          "page": 1,
+          "said": "We will no longer have the Saturday 5:00 PM Mass at OLGC"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e017e9d",
+          "page": 1,
+          "said": "We will no longer have the Saturday 5:00 PM Mass at OLGC"
+        }
+      ],
+      "rationale": "R1: all three issues say the Saturday 5:00 PM Mass at OLGC has ended; recorded so a reviewer sees it was left out on purpose (R25).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc024ebf",
+          "page": 1,
+          "said": "For Baptisms (children 5 and under), Marriages, or Confessions, please contact the Parish Office to schedule an appointment with the priest."
+        }
+      ],
+      "rationale": "R26: Confession only by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-bedford-stuyvesant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, with mariachi music"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc024ebf",
+          "page": 2,
+          "said": "Celebration of the Feast of Our Lady of Guadalupe Date: Friday, December 11, 2026 ... 6:30 p.m. – Holy Mass at St. John the Baptist with mariachi music."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6ceddd86",
+          "page": 2,
+          "said": "Celebration of the Feast of Our Lady of Guadalupe Date: Friday, December 11, 2026 ... 6:30 p.m. – Holy Mass at St. John the Baptist with mariachi music."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9e017e9d",
+          "page": 2,
+          "said": "Celebration of the Feast of Our Lady of Guadalupe Date: Friday, December 11, 2026 ... 6:30 p.m. – Holy Mass at St. John the Baptist with mariachi music."
+        },
+        {
+          "source": "c1",
+          "bulletin": "bc024ebf5ad9ff014f77e8c621930668b0b8fcb47368d63c0cdbdd5403f72fab",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “6:30 p.m. – Holy Mass at St. John the Baptist with mariachi music.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass at a named church and time, after as_of; outside the weekly schedule (POLICY, Weekly or dated, rule 7). The 4:30 PM Rosary and procession are not recorded (R24).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-baptist-bedford-stuyvesant",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, bilingual"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "bc024ebf",
+          "page": 2,
+          "said": "December 8 – 7:00 PM: Immaculate Conception Bilingual Mass."
+        }
+      ],
+      "rationale": "R32: no church named. Leaning St. John the Baptist per precedent st-mary-star-of-the-sea-st-gertrude-far-rockaway s8 (main church at the rectory address, 333 Hart St): the parish's other special Masses are there (Thanksgiving 6 PM bilingual, 6ceddd86 p2; Guadalupe Dec 11, p2). For OLGC: its weekly Thursday Mass is the parish's only weekday Mass and is likewise 7:00 PM bilingual.",
+      "question": "The Dec 8 7:00 PM bilingual Immaculate Conception Mass names no church: St. John the Baptist or Our Lady of Good Counsel?",
+      "options": [
+        {
+          "label": "St. John the Baptist",
+          "entry": {
+            "church_slug": "st-john-the-baptist-bedford-stuyvesant",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, bilingual"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Our Lady of Good Counsel",
+          "entry": {
+            "church_slug": "our-lady-of-good-counsel-bedford-stuyvesant",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, bilingual"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@55a172b886d3",
+        "at": "2026-12-05T08:56:55Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "123f13dcdec5256d66f388f65ddef579",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T08:21:13.056028+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "bc024ebf5ad9ff014f77e8c621930668b0b8fcb47368d63c0cdbdd5403f72fab",
+        "fetched_at": "2026-11-29T17:57:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "6ceddd860dcfc811a8ce4c45318d00a2e07598d040c89bcf3e5a03dbef0ff611",
+        "fetched_at": "2026-11-24T00:17:43Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "9e017e9d4ee53c50ecf685da701052a0a868e175df735bb7a531bc076ac4d07d",
+        "fetched_at": "2026-11-15T16:57:01Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00165,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-john-the-baptist-bedford-stuyvesant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-john-the-baptist-bedford-stuyvesant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 10:00 A.M.(Spanish) /12:00 P.M.(English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-bedford-stuyvesant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:30 A.M. (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:30 A.M. (Bilingual)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:30 A.M. (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-good-counsel-bedford-stuyvesant",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday: 7:00 P.M. (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday: 7:00 P.M. (Bilingual)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday: 7:00 P.M. (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-john-the-baptist-bedford-stuyvesant",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe feast",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "6:30 p.m. – Holy Mass at St. John the Baptist with mariachi music."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "6:30 p.m. – Holy Mass at St. John the Baptist with mariachi music."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "6:30 p.m. – Holy Mass at St. John the Baptist with mariachi music."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "67a28d6f8315d1111c4bc9ec5200dbb0ff298ec51819e348b1373a1b0717fc96",
+    "differences": []
+  }
+}

@@ -1,0 +1,1327 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-bonaventure-st-benedict-the-moor-jamaica",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:22Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T00:28:36Z",
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:36Z",
+  "summary": "Two churches. Sunday and weekday Masses agree in the schedule box of all three bulletins and on the website; no Saturday Mass is listed. First-Friday Exposition with Confession (7-8 PM) is left out: its site alternates between the churches and is never named (R33). Open: whether the Dec 13 bishop's 11 AM Unity Mass at St. Bonaventure replaces the 10 AM there.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+      "fetched_at": "2026-11-29T17:57:22Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "bcb346bca67d73dfa3894fc13528f468cc34f37bb14d27edac760f7e1dde2bb8",
+      "fetched_at": "2026-11-24T00:16:55Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2ca6ccd975dc7b2f6c1ad426cbd32bf1c25f9111ec2f3db0b00de8a6afaebaa5",
+      "fetched_at": "2026-11-15T16:56:28Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+      "bulletins": [
+        "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+        "bcb346bca67d73dfa3894fc13528f468cc34f37bb14d27edac760f7e1dde2bb8",
+        "2ca6ccd975dc7b2f6c1ad426cbd32bf1c25f9111ec2f3db0b00de8a6afaebaa5"
+      ],
+      "cached": false,
+      "cost_usd": 0.00247,
+      "at": "2026-12-04T00:31:29.412187+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-the-moor-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 1,
+          "said": "Sunday Mass: 8:00 am - Spanish Mass @St. Benedict"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 1,
+          "said": "Sunday Mass: 8:00 am - Spanish Mass @St. Benedict"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 1,
+          "said": "Sunday Mass: 8:00 am - Spanish Mass @St. Benedict"
+        },
+        {
+          "source": "c1",
+          "bulletin": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass: 8:00 am - Spanish Mass @St. Benedict”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 1,
+          "said": "Sunday Mass: 10:00 am - St. Bonaventure"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 1,
+          "said": "Sunday Mass: 10:00 am - St. Bonaventure"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 1,
+          "said": "Sunday Mass: 10:00 am - St. Bonaventure"
+        },
+        {
+          "source": "c1",
+          "bulletin": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass: 10:00 am - St. Bonaventure”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-the-moor-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 1,
+          "said": "Sunday Mass: 12:00 pm - St. Benedict the Moor / 5:00 pm -St. Benedict the Moor"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 1,
+          "said": "Sunday Mass: 12:00 pm - St. Benedict the Moor / 5:00 pm -St. Benedict the Moor"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 1,
+          "said": "Sunday Mass: 12:00 pm - St. Benedict the Moor / 5:00 pm -St. Benedict the Moor"
+        },
+        {
+          "source": "c1",
+          "bulletin": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass: 12:00 pm - St. Benedict the Moor”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-the-moor-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 1,
+          "said": "Sunday Mass: 12:00 pm - St. Benedict the Moor / 5:00 pm -St. Benedict the Moor"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 1,
+          "said": "Sunday Mass: 12:00 pm - St. Benedict the Moor / 5:00 pm -St. Benedict the Moor"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 1,
+          "said": "Sunday Mass: 12:00 pm - St. Benedict the Moor / 5:00 pm -St. Benedict the Moor"
+        },
+        {
+          "source": "c1",
+          "bulletin": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday Mass: 5:00 pm -St. Benedict the Moor”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-the-moor-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 1,
+          "said": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 1,
+          "said": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 1,
+          "said": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+        },
+        {
+          "source": "c1",
+          "bulletin": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday & Tuesday: 8:30 am - St. Benedict the Moor”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-the-moor-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 1,
+          "said": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 1,
+          "said": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 1,
+          "said": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+        },
+        {
+          "source": "c1",
+          "bulletin": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday & Tuesday: 8:30 am - St. Benedict the Moor”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 1,
+          "said": "Thursday & Friday: 8:30 am - St. Bonaventure"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 1,
+          "said": "Thursday & Friday: 8:30 am - St. Bonaventure"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 1,
+          "said": "Thursday & Friday: 8:30 am - St. Bonaventure"
+        },
+        {
+          "source": "c1",
+          "bulletin": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday & Friday: 8:30 am - St. Bonaventure”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-jamaica",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 1,
+          "said": "Thursday & Friday: 8:30 am - St. Bonaventure"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 1,
+          "said": "Thursday & Friday: 8:30 am - St. Bonaventure"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 1,
+          "said": "Thursday & Friday: 8:30 am - St. Bonaventure"
+        },
+        {
+          "source": "c1",
+          "bulletin": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday & Friday: 8:30 am - St. Bonaventure”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Unity Mass with Bishop Brennan"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 3,
+          "said": "SUNDAY, DECEMBER 13, BISHOP ROBERT BRENNAN WILL VISIT OUR PARISH. HE WILL MEET WITH OUR YOUTH AT 10 AM AND CELEBRATE UNITY MASS AT 11 AM AT ST. BONAVENTURE CHURCH."
+        },
+        {
+          "source": "c1",
+          "bulletin": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “SUNDAY, DECEMBER 13, BISHOP ROBERT BRENNAN WILL VISIT OUR PARISH. HE WILL MEET WITH OUR YOUTH AT 10 AM AND CELEBRATE UNITY MASS AT 11 AM AT ST. BONAVENTURE CHURCH.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 3: a dated Mass with its church and time; nothing limits who may attend.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-jamaica",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Replaced by the 11 AM Unity Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 3,
+          "said": "HE WILL MEET WITH OUR YOUTH AT 10 AM AND CELEBRATE UNITY MASS AT 11 AM AT ST. BONAVENTURE CHURCH."
+        },
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 2,
+          "said": "Advent Preaching Series will take place at all Sunday Masses, except for December 13."
+        }
+      ],
+      "rationale": "R30: a 10 AM and an 11 AM Mass an hour apart in the same church look unlikely, and the bishop meets the youth at 10 AM, so the Unity Mass may replace the 10 AM. But nothing says any Mass is cancelled, and p2 implies the Sunday Masses go on Dec 13. Leaning per R17: record no cancellation the bulletin doesn't state.",
+      "question": "Cancel the 10 AM Sunday Mass at St. Bonaventure on Dec 13, the day of the bishop's 11 AM Unity Mass there?",
+      "options": [
+        {
+          "label": "No cancellation; keep Dec 13 as usual",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Cancel Dec 13 10 AM at St. Bonaventure",
+          "entry": {
+            "church_slug": "st-bonaventure-jamaica",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-13",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Replaced by the 11 AM Unity Mass"
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:36Z"
+      }
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-jamaica",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition of the Blessed Sacrament; location alternates"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stsbonabene.org/mass-times",
+          "said": "Adoration Hours First Friday of the month, 7-8pm (alternating sites)"
+        }
+      ],
+      "rationale": "R33, R32: the bulletins name no church, and the website says the site alternates between the two churches; the file can't express alternating churches, and no source says which church holds Dec 4. Update mode can add a dated occurrence when a bulletin names the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-the-moor-jamaica",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition of the Blessed Sacrament; location alternates"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 2,
+          "said": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stsbonabene.org/mass-times",
+          "said": "Adoration Hours First Friday of the month, 7-8pm (alternating sites)"
+        }
+      ],
+      "rationale": "R33, R32: the bulletins name no church, and the website says the site alternates between the two churches; the file can't express alternating churches, and no source says which church holds Dec 4. Update mode can add a dated occurrence when a bulletin names the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-bonaventure-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration; location alternates"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 2,
+          "said": "RECONCILATION: First Friday of the Month at the Exposition of the Blessed Sacrament and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 2,
+          "said": "RECONCILATION: First Friday of the Month at the Exposition of the Blessed Sacrament and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 2,
+          "said": "RECONCILATION: First Friday of the Month at the Exposition of the Blessed Sacrament and by appointment"
+        },
+        {
+          "source": "website",
+          "url": "https://stsbonabene.org/mass-times",
+          "said": "First Friday of the month during Exposition of the Blessed Sacrament (7-8pm, location alternates), and by appointment."
+        }
+      ],
+      "rationale": "R33, R32: Confession during the first-Friday Exposition (POLICY, Times) whose church alternates and is never named; left out with the Exposition.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-benedict-the-moor-jamaica",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration; location alternates"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 2,
+          "said": "RECONCILATION: First Friday of the Month at the Exposition of the Blessed Sacrament and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "bcb346bc",
+          "page": 2,
+          "said": "RECONCILATION: First Friday of the Month at the Exposition of the Blessed Sacrament and by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2ca6ccd9",
+          "page": 2,
+          "said": "RECONCILATION: First Friday of the Month at the Exposition of the Blessed Sacrament and by appointment"
+        },
+        {
+          "source": "website",
+          "url": "https://stsbonabene.org/mass-times",
+          "said": "First Friday of the month during Exposition of the Blessed Sacrament (7-8pm, location alternates), and by appointment."
+        }
+      ],
+      "rationale": "R33, R32: Confession during the first-Friday Exposition (POLICY, Times) whose church alternates and is never named; left out with the Exposition.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 2,
+          "said": "RECONCILATION: ... and by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "99ada029",
+          "page": 2,
+          "said": "JOIN US FOR THE ROSARY Every Sunday 9:30 AM - St. Bonaventure 11:30 AM - St. Benedict"
+        }
+      ],
+      "rationale": "R24: the Sunday Rosary (9:30 St. Bonaventure, 11:30 St. Benedict) and the 7 AM call-in Daily Prayer to End Gun Violence (p3) are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "da4aad8928463a8cfe429b0bfe2aab16",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T00:31:29.412187+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "99ada02974d760c9383d2d6c8fe9c783c4ae3eb5191fb9ca79b4983d0c616c4b",
+        "fetched_at": "2026-11-29T17:57:22Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "bcb346bca67d73dfa3894fc13528f468cc34f37bb14d27edac760f7e1dde2bb8",
+        "fetched_at": "2026-11-24T00:16:55Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "2ca6ccd975dc7b2f6c1ad426cbd32bf1c25f9111ec2f3db0b00de8a6afaebaa5",
+        "fetched_at": "2026-11-15T16:56:28Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00247,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-benedict-the-moor-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-benedict-the-moor-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday & Tuesday: 8:30 am - St. Benedict the Moor"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-bonaventure-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday & Friday: 8:30 am - St. Bonaventure"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday & Friday: 8:30 am - St. Bonaventure"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday & Friday: 8:30 am - St. Bonaventure"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-bonaventure-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday & Friday: 8:30 am - St. Bonaventure"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday & Friday: 8:30 am - St. Bonaventure"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Thursday & Friday: 8:30 am - St. Bonaventure"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-benedict-the-moor-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass: 8:00 am - Spanish Mass @St. Benedict"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass: 8:00 am - Spanish Mass @St. Benedict"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass: 8:00 am - Spanish Mass @St. Benedict"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-bonaventure-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass: 10:00 am - St. Bonaventure"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass: 10:00 am - St. Bonaventure"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass: 10:00 am - St. Bonaventure"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-benedict-the-moor-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass: 12:00 pm - St. Benedict the Moor"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass: 12:00 pm - St. Benedict the Moor"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass: 12:00 pm - St. Benedict the Moor"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-benedict-the-moor-jamaica",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday Mass: 5:00 pm -St. Benedict the Moor"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday Mass: 5:00 pm -St. Benedict the Moor"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday Mass: 5:00 pm - St. Benedict the Moor"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-benedict-the-moor-jamaica",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "During Adoration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "RECONCILATION: First Friday of the Month at the Exposition of the Blessed Sacrament and by appointment"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "RECONCILATION: First Friday of the Month at the Exposition of the Blessed Sacrament and by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "RECONCILATION: First Friday of the Month at the Exposition of the Blessed Sacrament and by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-benedict-the-moor-jamaica",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-bonaventure-jamaica",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-13",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Unity Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "SUNDAY, DECEMBER 13, BISHOP ROBERT BRENNAN WILL VISIT OUR PARISH. HE WILL MEET WITH OUR YOUTH AT 10 AM AND CELEBRATE UNITY MASS AT 11 AM AT ST. BONAVENTURE CHURCH."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "04bb1be242d7d048c4f80c5da4a058da68a66784de42830d073501fefbd14441",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o9"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "confession Fri 19:00-20:00 @st-benedict-the-moor-jamaica first",
+        "seed_said": "confession Fri 19:00-20:00 @st-benedict-the-moor-jamaica first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "99ada029",
+              "page": 2,
+              "said": "RECONCILATION: First Friday of the Month at the Exposition of the Blessed Sacrament and by appointment"
+            }
+          ],
+          "why": "R33, R32: Confession is offered during the first-Friday Exposition, whose church the bulletins never name and the website says alternates ('7-8pm, location alternates'); left out with the Exposition.",
+          "at": "2026-12-04T00:31:48Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "excluded",
+        "fields": [],
+        "opinion": [
+          "o10"
+        ],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "adoration Fri 19:00-20:00 @st-benedict-the-moor-jamaica first",
+        "seed_said": "adoration Fri 19:00-20:00 @st-benedict-the-moor-jamaica first",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "99ada029",
+              "page": 2,
+              "said": "EXPOSITION OF THE BLESSED SACRAMENT Every 1st Friday of the Month, 7:00 - 8:00 PM"
+            }
+          ],
+          "why": "R33, R32: the devotions sidebar of all three issues names no church, and the parish website (stsbonabene.org/mass-times) says 'First Friday of the month, 7-8pm (alternating sites)'. Assigning it to St. Benedict every month would be a false pattern the file can't express.",
+          "at": "2026-12-04T00:31:44Z"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2954 @@
+{
+  "schema_version": 1,
+  "parish_slug": "most-precious-blood-ss-simon-and-jude-gravesend",
+  "status": "approved",
+  "as_of": "2026-11-24T00:15:40Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T06:03:52Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:20Z",
+  "summary": "Two churches, Most Precious Blood and Sts. Simon and Jude; both issues read (Nov 15 and Nov 22, 2026) print identical schedule boxes, which the parish website matches. Includes Thanksgiving Nov 26 Masses at MPB and a website-only first-Friday 8 PM Spanish Holy Hour (R6). Open: Saturday Confession, misprinted '3:30pm - 3:30pm' at both churches (website 3:00-3:30).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+      "fetched_at": "2026-11-24T00:15:40Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d421e847886c661861829c96c4a6cdc243f9272ec88309a917abef720169d565",
+      "fetched_at": "2026-11-15T16:55:48Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+      "bulletins": [
+        "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+        "d421e847886c661861829c96c4a6cdc243f9272ec88309a917abef720169d565"
+      ],
+      "cached": false,
+      "cost_usd": 0.00375,
+      "at": "2026-12-04T06:06:32.995520+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB MASS SCHEDULE Saturday Vigil: 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB MASS SCHEDULE Saturday Vigil: 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil: 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues; the intentions (p2) list Sat 4:00pm at MPB.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Sunday: 10:30am (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Sunday: 10:30am (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30am (Spanish)”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Sunday: 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Sunday: 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:00pm”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Sunday: 1:30pm (Chinese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Sunday: 1:30pm (Chinese)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:30pm (Chinese)”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Malayalam"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Sunday: 3:30pm (Malayalam)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Sunday: 3:30pm (Malayalam)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “3:30pm (Malayalam)”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Monday - Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Monday - Friday: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues; the MPB intentions (p2) list 8:30am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Monday - Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Monday - Friday: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues; the MPB intentions (p2) list 8:30am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Monday - Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Monday - Friday: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues; the MPB intentions (p2) list 8:30am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Monday - Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Monday - Friday: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues; the MPB intentions (p2) list 8:30am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Monday - Friday: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Monday - Friday: 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 8:30am”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues; the MPB intentions (p2) list 8:30am each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Saturday: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Saturday: 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:00am”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Wednesday: 7:30pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Wednesday: 7:30pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 7,
+          "said": "Miércoles 25 de noviembre 7:30pm Santa Misa (MPB)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday: 7:30pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1: MPB column of the schedule box in both issues, and the Spanish page.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Monday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Monday - Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Hour: Monday - Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: POLICY counts a Holy Hour as Adoration; MPB column of both issues. No end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Monday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Monday - Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Hour: Monday - Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: POLICY counts a Holy Hour as Adoration; MPB column of both issues. No end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Monday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Monday - Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Hour: Monday - Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: POLICY counts a Holy Hour as Adoration; MPB column of both issues. No end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Monday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Monday - Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Hour: Monday - Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: POLICY counts a Holy Hour as Adoration; MPB column of both issues. No end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Monday - Friday 9:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Monday - Friday 9:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Hour: Monday - Friday 9:00 am”"
+        }
+      ],
+      "rationale": "R1: POLICY counts a Holy Hour as Adoration; MPB column of both issues. No end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "MPB Holy Hour: Saturday 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "MPB Holy Hour: Saturday 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:30am”"
+        }
+      ],
+      "rationale": "R1: POLICY counts a Holy Hour as Adoration; MPB column of both issues. No end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ MASS SCHEDULE Saturday Vigil: 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ MASS SCHEDULE Saturday Vigil: 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil: 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the schedule box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English/Italian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ Sunday: 8:30am (English /Italian)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ Sunday: 8:30am (English /Italian)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am (English /Italian)”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the schedule box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ Sunday: 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ Sunday: 11:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00am”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the newest box. The older box's '11:00pm' is a misprint: its own intentions (p2) list Sunday 11:00am at SSJ.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ Sunday: 12:30pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ Sunday: 12:30pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the schedule box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the schedule box in both issues; the SSJ intentions (p2) list 9:00am each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the schedule box in both issues; the SSJ intentions (p2) list 9:00am each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the schedule box in both issues; the SSJ intentions (p2) list 9:00am each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the schedule box in both issues; the SSJ intentions (p2) list 9:00am each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the schedule box in both issues; the SSJ intentions (p2) list 9:00am each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ Monday - Saturday: 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Saturday: 9:00am”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the schedule box in both issues; the SSJ intentions (p2) list 9:00am each day Mon-Sat.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ Tuesday: 7:30pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ Tuesday: 7:30pm (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 7,
+          "said": "Martes 24 de noviembre 7:30pm Santa Misa (SSJ)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday: 7:30pm (Spanish)”"
+        }
+      ],
+      "rationale": "R1: SSJ column of the schedule box in both issues, and the Spanish page.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "SSJ DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Saturday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "SSJ DEVOTIONS & COMMUNAL PRAYERS Holy Hour: Saturday 8:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Holy Hour: Saturday 8:00am”"
+        }
+      ],
+      "rationale": "R1: POLICY counts a Holy Hour as Adoration; SSJ column of both issues. No end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day, English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 2,
+          "said": "THURSDAY, NOVEMBER 26: (Thanksgiving Day) 9:00am: MASS OF THANKSGIVING (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “THURSDAY, NOVEMBER 26: (Thanksgiving Day) 9:00am: MASS OF THANKSGIVING (English)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Thanksgiving Mass at MPB after as_of. R17: no cancellation of the weekly 8:30 is stated, so the weekly slot is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day, Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 2,
+          "said": "THURSDAY, NOVEMBER 26: 10:30am: MASS OF THANKSGIVING (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 7,
+          "said": "Jueves 26 de noviembre 10:30am Santa Misa (MPB)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “10:30am: MASS OF THANKSGIVING (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Thanksgiving Mass at MPB after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday 3:30pm - 3:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday 3:30pm - 3:30pm"
+        },
+        {
+          "source": "website",
+          "url": "https://mpb-ssj.org/mass-times",
+          "said": "Confession Times Most Precious Blood Saturday: 3:00pm-3:30pm"
+        }
+      ],
+      "rationale": "R31/R28: the bulletin's range is impossible (start equals end) in both issues. The parish site, whose other times all match the bulletin, gives 3:00-3:30, which shares the printed 3:30 and ends before the 4:00 PM Vigil. Leaning to the website (R6).",
+      "question": "Saturday Confession is printed '3:30pm - 3:30pm' at both churches; the website says 3:00pm-3:30pm. Which time?",
+      "options": [
+        {
+          "label": "Sat 3:00-3:30 PM",
+          "entry": {
+            "church_slug": "most-precious-blood-gravesend",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": "15:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sat 3:30 PM, no end",
+          "entry": {
+            "church_slug": "most-precious-blood-gravesend",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:20Z"
+      },
+      "group": "confession"
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-simon-and-jude-gravesend",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday 3:30pm - 3:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "CONFESSIONS: Saturday 3:30pm - 3:30pm"
+        },
+        {
+          "source": "website",
+          "url": "https://mpb-ssj.org/mass-times",
+          "said": "Confession Times Ss. Simon and Jude Saturday: 3:00pm-3:30pm"
+        }
+      ],
+      "rationale": "R31/R28: the bulletin's range is impossible (start equals end) in both issues. The parish site, whose other times all match the bulletin, gives 3:00-3:30, which shares the printed 3:30 and ends before the 4:00 PM Vigil. Leaning to the website (R6).",
+      "question": "Saturday Confession is printed '3:30pm - 3:30pm' at both churches; the website says 3:00pm-3:30pm. Which time?",
+      "options": [
+        {
+          "label": "Sat 3:00-3:30 PM",
+          "entry": {
+            "church_slug": "ss-simon-and-jude-gravesend",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:00",
+            "end_time": "15:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sat 3:30 PM, no end",
+          "entry": {
+            "church_slug": "ss-simon-and-jude-gravesend",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:20Z"
+      },
+      "group": "confession"
+    },
+    {
+      "id": "s35",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "20:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lord's Day Supper"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "Lords Day Supper: 1st Tuesday 6:00pm-8:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "Lords Day Supper: 1st Tuesday 6:00pm-8:30pm"
+        }
+      ],
+      "rationale": "R24: listed among devotions and communal prayers; never called Mass, Adoration or Holy Hour (likely a meal/fellowship). Recorded so a reviewer sees it was left out.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "72525d93",
+          "page": 1,
+          "said": "Miraculous Medal: Tuesday 9:00am; Divine Mercy Chaplet: Monday 9:00am; Legion of Mary: Thursday 9:30am; St. Jude: Friday 9:00am; Italian Rosary: Sunday 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d421e847",
+          "page": 1,
+          "said": "Miraculous Medal: Tuesday 9:00am; Divine Mercy Chaplet: Monday 9:00am; Legion of Mary: Thursday 9:30am; St. Jude: Friday 9:00am; Italian Rosary: Sunday 8:00am"
+        }
+      ],
+      "rationale": "R24: devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "most-precious-blood-gravesend",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour, Spanish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://mpb-ssj.org/mass-times",
+          "said": "Most Precious Blood Holy Hour: Monday-Friday 9:00am, Saturday 8:30am, First Friday 8:00pm (Spanish)",
+          "schedule_check": {
+            "checked_at": "2026-12-04T06:05:47Z",
+            "current_because": "Checked 2026-12-04: every other Mass, Holy Hour and devotion line on the page matches the Nov 22, 2026 bulletin box word for word (same Holy Hour, Miraculous Medal, Lord's Day Supper times), so the page is maintained with the current schedule.",
+            "bulletin": "72525d93",
+            "fits_because": "The bulletin box gives MPB's Holy Hours Mon-Fri 9:00 and Sat 8:30 like the site; neither read issue's week holds a first Friday (R11), so their silence on the first-Friday line is no conflict."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own Mass Times page adds the first-Friday 8 PM Spanish Holy Hour at MPB in the same line as the bulletin's Holy Hours; a missing bulletin mention is not a conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "c03eb06c1cccae878906c3e55881a0ac",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T06:06:32.995520+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "72525d93be424fa3ab93ac99b7a61e35011fdf95b42304de32094a826dac1f61",
+        "fetched_at": "2026-11-24T00:15:40Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d421e847886c661861829c96c4a6cdc243f9272ec88309a917abef720169d565",
+        "fetched_at": "2026-11-15T16:55:48Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00375,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30am (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30am (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:30pm (Chinese)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:30pm (Chinese)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Malayalam",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "3:30pm (Malayalam)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "3:30pm (Malayalam)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday: 7:30pm (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday: 7:30pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil: 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English/Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am (English /Italian)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am (English /Italian)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:00am COLLECTIVE:"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30pm (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Saturday: 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday: 7:30pm (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday: 7:30pm (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS: Saturday 3:30pm - 3:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS: Saturday 3:30pm - 3:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "CONFESSIONS: Saturday 3:30pm - 3:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "CONFESSIONS: Saturday 3:30pm - 3:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour: Monday - Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour: Monday - Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour: Monday - Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour: Monday - Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour: Monday - Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour: Monday - Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour: Monday - Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour: Monday - Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour: Monday - Friday 9:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour: Monday - Friday 9:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "ss-simon-and-jude-gravesend",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour: Saturday 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour: Saturday 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THURSDAY, NOVEMBER 26: (Thanksgiving Day) 9:00am: MASS OF THANKSGIVING (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "most-precious-blood-gravesend",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:30am: MASS OF THANKSGIVING (Spanish)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "b286b973ff7f40e7cc1f70c72a2d397e35228d50ac041c88e6a57d50daca8837",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o24"
+        ],
+        "slots": [],
+        "opinion_said": "confession Sat 15:30-15:30 @most-precious-blood-gravesend",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "72525d93",
+              "page": 1,
+              "said": "CONFESSIONS: Saturday 3:30pm - 3:30pm"
+            }
+          ],
+          "why": "R31: re-read p1 zoomed: both church columns of both issues print '3:30pm - 3:30pm', a zero-length window, so no settled slot can rest on it. The time is asked in group 'confession' (s33/s34) with options 3:00-3:30 (website, leaning), 3:30 with no end (the printed start), or leave out.",
+          "at": "2026-12-04T06:07:28Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o25"
+        ],
+        "slots": [],
+        "opinion_said": "confession Sat 15:30-15:30 @ss-simon-and-jude-gravesend",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "72525d93",
+              "page": 1,
+              "said": "CONFESSIONS: Saturday 3:30pm - 3:30pm"
+            }
+          ],
+          "why": "R31: re-read p1 zoomed: both church columns of both issues print '3:30pm - 3:30pm', a zero-length window, so no settled slot can rest on it. The time is asked in group 'confession' (s33/s34) with options 3:00-3:30 (website, leaning), 3:30 with no end (the printed start), or leave out.",
+          "at": "2026-12-04T06:07:32Z"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s37"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Fri 20:00 @most-precious-blood-gravesend first",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

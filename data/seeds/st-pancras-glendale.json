@@ -1,0 +1,1673 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-pancras-glendale",
+  "status": "approved",
+  "as_of": "2026-11-29T17:58:14Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T10:09:55Z",
+  "reviewer": "agent:seed-review@0869a38e00ab",
+  "approved_at": "2026-12-03T10:32:06Z",
+  "summary": "One church. The Mass, Confession and First Friday Adoration schedule box is the same in all three issues read (Nov 8, Nov 15, Nov 29); Saturday 8:30 AM Mass comes from every week's intentions (R35). Dated: Thu Dec 3 at 10:00 AM (intentions), Sat Dec 26 7:00 PM and Jan 1 10:00 AM (open-intentions list). No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+      "fetched_at": "2026-11-29T17:58:14Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ea2ed738257474940ae021727df1da21377b87217f3f9cea4b1159376373cee5",
+      "fetched_at": "2026-11-24T00:18:24Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "26336c64b0774b0f46b6c33437d5e6fe7ca2e50ee3cccce3410181c2c9e03e7f",
+      "fetched_at": "2026-11-15T16:57:33Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+      "bulletins": [
+        "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+        "ea2ed738257474940ae021727df1da21377b87217f3f9cea4b1159376373cee5",
+        "26336c64b0774b0f46b6c33437d5e6fe7ca2e50ee3cccce3410181c2c9e03e7f"
+      ],
+      "cached": false,
+      "cost_usd": 0.005108,
+      "at": "2026-12-03T10:27:35.091159+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Saturday Vigil/Sábado Vigilia/Sobotnia Wigilia—4:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "Saturday Vigil/Sábado Vigilia/Sobotnia Wigilia—4:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "Saturday Vigil/Sábado Vigilia/Sobotnia Wigilia—4:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil/Sábado Vigilia/Sobotnia Wigilia—4:30PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list 4:30 pm every Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Sunday Mass ... 8:00AM—English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "8:00AM—English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "8:00AM—English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00AM—English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Sunday Mass ... 9:30AM—Polski"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "9:30AM—Polski"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "9:30AM—Polski"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30AM—Polski”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; POLICY, Notes keeps the language.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Sunday Mass ... 11:00AM—English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "11:00AM—English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "11:00AM—English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00AM—English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Sunday Mass ... 12:30PM —Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "12:30PM —Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "12:30PM —Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30PM —Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; POLICY, Notes keeps the language.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 4,
+          "said": "Monday-Friday 8:30 am intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 4,
+          "said": "Monday-Friday 8:30 am intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday/Día laborable/Dzień powszedni—8:30AM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekday Mass at 8:30 AM, and the intentions list 8:30 am Monday to Friday in the two older weeks. The newest's dated 10:00 am Thursday Dec 3 is a one-date exception (R40), recorded separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 4,
+          "said": "Monday-Friday 8:30 am intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 4,
+          "said": "Monday-Friday 8:30 am intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday/Día laborable/Dzień powszedni—8:30AM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekday Mass at 8:30 AM, and the intentions list 8:30 am Monday to Friday in the two older weeks. The newest's dated 10:00 am Thursday Dec 3 is a one-date exception (R40), recorded separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 4,
+          "said": "Monday-Friday 8:30 am intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 4,
+          "said": "Monday-Friday 8:30 am intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday/Día laborable/Dzień powszedni—8:30AM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekday Mass at 8:30 AM, and the intentions list 8:30 am Monday to Friday in the two older weeks. The newest's dated 10:00 am Thursday Dec 3 is a one-date exception (R40), recorded separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 4,
+          "said": "Monday-Friday 8:30 am intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 4,
+          "said": "Monday-Friday 8:30 am intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday/Día laborable/Dzień powszedni—8:30AM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekday Mass at 8:30 AM, and the intentions list 8:30 am Monday to Friday in the two older weeks. The newest's dated 10:00 am Thursday Dec 3 is a one-date exception (R40), recorded separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 4,
+          "said": "Monday-Friday 8:30 am intentions each day"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 4,
+          "said": "Monday-Friday 8:30 am intentions each day"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday/Día laborable/Dzień powszedni—8:30AM”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekday Mass at 8:30 AM, and the intentions list 8:30 am Monday to Friday in the two older weeks. The newest's dated 10:00 am Thursday Dec 3 is a one-date exception (R40), recorded separately.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 2,
+          "said": "Saturday, November 28, 2026 - B.V.M 8:30 am ... Saturday, December 5, 2026 8:30 am Padre Pio Prayer Group"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 4,
+          "said": "Saturday, November 14 ... 8:30 am; Saturday, November 21 ... 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 4,
+          "said": "Saturday, November 7 ... 8:30 am Padre Pio Prayer Group"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Padre Pio Prayer Group ... First Saturday of each month at 8:30am Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:30 am Padre Pio Prayer Group”"
+        }
+      ],
+      "rationale": "R35: a Saturday 8:30 am Mass is in the intentions of every week read (Nov 7, 14, 21, 28, Dec 5), and the schedule box's 'Weekday—8:30AM' and the prayer group's 'first Saturday ... 8:30am Mass' fit it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Francis Xavier"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 2,
+          "said": "Thursday, December 3, 2026 - St. Francis Xavier 10:00 am Raffaele Rubino"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 5,
+          "said": "Mass Intentions are Available Thursday, December 3, 2026 at 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 5,
+          "said": "Mass Intentions are Available Thursday, December 3, 2026 at 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, December 3, 2026 - St. Francis Xavier\n10:00 am Raffaele Rubino.(John Rennar & Family)”"
+        }
+      ],
+      "rationale": "R40, R17, R16: the newest intentions date the Dec 3 Mass at 10:00 am (checked at zoom); older issues offered it at 8:30. A dated exception; no cancellation of the weekly 8:30 is stated, so the weekly slot is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-26",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 3,
+          "said": "Mass Intentions are Available ... Saturday, December 26, 2026 at 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday, December 26, 2026 at 7:00pm”"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 3; R16: a dated Mass time printed in the newest bulletin's list of open intentions, outside the weekly schedule; on or after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary, Mother of God"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 3,
+          "said": "Mass Intentions are Available ... Friday, January 1, 2027 at 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 5,
+          "said": "Friday, January 1, 2027 at 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 5,
+          "said": "Friday, January 1, 2027 at 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Friday, January 1, 2027 at 10:00am”"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 3; R40: the holy-day Mass is dated at 10:00am in the two newest issues, which correct the Nov 8 issue's 8:30am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Eucharistic Adoration Each 1st Friday of the month following morning Mass until 9:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "Each 1st Friday of the month following morning Mass until 9:00pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "Each 1st Friday of the month following morning Mass until 9:00pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Each 1st Friday of the month following morning Mass until 9:00pm. If you are interested in signing up for an hour of adoration with the Lord, please call the rectory.”"
+        }
+      ],
+      "rationale": "R1, R10: in the schedule box of all three issues; the newest's week holds the first Friday (Dec 4). Following the 8:30 AM weekday Mass starts at 9:00 AM (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Reconciliation ... Saturdays 3:30PM—4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "Saturdays 3:30PM—4:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "Saturdays 3:30PM—4:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays 3:30PM—4:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-pancras-glendale",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": "18:50",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "First Friday of Month 6:00 PM to 6:50PM in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ea2ed738",
+          "page": 3,
+          "said": "First Friday of Month 6:00 PM to 6:50PM in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "26336c64",
+          "page": 3,
+          "said": "First Friday of Month 6:00 PM to 6:50PM in Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday of Month 6:00 PM to 6:50PM in Spanish”"
+        }
+      ],
+      "rationale": "R1: in the schedule box of all three issues; the newest's week holds the first Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Reconciliation ... Or By Appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "5c877be6",
+          "page": 1,
+          "said": "Novena ... Mondays following the morning Mass; St. Pancras Novena Tuesdays following the morning Mass; Rosary Prayed Daily after the 8:30AM Mass"
+        }
+      ],
+      "rationale": "R24: novenas and the Rosary are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e524ddda2f24e1820c4dcb637c7902ad",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T10:27:35.091159+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "5c877be6c60f5397fc02b6c48bd37588c4e94cbc2d601b7802c8a5b39e769216",
+        "fetched_at": "2026-11-29T17:58:14Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "ea2ed738257474940ae021727df1da21377b87217f3f9cea4b1159376373cee5",
+        "fetched_at": "2026-11-24T00:18:24Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "26336c64b0774b0f46b6c33437d5e6fe7ca2e50ee3cccce3410181c2c9e03e7f",
+        "fetched_at": "2026-11-15T16:57:33Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005108,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Weekday/Día laborable/Dzień powszedni—8:30AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:30 am Padre Pio Prayer Group"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "8:30 am Erna A. Perz & Trudy E. Perz"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "8:30 am Purgatorial Society"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil/Sábado Vigilia/Sobotnia Wigilia—4:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturday Vigil/Sábado Vigilia/Sobotnia Wigilia—4:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Saturday Vigil/Sábado Vigilia/Sobotnia Wigilia—4:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00AM—English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "8:00AM—English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "8:00AM—English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30AM—Polski"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "9:30AM—Polski"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "9:30AM—Polski"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00AM—English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "11:00AM—English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "11:00AM—English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30PM —Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "12:30PM —Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "12:30PM —Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays 3:30PM—4:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Saturdays 3:30PM—4:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Saturdays 3:30PM—4:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": "18:50",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday of Month 6:00 PM to 6:50PM in Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "First Friday of Month 6:00 PM to 6:50PM in Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "First Friday of Month 6:00 PM to 6:50PM in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Following the morning Mass; sign up for an hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Each 1st Friday of the month following morning Mass until 9:00pm. If you are interested in signing up for an hour of adoration with the Lord, please call the rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Each 1st Friday of the month following morning Mass until 9:00pm. If you are interested in signing up for an hour of adoration with the Lord, please call the rectory."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Each 1st Friday of the month following morning Mass until 9:00pm. If you are interested in signing up for an hour of adoration with the Lord, please call the rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Francis Xavier",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, December 3, 2026 - St. Francis Xavier\n10:00 am Raffaele Rubino.(John Rennar & Family)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-26",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday, December 26, 2026 at 7:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-pancras-glendale",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday, January 1, 2027 at 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Friday, January 1, 2027 at 10:00am"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "eca42c996869c56bc14019fbfe0e4eaab397d3675a8ef2f3a9fe5eced352e5f3",
+    "differences": []
+  }
+}

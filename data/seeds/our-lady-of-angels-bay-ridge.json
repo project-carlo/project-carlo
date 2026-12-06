@@ -1,0 +1,3006 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-angels-bay-ridge",
+  "status": "approved",
+  "as_of": "2026-11-29T17:13:39Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T05:40:43Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:07Z",
+  "summary": "One church, partnered with St. Anselm (a separate parish). The weekly schedule agrees in all three issues (Nov 15-29); weekday Adoration Chapel start comes from the parish website. Open: which church holds Reconciliation Monday Dec 21, and a 9 AM Dec 3 intentions line read as a Thanksgiving carry-over.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+      "fetched_at": "2026-11-29T17:13:39Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f31eaafe2b1842732808a5734ee879797ee600d07611998e1be6a1c8ebade8eb",
+      "fetched_at": "2026-11-24T00:13:17Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "528f68e7808ebf94b28c0f8d96f62222acce654e9fd7d59a23da93ed14010a34",
+      "fetched_at": "2026-11-15T16:27:50Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+      "bulletins": [
+        "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+        "f31eaafe2b1842732808a5734ee879797ee600d07611998e1be6a1c8ebade8eb",
+        "528f68e7808ebf94b28c0f8d96f62222acce654e9fd7d59a23da93ed14010a34"
+      ],
+      "cached": false,
+      "cost_usd": 0.004554,
+      "at": "2026-12-04T05:43:49.517977+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday: 8:30am, Vigil: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday: 8:30am, Vigil: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday: 8:30am, Vigil: 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:30am, Vigil: 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list Saturday 8:30 am and 5:00 pm each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday: 8:30am, Vigil: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday: 8:30am, Vigil: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKEND MASSES Saturday: 8:30am, Vigil: 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:30am, Vigil: 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list Saturday 8:30 am and 5:00 pm each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00am, 10:30am (Spanish) & 12:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00am, 10:30am (Spanish) & 12:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 6,
+          "said": "La Santa Misa Dominical en español se celebra todos los domingos a las 10:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00am, 10:30am (Spanish) & 12:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "06:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Friday: 6:45am & 11:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Friday: 6:45am & 11:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "06:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Friday: 6:45am & 11:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Friday: 6:45am & 11:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "06:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Friday: 6:45am & 11:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Friday: 6:45am & 11:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "06:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Friday: 6:45am & 11:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Friday: 6:45am & 11:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "06:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Friday: 6:45am & 11:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "WEEKDAY MASSES Monday – Friday: 6:45am & 11:45am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday – Friday: 6:45am & 11:45am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 6,
+          "said": "La Santa Misa en español entre semana se celebra todos los martes a las 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 6,
+          "said": "La Santa Misa en español entre semana se celebra todos los martes a las 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 6,
+          "said": "La Santa Misa en español entre semana se celebra todos los martes a las 7:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 2,
+          "said": "TUESDAY, December 1st ... 7:00 pm Acción de gracias"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B1 p6 “La Santa Misa en español entre semana se celebra todos los martes a las 7:00pm.”"
+        }
+      ],
+      "rationale": "R1: the Spanish page of all three bulletins gives a weekly Tuesday 7:00 PM Spanish Mass, and each week's intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins (and the Spanish p6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 1,
+          "said": "Sacrament of Reconciliation Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins (and the Spanish p6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm, and on Saturday from 9 am to 3:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm, and on Saturday from 9 am to 3:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm, and on Saturday from 9 am to 3:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “The Adoration Chapel is open Monday thru Friday until 2 pm, and on Saturday from 9 am to 3:30 pm”"
+        }
+      ],
+      "rationale": "R38, R1: the parish calls it the Adoration Chapel and gives its Saturday hours in all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "Dec 8 Feast of the Immaculate Conception. Masses will be celebrated Dec 7 at 5pm and Dec 8 at 6:45am and 11:45 am in English and at 7pm in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "Dec 8 Feast of the Immaculate Conception. Masses will be celebrated Dec 7 at 5pm and Dec 8 at 6:45am and 11:45 am in English and at 7pm in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "Dec 8 Feast of the Immaculate Conception. Masses will be celebrated Dec 7 at 5pm and Dec 8 at 6:45am and 11:45 am in English and at 7pm in Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Dec 8 Feast of the Immaculate Conception. Masses will be celebrated Dec 7 at 5pm and Dec 8 at 6:45am and 11:45 am in English and at 7pm in Spanish”"
+        }
+      ],
+      "rationale": "R1, R16: the pastor's column of all three issues dates the holy-day vigil. The Dec 8 6:45, 11:45 and 7 PM Spanish Masses fall on a Tuesday and are the weekly slots (POLICY rule 6). No church named; the times match OLA's own schedule, so OLA.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses in the pastor's column of all three issues; the Dec 25 times are OLA's Sunday times, so OLA.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses in all three issues ('12midnight' on Dec 24 is 12:00 AM Dec 25); the times are OLA's Sunday times, so OLA.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses in all three issues ('12midnight' on Dec 24 is 12:00 AM Dec 25); the times are OLA's Sunday times, so OLA.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Masses in all three issues ('12midnight' on Dec 24 is 12:00 AM Dec 25); the times are OLA's Sunday times, so OLA.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas, Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon”"
+        }
+      ],
+      "rationale": "R1, R16: dated Christmas Mass in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "14:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm.”"
+        }
+      ],
+      "rationale": "R32: the pastor's column (shared with St. Anselm, a separate parish) names no church, while its Vespers lines name each church. It is OLA's bulletin and the Dec 8 and Christmas lines beside it match OLA's times, so leaning OLA.",
+      "question": "Reconciliation Monday Dec 21 (2-4 PM and 6-8 PM, no church named): add at Our Lady of Angels?",
+      "options": [
+        {
+          "label": "At OLA, Dec 21 2-4 PM and 6-8 PM",
+          "entry": {
+            "church_slug": "our-lady-of-angels-bay-ridge",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-21",
+            "start_time": "14:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Reconciliation Monday"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:07Z"
+      },
+      "group": "recmon"
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm.”"
+        }
+      ],
+      "rationale": "R32: the pastor's column (shared with St. Anselm, a separate parish) names no church, while its Vespers lines name each church. It is OLA's bulletin and the Dec 8 and Christmas lines beside it match OLA's times, so leaning OLA.",
+      "question": "Reconciliation Monday Dec 21 (2-4 PM and 6-8 PM, no church named): add at Our Lady of Angels?",
+      "options": [
+        {
+          "label": "At OLA, Dec 21 2-4 PM and 6-8 PM",
+          "entry": {
+            "church_slug": "our-lady-of-angels-bay-ridge",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-21",
+            "start_time": "18:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Reconciliation Monday"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:07Z"
+      },
+      "group": "recmon"
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 2,
+          "said": "THURSDAY, December 3rd 9:00 am OLA Parishioners 11:45 am James Brody"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 2,
+          "said": "THURSDAY, November 26th 9:00 am Eva Morse"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 2,
+          "said": "THURSDAY, November 19th 6:45 am Thanksgiving for favor received"
+        }
+      ],
+      "rationale": "R39, R17: the box gives Mon-Fri 6:45 and nothing announces a change; Thanksgiving's 9am Mass (f31eaafe p3 'Nov 26 9am Special Thanksgiving Mass') looks carried over into Dec 3. Leaning per precedent blessed-sacrament-jackson-heights s38 and sacred-heart-of-jesus-glendale s21.",
+      "question": "Add a 9:00 AM Mass on Thursday Dec 3 (intentions only, in place of the usual 6:45)?",
+      "options": [
+        {
+          "label": "Dec 3 9:00 AM",
+          "entry": {
+            "church_slug": "our-lady-of-angels-bay-ridge",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out (keep weekly Thu 6:45 and 11:45)",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:07Z"
+      }
+    },
+    {
+      "id": "s29",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, Sept-June"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://ourladyofangels.church/mass-times/",
+          "said": "Wednesday (Sept. – June.): 7:30PM Spanish Mass @ St. Andrew the Apostle"
+        }
+      ],
+      "rationale": "R22: held at St. Andrew the Apostle, another parish's church; its events belong to that parish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 1,
+          "said": "Anointing of the Sick Following the 8:30am Mass on First Saturday of each month"
+        }
+      ],
+      "rationale": "R24: Anointing of the Sick is not Mass, Confession or Adoration. Likewise the Friday 7 PM charismatic prayer group (p6), Advent Vespers, and Lessons and Carols Dec 6 4 PM (p3).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, after the 6:45 AM Mass; Benediction"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://ourladyofangels.church/mass-times/",
+          "said": "Adoration Hours Monday to Friday After the 6:45am Mass until 2pm, with benediction on the Chapel",
+          "schedule_check": {
+            "checked_at": "2026-12-04T05:42:55Z",
+            "current_because": "The page's Mass schedule matches the Nov 29 bulletin box line for line (Sat 8:30, 5:00; Sun 9, 10:30 Spanish, 12; Mon-Fri 6:45 & 11:45; Tue 7 PM Spanish); checked 2026-12-04.",
+            "bulletin": "b634bab2",
+            "fits_because": "b634bab2 p3 prints 'The Adoration Chapel is open Monday thru Friday until 2 pm', the same end; the site adds the start after the 6:45 Mass (R10: 7:15)."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        }
+      ],
+      "rationale": "R6, R38, R10: all three bulletins give the Adoration Chapel's weekday end (2 pm); the parish's Mass Times page gives the start, after the 6:45 AM Mass (7:15 by R10), with Benediction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, after the 6:45 AM Mass; Benediction"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://ourladyofangels.church/mass-times/",
+          "said": "Adoration Hours Monday to Friday After the 6:45am Mass until 2pm, with benediction on the Chapel",
+          "schedule_check": {
+            "checked_at": "2026-12-04T05:42:55Z",
+            "current_because": "The page's Mass schedule matches the Nov 29 bulletin box line for line (Sat 8:30, 5:00; Sun 9, 10:30 Spanish, 12; Mon-Fri 6:45 & 11:45; Tue 7 PM Spanish); checked 2026-12-04.",
+            "bulletin": "b634bab2",
+            "fits_because": "b634bab2 p3 prints 'The Adoration Chapel is open Monday thru Friday until 2 pm', the same end; the site adds the start after the 6:45 Mass (R10: 7:15)."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        }
+      ],
+      "rationale": "R6, R38, R10: all three bulletins give the Adoration Chapel's weekday end (2 pm); the parish's Mass Times page gives the start, after the 6:45 AM Mass (7:15 by R10), with Benediction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, after the 6:45 AM Mass; Benediction"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://ourladyofangels.church/mass-times/",
+          "said": "Adoration Hours Monday to Friday After the 6:45am Mass until 2pm, with benediction on the Chapel",
+          "schedule_check": {
+            "checked_at": "2026-12-04T05:42:55Z",
+            "current_because": "The page's Mass schedule matches the Nov 29 bulletin box line for line (Sat 8:30, 5:00; Sun 9, 10:30 Spanish, 12; Mon-Fri 6:45 & 11:45; Tue 7 PM Spanish); checked 2026-12-04.",
+            "bulletin": "b634bab2",
+            "fits_because": "b634bab2 p3 prints 'The Adoration Chapel is open Monday thru Friday until 2 pm', the same end; the site adds the start after the 6:45 Mass (R10: 7:15)."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        }
+      ],
+      "rationale": "R6, R38, R10: all three bulletins give the Adoration Chapel's weekday end (2 pm); the parish's Mass Times page gives the start, after the 6:45 AM Mass (7:15 by R10), with Benediction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, after the 6:45 AM Mass; Benediction"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://ourladyofangels.church/mass-times/",
+          "said": "Adoration Hours Monday to Friday After the 6:45am Mass until 2pm, with benediction on the Chapel",
+          "schedule_check": {
+            "checked_at": "2026-12-04T05:42:55Z",
+            "current_because": "The page's Mass schedule matches the Nov 29 bulletin box line for line (Sat 8:30, 5:00; Sun 9, 10:30 Spanish, 12; Mon-Fri 6:45 & 11:45; Tue 7 PM Spanish); checked 2026-12-04.",
+            "bulletin": "b634bab2",
+            "fits_because": "b634bab2 p3 prints 'The Adoration Chapel is open Monday thru Friday until 2 pm', the same end; the site adds the start after the 6:45 Mass (R10: 7:15)."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        }
+      ],
+      "rationale": "R6, R38, R10: all three bulletins give the Adoration Chapel's weekday end (2 pm); the parish's Mass Times page gives the start, after the 6:45 AM Mass (7:15 by R10), with Benediction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, after the 6:45 AM Mass; Benediction"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://ourladyofangels.church/mass-times/",
+          "said": "Adoration Hours Monday to Friday After the 6:45am Mass until 2pm, with benediction on the Chapel",
+          "schedule_check": {
+            "checked_at": "2026-12-04T05:42:55Z",
+            "current_because": "The page's Mass schedule matches the Nov 29 bulletin box line for line (Sat 8:30, 5:00; Sun 9, 10:30 Spanish, 12; Mon-Fri 6:45 & 11:45; Tue 7 PM Spanish); checked 2026-12-04.",
+            "bulletin": "b634bab2",
+            "fits_because": "b634bab2 p3 prints 'The Adoration Chapel is open Monday thru Friday until 2 pm', the same end; the site adds the start after the 6:45 Mass (R10: 7:15)."
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "b634bab2",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f31eaafe",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "528f68e7",
+          "page": 3,
+          "said": "The Adoration Chapel is open Monday thru Friday until 2 pm"
+        }
+      ],
+      "rationale": "R6, R38, R10: all three bulletins give the Adoration Chapel's weekday end (2 pm); the parish's Mass Times page gives the start, after the 6:45 AM Mass (7:15 by R10), with Benediction.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "a82edfb7b080042e3649ef7209ecb6a3",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T05:43:49.517977+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "b634bab2949f2e842985140668c301b007df4b0952c6987ca69a6a9c16d401a3",
+        "fetched_at": "2026-11-29T17:13:39Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f31eaafe2b1842732808a5734ee879797ee600d07611998e1be6a1c8ebade8eb",
+        "fetched_at": "2026-11-24T00:13:17Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "528f68e7808ebf94b28c0f8d96f62222acce654e9fd7d59a23da93ed14010a34",
+        "fetched_at": "2026-11-15T16:27:50Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004554,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "06:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "06:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "06:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "06:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "06:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday – Friday: 6:45am & 11:45am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 6,
+            "quote": "La Santa Misa en español entre semana se celebra todos los martes a las 7:00pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "La Santa Misa en español entre semana se celebra todos los martes a las 7:00pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 6,
+            "quote": "La Santa Misa en español entre semana se celebra todos los martes a las 7:00pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:30am, Vigil: 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:30am, Vigil: 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 8:30am, Vigil: 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:30am, Vigil: 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:30am, Vigil: 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 8:30am, Vigil: 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00am, 10:30am (Spanish) & 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 11:00am - 12 Noon & 3:30pm - 4:45pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Adoration Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "The Adoration Chapel is open Monday thru Friday until 2 pm, and on Saturday from 9 am to 3:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "The Adoration Chapel is open Monday thru Friday until 2 pm, and on Saturday from 9 am to 3:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "The Adoration Chapel is open Monday thru Friday until 2 pm, and on Saturday from 9 am to 3:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THURSDAY, December 3rd\n9:00 am OLA Parishioners"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Dec 8 Feast of the Immaculate Conception. Masses will be celebrated Dec 7 at 5pm and Dec 8 at 6:45am and 11:45 am in English and at 7pm in Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Dec 8 Feast of the Immaculate Conception. Masses will be celebrated Dec 7 at 5pm and Dec 8 at 6:45am and 11:45 am in English and at 7pm in Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Dec 8 Feast of the Immaculate Conception. Masses will be celebrated Dec 7 at 5pm and Dec 8 at 6:45am and 11:45 am in English and at 7pm in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Dec 24-25 Christmas Masses. Dec 24- 4pm and 12midnight and Dec 25 at 9am, 10:30am (Spanish) and 12noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "our-lady-of-angels-bay-ridge",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "18:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Dec 21 Reconciliation Monday. Confessions will be heard from 2pm to 4pm and again from 6pm to 8pm."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "8815922d3daa0b959ee70f31c21bc32dc323d82e1c7d7ab84f26381eda232de0",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o20"
+        ],
+        "slots": [
+          "s28"
+        ],
+        "opinion_said": "mass 2026-12-03 09:00 @our-lady-of-angels-bay-ridge",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s31",
+          "s32",
+          "s33",
+          "s34",
+          "s35"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Mon,Tue,Wed,Thu,Fri 07:15-14:00 @our-lady-of-angels-bay-ridge",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

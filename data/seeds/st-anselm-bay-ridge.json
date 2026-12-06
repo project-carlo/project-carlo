@@ -1,0 +1,1278 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-anselm-bay-ridge",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:04Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T05:47:55Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:11Z",
+  "summary": "One church, St. Anselm (partnered with Our Lady of Angels, a separate parish). The schedule box is identical in all three issues and matches the intentions and website: Sat 5 PM vigil, Sun 8 and 11, Mon-Fri 8:30, Sat 11 AM, Sat Confession 11:30-12:15. Open: Saturday Adoration's start (printed 11 AM, the same hour as the Saturday Mass) and the Dec 8 7:30 PM holy-day Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+      "fetched_at": "2026-11-29T17:14:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "22967be36cae0972f030d23f13f3964baca9a0b82f07c59fd20dcd8a3a2c5ad3",
+      "fetched_at": "2026-11-24T00:14:04Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7f5a4825b24830ac79609b4b8df1b8bd5379c0e92d6e836e353b2a5c5c727cf1",
+      "fetched_at": "2026-11-15T16:29:18Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+      "bulletins": [
+        "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+        "22967be36cae0972f030d23f13f3964baca9a0b82f07c59fd20dcd8a3a2c5ad3",
+        "7f5a4825b24830ac79609b4b8df1b8bd5379c0e92d6e836e353b2a5c5c727cf1"
+      ],
+      "cached": false,
+      "cost_usd": 0.002609,
+      "at": "2026-12-04T05:51:04.423678+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Weekend Masses Saturday Vigil Mass: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Weekend Masses Saturday Vigil Mass: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Weekend Masses Saturday Vigil Mass: 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 2,
+          "said": "SATURDAY, December 5th ... 5:00 pm Anna & Anthony Marchese"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass: 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Sunday: 8:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Sunday: 8:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Sunday: 8:00am, 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00am, 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Sunday: 8:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Sunday: 8:00am, 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Sunday: 8:00am, 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00am, 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 4,
+          "said": "Daily Mass, Monday to Friday 8:30am @ St Anselm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:30 each weekday, and the Nov 15 issue places it at St Anselm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 4,
+          "said": "Daily Mass, Monday to Friday 8:30am @ St Anselm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:30 each weekday, and the Nov 15 issue places it at St Anselm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 4,
+          "said": "Daily Mass, Monday to Friday 8:30am @ St Anselm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:30 each weekday, and the Nov 15 issue places it at St Anselm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 4,
+          "said": "Daily Mass, Monday to Friday 8:30am @ St Anselm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:30 each weekday, and the Nov 15 issue places it at St Anselm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Weekday Masses Monday - Friday: 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 4,
+          "said": "Daily Mass, Monday to Friday 8:30am @ St Anselm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 8:30 am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 8:30 each weekday, and the Nov 15 issue places it at St Anselm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Weekday Masses ... Saturday: 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Weekday Masses ... Saturday: 11:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Weekday Masses ... Saturday: 11:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 11:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the intentions; the website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": "12:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Reconciliation (Confession) Saturdays: 11:30 am - 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Reconciliation (Confession) Saturdays: 11:30 am - 12:15pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Reconciliation (Confession) Saturdays: 11:30 am - 12:15pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays: 11:30 am - 12:15pm”"
+        }
+      ],
+      "rationale": "R1: printed in all three issues; the website's Sacraments page gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Other times, by appointment only. Please contact Rectory."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 4,
+          "said": "(image) SAINT ANSELM PARISH ADVENT PRAYER 2026 ... Wednesday, December 2, 9, 16 ... Place: St. Anselm Church Time: 7:00 PM"
+        }
+      ],
+      "rationale": "R24: an Advent prayer evening; the flyer never calls it a Mass, Adoration or Holy Hour.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 3,
+          "said": "Nov 29 4pm Advent Vespers ... Dec 13 4pm Advent Vespers St Anselm."
+        }
+      ],
+      "rationale": "R24: Evening Prayer, not Mass, Confession or Adoration. Dec 6 Lessons and Carols and Dec 20 Vespers are at Our Lady of Angels, another parish (R22).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Devotions ... Eucharistic Adoration: Every Saturday at 11AM Benediction: 12:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Devotions ... Eucharistic Adoration: Every Saturday at 11AM Benediction: 12:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Devotions ... Eucharistic Adoration: Every Saturday at 11AM Benediction: 12:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Eucharistic Adoration: Every Saturday at 11AM\nBenediction: 12:30PM”"
+        }
+      ],
+      "rationale": "R30: POLICY (Times) says a printed clock time wins, so 11:00-12:30 with Benediction ending it. But the Saturday Mass is also at 11:00 AM (same box, intentions), so exposition likely begins after that Mass (R10 would give 11:30), with the 11:30-12:15 Confession during it. No place in the church is named; the website lists no Adoration. Leaning to the printed time.",
+      "question": "Saturday Eucharistic Adoration 'Every Saturday at 11AM', Benediction 12:30PM: start at 11:00 as printed, or after the 11 AM Mass?",
+      "options": [
+        {
+          "label": "Sat 11:00 AM-12:30 PM as printed",
+          "entry": {
+            "church_slug": "st-anselm-bay-ridge",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": "12:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Sat 11:30 AM-12:30 PM (after the 11 AM Mass)",
+          "entry": {
+            "church_slug": "st-anselm-bay-ridge",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "11:30",
+            "end_time": "12:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction; after the 11:00 AM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:11Z"
+      }
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anselm-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "baea0601",
+          "page": 1,
+          "said": "Holy Day Masses 8:30 am, 7:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "22967be3",
+          "page": 1,
+          "said": "Holy Day Masses 8:30 am, 7:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7f5a4825",
+          "page": 1,
+          "said": "Holy Day Masses 8:30 am, 7:30 pm"
+        }
+      ],
+      "rationale": "R30: the box gives standing holy-day times, but no issue prints a Dec 8 notice and POLICY forbids projecting dates. The 8:30 AM is the weekly Tuesday Mass. Leaning per precedent our-lady-of-mount-carmel-astoria s23 (standing holy-day evening time included for Dec 8).",
+      "question": "Add the Dec 8 Immaculate Conception 7:30 PM holy-day Mass from the standing 'Holy Day Masses 8:30 am, 7:30 pm'?",
+      "options": [
+        {
+          "label": "Dec 8 7:30 PM",
+          "entry": {
+            "church_slug": "st-anselm-bay-ridge",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:11Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "bb4f80e078ada46bd16052c4ea0b8cfe",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T05:51:04.423678+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "baea060145b91079cf32b67f329b01eed4a8dfeb96d0044ee3b4cb9573b93495",
+        "fetched_at": "2026-11-29T17:14:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "22967be36cae0972f030d23f13f3964baca9a0b82f07c59fd20dcd8a3a2c5ad3",
+        "fetched_at": "2026-11-24T00:14:04Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "7f5a4825b24830ac79609b4b8df1b8bd5379c0e92d6e836e353b2a5c5c727cf1",
+        "fetched_at": "2026-11-15T16:29:18Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002609,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil Mass: 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00am, 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00am, 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00am, 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00am, 11:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00am, 11:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00am, 11:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": "12:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays: 11:30 am - 12:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays: 11:30 am - 12:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays: 11:30 am - 12:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-anselm-bay-ridge",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Every Saturday at 11AM\nBenediction: 12:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Every Saturday at 11AM\nBenediction: 12:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Eucharistic Adoration: Every Saturday at 11AM\nBenediction: 12:30PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "dd53e80cdbdaff069e7ff1379fa2cf5ebc92e8b0046624511887f86ac4eb8b7f",
+    "differences": []
+  }
+}

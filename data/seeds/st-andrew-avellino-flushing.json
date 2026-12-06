@@ -1,0 +1,1747 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-andrew-avellino-flushing",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:01Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T14:14:36Z",
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:53:57Z",
+  "summary": "One church. The page-1 schedule box (Sat 4:00 PM vigil; Sun 8:00, 9:30 Spanish, 11:00; Mon-Sat 8:30 AM; confession Sat 3:00-3:45 PM) and the Wednesday 4 PM Holy Hour (September to June) agree in all three bulletins read (Nov 15, 22, 29). Dated: Immaculate Conception Dec 7 7 PM vigil and Dec 8 7:30 PM Spanish, Guadalupe Dec 12 7:30 PM Spanish. No open questions; no history stored.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+      "fetched_at": "2026-11-29T17:14:01Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "74f1c6ccf4f03c008369e48bac4a8f5a5f60cf857abdc12eadabeadcdcd734bb",
+      "fetched_at": "2026-11-24T00:13:59Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "2c97748dd6935e27cc080bc7373bdc42d8faea83c723ff76d9c216fc94b516ce",
+      "fetched_at": "2026-11-15T16:29:06Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+      "bulletins": [
+        "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+        "74f1c6ccf4f03c008369e48bac4a8f5a5f60cf857abdc12eadabeadcdcd734bb",
+        "2c97748dd6935e27cc080bc7373bdc42d8faea83c723ff76d9c216fc94b516ce"
+      ],
+      "cached": false,
+      "cost_usd": 0.007159,
+      "at": "2026-12-03T14:17:21.464011+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "Weekend Mass Schedule Saturday: 4:00 p.m.(Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "Weekend Mass Schedule Saturday: 4:00 p.m.(Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "Weekend Mass Schedule Saturday: 4:00 p.m.(Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 p.m.(Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins; the intentions list a 4:00 p.m. Mass each weekend.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "Sunday: 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "Sunday: 8:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "Sunday: 8:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 8:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "9:30 a.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "9:30 a.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "9:30 a.m. (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 a.m. (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "11:00 a.m. (Choir)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "11:00 a.m. (Choir)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "11:00 a.m. (Choir)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 a.m. (Choir)”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 10,
+          "said": "8:30 a.m. Souls in Purgatory (intentions Mon Nov 30 - Sat Dec 5)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins and in each week's intentions. The p2 'First Friday Mass 8:30 a.m.' and 'First Saturday Mass 8:30 a.m.' are this same Mass, and Dec 8's 8:30 a.m. holy-day Mass falls on the weekly Tuesday 8:30 (POLICY, Weekly or dated, rule 7), so they get no slots of their own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 10,
+          "said": "8:30 a.m. Souls in Purgatory (intentions Mon Nov 30 - Sat Dec 5)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins and in each week's intentions. The p2 'First Friday Mass 8:30 a.m.' and 'First Saturday Mass 8:30 a.m.' are this same Mass, and Dec 8's 8:30 a.m. holy-day Mass falls on the weekly Tuesday 8:30 (POLICY, Weekly or dated, rule 7), so they get no slots of their own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 10,
+          "said": "8:30 a.m. Souls in Purgatory (intentions Mon Nov 30 - Sat Dec 5)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins and in each week's intentions. The p2 'First Friday Mass 8:30 a.m.' and 'First Saturday Mass 8:30 a.m.' are this same Mass, and Dec 8's 8:30 a.m. holy-day Mass falls on the weekly Tuesday 8:30 (POLICY, Weekly or dated, rule 7), so they get no slots of their own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 10,
+          "said": "8:30 a.m. Souls in Purgatory (intentions Mon Nov 30 - Sat Dec 5)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins and in each week's intentions. The p2 'First Friday Mass 8:30 a.m.' and 'First Saturday Mass 8:30 a.m.' are this same Mass, and Dec 8's 8:30 a.m. holy-day Mass falls on the weekly Tuesday 8:30 (POLICY, Weekly or dated, rule 7), so they get no slots of their own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 10,
+          "said": "8:30 a.m. Souls in Purgatory (intentions Mon Nov 30 - Sat Dec 5)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins and in each week's intentions. The p2 'First Friday Mass 8:30 a.m.' and 'First Saturday Mass 8:30 a.m.' are this same Mass, and Dec 8's 8:30 a.m. holy-day Mass falls on the weekly Tuesday 8:30 (POLICY, Weekly or dated, rule 7), so they get no slots of their own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "Weekday Mass Schedule Monday to Saturday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 10,
+          "said": "8:30 a.m. Souls in Purgatory (intentions Mon Nov 30 - Sat Dec 5)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday to Saturday 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins and in each week's intentions. The p2 'First Friday Mass 8:30 a.m.' and 'First Saturday Mass 8:30 a.m.' are this same Mass, and Dec 8's 8:30 a.m. holy-day Mass falls on the weekly Tuesday 8:30 (POLICY, Weekly or dated, rule 7), so they get no slots of their own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "15:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "Reconciliation Saturdays 3:00 to 3:45p.m. or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 1,
+          "said": "Reconciliation Saturdays 3:00 to 3:45p.m. or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 1,
+          "said": "Reconciliation Saturdays 3:00 to 3:45p.m. or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays 3:00 to 3:45p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the page-1 schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 1,
+          "said": "Reconciliation ... or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": "Holy Hour"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 2,
+          "said": "Adoration Wednesday at 4:00 p.m. (September to June) in Church - Holy Hour and Eucharistic Adoration."
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 2,
+          "said": "Adoration Wednesday at 4:00 p.m. (September to June) in Church - Holy Hour and Eucharistic Adoration."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 2,
+          "said": "Adoration Wednesday at 4:00 p.m. (September to June) in Church - Holy Hour and Eucharistic Adoration."
+        },
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 4,
+          "said": "Adoration Beginning on Wednesday, November 18th there will be a Holy Hour and Eucharistic Adoration every Wednesday in the Church from 4:00 p.m. to 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 4,
+          "said": "Adoration Beginning on Wednesday, November 18th there will be a Holy Hour and Eucharistic Adoration every Wednesday in the Church from 4:00 p.m. to 5:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "2c97748d",
+          "page": 4,
+          "said": "Adoration Beginning on Wednesday, November 18th there will be a Holy Hour and Eucharistic Adoration every Wednesday in the Church from 4:00 p.m. to 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday at 4:00 p.m. (September to June) in Church - Holy Hour and Eucharistic Adoration.”"
+        }
+      ],
+      "rationale": "R1: printed on p2 of all three bulletins ('Wednesday at 4:00 p.m. (September to June) in Church - Holy Hour and Eucharistic Adoration'); the p4 Adoration notice gives the hours 4:00-5:00 p.m. POLICY keeps 'September to June' as the season.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil, in English"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 3,
+          "said": "Monday, December 7 7:00 p.m. Vigil Mass in English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 3,
+          "said": "Monday, December 7 7:00 p.m. Vigil Mass in English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday, December 7th 7:00 p.m. Vigil Mass in English”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule, on or after as_of; also printed the week before.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, in Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 3,
+          "said": "Tuesday, December 8 7:30 p.m. Mass in Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 3,
+          "said": "Tuesday, December 8 7:30 p.m. Mass in Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday, December 8th 7:30 p.m. Mass in Spanish”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule. The 8:30 a.m. Dec 8 Mass is the weekly Tuesday Mass (POLICY rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, in Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 3,
+          "said": "There will be a Rosary at 7:00 p.m. in the Church followed by Mass at 7:30 p.m. in Spanish."
+        },
+        {
+          "source": "agent",
+          "bulletin": "74f1c6cc",
+          "page": 3,
+          "said": "There will be a Rosary at 7:00 p.m. in the Church followed by Mass at 7:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “There will be a Rosary at 7:00 p.m. in the Church followed by Mass at 7:30 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: a feast-day Mass outside the weekly schedule, in the church, all welcome.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe Rosary and novena nightly Dec 4-12"
+      },
+      "page": 8,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 8,
+          "said": "Comenzaremos la celebración el viernes 4 de diciembre con el Santo Rosario y la Novena a las 7:00 p. m. en la iglesia."
+        }
+      ],
+      "rationale": "R24: the nightly 7:00 p.m. Rosary and Novena (Dec 4-12) is a devotion the bulletin does not call a Mass; only the Dec 12 program includes a Mass, recorded at 7:30 p.m. The st-matthias-ridgewood novena precedents (s31, s38, s39) concern a novena box that names a nightly 'Santa Misa'; this one names none, so they don't apply.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Lessons & Carols"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 3,
+          "said": "Lessons & Carols Sunday, December 13 at 4:00 p.m. Followed by Tree Lighting"
+        }
+      ],
+      "rationale": "R24: a service of readings and carols, not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary before the 8:30 Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 2,
+          "said": "The Rosary is recited Monday - Saturday at 8:00 a.m. prior to the 8:30 a.m. Mass"
+        }
+      ],
+      "rationale": "R24: the Rosary, the daily novenas after Mass and the first-Saturday Rosary Rally are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary before the 8:30 Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 2,
+          "said": "The Rosary is recited Monday - Saturday at 8:00 a.m. prior to the 8:30 a.m. Mass"
+        }
+      ],
+      "rationale": "R24: the Rosary, the daily novenas after Mass and the first-Saturday Rosary Rally are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary before the 8:30 Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 2,
+          "said": "The Rosary is recited Monday - Saturday at 8:00 a.m. prior to the 8:30 a.m. Mass"
+        }
+      ],
+      "rationale": "R24: the Rosary, the daily novenas after Mass and the first-Saturday Rosary Rally are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary before the 8:30 Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 2,
+          "said": "The Rosary is recited Monday - Saturday at 8:00 a.m. prior to the 8:30 a.m. Mass"
+        }
+      ],
+      "rationale": "R24: the Rosary, the daily novenas after Mass and the first-Saturday Rosary Rally are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary before the 8:30 Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 2,
+          "said": "The Rosary is recited Monday - Saturday at 8:00 a.m. prior to the 8:30 a.m. Mass"
+        }
+      ],
+      "rationale": "R24: the Rosary, the daily novenas after Mass and the first-Saturday Rosary Rally are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-avellino-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Rosary before the 8:30 Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "c72158b2",
+          "page": 2,
+          "said": "The Rosary is recited Monday - Saturday at 8:00 a.m. prior to the 8:30 a.m. Mass"
+        }
+      ],
+      "rationale": "R24: the Rosary, the daily novenas after Mass and the first-Saturday Rosary Rally are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "b236126b549f66edb287c31439147848",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T14:17:21.464011+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "c72158b2a9b5a24fe6db905205c853681d21b704b6ff13af3c979857cd683f9c",
+        "fetched_at": "2026-11-29T17:14:01Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "74f1c6ccf4f03c008369e48bac4a8f5a5f60cf857abdc12eadabeadcdcd734bb",
+        "fetched_at": "2026-11-24T00:13:59Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "2c97748dd6935e27cc080bc7373bdc42d8faea83c723ff76d9c216fc94b516ce",
+        "fetched_at": "2026-11-15T16:29:06Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007159,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 p.m.(Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 p.m.(Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 4:00 p.m.(Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 8:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 8:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 8:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 a.m. (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 a.m. (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30 a.m. (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 a.m. (Choir)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 a.m. (Choir)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:00 a.m. (Choir)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday to Saturday 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "15:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays 3:00 to 3:45p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays 3:00 to 3:45p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays 3:00 to 3:45p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 6,
+            "end_day": null
+          },
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday at 4:00 p.m. (September to June) in Church - Holy Hour and Eucharistic Adoration."
+          },
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Beginning on Wednesday, November 18th there will be a Holy Hour and Eucharistic Adoration every Wednesday in the Church from 4:00 p.m. to 5:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday at 4:00 p.m. (September to June) in Church - Holy Hour and Eucharistic Adoration."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Beginning on Wednesday, November 18th there will be a Holy Hour and Eucharistic Adoration every Wednesday in the Church from 4:00 p.m. to 5:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday at 4:00 p.m. (September to June) in Church - Holy Hour and Eucharistic Adoration."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "Beginning on Wednesday, November 18th there will be a Holy Hour and Eucharistic Adoration every Wednesday in the Church from 4:00 p.m. to 5:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday, December 7th 7:00 p.m. Vigil Mass in English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, December 8th 7:30 p.m. Mass in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-andrew-avellino-flushing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "There will be a Rosary at 7:00 p.m. in the Church followed by Mass at 7:30 p.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "81e7142ffa456f30f36a5feece50cfdfdcfa3235fc546a3bef362740ca263451",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o12"
+        ],
+        "slots": [
+          "s13"
+        ],
+        "opinion_said": "adoration Wed 16:00-17:00 @st-andrew-avellino-flushing season=9-6",
+        "seed_said": "adoration Wed 16:00 @st-andrew-avellino-flushing season=9-6",
+        "resolution": {
+          "how": "changed"
+        }
+      }
+    ]
+  }
+}

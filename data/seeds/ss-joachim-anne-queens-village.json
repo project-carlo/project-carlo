@@ -1,0 +1,1345 @@
+{
+  "schema_version": 1,
+  "parish_slug": "ss-joachim-anne-queens-village",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:11Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T19:38:37Z",
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:54:33Z",
+  "summary": "One church. The Mass Schedule box is identical in all three bulletins (Nov 15, 22, 29): Sat 8 AM and 5 PM, Sun 7 AM and 1 PM Haitian, 9:30 AM Spanish, 11:30 AM English, weekdays 9 AM; Saturday Confession 4-5 PM; Tuesday Adoration 9:30 AM-noon. The untimed last-Tuesday Charismatic Mass and the Dec 12 Guadalupe feast are left out. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+      "fetched_at": "2026-11-29T17:57:11Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d0a8187f82e5a713eea7b08c900e7244a8b3961b5342365e9b8062acbb2ed39a",
+      "fetched_at": "2026-11-24T00:16:44Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "96123422331cac8b714ded75d6583456303195704dbe7e86bbad5f16b57fc528",
+      "fetched_at": "2026-11-15T16:56:20Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+      "bulletins": [
+        "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+        "d0a8187f82e5a713eea7b08c900e7244a8b3961b5342365e9b8062acbb2ed39a",
+        "96123422331cac8b714ded75d6583456303195704dbe7e86bbad5f16b57fc528"
+      ],
+      "cached": false,
+      "cost_usd": 0.002821,
+      "at": "2026-12-03T19:40:59.305736+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Saturday: 8:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Saturday: 8:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Saturday: 8:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 2,
+          "said": "Saturday, December 5, 2026 8:00AM -"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 8:00 AM English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Saturday: 5:00 PM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Saturday: 5:00 PM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Saturday: 5:00 PM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 2,
+          "said": "5:00PM - Inri J. Desulme - Birthday Blessing"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 5:00 PM English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins and in the newest intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Haitian Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Sunday: 7:00 AM and 1:00 PM Haitian"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Sunday: 7:00 AM and 1:00 PM Haitian"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Sunday: 7:00 AM and 1:00 PM Haitian"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 AM and 1:00 PM Haitian”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list Sunday 7:00AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Haitian Creole"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Sunday: 7:00 AM and 1:00 PM Haitian"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Sunday: 7:00 AM and 1:00 PM Haitian"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Sunday: 7:00 AM and 1:00 PM Haitian"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 7:00 AM and 1:00 PM Haitian”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list Sunday 1:00PM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "9:30 AM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "9:30 AM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "9:30 AM Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list Sunday 9:30 AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "11:30 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "11:30 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "11:30 AM English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 AM English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the intentions list Sunday 11:30AM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 2,
+          "said": "Monday, November 30 ... Friday, December 4, 2026 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 9:00 AM English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the newest intentions list 9:00 AM each weekday. The Nov 26 Thanksgiving 'NO MASS' (d0a8187f p2) is before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 2,
+          "said": "Monday, November 30 ... Friday, December 4, 2026 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 9:00 AM English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the newest intentions list 9:00 AM each weekday. The Nov 26 Thanksgiving 'NO MASS' (d0a8187f p2) is before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 2,
+          "said": "Monday, November 30 ... Friday, December 4, 2026 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 9:00 AM English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the newest intentions list 9:00 AM each weekday. The Nov 26 Thanksgiving 'NO MASS' (d0a8187f p2) is before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 2,
+          "said": "Monday, November 30 ... Friday, December 4, 2026 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 9:00 AM English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the newest intentions list 9:00 AM each weekday. The Nov 26 Thanksgiving 'NO MASS' (d0a8187f p2) is before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Weekdays: 9:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 2,
+          "said": "Monday, November 30 ... Friday, December 4, 2026 9:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 9:00 AM English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Schedule box of all three bulletins; the newest intentions list 9:00 AM each weekday. The Nov 26 Thanksgiving 'NO MASS' (d0a8187f p2) is before as_of (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Confessions, Saturday: 4:00 to 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Confessions, Saturday: 4:00 to 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Confessions, Saturday: 4:00 to 5:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions, Saturday: 4:00 to 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-joachim-anne-queens-village",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Eucharistic Adoration, every Tuesday from 9:30 AM to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 1,
+          "said": "Eucharistic Adoration, every Tuesday from 9:30 AM to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "96123422",
+          "page": 1,
+          "said": "Eucharistic Adoration, every Tuesday from 9:30 AM to Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Eucharistic Adoration, every Tuesday from 9:30 AM to Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "St Anne's Novena, after Mass on Mondays; Prayer to St Michael, after Mass on Wednesdays; St Anthony's Novena, after Mass on Thursday; Miraculous Medal Novena"
+        }
+      ],
+      "rationale": "R24: novenas and prayers are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "09493415",
+          "page": 1,
+          "said": "Groupe Charismatique chaque mardi soir-dans l'eglise ... dernier mardi du mois-Messe Charismatique"
+        }
+      ],
+      "rationale": "R26: the last-Tuesday Charismatic Mass has no stated time (the group's 7h30 PM rosary and 8h00 PM meeting are not the Mass's time), so there is nothing to record.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0a8187f",
+          "page": 2,
+          "said": "will celebrate the feast of Our Lady of Guadalupe on Saturday, December 12th, 2026"
+        }
+      ],
+      "rationale": "R26: no time is given for the Guadalupe celebration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "355e1de6750fc0d8a38ee85c7665dcc9",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T19:40:59.305736+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "09493415be0b2c8667bdb7d99eba1555e4788b4a78719195a53594a617462d5e",
+        "fetched_at": "2026-11-29T17:57:11Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d0a8187f82e5a713eea7b08c900e7244a8b3961b5342365e9b8062acbb2ed39a",
+        "fetched_at": "2026-11-24T00:16:44Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "96123422331cac8b714ded75d6583456303195704dbe7e86bbad5f16b57fc528",
+        "fetched_at": "2026-11-15T16:56:20Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002821,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 8:00 AM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 8:00 AM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 8:00 AM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 5:00 PM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 5:00 PM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 5:00 PM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM and 1:00 PM Haitian"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM and 1:00 PM Haitian"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM and 1:00 PM Haitian"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30 AM Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 AM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 AM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:30 AM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Haitian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM and 1:00 PM Haitian"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM and 1:00 PM Haitian"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 7:00 AM and 1:00 PM Haitian"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 9:00 AM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions, Saturday: 4:00 to 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions, Saturday: 4:00 to 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions, Saturday: 4:00 to 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "ss-joachim-anne-queens-village",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration, every Tuesday from 9:30 AM to Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration, every Tuesday from 9:30 AM to Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Eucharistic Adoration, every Tuesday from 9:30 AM to Noon"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "cf03688a03aef8ce5ec6caf181982e0d4fe02098f7e3eef4502b019757799679",
+    "differences": []
+  }
+}

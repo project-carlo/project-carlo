@@ -1,0 +1,2584 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-athanasius-st-dominic-bensonhurst",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:08Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T06:08:02Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:22Z",
+  "summary": "Two churches, St. Athanasius and St. Dominic; weekend, daily and Confession times agree in the box of all three issues and the website. Monthly Adoration is first Thursday 7 PM at St. Athanasius (moved this month to Fri Dec 4, a Youth Holy Hour) and fourth Thursday 7 PM at St. Dominic. Open: a Dec 5 10:30 AM 'Padre Pio' Mass at St. Dominic (intentions only) and the website-only first-Friday Exposition.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+      "fetched_at": "2026-11-29T17:14:08Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4b47a1d8954bf916155190706857a0601e5d3c2ec3eeee7ac962ac76455dde9b",
+      "fetched_at": "2026-11-24T00:14:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "fbb80a869f80fb8f83cd7035dd44d5691f3f4cf8ac98fe58d6eb9eb66d637f94",
+      "fetched_at": "2026-11-15T16:29:21Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+      "bulletins": [
+        "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+        "4b47a1d8954bf916155190706857a0601e5d3c2ec3eeee7ac962ac76455dde9b",
+        "fbb80a869f80fb8f83cd7035dd44d5691f3f4cf8ac98fe58d6eb9eb66d637f94"
+      ],
+      "cached": false,
+      "cost_usd": 0.00556,
+      "at": "2026-12-04T06:12:05.477423+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Saturday Evening Mass: 4:45PM English @St A's"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Saturday Evening Mass: 4:45PM English @St A's"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Saturday Evening Mass: 4:45PM English @St A's"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Evening Mass: 4:45PM English @St A’s”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions list 4:45 A each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Italian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Italian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Monday, November 30: 8:00 D ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three issues; the intentions list 8:00 D Monday-Friday and none on Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Italian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Monday, November 30: 8:00 D ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three issues; the intentions list 8:00 D Monday-Friday and none on Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Italian"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Monday, November 30: 8:00 D ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three issues; the intentions list 8:00 D Monday-Friday and none on Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Tuesday, December 01: 8:00 D ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three issues; the intentions list 8:00 D Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Tuesday, December 01: 8:00 D ..."
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three issues; the intentions list 8:00 D Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)”"
+        }
+      ],
+      "rationale": "R1, R35: 'Daily Mass 9:00 (St. A's)' in the box of all three issues; the intentions of all three weeks list 9:00 A Monday through Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)”"
+        }
+      ],
+      "rationale": "R1, R35: 'Daily Mass 9:00 (St. A's)' in the box of all three issues; the intentions of all three weeks list 9:00 A Monday through Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)”"
+        }
+      ],
+      "rationale": "R1, R35: 'Daily Mass 9:00 (St. A's)' in the box of all three issues; the intentions of all three weeks list 9:00 A Monday through Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)”"
+        }
+      ],
+      "rationale": "R1, R35: 'Daily Mass 9:00 (St. A's)' in the box of all three issues; the intentions of all three weeks list 9:00 A Monday through Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)”"
+        }
+      ],
+      "rationale": "R1, R35: 'Daily Mass 9:00 (St. A's)' in the box of all three issues; the intentions of all three weeks list 9:00 A Monday through Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 1,
+          "said": "Daily Mass: ... 9:00 (St. A's)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 2,
+          "said": "Saturday ... 9:00 A"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, December 05:\n9:00 A Giovanni Moccia”"
+        }
+      ],
+      "rationale": "R1, R35: 'Daily Mass 9:00 (St. A's)' in the box of all three issues; the intentions of all three weeks list 9:00 A Monday through Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 3,
+          "said": "The Sacrament of Reconciliation (Confessions) + 4PM Saturdays at St. Athanasius"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 3,
+          "said": "The Sacrament of Reconciliation (Confessions) + 4PM Saturdays at St. Athanasius"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 3,
+          "said": "The Sacrament of Reconciliation (Confessions) + 4PM Saturdays at St. Athanasius"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “+ 4PM Saturdays at St. Athanasius”"
+        }
+      ],
+      "rationale": "R1: printed in all three issues; no end time is given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 3,
+          "said": "+ After 8AM Mass Fridays at St. Dominic"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 3,
+          "said": "+ After 8AM Mass Fridays at St. Dominic"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 3,
+          "said": "+ After 8AM Mass Fridays at St. Dominic"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “+ After 8AM Mass Fridays at St. Dominic”"
+        }
+      ],
+      "rationale": "R1, R10: after the weekday 8:00 AM Mass is 8:30 AM; printed in all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 3,
+          "said": "+ And by appointment with a priest"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 3,
+          "said": "Adoration of the Blessed Sacrament ... each month: 7pm ~ St. Athanasius ~ first Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 3,
+          "said": "Adoration of the Blessed Sacrament ... each month: 7pm ~ St. Athanasius ~ first Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 3,
+          "said": "7pm ~ St. Athanasius ~ THIS MONTH FRIDAY DEC 4th"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b47a1d8954bf916155190706857a0601e5d3c2ec3eeee7ac962ac76455dde9b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “7pm ~ St. Athanasius ~ first Thursday”"
+        }
+      ],
+      "rationale": "R1, R18, R40: the monthly box names first Thursday in the two older issues and the website (Adoration Hours); the newest issue keeps the line but moves this month's to Friday Dec 4. No end time printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "fourth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "4b47a1d8",
+          "page": 3,
+          "said": "7pm ~ St. Dominic ~ fourth Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 3,
+          "said": "7pm ~ St. Dominic ~ fourth Thursday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 3,
+          "said": "7pm ~ St. Dominic ~ Suspended / Thanksgiving Night"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “7pm ~ St. Dominic ~ Suspended / Thanksgiving Night”"
+        }
+      ],
+      "rationale": "R1, R18: the monthly box names fourth Thursday in the older issues and the website; the newest issue suspends only Nov 26 (Thanksgiving), before as_of, so no cancellation is recorded (R16).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 3,
+          "said": "7pm ~ St. Athanasius ~ THIS MONTH FRIDAY DEC 4th"
+        },
+        {
+          "source": "c1",
+          "bulletin": "4b47a1d8954bf916155190706857a0601e5d3c2ec3eeee7ac962ac76455dde9b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “7pm ~ St. Athanasius ~ first Thursday”"
+        }
+      ],
+      "rationale": "R40, R16: this month's first-Thursday Adoration moves to Friday Dec 4, a cancellation of Thu Dec 3 plus the dated Dec 4 Holy Hour.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Youth Holy Hour"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 3,
+          "said": "7pm ~ St. Athanasius ~ THIS MONTH FRIDAY DEC 4th"
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "(image) YOUTH HOLY HOUR / HORA SANTA PARA JOVENES Friday/Viernes Dec. 04th 2026 7:00pm St. Athanasius Church, 6115 Bay Parkway"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “7pm ~ St. Athanasius ~ THIS MONTH FRIDAY DEC 4th”"
+        }
+      ],
+      "rationale": "R40, R1: the moved monthly Adoration, also announced by the Youth Holy Hour flyer; a Holy Hour is Adoration (POLICY). No end printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve; with the children's Christmas pageant"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 4,
+          "said": "Mass: Sunday, December 24th at 4PM in St. Athanasius Church ... Christmas Eve Pageant, our Gospel play of the birth of Jesus"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Mass: Sunday, December 24th at 4PM in St. Athanasius Church”"
+        }
+      ],
+      "rationale": "R1, R16: 'Christmas Eve' pins the date to Dec 24 (a Thursday in 2026; 'Sunday' is a misprint). All parish children are invited, so it is public.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-dominic-bensonhurst",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Padre Pio"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 2,
+          "said": "Saturday, December 05: 9:00 A Giovanni Moccia / 10:30 D Padre Pio / 4:45 A Joseph Oliva, Jr."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fbb80a86",
+          "page": 2,
+          "said": "Saturday, November 21: 10:30 D M/M - Rosa Carmelo"
+        },
+        {
+          "source": "c1",
+          "bulletin": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Saturday, December 05:\n9:00 A Giovanni Moccia\n10:30 D Padre Pio”"
+        }
+      ],
+      "rationale": "Leaning per C1's exception: printed only in the intentions, but the box gives St. Dominic no Saturday Mass, so it does not conflict with a stated schedule. Dated (POLICY rule 3). Nov 21 also had a 10:30 D (a memorial, M/M), Nov 28 none, so it is not weekly. Like the Padre Pio prayer group Mass included at st-josaphat-bayside s36, nothing limits attendance. Doubt: it could be a group's Mass.",
+      "question": "Add a 10:30 AM Mass at St. Dominic on Saturday Dec 5 (intentions: 'Padre Pio')?",
+      "options": [
+        {
+          "label": "Dec 5 10:30 AM",
+          "entry": {
+            "church_slug": "st-dominic-bensonhurst",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-05",
+            "start_time": "10:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Padre Pio"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:22Z"
+      }
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-athanasius-bensonhurst",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "15:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 9:00 AM Mass"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stathanasius-stdominic-brooklyn.org/",
+          "said": "First Friday: Exposition of Blessed Sacrament after last morning Mass concluding with Benediction at 3:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "78876108",
+          "page": 3,
+          "said": "We will share moments for quiet time with the Lord each month: 7pm ~ St. Athanasius ... 7pm ~ St. Dominic"
+        }
+      ],
+      "rationale": "R6/R29: website-only (Devotions page). Friday's last morning Mass is 9:00 at St. Athanasius, so R10 gives 9:30. Leaning out: the bulletin's monthly Adoration box (all three issues) and the website's own Adoration Hours on /mass-times list only the first- and fourth-Thursday 7 PM hours, and no church is named, so the devotions page may be stale.",
+      "question": "Add first-Friday Exposition after the 9:00 AM Mass until Benediction at 3:00 PM (website devotions page), at St. Athanasius?",
+      "options": [
+        {
+          "label": "First Fridays 9:30 AM-3:00 PM",
+          "entry": {
+            "church_slug": "st-athanasius-bensonhurst",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "15:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Benediction; after the 9:00 AM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:22Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "a2626f54f5a7e22d8c5d27d0c1b9bf58",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T06:12:05.477423+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "78876108d05a48d1d8d6b58c7870cdc49e74e98799cfbdae7ef8f4dabc4f28a8",
+        "fetched_at": "2026-11-29T17:14:08Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4b47a1d8954bf916155190706857a0601e5d3c2ec3eeee7ac962ac76455dde9b",
+        "fetched_at": "2026-11-24T00:14:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "fbb80a869f80fb8f83cd7035dd44d5691f3f4cf8ac98fe58d6eb9eb66d637f94",
+        "fetched_at": "2026-11-15T16:29:21Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00556,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily Mass: 8:00 (St. Dom) M/W/F Italian, Tu/Th English; 9:00 (St. A’s)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, December 05:\n9:00 A Giovanni Moccia"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, November 28:\n9:00 A Maria Tramontana"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday, November 21:\n9:00 A Giovan Giuseppe & Rosa Sasso"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Evening Mass: 4:45PM English @St A’s"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Evening Mass: 4:45PM English @St Athanasius"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Evening Mass: 4:45PM English @St Athanasius"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday at St. Dominic: 9:00 English, 10:15 Italian, 11:30 Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday at St. Athanasius: 10:00 Spanish, 11:30 English, 1:00PM Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "+ 4PM Saturdays at St. Athanasius"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "+ 4PM Saturdays at St. Athanasius"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "+ 4PM Saturdays at St. Athanasius"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "+ After 8AM Mass Fridays at St. Dominic"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "+ After 8AM Mass Fridays at St. Dominic"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "+ After 8AM Mass Fridays at St. Dominic"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "7pm ~ St. Athanasius ~ first Thursday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "7pm ~ St. Athanasius ~ first Thursday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "fourth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "7pm ~ St. Dominic ~ Suspended / Thanksgiving Night"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "7pm ~ St. Dominic ~ fourth Thursday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "7pm ~ St. Dominic ~ fourth Thursday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-dominic-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, December 05:\n9:00 A Giovanni Moccia\n10:30 D Padre Pio"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve pageant",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Mass: Sunday, December 24th at 4PM in St. Athanasius Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Youth Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "7pm ~ St. Athanasius ~ THIS MONTH FRIDAY DEC 4th"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday/Viernes Dec. 04th 2026 7:00pm St. Athanasius Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "st-athanasius-bensonhurst",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "7pm ~ St. Athanasius ~ first Thursday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "7pm ~ St. Athanasius ~ first Thursday"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "7pm ~ St. Athanasius ~ THIS MONTH FRIDAY DEC 4th"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "87cfeedd33f087e8e57e58299f84c344feeb0bf41f0d87ca9b65091b1fbdcc5b",
+    "differences": []
+  }
+}

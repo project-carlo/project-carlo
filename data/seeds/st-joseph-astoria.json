@@ -1,0 +1,2811 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-joseph-astoria",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:35Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T01:10:27Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:38Z",
+  "summary": "One church, St. Joseph. The bulletins print no schedule box: the weekly Masses (Sat 4 PM Italian, 5 PM; Sun 7:45, 9, 10:30 Spanish, 12; Mon/Wed/Fri noon; Tue/Thu/Sat 8 AM) come from the same intentions in all three issues and match the website's Mass Times page. Saturday Confession after the 8 AM Mass. Dated Masses: Dec 7 Vigil, the Guadalupe Masses Dec 10-12, and the Dec 21 St. Sharbel Healing Mass. Open: whether the Adoration Chapel at 28-47 43rd St (daily 8 AM-8 PM, key fob after 4 PM) counts as at the church.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+      "fetched_at": "2026-11-29T17:14:35Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5b82db4563153f865507a3bb3e3ecbda01e966813e452a4e2421b4b6c8cb9457",
+      "fetched_at": "2026-11-24T00:14:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "b793041ceb59def7ba3c2c74914702957ef2995fdfa204018c0a502b545f160d",
+      "fetched_at": "2026-11-15T16:30:10Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+      "bulletins": [
+        "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+        "5b82db4563153f865507a3bb3e3ecbda01e966813e452a4e2421b4b6c8cb9457",
+        "b793041ceb59def7ba3c2c74914702957ef2995fdfa204018c0a502b545f160d"
+      ],
+      "cached": false,
+      "cost_usd": 0.005743,
+      "at": "2026-12-04T01:15:02.448139+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Italian"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "4:00pm (Italian Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "4:00pm (Italian Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "4:00pm (Italian Mass)"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Saturday (Italian) 4 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “4:00pm (Italian Mass) Alba & Filomena Di Rico+”"
+        }
+      ],
+      "rationale": "R35: the Saturday 4:00 PM Italian Mass is in the intentions of all three issues (Nov 14/21, Nov 21/28, Nov 28/Dec 5) and the p5 attendance counts; the website gives it too (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "5:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Saturday Vigil: 5 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “5:00pm Pawla & Marianu Cauchi & Cutajar Portelli Family+ Mario Kucich+”"
+        }
+      ],
+      "rationale": "R35: the Saturday 5:00 PM Mass is in the intentions of all three issues and the p5 attendance counts; the website gives it too (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "7:45am ... 9:00am ... 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "7:45am ... 9:00am ... 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "7:45am ... 9:00am ... 12:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Sunday: 7:45 am, 9 am (Family Mass), 10:30 am (Spanish), 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “7:45am Otilia Kostial+”"
+        }
+      ],
+      "rationale": "R35: each Sunday in the intentions of all three issues lists these Masses, matching the p5 attendance counts and the website (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "7:45am ... 9:00am ... 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "7:45am ... 9:00am ... 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "7:45am ... 9:00am ... 12:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Sunday: 7:45 am, 9 am (Family Mass), 10:30 am (Spanish), 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “9:00am Marie Elizabeth Montgomery+”"
+        }
+      ],
+      "rationale": "R35: each Sunday in the intentions of all three issues lists these Masses, matching the p5 attendance counts and the website (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "7:45am ... 9:00am ... 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "7:45am ... 9:00am ... 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "7:45am ... 9:00am ... 12:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Sunday: 7:45 am, 9 am (Family Mass), 10:30 am (Spanish), 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “12:00pm Francis Gomes (Special Intentions)”"
+        }
+      ],
+      "rationale": "R35: each Sunday in the intentions of all three issues lists these Masses, matching the p5 attendance counts and the website (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "10:30am (Spanish Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "10:30am (Spanish Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "10:30am (Spanish Mass)"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "10:30 am (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “10:30am (Spanish Mass) Juan Astudillo &”"
+        }
+      ],
+      "rationale": "R35: the Sunday 10:30 AM Spanish Mass is in the intentions of all three issues; the website gives it too (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "Monday, November 30 12:00pm; Wednesday, December 2 12:00pm; Friday December 4 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "Monday, November 23 12:00pm; Wednesday, November 25 12:00pm; Friday. November 27 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "Monday, November 16 12:00pm; Wednesday, November 18 12:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Mon, Wed, Fri: 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “12:00pm Ivan Zgombic+”"
+        }
+      ],
+      "rationale": "R35: the noon weekday Mass on Mon, Wed and Fri repeats in the intentions of every week read; the website's weekday schedule says the same (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "Monday, November 30 12:00pm; Wednesday, December 2 12:00pm; Friday December 4 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "Monday, November 23 12:00pm; Wednesday, November 25 12:00pm; Friday. November 27 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "Monday, November 16 12:00pm; Wednesday, November 18 12:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Mon, Wed, Fri: 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “12:00pm Grace & Dominick Ottomanelli+”"
+        }
+      ],
+      "rationale": "R35: the noon weekday Mass on Mon, Wed and Fri repeats in the intentions of every week read; the website's weekday schedule says the same (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "Monday, November 30 12:00pm; Wednesday, December 2 12:00pm; Friday December 4 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "Monday, November 23 12:00pm; Wednesday, November 25 12:00pm; Friday. November 27 12:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "Monday, November 16 12:00pm; Wednesday, November 18 12:00pm"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Mon, Wed, Fri: 12 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “12:00pm Antoinette Di Benedetto (Special Intentions)”"
+        }
+      ],
+      "rationale": "R35: the noon weekday Mass on Mon, Wed and Fri repeats in the intentions of every week read; the website's weekday schedule says the same (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "Tuesday, December 1 8:00am; Thursday, December 3 8:00am; Saturday, December 5 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "Tuesday, November 24 8:00am; Saturday, November 28 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "Tuesday, November 17 8:00am; Thursday, November 19 8:00am; Saturday, November 21 8:00am"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Tues, Thurs, Sat: 8 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:00am Melissa Mena (Thanksgiving)”"
+        }
+      ],
+      "rationale": "R35: the 8:00 AM weekday Mass on Tue, Thu and Sat repeats in the intentions of every week read (Thanksgiving Thursday Nov 26 was a holiday 9:00 AM, before as_of); the website gives the same (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "Tuesday, December 1 8:00am; Thursday, December 3 8:00am; Saturday, December 5 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "Tuesday, November 24 8:00am; Saturday, November 28 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "Tuesday, November 17 8:00am; Thursday, November 19 8:00am; Saturday, November 21 8:00am"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Tues, Thurs, Sat: 8 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:00am Frank Cvelic+”"
+        }
+      ],
+      "rationale": "R35: the 8:00 AM weekday Mass on Tue, Thu and Sat repeats in the intentions of every week read (Thanksgiving Thursday Nov 26 was a holiday 9:00 AM, before as_of); the website gives the same (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "Tuesday, December 1 8:00am; Thursday, December 3 8:00am; Saturday, December 5 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "Tuesday, November 24 8:00am; Saturday, November 28 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "Tuesday, November 17 8:00am; Thursday, November 19 8:00am; Saturday, November 21 8:00am"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Tues, Thurs, Sat: 8 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:00am Purgatorial Society”"
+        }
+      ],
+      "rationale": "R35: the 8:00 AM weekday Mass on Tue, Thu and Sat repeats in the intentions of every week read (Thanksgiving Thursday Nov 26 was a holiday 9:00 AM, before as_of); the website gives the same (R6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "after the 8:00 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 2,
+          "said": "RECONCILIATION Saturday after the 8:00am Mass in Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 2,
+          "said": "RECONCILIATION Saturday after the 8:00am Mass in Church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 2,
+          "said": "RECONCILIATION Saturday after the 8:00am Mass in Church."
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "Confession: Saturdays after the 8 AM Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday after the 8:00am Mass in Church.”"
+        }
+      ],
+      "rationale": "R1, R10: all three issues print it; 30 minutes after the start of the Saturday 8:00 AM weekday Mass, no end given.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/announcements/advent-reconciliation-monday-december-21st",
+          "said": "Advent Reconciliation Monday December 21st"
+        }
+      ],
+      "rationale": "R26: the website only names the day; no bulletin or readable page gives its hours, so there is no time to record.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vigil of the Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 3,
+          "said": "Vigil Mass December 7 at 7:30 PM Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 3,
+          "said": "Vigil Mass December 7 at 7:30 PM Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 3,
+          "said": "Vigil Mass December 7 at 7:30 PM Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Vigil Mass\nDecember 7 at 7:30 PM”"
+        }
+      ],
+      "rationale": "R1, R16: dated in the events list of all three issues, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-10",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 3,
+          "said": "Our Lady of Guadalupe December 10 and 11 @ 7:00PM Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 5,
+          "said": "Masses in honor of Our Lady of Guadalupe will be celebrated on December 10th and 11th at 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 8,
+          "said": "[image] 10 diciembre misa en Honor a Maria de Gudalupe 7:00PM; 11 diciembre misa ... 7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “*Masses in honor of Our Lady of Guadalupe will be celebrated on December 10th and 11th at 7:00 PM.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Masses of the Guadalupe triduum, printed on p3, p5 and p8 (also in both older issues).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 3,
+          "said": "Our Lady of Guadalupe December 10 and 11 @ 7:00PM Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 5,
+          "said": "Masses in honor of Our Lady of Guadalupe will be celebrated on December 10th and 11th at 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 8,
+          "said": "[image] 10 diciembre misa en Honor a Maria de Gudalupe 7:00PM; 11 diciembre misa ... 7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “*Masses in honor of Our Lady of Guadalupe will be celebrated on December 10th and 11th at 7:00 PM.”"
+        }
+      ],
+      "rationale": "R1, R16: dated Masses of the Guadalupe triduum, printed on p3, p5 and p8 (also in both older issues).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 5,
+          "said": "On December 12th, the procession will begin at 6:30 PM, followed by the Feast Day Mass in honor of Our Lady of Guadalupe at 7:00 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 8,
+          "said": "[image] 12 DE DICIEMBRE 2026 ... 7:00 p.m. - Celebración de la Santa Misa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “On December 12th, the procession will begin at 6:30 PM, followed by the Feast Day Mass in honor of Our Lady of Guadalupe at 7:00 PM.”"
+        }
+      ],
+      "rationale": "R1, R16: the feast-day Mass at 7:00 PM after the 6:30 procession, printed on p5 and p8.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Sharbel Healing Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 3,
+          "said": "St. Sharbel Healing Mass December 21 at 7:00 PM Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 4,
+          "said": "ST. SHARBEL HEALING MASSES ... Monday, December 21th at 7:00 PM All are welcome"
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “ST. SHARBEL HEALING MASSES\nJoin\nFather Vincent Chirichella and\nDeacon Michael Chirichella for an\nevening of spiritual healing, prayer,\nand reflection.\nMonday, December 21th\nat 7:00 PM\nAll are welcome”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass in the church, open to all. (A website headline says a Healing Mass was 'Rescheduled for January 11', under an October 19 address; the newest bulletin still prints Dec 21, so it is kept.)",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Young Adult Holy Hour, chapel"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 3,
+          "said": "Youth Adult Holy Hour December 4 from 7:00 -8:00 PM Chapel"
+        },
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 6,
+          "said": "[image] Monthly Young Adult Holy Hour First Friday Dec 4th 7pm-8pm All Young Adults in their 20s, 30s, & 40s."
+        }
+      ],
+      "rationale": "R37: the Holy Hour lies inside the Adoration Chapel's daily 8 AM-8 PM hours (asked in group chapel), so it adds no separate availability; it is also aimed at young adults.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 1,
+          "said": "St. Joseph Chapel The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM All are welcome."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "The Adoration Chapel located at 28-47 43rd Street and is open daily Monday to Sunday from 8 am to 8 pm. We have installed a new security system for access of the Chapel after 4 pm for everyone's safety that requires a Parish issued electronic key fob."
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM”"
+        }
+      ],
+      "rationale": "R38, R32: all three issues print the chapel's daily hours as Adoration (exposition not stated). The website places it at 28-47 43rd St, the Religious Education office (p1), around the corner from the church (43-19 30th Ave), on the parish block with the school (28-46 44th St). That reads as the same grounds (POLICY, Churches and chapels), so lean include at St. Joseph, but the address differs. After 4 PM entry needs a parish-issued key fob given with the pastor's permission, so the full hours are the leaning with the fob in the note; 8-4 is the fully public alternative.",
+      "question": "Add the Adoration Chapel (28-47 43rd St, the parish's Religious Education building) daily 8 AM-8 PM at St. Joseph?",
+      "options": [
+        {
+          "label": "Daily 8 AM-8 PM",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Daily 8 AM-4 PM (without a key fob)",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:38Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 1,
+          "said": "St. Joseph Chapel The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM All are welcome."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "The Adoration Chapel located at 28-47 43rd Street and is open daily Monday to Sunday from 8 am to 8 pm. We have installed a new security system for access of the Chapel after 4 pm for everyone's safety that requires a Parish issued electronic key fob."
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM”"
+        }
+      ],
+      "rationale": "R38, R32: all three issues print the chapel's daily hours as Adoration (exposition not stated). The website places it at 28-47 43rd St, the Religious Education office (p1), around the corner from the church (43-19 30th Ave), on the parish block with the school (28-46 44th St). That reads as the same grounds (POLICY, Churches and chapels), so lean include at St. Joseph, but the address differs. After 4 PM entry needs a parish-issued key fob given with the pastor's permission, so the full hours are the leaning with the fob in the note; 8-4 is the fully public alternative.",
+      "question": "Add the Adoration Chapel (28-47 43rd St, the parish's Religious Education building) daily 8 AM-8 PM at St. Joseph?",
+      "options": [
+        {
+          "label": "Daily 8 AM-8 PM",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Daily 8 AM-4 PM (without a key fob)",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:38Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 1,
+          "said": "St. Joseph Chapel The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM All are welcome."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "The Adoration Chapel located at 28-47 43rd Street and is open daily Monday to Sunday from 8 am to 8 pm. We have installed a new security system for access of the Chapel after 4 pm for everyone's safety that requires a Parish issued electronic key fob."
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM”"
+        }
+      ],
+      "rationale": "R38, R32: all three issues print the chapel's daily hours as Adoration (exposition not stated). The website places it at 28-47 43rd St, the Religious Education office (p1), around the corner from the church (43-19 30th Ave), on the parish block with the school (28-46 44th St). That reads as the same grounds (POLICY, Churches and chapels), so lean include at St. Joseph, but the address differs. After 4 PM entry needs a parish-issued key fob given with the pastor's permission, so the full hours are the leaning with the fob in the note; 8-4 is the fully public alternative.",
+      "question": "Add the Adoration Chapel (28-47 43rd St, the parish's Religious Education building) daily 8 AM-8 PM at St. Joseph?",
+      "options": [
+        {
+          "label": "Daily 8 AM-8 PM",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Daily 8 AM-4 PM (without a key fob)",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:38Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 1,
+          "said": "St. Joseph Chapel The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM All are welcome."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "The Adoration Chapel located at 28-47 43rd Street and is open daily Monday to Sunday from 8 am to 8 pm. We have installed a new security system for access of the Chapel after 4 pm for everyone's safety that requires a Parish issued electronic key fob."
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM”"
+        }
+      ],
+      "rationale": "R38, R32: all three issues print the chapel's daily hours as Adoration (exposition not stated). The website places it at 28-47 43rd St, the Religious Education office (p1), around the corner from the church (43-19 30th Ave), on the parish block with the school (28-46 44th St). That reads as the same grounds (POLICY, Churches and chapels), so lean include at St. Joseph, but the address differs. After 4 PM entry needs a parish-issued key fob given with the pastor's permission, so the full hours are the leaning with the fob in the note; 8-4 is the fully public alternative.",
+      "question": "Add the Adoration Chapel (28-47 43rd St, the parish's Religious Education building) daily 8 AM-8 PM at St. Joseph?",
+      "options": [
+        {
+          "label": "Daily 8 AM-8 PM",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Daily 8 AM-4 PM (without a key fob)",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:38Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 1,
+          "said": "St. Joseph Chapel The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM All are welcome."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "The Adoration Chapel located at 28-47 43rd Street and is open daily Monday to Sunday from 8 am to 8 pm. We have installed a new security system for access of the Chapel after 4 pm for everyone's safety that requires a Parish issued electronic key fob."
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM”"
+        }
+      ],
+      "rationale": "R38, R32: all three issues print the chapel's daily hours as Adoration (exposition not stated). The website places it at 28-47 43rd St, the Religious Education office (p1), around the corner from the church (43-19 30th Ave), on the parish block with the school (28-46 44th St). That reads as the same grounds (POLICY, Churches and chapels), so lean include at St. Joseph, but the address differs. After 4 PM entry needs a parish-issued key fob given with the pastor's permission, so the full hours are the leaning with the fob in the note; 8-4 is the fully public alternative.",
+      "question": "Add the Adoration Chapel (28-47 43rd St, the parish's Religious Education building) daily 8 AM-8 PM at St. Joseph?",
+      "options": [
+        {
+          "label": "Daily 8 AM-8 PM",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Daily 8 AM-4 PM (without a key fob)",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:38Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 1,
+          "said": "St. Joseph Chapel The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM All are welcome."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "The Adoration Chapel located at 28-47 43rd Street and is open daily Monday to Sunday from 8 am to 8 pm. We have installed a new security system for access of the Chapel after 4 pm for everyone's safety that requires a Parish issued electronic key fob."
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM”"
+        }
+      ],
+      "rationale": "R38, R32: all three issues print the chapel's daily hours as Adoration (exposition not stated). The website places it at 28-47 43rd St, the Religious Education office (p1), around the corner from the church (43-19 30th Ave), on the parish block with the school (28-46 44th St). That reads as the same grounds (POLICY, Churches and chapels), so lean include at St. Joseph, but the address differs. After 4 PM entry needs a parish-issued key fob given with the pastor's permission, so the full hours are the leaning with the fob in the note; 8-4 is the fully public alternative.",
+      "question": "Add the Adoration Chapel (28-47 43rd St, the parish's Religious Education building) daily 8 AM-8 PM at St. Joseph?",
+      "options": [
+        {
+          "label": "Daily 8 AM-8 PM",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Daily 8 AM-4 PM (without a key fob)",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:38Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-joseph-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "45bfe302",
+          "page": 1,
+          "said": "St. Joseph Chapel The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM All are welcome."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b82db45",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b793041c",
+          "page": 1,
+          "said": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/mass-times",
+          "said": "The Adoration Chapel located at 28-47 43rd Street and is open daily Monday to Sunday from 8 am to 8 pm. We have installed a new security system for access of the Chapel after 4 pm for everyone's safety that requires a Parish issued electronic key fob."
+        },
+        {
+          "source": "c1",
+          "bulletin": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM”"
+        }
+      ],
+      "rationale": "R38, R32: all three issues print the chapel's daily hours as Adoration (exposition not stated). The website places it at 28-47 43rd St, the Religious Education office (p1), around the corner from the church (43-19 30th Ave), on the parish block with the school (28-46 44th St). That reads as the same grounds (POLICY, Churches and chapels), so lean include at St. Joseph, but the address differs. After 4 PM entry needs a parish-issued key fob given with the pastor's permission, so the full hours are the leaning with the fob in the note; 8-4 is the fully public alternative.",
+      "question": "Add the Adoration Chapel (28-47 43rd St, the parish's Religious Education building) daily 8 AM-8 PM at St. Joseph?",
+      "options": [
+        {
+          "label": "Daily 8 AM-8 PM",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "20:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St; key fob needed after 4 PM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Daily 8 AM-4 PM (without a key fob)",
+          "entry": {
+            "church_slug": "st-joseph-astoria",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "08:00",
+            "end_time": "16:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Adoration Chapel, 28-47 43rd St"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:38Z"
+      },
+      "group": "chapel"
+    },
+    {
+      "id": "s28",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjosephastoria.org/",
+          "said": "Immaculate Conception Mass Schedule Join us to celebrate the Immaculate Conception of Mary. See details for the mass schedule on Dec 7th & 8th"
+        }
+      ],
+      "rationale": "R26: no read source prints the Dec 8 holy-day Mass times; the bulletins give only the Dec 7 7:30 PM Vigil (s15), and the website's schedule page carries no readable times. Nothing to record; the weekly Tuesday 8:00 AM Mass stands.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "ac592b26b5d3d7c244035cd230f57993",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T01:15:02.448139+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "45bfe3028fcff3fba29d423a22e786d05e5a8f33f89d634861c298448b59cce1",
+        "fetched_at": "2026-11-29T17:14:35Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5b82db4563153f865507a3bb3e3ecbda01e966813e452a4e2421b4b6c8cb9457",
+        "fetched_at": "2026-11-24T00:14:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "b793041ceb59def7ba3c2c74914702957ef2995fdfa204018c0a502b545f160d",
+        "fetched_at": "2026-11-15T16:30:10Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.005743,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:00am Purgatorial Society"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:00am Susan Anastasakos (Thanksgiving)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:00am Anna Stankievich"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "4:00pm (Italian Mass) Alba & Filomena Di Rico+"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "4:00pm (Italian Mass) Millie Tiseo+"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "4:00pm (Italian Mass) Francesca e Franco Curatolo+"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "5:00pm Pawla & Marianu Cauchi & Cutajar Portelli Family+ Mario Kucich+"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "5:00pm Jody Xuereb (Special Intention)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "5:00pm Therese Winters+ Alberto Russo+ Philip Florio+"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "7:45am Otilia Kostial+"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "7:45am Maura Neilan (Thanksgiving)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "7:45am Fr. Edward Cassar (Thanksgiving)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "9:00am Marie Elizabeth Montgomery+"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "9:00am Giordano Vlacich+"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "9:00am Marie Elizabeth Montgomery+"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:30am (Spanish Mass) Juan Astudillo &"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "10:30am (Spanish Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "10:30am (Spanish Mass) Jose Alonso+ Alexis Rios+"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:00pm Francis Gomes (Special Intentions)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:00pm Stjepan & Milica Sabo+"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "12:00pm Martha Plenca+ Ana Mercedes Marie+"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:00pm Ivan Zgombic+"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:00pm John & Mary Cvelic+"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "12:00pm Angelo Ippolito+"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:00am Melissa Mena (Thanksgiving)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:00am Rev. Edward Cassar (Thanksgiving)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:00am Katarina Dujmovic+"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:00pm Grace & Dominick Ottomanelli+"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:00pm Michael Chiaramonte+ Bill McClean+"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "12:00pm Sergio Da Silva+"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:00am Frank Cvelic+"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:00am Frank Giambrone (Special Intentions)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:00pm Antoinette Di Benedetto (Special Intentions)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:00pm Bolivar Ramos+"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "12:00pm Concetta & Edoardo Ippolito+"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 8:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday after the 8:00am Mass in Church."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday after the 8:00am Mass in Church."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday after the 8:00am Mass in Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Joseph Chapel; electronic-key access after 4 PM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "ACCESS AFTER 4 PM IS BY ELECTRONIC KEY"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Joseph Chapel; electronic-key access after 4 PM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "ACCESS AFTER 4 PM IS BY ELECTRONIC KEY"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Joseph Chapel; electronic-key access after 4 PM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "ACCESS AFTER 4 PM IS BY ELECTRONIC KEY"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Joseph Chapel; electronic-key access after 4 PM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "ACCESS AFTER 4 PM IS BY ELECTRONIC KEY"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Joseph Chapel; electronic-key access after 4 PM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "ACCESS AFTER 4 PM IS BY ELECTRONIC KEY"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Joseph Chapel; electronic-key access after 4 PM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "ACCESS AFTER 4 PM IS BY ELECTRONIC KEY"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Joseph Chapel; electronic-key access after 4 PM",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "The Adoration Chapel is open daily, from 8:00 AM - 8:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "ACCESS AFTER 4 PM IS BY ELECTRONIC KEY"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Vigil Mass\nDecember 7 at 7:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Vigil Mass\nDecember 7 at 7:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "Vigil Mass\nDecember 7 at 7:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-10",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "*Masses in honor of Our Lady of Guadalupe will be celebrated on December 10th and 11th at 7:00 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "*Masses in honor of Our Lady of Guadalupe will be celebrated on December 10th and 11th at 7:00 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "*Masses in honor of Our Lady of Guadalupe will be celebrated on December 10th and 11th at 7:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "*Masses in honor of Our Lady of Guadalupe will be celebrated on December 10th and 11th at 7:00 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "*Masses in honor of Our Lady of Guadalupe will be celebrated on December 10th and 11th at 7:00 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "*Masses in honor of Our Lady of Guadalupe will be celebrated on December 10th and 11th at 7:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "On December 12th, the procession will begin at 6:30 PM, followed by the Feast Day Mass in honor of Our Lady of Guadalupe at 7:00 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "On December 12th, the procession will begin at 6:30 PM, followed by the Feast Day Mass in honor of Our Lady of Guadalupe at 7:00 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "On December 12th, the procession will begin at 6:30 PM, followed by the Feast Day Mass in honor of Our Lady of Guadalupe at 7:00 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "st-joseph-astoria",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Sharbel Healing Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "ST. SHARBEL HEALING MASSES\nJoin\nFather Vincent Chirichella and\nDeacon Michael Chirichella for an\nevening of spiritual healing, prayer,\nand reflection.\nMonday, December 21th\nat 7:00 PM\nAll are welcome"
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "ST. SHARBEL HEALING MASSES\nJoin\nFather Vincent Chirichella and\nDeacon Michael Chirichella for an\nevening of spiritual healing, prayer,\nand reflection.\nMonday, December 21th\nat 7:00 PM\nAll are welcome"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "ST. SHARBEL HEALING MASSES\nJoin\nFather Vincent Chirichella and\nDeacon Michael Chirichella for an\nevening of spiritual healing, prayer,\nand reflection.\nMonday, December 21th\nat 7:00 PM\nAll are welcome"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "4875b9ae406de2515e399fe545229df463cf7275b13b073c4f897c6d617c878e",
+    "differences": []
+  }
+}

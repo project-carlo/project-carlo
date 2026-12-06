@@ -1,0 +1,1637 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-ephrem-dyker-heights",
+  "status": "approved",
+  "as_of": "2026-11-24T00:17:24Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T05:16:41Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:40:21Z",
+  "summary": "One church. Both issues read (Nov 15 and Nov 29) print the same box: Sat 5 PM vigil, Sun 8 and 11 AM, Mon-Fri 7 and 8:45 AM, Sat 8:45 AM, Sat Confession 3:30-4:30 PM, and first-Friday Adoration after the 8:45 Mass to noon Benediction. Adds the Nov 25 Thanksgiving Eve 7 PM Mass. No open questions; no history stored.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+      "fetched_at": "2026-11-24T00:17:24Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6d849e876d500fbd3c0a00176be3732631b7c1ddcdc9ae061a566c8730c8983a",
+      "fetched_at": "2026-11-15T16:56:54Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+      "bulletins": [
+        "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+        "6d849e876d500fbd3c0a00176be3732631b7c1ddcdc9ae061a566c8730c8983a"
+      ],
+      "cached": false,
+      "cost_usd": 0.002285,
+      "at": "2026-12-04T05:18:47.064662+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday Vigil Mass 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKEND MASS Saturday Vigil Mass 5:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Saturday, December 5th ... 5:00 PM For the People of St. Ephrem"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass 5:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list it each Saturday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "Sunday 8:00 am & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "Sunday 8:00 am & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Sunday, November 29th 8:00 AM ... 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00 am & 11:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list both.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "Sunday 8:00 am & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "Sunday 8:00 am & 11:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Sunday, November 29th 8:00 AM ... 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday 8:00 am & 11:00 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list both.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Monday, November 30th 7:00 AM ... 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 am & 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list 7:00 and 8:45 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Monday, November 30th 7:00 AM ... 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 am & 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list 7:00 and 8:45 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Monday, November 30th 7:00 AM ... 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 am & 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list 7:00 and 8:45 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Monday, November 30th 7:00 AM ... 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 am & 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list 7:00 and 8:45 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Monday, November 30th 7:00 AM ... 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 am & 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list 7:00 and 8:45 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Monday, November 30th 7:00 AM ... 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 am & 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list 7:00 and 8:45 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Monday, November 30th 7:00 AM ... 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 am & 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list 7:00 and 8:45 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Monday, November 30th 7:00 AM ... 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 am & 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list 7:00 and 8:45 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Monday, November 30th 7:00 AM ... 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 am & 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list 7:00 and 8:45 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "WEEKDAY MASS Monday through Friday 7:00 am & 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Monday, November 30th 7:00 AM ... 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday through Friday 7:00 am & 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list 7:00 and 8:45 AM every weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "Saturday 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "Saturday 8:45 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Saturday, December 5th 8:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:45 am”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of both issues read; the intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "RECONCILIATION Saturday 3:30 pm - 4:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "RECONCILIATION Saturday 3:30 pm - 4:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 3:30 pm - 4:30 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments box of both issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "By appointment for all other times."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:15",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction at 12:00 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "First Friday Adoration of the Blessed Sacrament following the 8:45 am Mass and Benediction at 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 1,
+          "said": "First Friday Adoration of the Blessed Sacrament following the 8:45 am Mass and Benediction at 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 5,
+          "said": "Eucharistic Adoration First Friday of Every Month Adoration following the 8:45 am Mass ... Benediction takes place at 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 5,
+          "said": "Eucharistic Adoration First Friday of Every Month Adoration following the 8:45 am Mass ... Benediction takes place at 12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “First Friday of Every Month Adoration following the 8:45 am Mass In the event of a 10:00 am Funeral Mass, Adoration will be the second Friday of the Month. Benediction takes place at 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1, R10: named first-Friday service printed in both issues; it starts 30 minutes after the weekday 8:45 AM Mass (9:15) and ends with Benediction at noon. The box adds 'In the event of a 10:00 am Funeral Mass, Adoration will be the second Friday of the Month', a contingency no bulletin dates; update mode handles a moved month if a bulletin announces it (R33).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Eve"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 6,
+          "said": "Thanksgiving Eve Vigil 7:00 PM Vigil Mass November 25th"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6d849e876d500fbd3c0a00176be3732631b7c1ddcdc9ae061a566c8730c8983a",
+          "page": 6,
+          "said": "gpt-6-luna read the same: B2 p6 “Thanksgiving Eve Vigil • 7:00 PM Vigil Mass November 25th”"
+        }
+      ],
+      "rationale": "R19, R16: the Nov 15 issue announces a Thanksgiving Eve 7 PM Mass on Nov 25, after as_of (Nov 24 fetch); nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6d849e87",
+          "page": 6,
+          "said": "Thanksgiving Day 8:45 AM Thanksgiving Mass November 26th"
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 7: the Thanksgiving Mass is at the weekly Thursday 8:45 AM slot, so it is not recorded separately. No cancellation of the 7:00 AM Mass is printed (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-ephrem-dyker-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Festival of Lessons and Carols"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 6,
+          "said": "St. Ephrem Festival of Lessons and Carols Sunday, December 13 at 4:00 p.m."
+        }
+      ],
+      "rationale": "R24: a service of readings and carols, not a Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cd449000",
+          "page": 1,
+          "said": "Miraculous Medal Novena, Mondays following the 8:45 am Mass; Recitation of the Rosary at 8:15 am before the daily Mass; Divine Mercy Chaplet every Thursday following the 8:45 am Mass"
+        }
+      ],
+      "rationale": "R24: the novena, Rosary and Divine Mercy Chaplet are devotions, not Mass, Confession or Adoration; recorded so the reviewer sees they were weighed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "3a8088dcc8278da90e679c5a9f70d64d",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T05:18:47.064662+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "cd44900058101de611d3b2af4b7752490f61b84b966fc98c6ccae20eb4e10419",
+        "fetched_at": "2026-11-24T00:17:24Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "6d849e876d500fbd3c0a00176be3732631b7c1ddcdc9ae061a566c8730c8983a",
+        "fetched_at": "2026-11-15T16:56:54Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002285,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 5:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass 5:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00 am & 11:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00 am & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 8:00 am & 11:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 8:00 am & 11:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday through Friday 7:00 am & 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:45 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:45 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 3:30 pm - 4:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 3:30 pm - 4:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:15",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "First Friday of Every Month Adoration following the 8:45 am Mass In the event of a 10:00 am Funeral Mass, Adoration will be the second Friday of the Month. Benediction takes place at 12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "First Friday of Every Month Adoration following the 8:45 am Mass In the event of a 10:00 am Funeral Mass, Adoration will be the second Friday of the Month. Benediction takes place at 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Thanksgiving Eve Vigil • 7:00 PM Vigil Mass November 25th"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-ephrem-dyker-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 6,
+            "quote": "Thanksgiving Day • 8:45 AM Thanksgiving Mass November 26th"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "99011a3a695c536058878b4ef9387f7fb6f5c59b66062fad4e84d5b2e162dbea",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o18"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-11-26 07:00 cancelled @st-ephrem-dyker-heights",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "6d849e87",
+              "page": 6,
+              "said": "Thanksgiving Mass Schedule ... Thanksgiving Day • 8:45 AM Thanksgiving Mass November 26th"
+            }
+          ],
+          "why": "R17: the box lists the holiday's Masses but never says the 7:00 AM Mass is cancelled, moved or replaced; a holiday listing that omits a weekly Mass is not a stated cancellation. No intentions for Nov 26 are in either issue read.",
+          "at": "2026-12-04T05:19:12Z"
+        }
+      }
+    ]
+  }
+}

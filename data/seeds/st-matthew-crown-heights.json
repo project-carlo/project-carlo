@@ -1,0 +1,2391 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-matthew-crown-heights",
+  "status": "approved",
+  "as_of": "2026-11-24T00:18:15Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T08:41:10Z",
+  "reviewer": "agent:seed-review@18ef6d51de7c",
+  "approved_at": "2026-12-06T21:59:22Z",
+  "summary": "Three churches: St. Matthew (daily and weekend Masses, Saturday Confession, Wed/Fri Exposition), St. Gregory the Great (Sunday 11:30 Sept-June, 10:00 July-Aug per website; first-Friday 10 AM Mass and Adoration in the rectory chapel) and Our Lady of Charity (Sunday 10 AM). Both issues (Nov 15, Nov 22) agree. Open: whether St. Matthew's Dec 4 Exposition until 9 PM is every first Friday, St. Gregory's website-only Sunday Confession, and the Thanksgiving 7:30 AM cancellation.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+      "fetched_at": "2026-11-24T00:18:15Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "f6bd0acf566bedc0e317ec8dee18e728294b75afa4780763b88b227abccc0482",
+      "fetched_at": "2026-11-15T16:57:27Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+      "bulletins": [
+        "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+        "f6bd0acf566bedc0e317ec8dee18e728294b75afa4780763b88b227abccc0482"
+      ],
+      "cached": false,
+      "cost_usd": 0.003286,
+      "at": "2026-12-05T08:44:08.179065+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday 7:30am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; the intentions list 7:30 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday 7:30am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; the intentions list 7:30 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday 7:30am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; the intentions list 7:30 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday 7:30am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; the intentions list 7:30 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday 7:30am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; the intentions list 7:30 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday 7:30am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; the intentions list 7:30 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday 7:30am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; the intentions list 7:30 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday 7:30am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; the intentions list 7:30 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday 7:30am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; the intentions list 7:30 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Matthew Mass Schedule: Monday-Friday 7:30am & 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday-Friday 7:30am & 9:00am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; the intentions list 7:30 and 9:00 each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "Saturday 8:00am & 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "Saturday 8:00am & 6:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:00am & 6:00pm”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; intentions list Sat 8:00am and 6:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "Saturday 8:00am & 6:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "Saturday 8:00am & 6:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 8:00am & 6:00pm”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues; intentions list Sat 8:00am and 6:00pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "Sunday: English-7:30am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "Sunday: English-7:30am & 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “English-7:30am & 11:30am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues, and the Sunday intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "Sunday: English-7:30am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "Sunday: English-7:30am & 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “English-7:30am & 11:30am”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues, and the Sunday intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "Sunday: Spanish 9:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "Sunday: Spanish 9:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Spanish 9:30am; Kreyol 1:30pm”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Kreyol"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "Sunday: Kreyol 1:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "Sunday: Kreyol 1:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Spanish 9:30am; Kreyol 1:30pm”"
+        }
+      ],
+      "rationale": "R1: St. Matthew's schedule box in both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 4,
+          "said": "RECONCILIATION/CONFESSIONS Saturday 5:30PM-6:00PM or anytime by appointment in the Rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 4,
+          "said": "RECONCILIATION/CONFESSIONS Saturday 5:30PM-6:00PM or anytime by appointment in the Rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "Saturday: Reconciliation-5:30 pm or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Saturday 5:30PM-6:00PM or anytime by appointment in the Rectory.”"
+        }
+      ],
+      "rationale": "R1: the sacraments page of both issues gives 5:30-6:00 PM; the p1 box agrees on 5:30.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition after the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon”"
+        }
+      ],
+      "rationale": "R1, R10: both issues' box; after a weekday 9:00 Mass is 9:30, until noon.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "third",
+          "fourth",
+          "fifth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition after the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon"
+        }
+      ],
+      "rationale": "R1, R10: both issues' box; after a weekday 9:00 Mass is 9:30, until noon. On first Fridays the longer first-Friday Exposition s20 (9:30 AM-9:00 PM) contains it, so this slot keeps the other Fridays (POLICY: no overlapping Adoration entries for the same availability).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Exposition after the 9:00 AM Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 7,
+          "said": "EXPOSITION We will have Exposition of the Blessed Sacrament on First Friday, December 4th after the 9 A.M. Mass until 9 P.M."
+        }
+      ],
+      "rationale": "POLICY, Weekly or dated rule 2 makes a named First Friday weekly unless marked one-time, so the lean is first Fridays (R10: 9:30 after the 9:00 weekday Mass). Doubt: printed once (the Nov 15 issue's week holds no first Friday, R11), and the parish Mass Times page lists St. Matthew's Adoration only as Wed and Fri until noon and puts first-Friday Adoration at St. Gregory, so Dec 4's 9 PM may be a one-off. On first Fridays it contains the weekly Fri 9:30-12:00.",
+      "question": "St. Matthew's Exposition 'on First Friday, December 4th after the 9 A.M. Mass until 9 P.M.': every first Friday, or Dec 4 only?",
+      "options": [
+        {
+          "label": "First Fridays 9:30 AM-9:00 PM",
+          "entry": {
+            "church_slug": "st-matthew-crown-heights",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Exposition after the 9:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Dec 4 only",
+          "entry": {
+            "church_slug": "st-matthew-crown-heights",
+            "event_type": "adoration",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "09:30",
+            "end_time": "21:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Exposition after the 9:00 AM Mass"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@18ef6d51de7c",
+        "at": "2026-12-06T21:59:22Z"
+      }
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the chapel (rectory basement)"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Gregory the Great Mass Schedule: First Friday 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Gregory the Great Mass Schedule: First Friday 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 6,
+          "said": "First Friday Mass December 4th @ 10AM with Eucharistic Adoration in the Chapel (Rectory Basement)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 6,
+          "said": "First Friday Mass December 4th @ 10AM with Eucharistic Adoration in the Chapel (Rectory Basement)"
+        },
+        {
+          "source": "website",
+          "url": "https://stmatthew-brooklyn.org/about/mass-times",
+          "said": "10:00 a.m., St. Gregory the Great, English on 1st Friday (in Chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday 10:00am”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: St. Gregory's box names a First Friday Mass in both issues; the chapel is in the rectory at the church (POLICY, Churches and chapels).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-crown-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chapel (rectory basement), after the 10:00 AM Mass"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmatthew-brooklyn.org/about/mass-times",
+          "said": "1st Friday of the month: After 10:00 a.m. Mass until noon Eucharistic Adoration at Saint Gregory the Great Chapel",
+          "schedule_check": {
+            "checked_at": "2026-12-05T08:43:32Z",
+            "current_because": "Checked 2026-12-05: the page links the Dec 6, 2026 bulletin from the homepage and every St. Matthew and Our Lady of Charity line matches the Nov 22 box",
+            "bulletin": "6c75523b",
+            "fits_because": "Fits 6c75523b p1/p6: St. Gregory box gives First Friday 10:00am and Sunday 11:30 (November, inside September-June); p6 First Friday Mass with Eucharistic Adoration in the Chapel (Rectory Basement)"
+          }
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 6,
+          "said": "First Friday Mass December 4th @ 10AM with Eucharistic Adoration in the Chapel (Rectory Basement)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 6,
+          "said": "First Friday Mass December 4th @ 10AM with Eucharistic Adoration in the Chapel (Rectory Basement)"
+        }
+      ],
+      "rationale": "R6, R10: the bulletin announces Adoration with the First Friday Mass but gives it no time; the parish Mass Times page gives after the 10:00 Mass until noon (10:30 AM by R10).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 6,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Gregory the Great Mass Schedule: Sunday 11:30 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Gregory the Great Mass Schedule: Sunday 11:30 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 6,
+          "said": "Recitation of the Holy Rosary every Sunday at 10AM before 11:30AM MASS during our regular schedule."
+        },
+        {
+          "source": "website",
+          "url": "https://stmatthew-brooklyn.org/about/mass-times",
+          "said": "11:30 a.m., St. Gregory the Great, English (September through June)",
+          "schedule_check": {
+            "checked_at": "2026-12-05T08:43:32Z",
+            "current_because": "Checked 2026-12-05: the page links the Dec 6, 2026 bulletin from the homepage and every St. Matthew and Our Lady of Charity line matches the Nov 22 box",
+            "bulletin": "6c75523b",
+            "fits_because": "Fits 6c75523b p1/p6: St. Gregory box gives First Friday 10:00am and Sunday 11:30 (November, inside September-June); p6 First Friday Mass with Eucharistic Adoration in the Chapel (Rectory Basement)"
+          }
+        }
+      ],
+      "rationale": "R1, R6: the box in both issues gives Sunday 11:30; the Mass Times page limits it to September-June, which the bulletin's 'during our regular schedule' supports.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 7,
+          "start_day": null,
+          "end_month": 8,
+          "end_day": null
+        },
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmatthew-brooklyn.org/about/mass-times",
+          "said": "10:00 a.m. St. Gregory the Great, English (July and August only)",
+          "schedule_check": {
+            "checked_at": "2026-12-05T08:43:32Z",
+            "current_because": "Checked 2026-12-05: the page links the Dec 6, 2026 bulletin from the homepage and every St. Matthew and Our Lady of Charity line matches the Nov 22 box",
+            "bulletin": "6c75523b",
+            "fits_because": "Fits 6c75523b p1/p6: St. Gregory box gives First Friday 10:00am and Sunday 11:30 (November, inside September-June); p6 First Friday Mass with Eucharistic Adoration in the Chapel (Rectory Basement)"
+          }
+        }
+      ],
+      "rationale": "R6: the parish Mass Times page gives St. Gregory's summer Sunday Mass; the November bulletins print the September-June 11:30 and call it 'our regular schedule' (p6), consistent with a separate summer time. A missing mention in a November issue is not a conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-charity-crown-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "Our Lady Of Charity Mass Schedule: Sunday: Rosary 9:00am 9:30am-Praise & Worship 10am-Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "Our Lady Of Charity Mass Schedule: Sunday: Rosary 9:00am 9:30am-Praise & Worship 10am-Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: Rosary 9:00am 9:30am-Praise & Worship 10am-Mass”"
+        }
+      ],
+      "rationale": "R1: Our Lady of Charity's box in both issues; p6 collections list its 10:00am Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-crown-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "11:25",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Before the 11:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stmatthew-brooklyn.org/about/mass-times",
+          "said": "Sunday Confession: 11:00-11:25 a.m., St. Gregory the Great"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Gregory the Great ... Reconciliation upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Gregory the Great ... Reconciliation upon request"
+        }
+      ],
+      "rationale": "R6: the parish's own Mass Times page matches every other line of the bulletin boxes and gives this time; leaning include as immaculate-conception-jamaica s27 (a missing bulletin line is not a conflict). Doubt: St. Gregory's own box describes Reconciliation only as 'upon request', which may mean there is no set time.",
+      "question": "Add the website's Sunday Confession 11:00-11:25 AM at St. Gregory the Great?",
+      "options": [
+        {
+          "label": "Sundays 11:00-11:25 AM",
+          "entry": {
+            "church_slug": "st-gregory-the-great-crown-heights",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "11:00",
+            "end_time": "11:25",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Before the 11:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@18ef6d51de7c",
+        "at": "2026-12-06T21:59:22Z"
+      }
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 1,
+          "said": "St. Gregory: Reconciliation upon request"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 1,
+          "said": "St. Gregory: Reconciliation upon request"
+        }
+      ],
+      "rationale": "R26: on request with no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gregory-the-great-crown-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 3,
+          "said": "Thursday, Nov. 26th 10AM Thanksgiving Mass for God's continued blessings for The Ministries of St. Gregory the Great Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 3,
+          "said": "Thursday, Nov. 26th 10AM Thanksgiving Mass for God's continued blessings for The Ministries of St. Gregory the Great Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Thursday, Nov. 26th 10AM Thanksgiving Mass for God’s continued blessings for The Ministries of St. Gregory the Great Church”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Thanksgiving Mass in St. Gregory's intentions, after as_of; St. Gregory has no weekday Mass, so it is not a weekly slot.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day: one Mass at 9:00 AM"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 7,
+          "said": "On Thanksgiving Day, Thursday, November 26th, we will have one Mass at 9 A.M."
+        },
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 7,
+          "said": "On Thanksgiving Day, Thursday, November 26th, we will have one Mass at 9 A.M. There will be NO Thanksgiving Eve Mass."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 3,
+          "said": "Thursday November 26 Thanksgiving Day 7:30am – a. Thanksgiving to God for his many blessings by Floe & family"
+        },
+        {
+          "source": "c1",
+          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+          "page": 7,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p7 “On Thanksgiving Day, Thursday, November 26th, we will have one Mass at 9 A.M.”"
+        }
+      ],
+      "rationale": "R17 records a cancellation only when stated; 'one Mass at 9 A.M.', printed in both issues, states that the usual 7:30 does not take place. Doubt: the intentions put Thursday's intentions at 7:30am and list no 9:00, though they read as the weekday template (R39).",
+      "question": "Thanksgiving Thu Nov 26: 'we will have one Mass at 9 A.M.' Record the 7:30 AM Mass as cancelled that day?",
+      "options": [
+        {
+          "label": "Cancel Nov 26 7:30 AM",
+          "entry": {
+            "church_slug": "st-matthew-crown-heights",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-26",
+            "start_time": "07:30",
+            "end_time": null,
+            "cancelled": true,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Thanksgiving Day: one Mass at 9:00 AM"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out (no cancellation)",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@18ef6d51de7c",
+        "at": "2026-12-06T21:59:22Z"
+      }
+    },
+    {
+      "id": "s30",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-matthew-crown-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-28",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Sight & Sound trip participants"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "f6bd0acf",
+          "page": 7,
+          "said": "Fr. Ted will do a Mass for all participants at 6 A.M., before boarding the bus."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6c75523b",
+          "page": 7,
+          "said": "Fr. Ted will have a Mass for all participants at 6 A.M. in Church."
+        }
+      ],
+      "rationale": "R24, POLICY What to extract: a Mass limited to the trip's participants.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "9f64087b21a56123a04d3d026569b45a",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-05T08:44:08.179065+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
+        "fetched_at": "2026-11-24T00:18:15Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "f6bd0acf566bedc0e317ec8dee18e728294b75afa4780763b88b227abccc0482",
+        "fetched_at": "2026-11-15T16:57:27Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003286,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-gregory-the-great-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-gregory-the-great-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday 11:30 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday 11:30 A.M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday-Friday 7:30am & 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:00am & 6:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:00am & 6:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 8:00am & 6:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 8:00am & 6:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "English-7:30am & 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "English-7:30am & 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Spanish 9:30am; Kreyol 1:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Spanish 9:30am; Kreyol 1:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "English-7:30am & 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "English-7:30am & 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Kreyol",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Spanish 9:30am; Kreyol 1:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Spanish 9:30am; Kreyol 1:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-of-charity-crown-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: Rosary 9:00am 9:30am-Praise & Worship 10am-Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: Rosary 9:00am 9:30am-Praise & Worship 10am-Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Saturday 5:30PM-6:00PM or anytime by appointment in the Rectory."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "Saturday 5:30PM-6:00PM or anytime by appointment in the Rectory."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:00 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-gregory-the-great-crown-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday, Nov. 26th 10AM Thanksgiving Mass for God’s continued blessings for The Ministries of St. Gregory the Great Church"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Thursday, Nov. 26th 10AM Thanksgiving Mass for God’s continued blessings for The Ministries of St. Gregory the Great Church"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-matthew-crown-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "On Thanksgiving Day, Thursday, November 26th, we will have one Mass at 9 A.M."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "On Thanksgiving Day, Thursday, November 26th, we will have one Mass at 9 A.M."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "c8824d04d2b15e9bcf9977f53ca94373a7657e52d8d96f13e6e73f62f512d66e",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o2"
+        ],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "mass Sun 11:30 @st-gregory-the-great-crown-heights",
+        "seed_said": "mass Sun 11:30 @st-gregory-the-great-crown-heights season=9-6",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Fri 10:30-12:00 @st-gregory-the-great-crown-heights first",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s24"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Sun 10:00 @st-gregory-the-great-crown-heights season=7-8",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o22"
+        ],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "adoration Fri 09:30-12:00 @st-matthew-crown-heights",
+        "seed_said": "adoration Fri 09:30-12:00 @st-matthew-crown-heights second,third,fourth,fifth",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "6c75523b",
+              "page": 7,
+              "said": "We will have Exposition of the Blessed Sacrament on First Friday, December 4th after the 9 A.M. Mass until 9 P.M."
+            }
+          ],
+          "why": "POLICY (no overlapping Adoration for the same availability): the p1 box's Friday 9:30-noon still holds every week, but on first Fridays the reviewer-settled first-Friday Exposition s20 (9:30 AM-9:00 PM, p7) contains it, so s19 lists the other Fridays; together they cover every Friday luna read.",
+          "at": "2026-12-06T21:55:16Z"
+        }
+      }
+    ]
+  }
+}

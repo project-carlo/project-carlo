@@ -1,0 +1,1119 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-john-the-evangelist-st-rocco-south-slope",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:50Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:48:56Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:40:11Z",
+  "summary": "One church (St. John the Evangelist, 250 21st St); St. Rocco is a former church not on the list and no bulletin gives it times. The schedule box is identical in all three issues and matches the website: Sun 8:45 English and 10:00 Spanish, Mon-Thu 8:30, Fri 7:30 PM Spanish, first-Sunday Confession 8:00-8:30. Christmas Eve 7 PM and Christmas Day 10 AM are dated. Open: the Immaculate Conception Spanish Mass, printed as 'Monday, December 8th'.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+      "fetched_at": "2026-11-29T17:57:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "6981baf64a4239707db02fd574c9f330e77dce7c2727322ebc1174431979e95e",
+      "fetched_at": "2026-11-24T00:17:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d45487ba6a48ee61bfecc30775edd9fae717ca9850ee323c82620827d9511e53",
+      "fetched_at": "2026-11-15T16:57:03Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+      "bulletins": [
+        "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+        "6981baf64a4239707db02fd574c9f330e77dce7c2727322ebc1174431979e95e",
+        "d45487ba6a48ee61bfecc30775edd9fae717ca9850ee323c82620827d9511e53"
+      ],
+      "cached": false,
+      "cost_usd": 0.002603,
+      "at": "2026-12-04T03:51:10.237324+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday English 8:45 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6981baf6",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday English 8:45 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d45487ba",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday English 8:45 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday English 8:45 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the website's Mass Times page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday ... Spanish 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6981baf6",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday ... Spanish 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d45487ba",
+          "page": 1,
+          "said": "MASS SCHEDULE Sunday ... Spanish 10:00 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Spanish 10:00 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the website's Mass Times page agrees.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6981baf6",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d45487ba",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 2,
+          "said": "MONDAY November 30th ... 8:30am; THURSDAY December 3rd ... 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday English 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6981baf6",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d45487ba",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 2,
+          "said": "MONDAY November 30th ... 8:30am; THURSDAY December 3rd ... 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday English 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6981baf6",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d45487ba",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 2,
+          "said": "MONDAY November 30th ... 8:30am; THURSDAY December 3rd ... 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday English 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6981baf6",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d45487ba",
+          "page": 1,
+          "said": "Monday - Thursday English 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 2,
+          "said": "MONDAY November 30th ... 8:30am; THURSDAY December 3rd ... 8:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Thursday English 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 1,
+          "said": "Friday Spanish 7:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "6981baf6",
+          "page": 1,
+          "said": "Friday Spanish 7:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d45487ba",
+          "page": 1,
+          "said": "Friday Spanish 7:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 2,
+          "said": "FRIDAY December 4th, 2026 ... 7:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday Spanish 7:30 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in the newest week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": "08:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 1,
+          "said": "CONFESSIONS/CONFESIONES First Sunday of the Month from 8:00-8:30 a.m. or by Appointment with a Priest"
+        },
+        {
+          "source": "agent",
+          "bulletin": "6981baf6",
+          "page": 1,
+          "said": "CONFESSIONS/CONFESIONES First Sunday of the Month from 8:00-8:30 a.m. or by Appointment with a Priest"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d45487ba",
+          "page": 1,
+          "said": "CONFESSIONS/CONFESIONES First Sunday of the Month from 8:00-8:30 a.m. or by Appointment with a Priest"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Sunday of the Month from 8:00-8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: a named first-Sunday slot in all three issues' box; the newest issue's week holds Dec 6, a first Sunday. The website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 1,
+          "said": "or by Appointment with a Priest"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://stjohnstrocco-brooklyn.org/mass-times",
+          "said": "Adoration Hours Call the rectory at 718-768-3751 for information."
+        }
+      ],
+      "rationale": "R26: the website gives no Adoration time, and no bulletin read prints one.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Eve, bilingual"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 3,
+          "said": "Christmas Mass Schedule Thursday, December 24th Christmas Eve: 7:00 PM (Bilingual Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Thursday, December 24th Christmas Eve: 7:00 PM (Bilingual Mass)”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass on or after as_of, printed in English and Spanish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day, bilingual"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 3,
+          "said": "Friday, December 25th Christmas Day: 10:00 AM (Bilingual Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Friday, December 25th Christmas Day: 10:00 AM (Bilingual Mass)”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass on or after as_of. The weekly Friday 7:30 PM is left alone (R17): the notice cancels nothing.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-john-the-evangelist-south-slope",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil, Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "84bb627b",
+          "page": 3,
+          "said": "celebrate the Solemnity of the Immaculate Conception on Monday, December 8th ... Our Schedule of masses for the Holy Day is as follows: Monday-7:30pm in Spanish Tuesday-8:30am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Our Schedule of masses for the Holy Day is as follows: Monday-7:30pm in Spanish”"
+        }
+      ],
+      "rationale": "R31/R30: the weekday is wrong for 2026 (Dec 8 is Tuesday; the 'Monday' wording matches 2025). Read as Monday evening vigil plus Tuesday morning, the two lines fit 2026: Mon Dec 7 7:30 PM Spanish, and Tue Dec 8 8:30 AM, which the weekly Tuesday 8:30 AM Mass already covers (POLICY rule 6). Printed only in the newest issue; the older two have no notice and the website none.",
+      "question": "Immaculate Conception notice says 'Monday, December 8th' (Dec 8, 2026 is a Tuesday) with 'Monday-7:30pm in Spanish, Tuesday-8:30am English'. Add a 7:30 PM Spanish Mass, and on which date?",
+      "options": [
+        {
+          "label": "Mon Dec 7 7:30 PM (vigil)",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-south-slope",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil, Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Tue Dec 8 7:30 PM",
+          "entry": {
+            "church_slug": "st-john-the-evangelist-south-slope",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:40:11Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "a3a549b4e02d14957c4e897b0d1ba20b",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:51:10.237324+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "84bb627b3947e4f50a131d5c6b29a5adc399e816d51de108d806063109f781c8",
+        "fetched_at": "2026-11-29T17:57:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "6981baf64a4239707db02fd574c9f330e77dce7c2727322ebc1174431979e95e",
+        "fetched_at": "2026-11-24T00:17:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "d45487ba6a48ee61bfecc30775edd9fae717ca9850ee323c82620827d9511e53",
+        "fetched_at": "2026-11-15T16:57:03Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002603,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday English 8:45 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday English 8:45 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday English 8:45 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Spanish 10:00 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Spanish 10:00 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Spanish 10:00 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Thursday English 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday Spanish 7:30 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday Spanish 7:30 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday Spanish 7:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": "08:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Sunday of the Month from 8:00-8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Sunday of the Month from 8:00-8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Sunday of the Month from 8:00-8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Our Schedule of masses for the Holy Day is as follows: Monday-7:30pm in Spanish"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual Christmas Eve Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Thursday, December 24th Christmas Eve: 7:00 PM (Bilingual Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-john-the-evangelist-south-slope",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual Christmas Day Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Friday, December 25th Christmas Day: 10:00 AM (Bilingual Mass)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "81371001732e520ac7a0c279515ede65d31d44cb92e7386f8d3ad184f81f2090",
+    "differences": []
+  }
+}

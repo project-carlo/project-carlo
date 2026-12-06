@@ -1,0 +1,2586 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mark-st-margaret-mary-sheepshead-bay",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:42Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T08:23:02Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:36Z",
+  "summary": "Two churches: St. Mark (Sat 5 PM, Sun 9 and 12, Mon-Sat 8:30 AM, Sat 3:30-4:30 Confession, first-Friday Exposition noon-3) and St. Margaret Mary (Sun 10:30, Wed 9:30, first-Friday Holy Hour after a 9:30 Mass). The three issues' boxes are identical. Open: whether the Friday 9:30 at St. Margaret Mary is a first-Friday Mass, the church of the weekday noon Holy Hour, and the Dec 7-8 holy-day Masses from the standing box.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+      "fetched_at": "2026-11-29T17:14:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "19bf979796bc957379f26dfaf430348574881989925001349733bca3657fd4f0",
+      "fetched_at": "2026-11-24T00:14:31Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d4524fdb64c10ea2cd4a643696f0c036062f8fc7369d839c99efe423def30c51",
+      "fetched_at": "2026-11-15T16:30:32Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+      "bulletins": [
+        "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+        "19bf979796bc957379f26dfaf430348574881989925001349733bca3657fd4f0",
+        "d4524fdb64c10ea2cd4a643696f0c036062f8fc7369d839c99efe423def30c51"
+      ],
+      "cached": false,
+      "cost_usd": 0.00427,
+      "at": "2026-12-04T08:28:10.349792+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church Mass Schedule Saturday: 5:00 p.m. Vigil Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church Mass Schedule Saturday: 5:00 p.m. Vigil Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church Mass Schedule Saturday: 5:00 p.m. Vigil Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Saturday, November 28 5:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 5:00 p.m. Vigil Mass”"
+        }
+      ],
+      "rationale": "R1: printed in St. Mark's column of the schedule box in all three issues, and in every week's St. Mark intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church Mass Schedule Sunday: 9:00 a.m. 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church Mass Schedule Sunday: 9:00 a.m. 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church Mass Schedule Sunday: 9:00 a.m. 12:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 a.m. 12:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Mark's column of the schedule box in all three issues, and in every week's St. Mark intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church Mass Schedule Sunday: 9:00 a.m. 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church Mass Schedule Sunday: 9:00 a.m. 12:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church Mass Schedule Sunday: 9:00 a.m. 12:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 9:00 a.m. 12:00 p.m.”"
+        }
+      ],
+      "rationale": "R1: printed in St. Mark's column of the schedule box in all three issues, and in every week's St. Mark intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: St. Mark's column of the schedule box in all three issues; each weekday is in the St. Mark intentions of all three weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: St. Mark's column of the schedule box in all three issues; each weekday is in the St. Mark intentions of all three weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: St. Mark's column of the schedule box in all three issues; each weekday is in the St. Mark intentions of all three weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: St. Mark's column of the schedule box in all three issues; each weekday is in the St. Mark intentions of all three weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church ... Weekdays 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Monday-Friday 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: St. Mark's column of the schedule box in all three issues; each weekday is in the St. Mark intentions of all three weeks.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "St. Mark Church Mass Intentions Saturday, December 5 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 2,
+          "said": "Saturday, November 28 8:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 2,
+          "said": "Saturday, November 21 8:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, December 5 8:30 a.m.”"
+        }
+      ],
+      "rationale": "R35: the box's 'Weekdays 8:30 a.m.' and the St. Mark intentions of three different weeks each list Saturday 8:30 AM, never marked special.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-manhattan-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Margaret Mary Church Mass Schedule Sunday: 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Margaret Mary Church Mass Schedule Sunday: 10:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Margaret Mary Church Mass Schedule Sunday: 10:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 10:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: St. Margaret Mary's column of the schedule box in all three issues, and its intentions every week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-manhattan-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Margaret Mary Church Mass Schedule Wednesday: 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Margaret Mary Church Mass Schedule Wednesday: 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Margaret Mary Church Mass Schedule Wednesday: 9:30 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "St. Margaret Mary Church Wednesday, December 2 9:30 a.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesday: 9:30 a.m.”"
+        }
+      ],
+      "rationale": "R1: St. Margaret Mary's column of the schedule box in all three issues, and its intentions every week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "Confessions: Saturday 3:30 p.m. - 4:30 p.m. or strongly suggested by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "Confessions: Saturday 3:30 p.m. - 4:30 p.m. or strongly suggested by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "Confessions: Saturday 3:30 p.m. - 4:30 p.m. or strongly suggested by appointment."
+        },
+        {
+          "source": "website",
+          "url": "https://stmarkbrooklyn.org/worship/mass-schedule/",
+          "said": "St. Mark Church ... Confessions: Saturday 3:30 – 4:30PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday 3:30 p.m. - 4:30 p.m. or strongly suggested by appointment.”"
+        }
+      ],
+      "rationale": "R1: printed in the parish column of all three issues; the parish's Mass Schedule page lists the same hours under St. Mark Church (R6 for the church), just before its 5 PM Vigil.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "15:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "FIRST FRIDAY, December 4 ... EXPOSITION: Noon to 3:00 p.m. at St. Mark"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament every First Friday from 12:00 p.m. to 3:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament every First Friday from 12:00 p.m. to 3:00 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "Adoration of the Blessed Sacrament every First Friday from 12:00 p.m. to 3:00 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Adoration of the Blessed Sacrament every First Friday from 12:00 p.m. to 3:00 p.m.”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: named first-Friday Adoration in all three issues' Devotions; the newest issue's p2 box names St. Mark.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-manhattan-beach",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour after the 9:30 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "FIRST FRIDAY, December 4 ... HOLY HOUR: after 9:30 a.m. Mass at St. Margaret Mary"
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “HOLY HOUR: after 9:30 a.m. Mass at St. Margaret Mary”"
+        }
+      ],
+      "rationale": "R1, R10, POLICY Weekly or dated rule 2: a Holy Hour named for First Friday, at St. Margaret Mary, after the 9:30 AM weekday Mass, so 10:00 AM. No end is printed. Only the newest issue's week holds a first Friday (R11).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-margaret-mary-manhattan-beach",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "St. Margaret Mary Church Friday, December 4 9:30 a.m. Martin Mulhern"
+        },
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 2,
+          "said": "FIRST FRIDAY, December 4 ... HOLY HOUR: after 9:30 a.m. Mass at St. Margaret Mary"
+        }
+      ],
+      "rationale": "R30: the box gives St. Margaret Mary only Sunday and Wednesday Masses; the 9:30 Friday Mass appears only in the Dec 4 intentions, but the First Friday box ties its Holy Hour to it. Neither older issue's week holds a first Friday (R11), and their intentions have no Friday Mass there. Leaning first Fridays, since the Holy Hour it anchors is a first-Friday devotion.",
+      "question": "Is the Friday 9:30 AM Mass at St. Margaret Mary (Dec 4, first Friday) a first-Friday Mass, or Dec 4 only?",
+      "options": [
+        {
+          "label": "First Fridays 9:30 AM",
+          "entry": {
+            "church_slug": "st-margaret-mary-manhattan-beach",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "Dec 4 only",
+          "entry": {
+            "church_slug": "st-margaret-mary-manhattan-beach",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-04",
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:36Z"
+      }
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday”"
+        }
+      ],
+      "rationale": "R32: the Devotions column is parish-wide and names no church; the website's Devotions page omits it. Leaning St. Mark: the main church with the weekday Masses, and the newest issue (p2) puts the noon first-Friday Exposition there.",
+      "question": "Where is the Monday-Friday 12:00-1:00 PM Holy Hour?",
+      "options": [
+        {
+          "label": "St. Mark",
+          "entry": {
+            "church_slug": "st-mark-sheepshead-bay",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour"
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Margaret Mary",
+          "entry": {
+            "church_slug": "st-margaret-mary-manhattan-beach",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:36Z"
+      },
+      "group": "holyhour"
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday”"
+        }
+      ],
+      "rationale": "R32: the Devotions column is parish-wide and names no church; the website's Devotions page omits it. Leaning St. Mark: the main church with the weekday Masses, and the newest issue (p2) puts the noon first-Friday Exposition there.",
+      "question": "Where is the Monday-Friday 12:00-1:00 PM Holy Hour?",
+      "options": [
+        {
+          "label": "St. Mark",
+          "entry": {
+            "church_slug": "st-mark-sheepshead-bay",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour"
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Margaret Mary",
+          "entry": {
+            "church_slug": "st-margaret-mary-manhattan-beach",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:36Z"
+      },
+      "group": "holyhour"
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday”"
+        }
+      ],
+      "rationale": "R32: the Devotions column is parish-wide and names no church; the website's Devotions page omits it. Leaning St. Mark: the main church with the weekday Masses, and the newest issue (p2) puts the noon first-Friday Exposition there.",
+      "question": "Where is the Monday-Friday 12:00-1:00 PM Holy Hour?",
+      "options": [
+        {
+          "label": "St. Mark",
+          "entry": {
+            "church_slug": "st-mark-sheepshead-bay",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour"
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Margaret Mary",
+          "entry": {
+            "church_slug": "st-margaret-mary-manhattan-beach",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:36Z"
+      },
+      "group": "holyhour"
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday”"
+        }
+      ],
+      "rationale": "R32: the Devotions column is parish-wide and names no church; the website's Devotions page omits it. Leaning St. Mark: the main church with the weekday Masses, and the newest issue (p2) puts the noon first-Friday Exposition there.",
+      "question": "Where is the Monday-Friday 12:00-1:00 PM Holy Hour?",
+      "options": [
+        {
+          "label": "St. Mark",
+          "entry": {
+            "church_slug": "st-mark-sheepshead-bay",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour"
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Margaret Mary",
+          "entry": {
+            "church_slug": "st-margaret-mary-manhattan-beach",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:36Z"
+      },
+      "group": "holyhour"
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "13:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "third",
+          "fourth",
+          "fifth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "Devotions: Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday”"
+        }
+      ],
+      "rationale": "R32: the Devotions column is parish-wide and names no church; the website's Devotions page omits it. Leaning St. Mark: the main church with the weekday Masses, and the newest issue (p2) puts the noon first-Friday Exposition there. If St. Mark, the Friday Holy Hour skips first Fridays, when it lies inside the 12-3 PM first-Friday Exposition at St. Mark (POLICY, R37).",
+      "question": "Where is the Monday-Friday 12:00-1:00 PM Holy Hour?",
+      "options": [
+        {
+          "label": "St. Mark",
+          "entry": {
+            "church_slug": "st-mark-sheepshead-bay",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [
+              "second",
+              "third",
+              "fourth",
+              "fifth"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour"
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Margaret Mary",
+          "entry": {
+            "church_slug": "st-margaret-mary-manhattan-beach",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:00",
+            "end_time": "13:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Holy Hour"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:36Z"
+      },
+      "group": "holyhour"
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception vigil"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church ... Holy Days 7:30 p.m. Vigil Mass 8:00 a.m., 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church ... Holy Days 7:30 p.m. Vigil Mass 8:00 a.m., 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church ... Holy Days 7:30 p.m. Vigil Mass 8:00 a.m., 10:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://stmarkbrooklyn.org/worship/mass-schedule/",
+          "said": "Holy Days: 7:30PM Vigil Mass 8:00AM & 10:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 2,
+          "said": "Wednesday, November 25 7:30 p.m. Thanksgiving Vigil Mass"
+        }
+      ],
+      "rationale": "R30: the box gives standing holy-day times at St. Mark, but no issue prints a Dec 8 schedule. Leaning include per precedent our-lady-of-mount-carmel-astoria s23 (standing holy-day box times added for Dec 8); the Thanksgiving vigil at 7:30 PM shows the evening vigil pattern is used.",
+      "question": "Add the standing holy-day Masses (Vigil 7:30 PM; 8:00 and 10:00 AM) at St. Mark for the Immaculate Conception, Mon Dec 7 and Tue Dec 8?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-mark-sheepshead-bay",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-07",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception vigil"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:36Z"
+      },
+      "group": "holyday"
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church ... Holy Days 7:30 p.m. Vigil Mass 8:00 a.m., 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church ... Holy Days 7:30 p.m. Vigil Mass 8:00 a.m., 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church ... Holy Days 7:30 p.m. Vigil Mass 8:00 a.m., 10:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://stmarkbrooklyn.org/worship/mass-schedule/",
+          "said": "Holy Days: 7:30PM Vigil Mass 8:00AM & 10:00AM"
+        }
+      ],
+      "rationale": "R30: the box gives standing holy-day times at St. Mark, but no issue prints a Dec 8 schedule. Leaning include per precedent our-lady-of-mount-carmel-astoria s23. The weekly Tue 8:30 is left alone (R17: no cancellation printed).",
+      "question": "Add the standing holy-day Masses (Vigil 7:30 PM; 8:00 and 10:00 AM) at St. Mark for the Immaculate Conception, Mon Dec 7 and Tue Dec 8?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-mark-sheepshead-bay",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "08:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:36Z"
+      },
+      "group": "holyday"
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mark-sheepshead-bay",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "St. Mark Church ... Holy Days 7:30 p.m. Vigil Mass 8:00 a.m., 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "St. Mark Church ... Holy Days 7:30 p.m. Vigil Mass 8:00 a.m., 10:00 a.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "St. Mark Church ... Holy Days 7:30 p.m. Vigil Mass 8:00 a.m., 10:00 a.m."
+        },
+        {
+          "source": "website",
+          "url": "https://stmarkbrooklyn.org/worship/mass-schedule/",
+          "said": "Holy Days: 7:30PM Vigil Mass 8:00AM & 10:00AM"
+        }
+      ],
+      "rationale": "R30: the box gives standing holy-day times at St. Mark, but no issue prints a Dec 8 schedule. Leaning include per precedent our-lady-of-mount-carmel-astoria s23. The weekly Tue 8:30 is left alone (R17: no cancellation printed).",
+      "question": "Add the standing holy-day Masses (Vigil 7:30 PM; 8:00 and 10:00 AM) at St. Mark for the Immaculate Conception, Mon Dec 7 and Tue Dec 8?",
+      "options": [
+        {
+          "label": "Include",
+          "entry": {
+            "church_slug": "st-mark-sheepshead-bay",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "10:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:36Z"
+      },
+      "group": "holyday"
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "Miraculous Medal Novena every Wednesday after 9:30 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "Miraculous Medal Novena every Wednesday after 9:30 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "Miraculous Medal Novena every Wednesday after 9:30 a.m. Mass"
+        }
+      ],
+      "rationale": "R24: a novena, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 7,
+          "said": "Deanery 811 Advent Retreat ... Join us at St. Mark Monday, November 30 7:00 p.m. in the church"
+        }
+      ],
+      "rationale": "R24: a retreat evening; no Mass, Confession or Adoration is printed for it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "47c9af51",
+          "page": 1,
+          "said": "Confessions ... or strongly suggested by appointment. Call the rectory office."
+        },
+        {
+          "source": "agent",
+          "bulletin": "19bf9797",
+          "page": 1,
+          "said": "Confessions ... or strongly suggested by appointment. Call the rectory office."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d4524fdb",
+          "page": 1,
+          "said": "Confessions ... or strongly suggested by appointment. Call the rectory office."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "2dd4b76223e9a0f29bc61c6c9f6de3b7",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T08:28:10.349792+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "47c9af51272c4321a5742ab2eab4d4cec1b82d8927543920208f31bb427c0c76",
+        "fetched_at": "2026-11-29T17:14:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "19bf979796bc957379f26dfaf430348574881989925001349733bca3657fd4f0",
+        "fetched_at": "2026-11-24T00:14:31Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "d4524fdb64c10ea2cd4a643696f0c036062f8fc7369d839c99efe423def30c51",
+        "fetched_at": "2026-11-15T16:30:32Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.00427,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, December 5 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday, November 28 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday, November 21 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 5:00 p.m. Vigil Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 5:00 p.m. Vigil Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday: 5:00 p.m. Vigil Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. 12:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. 12:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. 12:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. 12:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. 12:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 9:00 a.m. 12:00 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays 8:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-margaret-mary-manhattan-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 10:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 10:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 10:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-margaret-mary-manhattan-beach",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesday: 9:30 a.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesday: 9:30 a.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesday: 9:30 a.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday 3:30 p.m. - 4:30 p.m. or strongly suggested by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday 3:30 p.m. - 4:30 p.m. or strongly suggested by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday 3:30 p.m. - 4:30 p.m. or strongly suggested by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "13:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "third",
+            "fourth",
+            "fifth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Hour 12:00 p.m. - 1:00 p.m. Monday - Friday"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mark-sheepshead-bay",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "15:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Holy Hour",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament every First Friday from 12:00 p.m. to 3:00 p.m."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament every First Friday from 12:00 p.m. to 3:00 p.m."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Adoration of the Blessed Sacrament every First Friday from 12:00 p.m. to 3:00 p.m."
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "EXPOSITION: Noon to 3:00 p.m. at St. Mark"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-margaret-mary-manhattan-beach",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 9:30 AM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "HOLY HOUR: after 9:30 a.m. Mass at St. Margaret Mary"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-margaret-mary-manhattan-beach",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, December 4: 9:30 a.m. Martin Mulhern"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "HOLY HOUR: after 9:30 a.m. Mass at St. Margaret Mary"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "33680302fb88047819f146e793efe256bb15d025ad064cc36878d06269a8f1a9",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o20"
+        ],
+        "slots": [
+          "s15"
+        ],
+        "opinion_said": "mass 2026-12-04 09:30 @st-margaret-mary-manhattan-beach",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o17"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Fri 12:00-13:00 @st-mark-sheepshead-bay second,third,fourth,fifth",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1741 @@
+{
+  "schema_version": 1,
+  "parish_slug": "holy-name-of-jesus-windsor-terrace",
+  "status": "approved",
+  "as_of": "2026-11-29T17:13:31Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:40:48Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:40:05Z",
+  "summary": "One church. Mass, Confession and the parish's event list agree across all three bulletins (Nov 15-29); weekly Masses, Saturday confession, and Advent dated entries (Dec 8 7 PM holy-day Mass, Dec 12 2 PM Guadalupe Mass, Dec 13 Holy Hour, Dec 14 Reconciliation Monday). No open questions; Mon-Sat 'Private Prayer' hours left out as not Adoration.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+      "fetched_at": "2026-11-29T17:13:31Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "597fa839d4e3bc7c731786f3973d869c0bac3aa0fc6f7a826f0cc29e2b3bb2f6",
+      "fetched_at": "2026-11-24T00:12:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4d639ad1656c8a98d90ee7ae40ad6b3361d6bc37a1030e255931332d1f481d00",
+      "fetched_at": "2026-11-15T16:27:13Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+      "bulletins": [
+        "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+        "597fa839d4e3bc7c731786f3973d869c0bac3aa0fc6f7a826f0cc29e2b3bb2f6",
+        "4d639ad1656c8a98d90ee7ae40ad6b3361d6bc37a1030e255931332d1f481d00"
+      ],
+      "cached": false,
+      "cost_usd": 0.003103,
+      "at": "2026-12-04T03:42:56.366559+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 9 a.m.*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list a 9 a.m. Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 9 a.m.*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list a 9 a.m. Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 9 a.m.*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list a 9 a.m. Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 9 a.m.*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list a 9 a.m. Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Mass Schedule Monday - Friday: 9 a.m.*"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 9 a.m.*”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read; the intentions list a 9 a.m. Mass each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Saturday: 9 a.m., 5:30 p.m. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Saturday: 9 a.m., 5:30 p.m. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Saturday: 9 a.m., 5:30 p.m. (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday:        9 a.m., 5:30 p.m. (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Saturday: 9 a.m., 5:30 p.m. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Saturday: 9 a.m., 5:30 p.m. (Vigil)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Saturday: 9 a.m., 5:30 p.m. (Vigil)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday:        9 a.m., 5:30 p.m. (Vigil)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 9 a.m.* (Spanish) 11 a.m.* (Family Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 9 a.m.* (Spanish) 11 a.m.* (Family Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 9 a.m.* (Spanish) 11 a.m.* (Family Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 9 a.m.* (Spanish) 11 a.m.* (Family Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 9 a.m.* (Spanish) 11 a.m.* (Family Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 9 a.m.* (Spanish) 11 a.m.* (Family Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Family Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 9 a.m.* (Spanish) 11 a.m.* (Family Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 9 a.m.* (Spanish) 11 a.m.* (Family Mass)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Sunday: 7:30 am, 9 a.m.* (Spanish) 11 a.m.* (Family Mass)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "17:20",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Confessions Saturdays: 5 - 5:20 p.m., or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Confessions Saturdays: 5 - 5:20 p.m., or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Confessions Saturdays: 5 - 5:20 p.m., or by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays: 5 - 5:20 p.m., or by appointment.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Confessions ... or by appointment."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Private Prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        }
+      ],
+      "rationale": "R38, POLICY Churches and chapels: the church open for private prayer is not an Adoration schedule; no exposition or Blessed Sacrament is named.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Private Prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        }
+      ],
+      "rationale": "R38, POLICY Churches and chapels: the church open for private prayer is not an Adoration schedule; no exposition or Blessed Sacrament is named.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Private Prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        }
+      ],
+      "rationale": "R38, POLICY Churches and chapels: the church open for private prayer is not an Adoration schedule; no exposition or Blessed Sacrament is named.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Private Prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        }
+      ],
+      "rationale": "R38, POLICY Churches and chapels: the church open for private prayer is not an Adoration schedule; no exposition or Blessed Sacrament is named.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Private Prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        }
+      ],
+      "rationale": "R38, POLICY Churches and chapels: the church open for private prayer is not an Adoration schedule; no exposition or Blessed Sacrament is named.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Private Prayer"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "597fa839",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 1,
+          "said": "Private Prayer Monday - Saturday, 10 a.m. to Noon"
+        }
+      ],
+      "rationale": "R38, POLICY Churches and chapels: the church open for private prayer is not an Adoration schedule; no exposition or Blessed Sacrament is named.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception (Holy Day)"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 3,
+          "said": "Tuesday, Dec. 8; 9 a.m. & 7 p.m. Mass: Solemnity of the Immaculate Conception (Holy Day of Obligation)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Tuesday, Dec. 8; 9 a.m. & 7 p.m.\nMass: Solemnity of the Immaculate Conception\n(Holy Day of Obligation)”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY Weekly or dated rule 7: a holy-day Mass outside the weekly schedule; the 9 a.m. is the weekly Tuesday Mass, not duplicated (rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "14:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, Our Lady of Guadalupe, with Mariachi"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 3,
+          "said": "Saturday, Dec. 12 ... 2 p.m. Misa para la Virgen de Guadalupe con Mariachi (Mass in Spanish in Honor of Our Lady of Guadalupe)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “2 p.m.\nMisa para la Virgen de Guadalupe con Mariachi\n(Mass in Spanish in Honor of Our Lady of Guadalupe)”"
+        }
+      ],
+      "rationale": "R1, R16: a feast-day Mass outside the weekly schedule; 'All events will be in HNJ Church unless otherwise noted.'",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "05:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Las Mananitas (serenade)"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 3,
+          "said": "5 a.m. Las Mañanitas a Nuestra Virgen de Guadalupe (Serenade of Our Lady of Guadalupe with Mariachi)"
+        }
+      ],
+      "rationale": "R24: a serenade and devotion, not called a Mass; the 1 p.m. procession likewise.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-13",
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Holy Hour with Music"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 3,
+          "said": "Sunday, Dec. 13; Third Sunday of Advent 12:30 p.m. Advent Holy Hour with Music"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4d639ad1",
+          "page": 2,
+          "said": "HOLY HOUR FOR VOCATIONS 12:30 p.m., Sunday, November 15 Please join us in Holy Name Church for prayer before the Blessed Sacrament ... will begin after our 11 a.m. Family Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Sunday, Dec. 13; Third Sunday of Advent\n12:30 p.m.\nAdvent Holy Hour with Music”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY What to extract: a Holy Hour is Adoration; in the church (p3 'All events will be in HNJ Church unless otherwise noted'). No end time printed, so none recorded. The Nov 15 Holy Hour at the same hour was dated and is past (R16); nothing calls either monthly.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "14:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 3,
+          "said": "Monday, Dec. 14; 2 - 4 p.m. and 6 - 9 p.m. Reconciliation Monday (Confessions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday, Dec. 14; 2 - 4 p.m. and 6 - 9 p.m.\nReconciliation Monday (Confessions)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent confessions in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "holy-name-of-jesus-windsor-terrace",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-14",
+        "start_time": "18:00",
+        "end_time": "21:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0c6dd598",
+          "page": 3,
+          "said": "Monday, Dec. 14; 2 - 4 p.m. and 6 - 9 p.m. Reconciliation Monday (Confessions)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Monday, Dec. 14; 2 - 4 p.m. and 6 - 9 p.m.\nReconciliation Monday (Confessions)”"
+        }
+      ],
+      "rationale": "R1, R16: dated Advent confessions in the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "a20b80590d6edd1f9568bebeb7413c4d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:42:56.366559+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "0c6dd5981d920b957b0f25b2ce0568d20623dffde8b4a5e36541ef3d321c47d9",
+        "fetched_at": "2026-11-29T17:13:31Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "597fa839d4e3bc7c731786f3973d869c0bac3aa0fc6f7a826f0cc29e2b3bb2f6",
+        "fetched_at": "2026-11-24T00:12:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "4d639ad1656c8a98d90ee7ae40ad6b3361d6bc37a1030e255931332d1f481d00",
+        "fetched_at": "2026-11-15T16:27:13Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003103,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 9 a.m.*"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday:        9 a.m., 5:30 p.m. (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday:        9 a.m., 5:30 p.m. (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday:        9 a.m., 5:30 p.m. (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday:        9 a.m., 5:30 p.m. (Vigil)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday:        9 a.m., 5:30 p.m. (Vigil)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday:        9 a.m., 5:30 p.m. (Vigil)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Family Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday:          7:30 am, 9 a.m.* (Spanish)\n                 11 a.m.* (Family Mass)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "17:20",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays: 5 - 5:20 p.m., or by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays: 5 - 5:20 p.m., or by appointment."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays: 5 - 5:20 p.m., or by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Tuesday, Dec. 8; 9 a.m. & 7 p.m.\nMass: Solemnity of the Immaculate Conception\n(Holy Day of Obligation)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "14:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish, with mariachi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "2 p.m.\nMisa para la Virgen de Guadalupe con Mariachi\n(Mass in Spanish in Honor of Our Lady of Guadalupe)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All events will be in HNJ Church unless otherwise noted."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday, Dec. 14; 2 - 4 p.m. and 6 - 9 p.m.\nReconciliation Monday (Confessions)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All events will be in HNJ Church unless otherwise noted."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-14",
+          "start_time": "18:00",
+          "end_time": "21:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Monday, Dec. 14; 2 - 4 p.m. and 6 - 9 p.m.\nReconciliation Monday (Confessions)"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All events will be in HNJ Church unless otherwise noted."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "holy-name-of-jesus-windsor-terrace",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-13",
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent Holy Hour with music",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Sunday, Dec. 13; Third Sunday of Advent\n12:30 p.m.\nAdvent Holy Hour with Music"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All events will be in HNJ Church unless otherwise noted."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "aa7661a06b2798f975eafaa31001a1157ed2b3074817ce7e2d0fe27e02c3cd94",
+    "differences": []
+  }
+}

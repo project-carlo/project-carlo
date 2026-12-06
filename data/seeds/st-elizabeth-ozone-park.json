@@ -1,0 +1,1163 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-elizabeth-ozone-park",
+  "status": "approved",
+  "as_of": "2026-11-24T00:17:16Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T00:14:19Z",
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:29Z",
+  "summary": "One church. The schedule box is identical in both issues read (Nov 15 and Nov 29) and matches the website: Sunday 9:30 (Spanish), 11:00, 12:30 (Spanish); Mon-Fri 9:00; Fri 7:30 PM Spanish; Sat 9:00 Spanish; Sat Confession 4:00-4:30; First Friday Adoration 9:30 AM-7:00 PM. Open: a Saturday 8:00 PM Mass that only the intentions list. No holy-day or Christmas schedule is printed yet.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+      "fetched_at": "2026-11-24T00:17:16Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "0fd89bed7e6dbf7d7364167dda3fe41e714738cf365a9a61431735aa90449c38",
+      "fetched_at": "2026-11-15T16:56:46Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+      "bulletins": [
+        "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+        "0fd89bed7e6dbf7d7364167dda3fe41e714738cf365a9a61431735aa90449c38"
+      ],
+      "cached": false,
+      "cost_usd": 0.003768,
+      "at": "2026-12-04T00:16:04.151796+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "MASSES / MISAS: SUNDAY / DOMINICAL 11:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "MASSES / MISAS: SUNDAY / DOMINICAL 11:00 AM English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 AM English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the Mass intentions list it each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "SUNDAY / DOMINICAL ... 9:30 AM, 12:30 PM en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "SUNDAY / DOMINICAL ... 9:30 AM, 12:30 PM en Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM, 12:30 PM en Español”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the Mass intentions list both each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "SUNDAY / DOMINICAL ... 9:30 AM, 12:30 PM en Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "SUNDAY / DOMINICAL ... 9:30 AM, 12:30 PM en Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30 AM, 12:30 PM en Español”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the Mass intentions list both each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "WEEKDAYS / DIARIA Monday - Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "WEEKDAYS / DIARIA Monday - Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions (p3) list 9:00AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "WEEKDAYS / DIARIA Monday - Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "WEEKDAYS / DIARIA Monday - Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions (p3) list 9:00AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "WEEKDAYS / DIARIA Monday - Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "WEEKDAYS / DIARIA Monday - Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions (p3) list 9:00AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "WEEKDAYS / DIARIA Monday - Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "WEEKDAYS / DIARIA Monday - Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions (p3) list 9:00AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "WEEKDAYS / DIARIA Monday - Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "WEEKDAYS / DIARIA Monday - Friday: 9:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 9:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; the intentions (p3) list 9:00AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "Viernes - 7:30 PM (En Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "Viernes - 7:30 PM (En Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 3,
+          "said": "FIRST FRI. ... 7:30PM - Estanislau Peña (difunto)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Viernes - 7:30 PM (En Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read and in both issues' Friday intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "Sabado 9:00AM (En Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "Sabado 9:00AM (En Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sabado 9:00AM (En Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read. The 'Mass of Anointing last Saturday of every month at 9:00 AM' (p1) is this same Mass (POLICY, Weekly or dated rule 7), so it gets no slot of its own.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "Saturday: 4:00 to 4:30 PM. Appointments at other times by calling the Rectory."
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "Saturday: 4:00 to 4:30 PM. Appointments at other times by calling the Rectory."
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday: 4:00 to 4:30 PM.”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues read; appointments have no time (R26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "ADORATION OF THE SACRAMENT: First Fridays 9:30 am to 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 1,
+          "said": "ADORATION OF THE SACRAMENT: First Fridays 9:30 am to 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 2,
+          "said": "exposed on the altar of our church, this Friday, Dec 4th, from 9:30 AM until 7:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “ADORATION OF THE SACRAMENT: First Fridays 9:30 am to 7:00PM”"
+        }
+      ],
+      "rationale": "R1: First Friday Adoration in the schedule box of both issues read, confirmed for Dec 4 on p2 (POLICY, Weekly or dated rule 2).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 1,
+          "said": "MIRACULOUS MEDAL NOVENA: Wednesday after 9:00 AM Mass"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-elizabeth-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "10a28602",
+          "page": 3,
+          "said": "8:00PM - Feligreses de St. Elizabeth ... FIRST SAT. ... 8:00PM - Por los Feligreses de St. Elizabeth"
+        },
+        {
+          "source": "agent",
+          "bulletin": "0fd89bed",
+          "page": 3,
+          "said": "SAT. ... 8:00PM - Por los Feligreses de St. Elizabeth"
+        },
+        {
+          "source": "website",
+          "url": "https://stelizabeth-queens.org/mass-times",
+          "said": "Weekday Masses ... Sabado 9:00AM (En Español)"
+        }
+      ],
+      "rationale": "Leaning per C1. Both issues' intentions list a Saturday 8:00 PM Mass every week, always 'for the parishioners' (the pro populo intention), and R35 would make that weekly. But the schedule box of both issues (p1) and the website list Saturday only at 9:00 AM and give no Saturday evening/vigil Mass, so it may be the pastor's unpublicized pro populo Mass rather than a public one.",
+      "question": "Add a Saturday 8:00 PM Mass (listed only in the Mass intentions)?",
+      "options": [
+        {
+          "label": "Leave out",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "Saturdays 8:00 PM",
+          "entry": {
+            "church_slug": "st-elizabeth-ozone-park",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "20:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:29Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "91f149a7972f36b4a02ef670faf9e9dc",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T00:16:04.151796+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "10a286028f8fdbe994070c1bfc1263cd6c1e1c62b97a80ff8054bb5f670cd420",
+        "fetched_at": "2026-11-24T00:17:16Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "0fd89bed7e6dbf7d7364167dda3fe41e714738cf365a9a61431735aa90449c38",
+        "fetched_at": "2026-11-15T16:56:46Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003768,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM, 12:30 PM en Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM, 12:30 PM en Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 AM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 AM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30 AM, 12:30 PM en Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30 AM, 12:30 PM en Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 9:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 9:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Viernes - 7:30 PM (En Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Viernes - 7:30 PM (En Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sabado 9:00AM (En Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sabado 9:00AM (En Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "8:00PM - Por los Feligreses de St. Elizabeth"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "8:00PM- Por los Feligreses de St. Elizabeth"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday: 4:00 to 4:30 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday: 4:00 to 4:30 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-elizabeth-ozone-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "ADORATION OF THE SACRAMENT: First Fridays 9:30 am to 7:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "ADORATION OF THE SACRAMENT: First Fridays 9:30 am to 7:00PM"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "2d513585a146e89306256602c6c444da29380e8939449db5ffa96939ab90c8e3",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o11"
+        ],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "mass Sat 20:00 @st-elizabeth-ozone-park",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

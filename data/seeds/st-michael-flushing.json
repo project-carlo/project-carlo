@@ -1,0 +1,2127 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-michael-flushing",
+  "status": "approved",
+  "as_of": "2026-11-29T17:58:13Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T10:53:11Z",
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:53:53Z",
+  "summary": "One church. The schedule box is identical in all three issues (Nov 15, 22, 29): daily 8:30 AM, Thu and first-Fri 7 PM Spanish, Sat 5:15/7 PM, Sun 9/11/12:30/2:30 plus third-Sunday 7:30 Tagalog, Sat confession, first-Friday Adoration and fourth-Saturday Holy Hour. Open: the Dec 8 Chinese Mass time (12:30 in English/Chinese text, 12:00 in Spanish).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+      "fetched_at": "2026-11-29T17:58:13Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "56fee0dd8d29d8c94b395a3d7660238852280c40ebc76a26d7754d838a35e34b",
+      "fetched_at": "2026-11-24T00:18:19Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "e6d7742d47fd75765a2ff7f1acd13295f1baf1d53a4dfceca6153b960a317c8b",
+      "fetched_at": "2026-11-15T16:57:30Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+      "bulletins": [
+        "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+        "56fee0dd8d29d8c94b395a3d7660238852280c40ebc76a26d7754d838a35e34b",
+        "e6d7742d47fd75765a2ff7f1acd13295f1baf1d53a4dfceca6153b960a317c8b"
+      ],
+      "cached": false,
+      "cost_usd": 0.004061,
+      "at": "2026-12-03T10:56:00.104671+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 7,
+          "said": "intentions list 8:30 AM (En) Mon Nov 30 to Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list it every weekday and Saturday (the Spanish box's 'Lunes a viernes' is narrower, but the English and Chinese boxes and the Saturday intentions give Saturday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 7,
+          "said": "intentions list 8:30 AM (En) Mon Nov 30 to Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list it every weekday and Saturday (the Spanish box's 'Lunes a viernes' is narrower, but the English and Chinese boxes and the Saturday intentions give Saturday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 7,
+          "said": "intentions list 8:30 AM (En) Mon Nov 30 to Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list it every weekday and Saturday (the Spanish box's 'Lunes a viernes' is narrower, but the English and Chinese boxes and the Saturday intentions give Saturday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 7,
+          "said": "intentions list 8:30 AM (En) Mon Nov 30 to Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list it every weekday and Saturday (the Spanish box's 'Lunes a viernes' is narrower, but the English and Chinese boxes and the Saturday intentions give Saturday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 7,
+          "said": "intentions list 8:30 AM (En) Mon Nov 30 to Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list it every weekday and Saturday (the Spanish box's 'Lunes a viernes' is narrower, but the English and Chinese boxes and the Saturday intentions give Saturday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "MASS SCHEDULE: Monday - Saturday 8:30 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 7,
+          "said": "intentions list 8:30 AM (En) Mon Nov 30 to Sat Dec 5"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday - Saturday 8:30 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins; the intentions list it every weekday and Saturday (the Spanish box's 'Lunes a viernes' is narrower, but the English and Chinese boxes and the Saturday intentions give Saturday too).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "Thursday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "Thursday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "Thursday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 7,
+          "said": "At our 7:00 PM Mass every Thursday, we pray for all those enrolled in our Purgatorial Society"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday                 7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins and in the Thursday intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "First Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "First Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "First Friday 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 7,
+          "said": "First Friday, December 4 ... 7:00 PM (Sp) Divino Niño (*en honor)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “First Friday             7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: a named first-Friday Mass in the schedule box of all three bulletins; the newest week holds a first Friday and its intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "Saturday 5:15 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "Saturday 5:15 PM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "Saturday 5:15 PM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday                 5:15 PM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the Saturday intentions of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "Saturday ... 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "Saturday ... 7:00 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "Saturday ... 7:00 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “7:00 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the Saturday intentions of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "Sunday 9:00 AM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "Sunday 9:00 AM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "Sunday 9:00 AM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday                   9:00 AM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the Sunday intentions of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "Sunday ... 11:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "Sunday ... 11:00 AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "Sunday ... 11:00 AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “11:00 AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the Sunday intentions of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Chinese"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "Sunday ... 12:30 PM (Chinese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "Sunday ... 12:30 PM (Chinese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "Sunday ... 12:30 PM (Chinese)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “12:30 PM (Chinese)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the Sunday intentions of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "Sunday ... 2:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "Sunday ... 2:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "Sunday ... 2:30 PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “2:30 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box and the Sunday intentions of all three bulletins. The Dec 6 Caacupé solemn Mass is this 2:30 PM Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Tagalog"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "Third Sunday 7:30 AM (Tagalog)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "Third Sunday 7:30 AM (Tagalog)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "Third Sunday 7:30 AM (Tagalog)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 7,
+          "said": "Sunday, November 15 ... 7:30 AM (Tgl)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Third Sunday             7:30 AM (Tagalog)”"
+        }
+      ],
+      "rationale": "R1: a named third-Sunday Mass in the schedule box of all three bulletins; the Nov 15 (third Sunday) intentions list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "CONFESSIONS: Saturday 11:00 AM-12:00 PM or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "CONFESSIONS: Saturday 11:00 AM-12:00 PM or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "CONFESSIONS: Saturday 11:00 AM-12:00 PM or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday 11:00 AM-12:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three bulletins.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": "11:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "1st Friday 9AM Eucharistic Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "1st Friday 9AM Eucharistic Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "1st Friday 9AM Eucharistic Adoration"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 3,
+          "said": "On First Friday, December 4th, we will expose the Blessed Sacrament for adoration from after the 8:30 AM Mass to 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “1st Friday 9AM Eucharistic Adoration”"
+        }
+      ],
+      "rationale": "R1: the schedule box gives the first-Friday clock time 9 AM in all three bulletins; the newest bulletin's First Friday notice gives the 11:00 AM end.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "fourth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour for Men"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "4th Saturday 9AM Holy Hour for Men"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 2,
+          "said": "4th Saturday 9AM Holy Hour for Men"
+        },
+        {
+          "source": "agent",
+          "bulletin": "e6d7742d",
+          "page": 2,
+          "said": "4th Saturday 9AM Holy Hour for Men"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 3,
+          "said": "As we do every fourth Saturday of the month, we will celebrate a Holy Hour for Men after the 8:30 AM Mass on Saturday, November 28th"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “4th Saturday 9AM Holy Hour for Men”"
+        }
+      ],
+      "rationale": "R1, POLICY (a Holy Hour is Adoration): printed in the schedule box of all three bulletins; the Nov 22 issue confirms it every fourth Saturday. No end time is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Spanish"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 3,
+          "said": "Please make every effort to join us at one of our three Masses that day: 8:30 AM (in English), 12:30 PM (in Chinese), and 7:00 PM (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 3,
+          "said": "three Masses that day: 8:30 AM (in English), 12:30 PM (in Chinese), and 7:00 PM (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Please make every effort to join us at one of our three Masses that day: 8:30 AM (in English), 12:30 PM (in Chinese), and 7:00 PM (in Spanish).”"
+        }
+      ],
+      "rationale": "R1, R16: a holy-day Mass outside the weekly schedule, after as_of; the 8:30 AM Mass is the weekly Tuesday Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, Chinese"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 3,
+          "said": "12:30 PM (in Chinese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 4,
+          "said": "12:00 p.m. (en chino)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 5,
+          "said": "中午 12:30（国语）"
+        },
+        {
+          "source": "agent",
+          "bulletin": "56fee0dd",
+          "page": 3,
+          "said": "12:30 PM (in Chinese)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “Please make every effort to join us at one of our three Masses that day: 8:30 AM (in English), 12:30 PM (in Chinese), and 7:00 PM (in Spanish).”"
+        }
+      ],
+      "rationale": "R28/R30: the same notice gives two times within each of the two issues that print it. Leaning 12:30: the English and the Chinese text (the language of this Mass) both say 12:30, which is also the regular Sunday Chinese Mass time; the Spanish 12:00 looks like a translation slip repeated from the earlier issue.",
+      "question": "Dec 8 Chinese holy-day Mass: 12:30 PM (English and Chinese text) or 12:00 PM (Spanish text)?",
+      "options": [
+        {
+          "label": "12:30 PM",
+          "entry": {
+            "church_slug": "st-michael-flushing",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, Chinese"
+          },
+          "leaning": true
+        },
+        {
+          "label": "12:00 PM",
+          "entry": {
+            "church_slug": "st-michael-flushing",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception, Chinese"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:53:53Z"
+      }
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-michael-flushing",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "18:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Divino Niño 30th anniversary celebration"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 3,
+          "said": "our Divino Niño Prayer Group cordially invites everyone to celebrate the thirtieth anniversary ... with a grand celebration led by Bishop Brennan, starting at 6:15 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 7,
+          "said": "First Friday, December 4 ... 7:00 PM (Sp) Divino Niño (*en honor)"
+        }
+      ],
+      "rationale": "R24: the 6:15 PM celebration is not called a Mass; the intentions put the Divino Niño Mass at the regular 7:00 PM First Friday Mass, which is weekly.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 3,
+          "said": "Our parish will celebrate Our Lady of Guadalupe with a novena from December 3rd to December 11th and a solemn Mass on December 11th"
+        }
+      ],
+      "rationale": "R24, R26: a novena is a devotion, and neither it nor the Dec 11 solemn Mass has a printed time in any issue read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 3,
+          "said": "On December 12th, we will celebrate together with the Diocese at Saint Sebastian Church in Woodside"
+        }
+      ],
+      "rationale": "R22, R26: at St. Sebastian, Woodside (another parish's church), with no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "Monday 9AM Miraculous Medal Novena"
+        }
+      ],
+      "rationale": "R24: a novena is a devotion, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 3,
+          "said": "On First Saturday, December 5th, after the 8:30 AM Mass, our Chinese Prayer Group will celebrate our First Saturday Devotion with Rosary and Eucharistic Benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "1st Saturday 9AM First Saturday Devotion"
+        }
+      ],
+      "rationale": "POLICY, Final source checks: the 9 AM time is the devotion's (Rosary first); the Benediction within it has no time of its own, so no Adoration slot (as C6 was settled).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "ddccb808",
+          "page": 2,
+          "said": "CONFESSIONS: ... or by appointment"
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "a3b89e2062015ad142bbec4881bbbe4d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T10:56:00.104671+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "ddccb8083121951df20ffa7ae4ccab38ef4813d96ff1f1944c3f30edbb1f81c3",
+        "fetched_at": "2026-11-29T17:58:13Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "56fee0dd8d29d8c94b395a3d7660238852280c40ebc76a26d7754d838a35e34b",
+        "fetched_at": "2026-11-24T00:18:19Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "e6d7742d47fd75765a2ff7f1acd13295f1baf1d53a4dfceca6153b960a317c8b",
+        "fetched_at": "2026-11-15T16:57:30Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004061,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday                 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday                 7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday                 7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "First Friday             7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "First Friday             7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "First Friday             7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday - Saturday 8:30 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday                 5:15 PM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday                 5:15 PM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday                 5:15 PM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "7:00 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "7:00 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday                   9:00 AM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Sunday                   9:00 AM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday                   9:00 AM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "11:00 AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "11:00 AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "11:00 AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:30 PM (Chinese)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:30 PM (Chinese)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "12:30 PM (Chinese)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "2:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "2:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "2:30 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Tagalog",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Third Sunday             7:30 AM (Tagalog)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Third Sunday             7:30 AM (Tagalog)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Third Sunday             7:30 AM (Tagalog)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": "12:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday 11:00 AM-12:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturday 11:00 AM-12:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturday 11:00 AM-12:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": "11:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "1st Friday 9AM Eucharistic Adoration"
+          },
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "On First Friday, December 4th, we will expose the Blessed Sacrament for adoration from after the 8:30 AM Mass to 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "1st Friday 9AM Eucharistic Adoration"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "1st Friday 9AM Eucharistic Adoration"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "fourth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Holy Hour for Men",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "4th Saturday 9AM Holy Hour for Men"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "4th Saturday 9AM Holy Hour for Men"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "As we do every fourth Saturday of the month, we will celebrate a Holy Hour for Men after the 8:30 AM Mass on Saturday, November 28th."
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "4th Saturday 9AM Holy Hour for Men"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Chinese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Please make every effort to join us at one of our three Masses that day: 8:30 AM (in English), 12:30 PM (in Chinese), and 7:00 PM (in Spanish)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Please make every effort to join us at one of our three Masses that day: 8:30 AM (in English), 12:30 PM (in Chinese), and 7:00 PM (in Spanish)."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-michael-flushing",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Please make every effort to join us at one of our three Masses that day: 8:30 AM (in English), 12:30 PM (in Chinese), and 7:00 PM (in Spanish)."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Please make every effort to join us at one of our three Masses that day: 8:30 AM (in English), 12:30 PM (in Chinese), and 7:00 PM (in Spanish)."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "90b3cbffeeea3afb0ef7eb696e5b7e092bcea4537f71c30e84d3fa59b16efd7b",
+    "differences": []
+  }
+}

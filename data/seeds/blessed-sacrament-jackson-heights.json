@@ -1,0 +1,3641 @@
+{
+  "schema_version": 1,
+  "parish_slug": "blessed-sacrament-jackson-heights",
+  "status": "approved",
+  "as_of": "2026-11-29T17:56:19Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T10:32:20Z",
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:53:46Z",
+  "summary": "One church, mostly Spanish. Weekday, weekend, Tue-Thu Adoration and Confession times agree in all three issues; the Sunday 6 PM Mass dropped out of the schedule box after Nov 15 but stays in every week's intentions and on the website, so it is kept (R35). Dated: the Dec 2 Mass moved to 6 PM, no 6:30 PM Mass Dec 9 (concert), and the Dec 11 11 PM Guadalupe Mass. Open: a 9:30 AM Thursday Dec 3 intention, leaning to the regular 9 AM.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+      "fetched_at": "2026-11-29T17:56:19Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d31fd91536f269d7e7acb8b0ca095d8af036de3f7b592e4d66422bcd5da6f5f1",
+      "fetched_at": "2026-11-24T00:14:56Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ff61b18755e57dbcb78a024311e4c55ec1f5e0b4cc443ea0e8e766cd2e28c28d",
+      "fetched_at": "2026-11-15T16:55:08Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+      "bulletins": [
+        "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+        "d31fd91536f269d7e7acb8b0ca095d8af036de3f7b592e4d66422bcd5da6f5f1",
+        "ff61b18755e57dbcb78a024311e4c55ec1f5e0b4cc443ea0e8e766cd2e28c28d"
+      ],
+      "cached": false,
+      "cost_usd": 0.007141,
+      "at": "2026-12-03T10:36:16.045310+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES - VIERNES 7am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions list 7:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES - VIERNES 7am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions list 7:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES - VIERNES 7am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions list 7:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES - VIERNES 7am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions list 7:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES - VIERNES 7am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES - VIERNES 7am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues; the intentions list 7:00 AM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES, MIERCOLES, VIERNES 9am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES, MIERCOLES, VIERNES 9am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES, MIERCOLES, VIERNES 9am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES, MIERCOLES, VIERNES 9am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES, MIERCOLES, VIERNES 9am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES, MIERCOLES, VIERNES 9am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES, MIERCOLES, VIERNES 9am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES, MIERCOLES, VIERNES 9am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES, MIERCOLES, VIERNES 9am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES, MIERCOLES, VIERNES 9am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES, MIERCOLES, VIERNES 9am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES, MIERCOLES, VIERNES 9am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "TUESDAY & THURSDAY 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "TUESDAY & THURSDAY 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "TUESDAY & THURSDAY 9am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY & THURSDAY 9am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues (the Dec 3 9:30 intention is asked separately).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "TUESDAY & THURSDAY 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "TUESDAY & THURSDAY 9am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "TUESDAY & THURSDAY 9am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY & THURSDAY 9am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues (the Dec 3 9:30 intention is asked separately).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES, MIERCOLES, VIERNES 6:30pm Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues (the line wraps to the top of the second column) and in the Adoration box 'Spanish Mass 6:30pm'; the intentions list 6:30 PM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues (the line wraps to the top of the second column) and in the Adoration box 'Spanish Mass 6:30pm'; the intentions list 6:30 PM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES, MIERCOLES, VIERNES 6:30pm Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues (the line wraps to the top of the second column) and in the Adoration box 'Spanish Mass 6:30pm'; the intentions list 6:30 PM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff61b18755e57dbcb78a024311e4c55ec1f5e0b4cc443ea0e8e766cd2e28c28d",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B3 p2 “6:30PM † Rosa y Salvador Juarez”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues (the line wraps to the top of the second column) and in the Adoration box 'Spanish Mass 6:30pm'; the intentions list 6:30 PM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "LUNES - VIERNES ... 6:30pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “LUNES, MIERCOLES, VIERNES 6:30pm Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues (the line wraps to the top of the second column) and in the Adoration box 'Spanish Mass 6:30pm'; the intentions list 6:30 PM each weekday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "SATURDAY / SABADO 9am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "SATURDAY / SABADO 9am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "SATURDAY / SABADO 9am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY / SABADO 9am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "SATURDAY / SABADO 5pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "SATURDAY / SABADO 5pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "SATURDAY / SABADO 5pm English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5pm English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "SATURDAY / SABADO 7pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "SATURDAY / SABADO 7pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "SATURDAY / SABADO 7pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7pm Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "07:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SUNDAY / DOMINGO 7am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10am Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 7am Español 8:30am Español 10am Español 1:30pm Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “1:30pm Espanol”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 12pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 12pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO 12pm English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12pm English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 29, 2026 ... 6:00PM Por los Feligreses de Santisimo Sacramento"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 22 ... 6:00PM † Maria Patricia Salazar"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 15 ... 6:00PM † Abigail Calle Pacheco"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "SUNDAY / DOMINGO ... 6pm Español"
+        },
+        {
+          "source": "website",
+          "url": "https://bsjh.org/mass-times",
+          "said": "Domingo, 7am, 8:30am, 10am, 1:30pm, 6pm: Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "ff61b18755e57dbcb78a024311e4c55ec1f5e0b4cc443ea0e8e766cd2e28c28d",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B3 p1 “6pm Espanol”"
+        }
+      ],
+      "rationale": "R35: the Sunday 6:00 PM Mass has intentions in all three issues and is in the Nov 15 schedule box; the Nov 22 and 29 boxes drop the line (the box was re-laid out, 6:30pm Español wrapping to column 2) with no cancellation, and the parish's Mass times page still lists Sunday 6pm. A missing box line alone is not a C1 conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "18:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Ends with Benediction at 6:15 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass Benediction at 6:15pm - Spanish Mass 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass Benediction at 6:15pm - Spanish Mass 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass Benediction at 6:15pm - Spanish Mass 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 3,
+          "said": "spending time in adoration on Tuesday, Wednesday or Thursday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all three issues; 'after the 9am Mass' on a weekday starts at 9:30 (POLICY, Times), and exposition closes with Benediction at 6:15pm, before the 6:30 PM Mass. The website's Adoration hours say Tuesday & Thursday only; the bulletin (three issues and the pastor's letter) adds Wednesday and is newer.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "18:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Ends with Benediction at 6:15 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass Benediction at 6:15pm - Spanish Mass 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass Benediction at 6:15pm - Spanish Mass 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass Benediction at 6:15pm - Spanish Mass 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 3,
+          "said": "spending time in adoration on Tuesday, Wednesday or Thursday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all three issues; 'after the 9am Mass' on a weekday starts at 9:30 (POLICY, Times), and exposition closes with Benediction at 6:15pm, before the 6:30 PM Mass. The website's Adoration hours say Tuesday & Thursday only; the bulletin (three issues and the pastor's letter) adds Wednesday and is newer.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "18:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Ends with Benediction at 6:15 PM"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass Benediction at 6:15pm - Spanish Mass 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass Benediction at 6:15pm - Spanish Mass 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass Benediction at 6:15pm - Spanish Mass 6:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 3,
+          "said": "spending time in adoration on Tuesday, Wednesday or Thursday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm”"
+        }
+      ],
+      "rationale": "R1, R10: printed in all three issues; 'after the 9am Mass' on a weekday starts at 9:30 (POLICY, Times), and exposition closes with Benediction at 6:15pm, before the 6:30 PM Mass. The website's Adoration hours say Tuesday & Thursday only; the bulletin (three issues and the pastor's letter) adds Wednesday and is newer.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues (the website's Tuesday & Thursday omits Wednesday; the bulletin is newer and consistent).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5PM– 6PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues (the website's Tuesday & Thursday omits Wednesday; the bulletin is newer and consistent).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues (the website's Tuesday & Thursday omits Wednesday; the bulletin is newer and consistent).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5PM– 6PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues (the website's Tuesday & Thursday omits Wednesday; the bulletin is newer and consistent).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues (the website's Tuesday & Thursday omits Wednesday; the bulletin is newer and consistent).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": "18:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "CONFESSIONS TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30 & 5PM– 6PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “5PM– 6PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues (the website's Tuesday & Thursday omits Wednesday; the bulletin is newer and consistent).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "17:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 1,
+          "said": "SATURDAY / SABADO 4PM - 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 1,
+          "said": "SATURDAY / SABADO 4PM - 5PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ff61b187",
+          "page": 1,
+          "said": "SATURDAY / SABADO 4PM - 5PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “SATURDAY / SABADO 4PM - 5PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Tree Lighting"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 3,
+          "said": "On Wednesday, December 2 We will begin with Mass at 6:00 PM (please note the time change!)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 2,
+          "said": "WEDNESDAY DECEMBER 2 ... Christmas Tree Lighting Special Time 6PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 5,
+          "said": "Mass at 6:00 PM (please note the time change!)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “We will begin with Mass at 6:00 PM (please note the time change!)”"
+        }
+      ],
+      "rationale": "R1, R16: the Dec 2 evening Mass moves to 6:00 PM for the tree lighting.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-02",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Moved to 6:00 PM for the Christmas Tree Lighting"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 3,
+          "said": "Mass at 6:00 PM (please note the time change!)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 2,
+          "said": "WEDNESDAY DECEMBER 2 ... Special Time 6PM (no 6:30PM listed)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “We will begin with Mass at 6:00 PM (please note the time change!)”"
+        }
+      ],
+      "rationale": "R1, R16, POLICY (a moved event is a cancellation plus the new time): the bulletin calls 6:00 PM a time change of the usual 6:30 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "23:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 7,
+          "said": "11 de diciembre ... 11:00pm. Eucaristía en Honor a la Virgen de Guadalupe."
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 7,
+          "said": "Our Lady of Guadalupe Mass Schedule December 11 at 11pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “11:00pm. Eucaristia en Honor a la Virgen de Guadalupe.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated feast Mass outside the weekly schedule, printed in the newest two issues. The Dec 12 9:00 AM bilingual Mass and 7:00 PM Misa de clausura fall on the regular Saturday 9 AM and 7 PM Masses (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 2,
+          "said": "THURSDAY DECEMBER 3, 2026 ... 9:30AM † Diego Sanchez Alvarado"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d31fd915",
+          "page": 2,
+          "said": "THURSDAY NOVEMBER 26 ... 9:30AM (Thanksgiving Mass)"
+        }
+      ],
+      "rationale": "R39, R40: only the intentions give 9:30 on Dec 3, with no notice of a change; the previous issue's Thursday block (Thanksgiving, a 9:30 bilingual Mass) looks reused, while the schedule box keeps Thursday 9am English and Adoration and Confession start 'after the 9am Mass' at 9:30. Leaning to keep the weekly 9 AM and leave the dated 9:30 out.",
+      "question": "Add a 9:30 AM Mass on Thursday Dec 3 (intentions), in place of the usual 9 AM?",
+      "options": [
+        {
+          "label": "Dec 3 9:30 AM",
+          "entry": {
+            "church_slug": "blessed-sacrament-jackson-heights",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-03",
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out; keep the weekly Thursday 9 AM",
+          "entry": null,
+          "leaning": true
+        }
+      ],
+      "answer": {
+        "choice": 1,
+        "by": "agent:seed-review@10342f06f1db",
+        "at": "2026-12-03T19:53:46Z"
+      }
+    },
+    {
+      "id": "s39",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent Retreat"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 6,
+          "said": "Tuesday, December 8 ... 10 am Adoration of the Blessed Sacrament and Opportunity for Confession (church) ... Tickets: $20"
+        }
+      ],
+      "rationale": "R25, R37: part of a ticketed retreat day and inside the weekly Tuesday Adoration already recorded; the Confession has no end and is inside Tuesday's 9:30-10:30 Confession. The retreat's 9 am Mass is the regular Tuesday 9 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s40",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 4,
+          "said": "Christmas Novena ... begin on Wednesday, December 16 after 6:30 pm mass and continue until December 24 (7 pm on Saturday)"
+        }
+      ],
+      "rationale": "R24: a novena, not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s41",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "blessed-sacrament-jackson-heights",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Jackson Heights Orchestra concert"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "24bbf65a",
+          "page": 5,
+          "said": "The Jackson Heights Orchestra is coming to Blessed Sacrament on Wednesday, December 9th. ... There will be NO MASS on December 9 at 6:30 pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “There will be NO MASS on December 9 at 6:30 pm.”"
+        }
+      ],
+      "rationale": "R1, R16: the newest bulletin cancels one date of the weekly 6:30 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "507b3240813de634012d4f0f6e40c734",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T10:36:16.045310+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "24bbf65a7ffbb6be2424423763c73ec17e03372285adf22b68c9a6bccaded047",
+        "fetched_at": "2026-11-29T17:56:19Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "d31fd91536f269d7e7acb8b0ca095d8af036de3f7b592e4d66422bcd5da6f5f1",
+        "fetched_at": "2026-11-24T00:14:56Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "ff61b18755e57dbcb78a024311e4c55ec1f5e0b4cc443ea0e8e766cd2e28c28d",
+        "fetched_at": "2026-11-15T16:55:08Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.007141,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES - VIERNES 7am Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 9am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 9am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 9am Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 9am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 9am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 9am Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 9am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 9am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 9am Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY & THURSDAY 9am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY & THURSDAY 9am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUESDAY & THURSDAY 9am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY & THURSDAY 9am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY & THURSDAY 9am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUESDAY & THURSDAY 9am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 6:30pm Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 6:30pm Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES - VIERNES 6:30pm Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 6:30pm Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 6:30pm Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES - VIERNES 6:30pm Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "6:30PM † Rosa y Salvador Juarez"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "6:30PM NO MASS"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "6:30PM Por los Feligreses de Santisimo Sacramento"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 6:30pm Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "LUNES, MIERCOLES, VIERNES 6:30pm Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "LUNES - VIERNES 6:30pm Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY / SABADO 9am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY / SABADO 9am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY / SABADO 9am Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7pm Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7pm Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7pm Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "07:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SUNDAY / DOMINGO 7am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SUNDAY / DOMINGO 7am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SUNDAY / DOMINGO 7am Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30am Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10am Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10am Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10am Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "1:30pm Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "1:30pm Espanol"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "1:30pm Espanol"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6pm Espanol"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "6:00PM † Maria Patricia Salazar † Willy Rocendo"
+          },
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "6:00PM Por los Feligreses de Santisimo Sacramento"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "TUESDAY, WEDNESDAY, THURSDAY 9:30AM –10:30"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5PM– 6PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5PM– 6PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5PM– 6PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5PM– 6PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5PM– 6PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5PM– 6PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": "18:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "5PM– 6PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "5PM– 6PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "5PM– 6PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "17:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "SATURDAY / SABADO 4PM - 5PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "SATURDAY / SABADO 4PM - 5PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "SATURDAY / SABADO 4PM - 5PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "18:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "18:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "18:15",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Exposition of the Blessed Sacrament Every TUESDAY, WEDNESDAY, THURSDAY after the 9am Mass. Benediction at 6:15pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-01",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "TUESDAY DECEMBER 1, 2026 6:30PM † Maria Soyla Morocho Lema"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas lighting",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "We will begin with Mass at 6:00 PM (please note the time change!)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "We will begin with Mass at 6:00 PM (please note the time change!)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "We will begin with Mass at 6:00 PM (please note the time change!)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "THURSDAY DECEMBER 3, 2026 9:30AM † Diego Sanchez Alvarado"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "23:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "11:00pm. Eucaristia en Honor a la Virgen de Guadalupe."
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "December 11 at 11pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o38",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-02",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas lighting time change",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "We will begin with Mass at 6:00 PM (please note the time change!)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "We will begin with Mass at 6:00 PM (please note the time change!)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "We will begin with Mass at 6:00 PM (please note the time change!)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o39",
+        "entry": {
+          "church_slug": "blessed-sacrament-jackson-heights",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "There will be NO MASS on December 9 at 6:30 pm."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "d322e9a967757af9f29257a9cc7364730969b5c8520dd5b6750a591333e46b11",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o36"
+        ],
+        "slots": [
+          "s38"
+        ],
+        "opinion_said": "mass 2026-12-03 09:30 @blessed-sacrament-jackson-heights",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "differs",
+        "fields": [
+          "end time"
+        ],
+        "opinion": [
+          "o31",
+          "o32",
+          "o33"
+        ],
+        "slots": [
+          "s25",
+          "s26",
+          "s27"
+        ],
+        "opinion_said": "adoration Tue,Wed,Thu 09:30-18:15 @blessed-sacrament-jackson-heights",
+        "seed_said": "adoration Tue,Wed,Thu 09:30-18:30 @blessed-sacrament-jackson-heights",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o39"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-09 18:30 cancelled @blessed-sacrament-jackson-heights",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s12"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Tue 18:30 @blessed-sacrament-jackson-heights",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "24bbf65a",
+              "page": 1,
+              "said": "LUNES - VIERNES 7am Español 6:30pm Español"
+            }
+          ],
+          "why": "R1: the schedule box's Lunes-Viernes line continues with 6:30pm Español at the top of the next column, the Adoration box says 'Spanish Mass 6:30pm' Tue-Thu, and the p2 intentions list TUESDAY DECEMBER 1 6:30PM (Nov 24 and 17 likewise in d31fd915 and ff61b187 p2).",
+          "at": "2026-12-03T10:36:56Z"
+        }
+      }
+    ]
+  }
+}

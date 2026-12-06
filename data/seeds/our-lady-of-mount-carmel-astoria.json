@@ -1,0 +1,2252 @@
+{
+  "schema_version": 1,
+  "parish_slug": "our-lady-of-mount-carmel-astoria",
+  "status": "approved",
+  "as_of": "2026-11-29T17:13:49Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T01:06:50Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:36Z",
+  "summary": "One church (with a Chapel on site for the Italian, Czech-Slovak Masses and Saturday Confession). The Mass Times box is identical in all three bulletins and matches the intentions and website. Open: the Dec 8 7:30 PM holy-day Mass and the Dec 12 7:00 PM Guadalupe Mass.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+      "fetched_at": "2026-11-29T17:13:49Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "a39349c6b833710815e4e2e9af073c74a7afe2e27c34217024e50cbf255a4489",
+      "fetched_at": "2026-11-24T00:13:33Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "fcffbd65f574effea5062e58d97480fc4c1fff3cc39e77a78608573a9e1063bf",
+      "fetched_at": "2026-11-15T16:28:19Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+      "bulletins": [
+        "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+        "a39349c6b833710815e4e2e9af073c74a7afe2e27c34217024e50cbf255a4489",
+        "fcffbd65f574effea5062e58d97480fc4c1fff3cc39e77a78608573a9e1063bf"
+      ],
+      "cached": false,
+      "cost_usd": 0.009103,
+      "at": "2026-12-04T01:10:15.243637+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekend: Saturday Vigil 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekend: Saturday Vigil 5:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekend: Saturday Vigil 5:00PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekend: Saturday Vigil 5:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list Sat 5:00pm each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Sunday: 8:00AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Sunday: 8:00AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Sunday: 8:00AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second",
+          "fourth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Italian; in the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "9:00AM (Italian- Every 2nd & 4th Sunday in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "9:00AM (Italian- Every 2nd & 4th Sunday in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "9:00AM (Italian- Every 2nd & 4th Sunday in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 22 ... 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 2,
+          "said": "SUNDAY, NOVEMBER 22 ... 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00AM (Italian- Every 2nd & 4th Sunday in the Chapel)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly qualifiers: the box names 2nd and 4th Sundays; the Nov 22 (4th Sunday) intentions list 9:00am. The website places the Chapel at the church's address (23-25 Newtown Ave).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "9:30AM (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "9:30AM (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "9:30AM (Bilingual)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:30AM (Bilingual)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Czech-Slovak; in the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "10:30AM (Czech-Slovak in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "10:30AM (Czech-Slovak in the Chapel)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "10:30AM (Czech-Slovak in the Chapel)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30AM (Czech-Slovak in the Chapel)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins. The Chapel is at the church: the website lists 'Chapel: ... 10:30 AM (Czech-Slovak)' under 'Masses at Our Lady of Mount Carmel 23-25 Newtown Avenue'. Not in the intentions list, which is not a conflict (R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "11:00AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "11:00AM (English)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "11:00AM (English)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00AM (English)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "12:30PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "12:30PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "12:30PM (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vietnamese"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "3:00 PM (Vietnamese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "3:00 PM (Vietnamese)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "3:00 PM (Vietnamese)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “3:00 PM (Vietnamese)”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 8:00am and 12:00pm Mon-Fri (Nov 30-Dec 4). Saturday is named separately, so Weekday is Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 8:00am and 12:00pm Mon-Fri (Nov 30-Dec 4). Saturday is named separately, so Weekday is Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 8:00am and 12:00pm Mon-Fri (Nov 30-Dec 4). Saturday is named separately, so Weekday is Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 8:00am and 12:00pm Mon-Fri (Nov 30-Dec 4). Saturday is named separately, so Weekday is Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 8:00am and 12:00pm Mon-Fri (Nov 30-Dec 4). Saturday is named separately, so Weekday is Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 8:00am and 12:00pm Mon-Fri (Nov 30-Dec 4). Saturday is named separately, so Weekday is Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 8:00am and 12:00pm Mon-Fri (Nov 30-Dec 4). Saturday is named separately, so Weekday is Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 8:00am and 12:00pm Mon-Fri (Nov 30-Dec 4). Saturday is named separately, so Weekday is Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 8:00am and 12:00pm Mon-Fri (Nov 30-Dec 4). Saturday is named separately, so Weekday is Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; the intentions list 8:00am and 12:00pm Mon-Fri (Nov 30-Dec 4). Saturday is named separately, so Weekday is Mon-Fri.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Saturday 8:00AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Saturday 8:00AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekday: 8:00AM & 12:00PM, Saturday 8:00AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins; intentions list Sat 8:00am.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "First Fridays: 7:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "First Fridays: 7:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "First Fridays: 7:30 PM (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 2,
+          "said": "FRIDAY, DECEMBER 4 ... 7:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Fridays: 7:30 PM (Spanish)”"
+        }
+      ],
+      "rationale": "R1, POLICY Weekly or dated rule 2: named First Friday slot in all three boxes; the Dec 4 intentions confirm it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "In the Chapel"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Confessions: Every Saturday in the Chapel from 3:30pm-4:30pm or by appointment during the week."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 1,
+          "said": "Confessions: Every Saturday in the Chapel from 3:30pm-4:30pm or by appointment during the week."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fcffbd65",
+          "page": 1,
+          "said": "Confessions: Every Saturday in the Chapel from 3:30pm-4:30pm or by appointment during the week."
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confessions: Every Saturday in the Chapel from 3:30pm-4:30pm or by appointment during the week.”"
+        }
+      ],
+      "rationale": "R1: printed in all three bulletins; the Chapel is at the church (website). Weekday confession by appointment has no time (R26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass until before the 12:00 PM Mass; Benediction"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 3,
+          "said": "FIRST FRIDAY EUCHARISTIC ADORATION ... Friday, December 4, 2026. Exposition and Adoration will take place right after the 8:00am Mass and will conclude with Solemn Benediction before the start of the 12 Noon Mass."
+        },
+        {
+          "source": "c1",
+          "bulletin": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “FIRST FRIDAY EUCHARISTIC ADORATION\nDevotion to the Eucharist will take place on Friday, December 4 , 2026.\nExposition and Adoration will take place right after the 8:00am Mass and will conclude with Solemn Benediction before the start of the 12 Noon Mass.”"
+        }
+      ],
+      "rationale": "R1, R10, POLICY Times: a named First Friday Adoration; it starts after the weekday 8:00 AM Mass (8:30). It ends 'before' the noon Mass with no clock time, so no end time (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; Bilingual"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Holy Days: 8:00AM & 12:00PM, 7:30PM (Bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 8,
+          "said": "8 De Diciembre 6:00 pm Día de la novena A la virgen de Guadalupe, seguido la solemnidad a la inmaculada Concepción"
+        },
+        {
+          "source": "website",
+          "url": "https://mountcarmelastoria.org/mass-devotions-schedule/",
+          "said": "Holy Days of Obligation 8:00 AM, 12 PM (both Masses in English) and 7:30 PM (Bilingual)"
+        }
+      ],
+      "rationale": "R30: the box gives the standing holy-day times, and p8 names the Dec 8 solemnity after the 6 PM novena but prints no Mass time. POLICY does not project dates from a general line, so the date comes from combining two notices. The 8:00 and 12:00 are already weekly Tuesday Masses. Leaning include: the parish's own standing holy-day time, and the flyer confirms an evening celebration.",
+      "question": "Add the Dec 8 Immaculate Conception 7:30 PM bilingual holy-day Mass?",
+      "options": [
+        {
+          "label": "Dec 8 7:30 PM",
+          "entry": {
+            "church_slug": "our-lady-of-mount-carmel-astoria",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-08",
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Immaculate Conception; Bilingual"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:36Z"
+      }
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-mount-carmel-astoria",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 9,
+          "said": "SABADO 12 DE DICIEMBRE Procesion 6:00 pm | Misa 7:00 pm | Festival 8:00 pm Auditorio parroquial ... 23-20 NEWTOWN AVE ASTORIA NY, 11102"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 9,
+          "said": "SABADO 12 DE DICIEMBRE Procesion 6:00 pm | Misa 7:00 pm | Festival 8:00 pm Auditorio parroquial ... 23-20 NEWTOWN AVE ASTORIA NY, 11102"
+        }
+      ],
+      "rationale": "R32: the flyer names no church for the Mass; 'Auditorio parroquial' and 23-20 Newtown Ave sit under the whole line and likely mean the festival's hall. Leaning include at the church: a Mass between the procession and the festival is most likely in the church, as the Nov 21 Santa Cecilia Mass was 'en la Iglesia de Arriba' with the reception in the Instituto (fcffbd65 p9).",
+      "question": "Add the Dec 12 Our Lady of Guadalupe 7:00 PM Mass at the church?",
+      "options": [
+        {
+          "label": "Dec 12 7:00 PM",
+          "entry": {
+            "church_slug": "our-lady-of-mount-carmel-astoria",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-12",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Our Lady of Guadalupe"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:36Z"
+      }
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 9,
+          "said": "NOVENA DIC 3-11 Jueves 12/3 @ 7:00 pm, Viernes 12/4 @ 5:30 pm, Sábado 12/5 @ 6:30 pm, Domingo 12/6 @ 5:00 pm, Lunes 12/7 @ 7:00 pm, Martes 12/8 @ 6:00 pm, Miércoles 12/9 @ 7:00 pm, Jueves 12/10 @ 7:00 pm, Viernes 12/11 @ 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 9,
+          "said": "NOVENA DIC 3-11 Jueves 12/3 @ 7:00 pm, Viernes 12/4 @ 5:30 pm, Sábado 12/5 @ 6:30 pm, Domingo 12/6 @ 5:00 pm, Lunes 12/7 @ 7:00 pm, Martes 12/8 @ 6:00 pm, Miércoles 12/9 @ 7:00 pm, Jueves 12/10 @ 7:00 pm, Viernes 12/11 @ 7:00 pm"
+        }
+      ],
+      "rationale": "R24: the Guadalupe novena nights are a devotion; no source calls any night a Mass, and the intentions list no Mass at those times (Dec 3-6). Not the st-matthias-ridgewood s31 case, where the program named a Mass each night; as our-lady-of-lourdes-queens-village s36.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 9,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 9,
+          "said": "VELACIÓN DIC 11 Serenata @ 8:00-9:00 pm ... Rosario y Coronilla @ 11:00 pm ... Danzas @ 6:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a39349c6",
+          "page": 9,
+          "said": "VELACIÓN DIC 11 Serenata @ 8:00-9:00 pm ... Rosario y Coronilla @ 11:00 pm ... Danzas @ 6:00 am"
+        }
+      ],
+      "rationale": "R24: the Dec 11-12 vigil is serenades, Rosary and dances, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "58656f7e",
+          "page": 1,
+          "said": "Holidays: 9:00AM"
+        }
+      ],
+      "rationale": "R26: a standing legal-holiday time with no dates; POLICY does not project it onto dates (Thanksgiving, already past, followed it: a39349c6 p2 Nov 26-27 9:00am).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "9136b6e6fd48b2a70c3c035ed7e1ad4a",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T01:10:15.243637+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "58656f7e104ad36146484f764a21ffd369792a16a52365e6bcec281d5b6e5f04",
+        "fetched_at": "2026-11-29T17:13:49Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "a39349c6b833710815e4e2e9af073c74a7afe2e27c34217024e50cbf255a4489",
+        "fetched_at": "2026-11-24T00:13:33Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "fcffbd65f574effea5062e58d97480fc4c1fff3cc39e77a78608573a9e1063bf",
+        "fetched_at": "2026-11-15T16:28:19Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.009103,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekend: Saturday Vigil 5:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekend: Saturday Vigil 5:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekend: Saturday Vigil 5:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM, Saturday 8:00AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second",
+            "fourth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Italian; Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00AM (Italian- Every 2nd & 4th Sunday in the Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00AM (Italian- Every 2nd & 4th Sunday in the Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:00AM (Italian- Every 2nd & 4th Sunday in the Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:30AM (Bilingual)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:30AM (Bilingual)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "9:30AM (Bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Czech-Slovak; Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30AM (Czech-Slovak in the Chapel)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30AM (Czech-Slovak in the Chapel)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:30AM (Czech-Slovak in the Chapel)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00AM (English)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00AM (English)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:00AM (English)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:30PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Vietnamese",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "3:00 PM (Vietnamese)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "3:00 PM (Vietnamese)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "3:00 PM (Vietnamese)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekday: 8:00AM & 12:00PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Fridays: 7:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Fridays: 7:30 PM (Spanish)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Fridays: 7:30 PM (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confessions: Every Saturday in the Chapel from 3:30pm-4:30pm or by appointment during the week."
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confessions: Every Saturday in the Chapel from 3:30pm-4:30pm or by appointment during the week."
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Confessions: Every Saturday in the Chapel from 3:30pm-4:30pm or by appointment during the week."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "our-lady-of-mount-carmel-astoria",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 8:00 AM Mass; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "FIRST FRIDAY EUCHARISTIC ADORATION\nDevotion to the Eucharist will take place on Friday, December 4 , 2026.\nExposition and Adoration will take place right after the 8:00am Mass and will conclude with Solemn Benediction before the start of the 12 Noon Mass."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7c91c9aab2bec3314c18938ee8c5b377fb65a9eef074edd447be81fadc732508",
+    "differences": []
+  }
+}

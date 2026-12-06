@@ -1,0 +1,1652 @@
+{
+  "schema_version": 1,
+  "parish_slug": "sacred-heart-of-jesus-bayside",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:11Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T14:34:02Z",
+  "reviewer": "agent:seed-review@10342f06f1db",
+  "approved_at": "2026-12-03T19:54:08Z",
+  "summary": "One church. Weekend (Sat 4:30, Sun 8 Polish/10/12), Mon-Sat 9 AM Masses, Saturday 3-4 PM Confession, Thursday 1-2 PM Holy Hour and First Friday/First Saturday exposition 9:30-10 come from the p1 schedule box, matching the previous issue and all three issues' intentions. One dated item: Reconciliation Monday Dec 21. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+      "fetched_at": "2026-11-29T17:57:11Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ca2ca5deea8478018437882137942e7cccffef415a7e1f10e0df5351d714c952",
+      "fetched_at": "2026-11-24T00:16:37Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "dea7350aab3ab857101ca22ab3a6571b36d6843e49f16e0ea8eb6c7d8b4f4a80",
+      "fetched_at": "2026-11-15T16:56:14Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+      "bulletins": [
+        "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+        "ca2ca5deea8478018437882137942e7cccffef415a7e1f10e0df5351d714c952",
+        "dea7350aab3ab857101ca22ab3a6571b36d6843e49f16e0ea8eb6c7d8b4f4a80"
+      ],
+      "cached": false,
+      "cost_usd": 0.004518,
+      "at": "2026-12-03T14:37:02.197540+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Mass Schedule: Saturday Vigil — 4:30pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 2,
+          "said": "4:30 (Saturday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 2,
+          "said": "4:30 (Saturday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dea7350a",
+          "page": 2,
+          "said": "4:30 (Saturday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Saturday Vigil — 4:30pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil — 4:30pm”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box of the newest and previous issues and in all three issues' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Sunday — 8:00am Polish Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 2,
+          "said": "8:00 (Sunday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 2,
+          "said": "8:00 (Sunday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dea7350a",
+          "page": 2,
+          "said": "8:00 (Sunday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Sunday — 8:00am Polish Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday — 8:00am Polish Mass, 10:00am, 12 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box and all three issues' intentions; the box marks it Polish.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 2,
+          "said": "10:00 ... 12:00 (Sunday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 2,
+          "said": "10:00 ... 12:00 (Sunday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dea7350a",
+          "page": 2,
+          "said": "10:00 ... 12:00 (Sunday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday — 8:00am Polish Mass, 10:00am, 12 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box and all three issues' intentions. The Dec 6 Family Mass is the regular 10 AM Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 2,
+          "said": "10:00 ... 12:00 (Sunday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 2,
+          "said": "10:00 ... 12:00 (Sunday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dea7350a",
+          "page": 2,
+          "said": "10:00 ... 12:00 (Sunday Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday — 8:00am Polish Mass, 10:00am, 12 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box and all three issues' intentions. The Dec 6 Family Mass is the regular 10 AM Mass (POLICY, Weekly or dated rule 7).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dea7350a",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, November 30th 9:00 Salvadrite Cortese (Fran Antonelli)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box and every weekday of all three issues' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dea7350a",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, December 1st 9:00 Living & Deceased Members of the Rosary Altar Society”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box and every weekday of all three issues' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dea7350a",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday, December 2nd 9:00 Thomas Claro (Family)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box and every weekday of all three issues' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dea7350a",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, December 3rd 9:00 Robert F. Gramlich”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box and every weekday of all three issues' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dea7350a",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday, December 4th 9:00 Helga Dierks (Fressle Family)”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box and every weekday of all three issues' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "dea7350a",
+          "page": 2,
+          "said": "9:00 (each weekday's Mass intentions)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Monday—Saturday at 9:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Rosary Monday—Saturday before 9:00am Mass”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 Mass Schedule box and every weekday of all three issues' intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Confession: Saturdays 3:00pm—4:00pm/ Or by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Saturdays 3:00pm—4:00pm/ Or by appointment"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturdays 3:00pm—4:00pm/ Or by appointment”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of the newest and previous issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "14:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour for Vocations with Benediction"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Thursdays: Holy Hour for Vocations 1-2pm Exposition, Rosary, Benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "Thursdays: Holy Hour for Vocations 1-2pm Exposition, Rosary, Benediction"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 3,
+          "said": "THERE WILL BE NO HOLY HOUR ON THANKSGIVING DAY AT 1:00 PM."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “THURSDAYS: Holy Hour for Vocations 1-2pm Exposition, Rosary, Benediction”"
+        }
+      ],
+      "rationale": "R1, POLICY What to extract: a Holy Hour with Exposition and Benediction is Adoration; printed in the p1 box of the newest and previous issues (the Thanksgiving cancellation, Nov 26, is before as_of).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "First Friday: Exposition of the Blessed Sacrament and Sacred Heart Novena after 9:00am Mass Benediction at 10:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "First Friday: Exposition of the Blessed Sacrament and Sacred Heart Novena after 9:00am Mass Benediction at 10:00am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “FIRST FRIDAY Exposition of the Blessed Sacrament and Sacred Heart Novena after 9:00am Mass Benediction at 10:00am”"
+        }
+      ],
+      "rationale": "R1, R10, POLICY Weekly or dated rule 2: First Friday exposition starts 30 minutes after the 9:00 AM weekday Mass; Benediction at 10:00 ends it. The newest issue's week holds the first Friday (Dec 4).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": "10:00",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Benediction; after the 9:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "First Saturday: Exposition of the Blessed Sacrament, Rosary-Fatima Devotions after 9 am Mass, Benediction 10am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ca2ca5de",
+          "page": 1,
+          "said": "First Saturday: Exposition of the Blessed Sacrament, Rosary-Fatima Devotions after 9 am Mass, Benediction 10am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “FIRST SATURDAY Exposition of the Blessed Sacrament, Rosary-Fatima Devotions after 9 am Mass, Benediction 10am”"
+        }
+      ],
+      "rationale": "R1, R10, POLICY Weekly or dated rule 2: First Saturday exposition starts 30 minutes after the 9:00 AM weekday Mass; Benediction at 10am ends it. The newest issue's week holds the first Saturday (Dec 5).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "14:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 4,
+          "said": "MARK YOUR CALENDAR: RECONCILATION MONDAY, DECEMBER 21 ... Confessions will be heard from 2:00-4:00 P.M. and from 6:00-8:00 P. M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “MARK YOUR CALENDAR: RECONCILATION MONDAY, DECEMBER 21 shortly. Confessions will be heard from 2:00-4:00 P.M. and from 6:00-8:00 P. M.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated confession schedule in the parish's own announcements, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "sacred-heart-of-jesus-bayside",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "18:00",
+        "end_time": "20:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Reconciliation Monday"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 4,
+          "said": "MARK YOUR CALENDAR: RECONCILATION MONDAY, DECEMBER 21 ... Confessions will be heard from 2:00-4:00 P.M. and from 6:00-8:00 P. M."
+        },
+        {
+          "source": "c1",
+          "bulletin": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “MARK YOUR CALENDAR: RECONCILATION MONDAY, DECEMBER 21 shortly. Confessions will be heard from 2:00-4:00 P.M. and from 6:00-8:00 P. M.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated confession schedule in the parish's own announcements, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Holy days — Eve of Holyday at 7:30pm Holyday at 9:00am & 12 Noon"
+        }
+      ],
+      "rationale": "POLICY, Dates: a generic holy-day rule with no dates; no issue read names the Dec 8 holy day or its Masses, and dates may not be projected. Update mode will read the issue that prints them.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 10,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 10,
+          "said": "FLUSHING FIRST FRIDAY CLUB Please join us on Friday, December 4 MASS 7 LUNCHEON 12 Noon at Verdi's, Whitestone"
+        }
+      ],
+      "rationale": "R22: a club Mass with no stated church or clear time, tied to a luncheon in Whitestone; not shown to be at Sacred Heart.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Confession: Saturdays 3:00pm—4:00pm/ Or by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "1ba585de",
+          "page": 1,
+          "said": "Miraculous Medal Novena Mondays after 9:00am Mass; Rosary: Monday—Saturday before 9:00am Mass"
+        }
+      ],
+      "rationale": "R24: a novena and the daily Rosary are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "66384ec21e3e883bb3a7674468e61915",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-03T14:37:02.197540+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "1ba585de0daa363a9a9b3a493164934b2806a453799ecacc7f5456e79c2e37f5",
+        "fetched_at": "2026-11-29T17:57:11Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "ca2ca5deea8478018437882137942e7cccffef415a7e1f10e0df5351d714c952",
+        "fetched_at": "2026-11-24T00:16:37Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "dea7350aab3ab857101ca22ab3a6571b36d6843e49f16e0ea8eb6c7d8b4f4a80",
+        "fetched_at": "2026-11-15T16:56:14Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004518,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, November 30th 9:00 Salvadrite Cortese (Fran Antonelli)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Monday, November 23rd 9:00 Sonny Maybury (O’Donovan Family)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday, November 16th 9:00 Michael Molinari"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, December 1st 9:00 Living & Deceased Members of the Rosary Altar Society"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Tuesday, November 24th 9:00 Laurie Shultz (Paul & Belinda Palmowski)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, November 17th 9:00 Michael FLynn (Joan Porcaro)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, December 2nd 9:00 Thomas Claro (Family)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Wednesday, November 25th 9:00 Costante Occhi (Family)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday, November 18th 9:00 Yolanda Cepeda (Pastor Family)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, December 3rd 9:00 Robert F. Gramlich"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday, November 26th 9:00 For the Parishioners"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Thursday, November 19th 9:00 Catherine Claro & Thomas Claro (Family)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, December 4th 9:00 Helga Dierks (Fressle Family)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Friday, November 27th 9:00 Chester Machalski"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Friday, November 20th 9:00 Special Intention"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Rosary Monday—Saturday before 9:00am Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Rosary Monday—Saturday before 9:00am Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Rosary Monday—Saturday before 9:00am Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil — 4:30pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil — 4:30pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil — 4:30pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday — 8:00am Polish Mass, 10:00am, 12 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturdays 3:00pm—4:00pm/ Or by appointment"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturdays 3:00pm—4:00pm/ Or by appointment"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturdays 3:00pm—4:00pm/ Or by appointment"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "14:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Holy Hour for Vocations; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "THURSDAYS: Holy Hour for Vocations 1-2pm Exposition, Rosary, Benediction"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "THURSDAYS: Holy Hour for Vocations 1-2pm Exposition, Rosary, Benediction"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "THURSDAYS: Holy Hour for Vocations 1-2pm Exposition, Rosary, Benediction"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 9:00 AM Mass; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "FIRST FRIDAY Exposition of the Blessed Sacrament and Sacred Heart Novena after 9:00am Mass Benediction at 10:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "FIRST FRIDAY Exposition of the Blessed Sacrament and Sacred Heart Novena after 9:00am Mass Benediction at 10:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "FIRST FRIDAY Exposition of the Blessed Sacrament and Sacred Heart Novena after 9:00am Mass Benediction at 10:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": "10:00",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "After the 9:00 AM Mass; Benediction",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "FIRST SATURDAY Exposition of the Blessed Sacrament, Rosary-Fatima Devotions after 9 am Mass, Benediction 10am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "FIRST SATURDAY Exposition of the Blessed Sacrament, Rosary-Fatima Devotions after 9 am Mass, Benediction 10am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "FIRST SATURDAY Exposition of the Blessed Sacrament, Rosary-Fatima Devotions after 9 am Mass, Benediction 10am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "14:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Reconciliation Monday",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "MARK YOUR CALENDAR: RECONCILATION MONDAY, DECEMBER 21 shortly. Confessions will be heard from 2:00-4:00 P.M. and from 6:00-8:00 P. M."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "sacred-heart-of-jesus-bayside",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "18:00",
+          "end_time": "20:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Reconciliation Monday",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "MARK YOUR CALENDAR: RECONCILATION MONDAY, DECEMBER 21 shortly. Confessions will be heard from 2:00-4:00 P.M. and from 6:00-8:00 P. M."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "f6fa6bce5b024f724d2ede60abe9b83cf18fee790992730d1e1bbbe6e28b5ddb",
+    "differences": []
+  }
+}

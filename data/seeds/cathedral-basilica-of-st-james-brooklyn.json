@@ -1,0 +1,1276 @@
+{
+  "schema_version": 1,
+  "parish_slug": "cathedral-basilica-of-st-james-brooklyn",
+  "status": "approved",
+  "as_of": "2026-11-29T17:56:19Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:19:08Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:50Z",
+  "summary": "One church, no history stored. All three issues print the same box: Sun 11 AM, Mon-Fri noon Mass, Friday 11 AM Adoration, Friday Confession after the noon Mass (12:30). The holiday graphic adds Christmas Midnight and Christmas Day 11 AM, Jan 1 11 AM, and cancels Dec 31; St. Charles Borromeo's Masses on it belong to that parish. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+      "fetched_at": "2026-11-29T17:56:19Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7b0bfd30a25ac6e9b1c789c0b5c9de42edee04bc5482f490abfc97ad09765492",
+      "fetched_at": "2026-11-24T00:14:58Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "50ed3b10807c67357462ed15d326da8d4d3c6a03020be766ad4b74a82d3d9e51",
+      "fetched_at": "2026-11-15T16:55:10Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+      "bulletins": [
+        "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+        "7b0bfd30a25ac6e9b1c789c0b5c9de42edee04bc5482f490abfc97ad09765492",
+        "50ed3b10807c67357462ed15d326da8d4d3c6a03020be766ad4b74a82d3d9e51"
+      ],
+      "cached": false,
+      "cost_usd": 0.003956,
+      "at": "2026-12-04T03:21:47.403876+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 1,
+          "said": "MASS TIMES ... Sunday : 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 1,
+          "said": "MASS TIMES ... Sunday : 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "50ed3b10",
+          "page": 1,
+          "said": "MASS TIMES ... Sunday : 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday : 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "50ed3b10",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "50ed3b10",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "50ed3b10",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "50ed3b10",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "agent",
+          "bulletin": "50ed3b10",
+          "page": 1,
+          "said": "MASS TIMES Monday - Friday: 12:00 Noon"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 1,
+          "said": "ADORATION OF THE BLESSED SACRAMENT Friday: 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 1,
+          "said": "ADORATION OF THE BLESSED SACRAMENT Friday: 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "50ed3b10",
+          "page": 1,
+          "said": "ADORATION OF THE BLESSED SACRAMENT Friday: 11:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday: 11:00 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the p1 schedule box of all three issues; no end time is given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 12:00 PM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 1,
+          "said": "CONFESSION Friday: Immediately after the Noon Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 1,
+          "said": "CONFESSION Friday: Immediately after the Noon Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "50ed3b10",
+          "page": 1,
+          "said": "CONFESSION Friday: Immediately after the Noon Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday: Immediately after the Noon Mass”"
+        }
+      ],
+      "rationale": "R1, R10: all three boxes; after a weekday Mass is 30 minutes after it starts, no end.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "00:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Midnight Mass"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 7,
+          "said": "CHRISTMAS EVE 12/24/2026 ... 12:00 Midnight (St. James)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 6,
+          "said": "CHRISTMAS EVE 12/24/2026 12:00 Midnight (St. James)"
+        }
+      ],
+      "rationale": "R1, R16: holiday Mass schedule graphic; Midnight after Dec 24 is 12:00 AM Dec 25 (as in incarnation-st-gerard-majella-queens-village s22).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-25",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Christmas Day"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 7,
+          "said": "CHRISTMAS DAY 12/25/2026 ... 11:00 AM (St. James)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 6,
+          "said": "CHRISTMAS DAY 12/25/2026 11:00 AM (St. James)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “CHRISTMAS DAY 12/25/2026 9:00 AM (St. Charles) 11:00 AM (St. James)”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass outside the weekly schedule (Friday's weekly Mass is noon); R17: the noon Mass is not said to be cancelled, so the weekly slot is left alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-31",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "New Year's Eve"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 7,
+          "said": "NEW YEAR EVE 31st DECEMBER 12/31/2026 ... NO MASS (St. James)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 6,
+          "said": "12/31/2026 NO MASS (St. James)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday - Friday: 12:00 Noon”"
+        }
+      ],
+      "rationale": "R1, R16: the graphic says no Mass at St. James on Thursday Dec 31, cancelling that day's weekly noon Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-01",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Solemnity of Mary, Mother of God"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 7,
+          "said": "SOLEMNITY MARY, THE HOLY MOTHER OF GOD 1/1/2027 ... 11:00 AM (St. James)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 6,
+          "said": "1/1/2027 11:00 AM (St. James)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “SOLEMNITY MARY, THE HOLY MOTHER OF GOD 1/1/2027 9:00 AM (St. Charles) 11:00 AM (St. James)”"
+        }
+      ],
+      "rationale": "R1, R16: dated holy-day Mass, matching the box's 'Weekday Solemnity: 11:00 AM'; R17 leaves the weekly Friday noon Mass alone.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-24",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "At St. Charles Borromeo"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 7,
+          "said": "CHRISTMAS EVE 12/24/2026 4:00 PM (St. Charles)"
+        }
+      ],
+      "rationale": "R22: the joint holiday graphic lists St. Charles Borromeo (19 Sidney Pl) Masses too (Dec 24 4 PM, Sundays/Dec 25/Jan 1/Jan 3 9 AM, Dec 26 12:10, Dec 31 9 AM, Jan 3 7 PM); that is another parish's church (st-charles-borromeo-brooklyn-heights), so its events belong to it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Vespers"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 4,
+          "said": "VESPERS Evening PRAYER ... Sunday, December 6, 2026 4:00 PM St. James Cathedral Basilica"
+        }
+      ],
+      "rationale": "R24: Vespers (Evening Prayer) is not a Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 1,
+          "said": "Weekday Solemnity: 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7b0bfd30",
+          "page": 1,
+          "said": "Weekday Solemnity: 11:00 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "50ed3b10",
+          "page": 1,
+          "said": "Weekday Solemnity: 11:00 AM"
+        }
+      ],
+      "rationale": "R33, POLICY Dates: 'Weekday Solemnity' names no weekday or date, so it can't be a weekly slot and no date may be projected (Dec 8 is printed nowhere). The dated solemnities the bulletin prints (Dec 25, Jan 1 at 11:00 AM) are their own slots.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "d0d9a1bd",
+          "page": 7,
+          "said": "26th DECEMBER 12/26/2026 ... NO MASS (St. James)"
+        }
+      ],
+      "rationale": "R17, R16: Dec 26 is a Saturday, when the box already says 'Saturday : Closed'; there is no weekly Mass to cancel, so nothing is recorded.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "2a072447c73e0a3a663a461cd970a528",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:21:47.403876+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "d0d9a1bdc83a1b96dae24d9c5e900f3f4858de7353dd2f2aa4ba51e114ddc172",
+        "fetched_at": "2026-11-29T17:56:19Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "7b0bfd30a25ac6e9b1c789c0b5c9de42edee04bc5482f490abfc97ad09765492",
+        "fetched_at": "2026-11-24T00:14:58Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "50ed3b10807c67357462ed15d326da8d4d3c6a03020be766ad4b74a82d3d9e51",
+        "fetched_at": "2026-11-15T16:55:10Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003956,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday : 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday : 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday : 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "after the 12:00 PM Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday: Immediately after the Noon Mass"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday: Immediately after the Noon Mass"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday: Immediately after the Noon Mass"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday: 11:00 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday: 11:00 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Friday: 11:00 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-24",
+          "start_time": "00:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Eve",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "CHRISTMAS EVE 12/24/2026 12:00 Midnight (St. James)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "CHRISTMAS EVE 12/24/2026 12:00 Midnight (St. James)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-25",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "CHRISTMAS DAY 12/25/2026 9:00 AM (St. Charles) 11:00 AM (St. James)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "CHRISTMAS DAY 12/25/2026 9:00 AM (St. Charles) 11:00 AM (St. James)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-01",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of Mary, the Holy Mother of God",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "SOLEMNITY MARY, THE HOLY MOTHER OF GOD 1/1/2027 9:00 AM (St. Charles) 11:00 AM (St. James)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "SOLEMNITY MARY, THE HOLY MOTHER OF GOD 1/1/2027 9:00 AM (St. Charles) 11:00 AM (St. James)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "cathedral-basilica-of-st-james-brooklyn",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-31",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday - Friday: 12:00 Noon"
+          },
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "NEW YEAR EVE 31ST DECEMBER 12/31/2026 9:00 AM (St. Charles) NO MASS (St. James)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 7,
+            "quote": "NEW YEAR EVE 31ST DECEMBER 12/31/2026 9:00 AM (St. Charles) NO MASS (St. James)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "7e48e75c0c4afd1efc96813fe53312dbbf73c5ef6d81c98b87c1e7b32a549009",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o9"
+        ],
+        "slots": [],
+        "opinion_said": "mass 2026-12-24 00:00 @cathedral-basilica-of-st-james-brooklyn",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d0d9a1bd",
+              "page": 7,
+              "said": "CHRISTMAS EVE 12/24/2026 4:00 PM (St. Charles) 12:00 Midnight (St. James)"
+            }
+          ],
+          "why": "POLICY Dates/Times: the Christmas Eve Midnight Mass begins as Dec 24 ends, i.e. 12:00 AM on Dec 25 (s10). 00:00 on Dec 24 would be the night before Christmas Eve. Same reading as incarnation-st-gerard-majella-queens-village s22.",
+          "at": "2026-12-04T03:22:07Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s10"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass 2026-12-25 00:00 @cathedral-basilica-of-st-james-brooklyn",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "d0d9a1bd",
+              "page": 7,
+              "said": "CHRISTMAS EVE 12/24/2026 4:00 PM (St. Charles) 12:00 Midnight (St. James)"
+            }
+          ],
+          "why": "POLICY Dates/Times: the Christmas Eve Midnight Mass begins as Dec 24 ends, i.e. 12:00 AM on Dec 25 (s10). 00:00 on Dec 24 would be the night before Christmas Eve. Same reading as incarnation-st-gerard-majella-queens-village s22.",
+          "at": "2026-12-04T03:22:11Z"
+        }
+      }
+    ]
+  }
+}

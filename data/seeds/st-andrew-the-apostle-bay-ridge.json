@@ -1,0 +1,1700 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-andrew-the-apostle-bay-ridge",
+  "status": "approved",
+  "as_of": "2026-11-29T17:14:02Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T05:44:01Z",
+  "reviewer": "agent:seed-review@1848912a7e47",
+  "approved_at": "2026-12-04T08:42:09Z",
+  "summary": "One church; Masses Sun 10 AM and 12:30 PM Spanish, Mon-Sat 9 AM, Wed 7 PM Spanish (Sep-May), all in three issues. The Tuesday Spanish Mass and Saturday confessions are at Our Lady of Angels (another parish), excluded. Dated: Dec 4 Adoration, Dec 8 7 PM, Dec 12 6 AM and 7:30 PM Guadalupe Masses. Open: Wednesday 6 PM Confession within the Hora Santa.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+      "fetched_at": "2026-11-29T17:14:02Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "4eba286610ec3423dfad8ae69563a388a1d4c826cc5f0a0f20be4f370d3d675c",
+      "fetched_at": "2026-11-24T00:14:01Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d6cf6055ec8cbd4b4a7fe3b2f300b9ecf6a3f9c8288aa5eb927b79ee4fe94dc4",
+      "fetched_at": "2026-11-15T16:29:14Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+      "bulletins": [
+        "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+        "4eba286610ec3423dfad8ae69563a388a1d4c826cc5f0a0f20be4f370d3d675c",
+        "d6cf6055ec8cbd4b4a7fe3b2f300b9ecf6a3f9c8288aa5eb927b79ee4fe94dc4"
+      ],
+      "cached": false,
+      "cost_usd": 0.004129,
+      "at": "2026-12-04T05:47:39.047960+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Weekend Masses Sunday: 10am (English) & 12:30pm (en Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Weekend Masses Sunday: 10am (English) & 12:30pm (en Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Weekend Masses Sunday: 10am (English) & 12:30pm (en Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 10am (English) & 12:30pm (en Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; the intentions and calendar list it each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Sunday: 10am (English) & 12:30pm (en Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Sunday: 10am (English) & 12:30pm (en Español)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Sunday: 10am (English) & 12:30pm (en Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday: 10am (English) & 12:30pm (en Español)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 2,
+          "said": "SATURDAY, December 5th 9:00 am Helen Gilhooly +"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily: 9am”"
+        }
+      ],
+      "rationale": "R1: the box's 'Daily: 9am'; the intentions and calendar (p2, p3) give 9 AM Monday through Saturday and none on Sunday. The website (standrewbrooklyn.com) says '9:00 am Monday-Saturday'. No Saturday vigil Mass is printed anywhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 2,
+          "said": "SATURDAY, December 5th 9:00 am Helen Gilhooly +"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily: 9am”"
+        }
+      ],
+      "rationale": "R1: the box's 'Daily: 9am'; the intentions and calendar (p2, p3) give 9 AM Monday through Saturday and none on Sunday. The website (standrewbrooklyn.com) says '9:00 am Monday-Saturday'. No Saturday vigil Mass is printed anywhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 2,
+          "said": "SATURDAY, December 5th 9:00 am Helen Gilhooly +"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily: 9am”"
+        }
+      ],
+      "rationale": "R1: the box's 'Daily: 9am'; the intentions and calendar (p2, p3) give 9 AM Monday through Saturday and none on Sunday. The website (standrewbrooklyn.com) says '9:00 am Monday-Saturday'. No Saturday vigil Mass is printed anywhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 2,
+          "said": "SATURDAY, December 5th 9:00 am Helen Gilhooly +"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily: 9am”"
+        }
+      ],
+      "rationale": "R1: the box's 'Daily: 9am'; the intentions and calendar (p2, p3) give 9 AM Monday through Saturday and none on Sunday. The website (standrewbrooklyn.com) says '9:00 am Monday-Saturday'. No Saturday vigil Mass is printed anywhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 2,
+          "said": "SATURDAY, December 5th 9:00 am Helen Gilhooly +"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Daily: 9am”"
+        }
+      ],
+      "rationale": "R1: the box's 'Daily: 9am'; the intentions and calendar (p2, p3) give 9 AM Monday through Saturday and none on Sunday. The website (standrewbrooklyn.com) says '9:00 am Monday-Saturday'. No Saturday vigil Mass is printed anywhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Weekday Masses Daily: 9am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 2,
+          "said": "SATURDAY, December 5th 9:00 am Helen Gilhooly +"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SATURDAY, November 28th\n9:00 am Josephine Abramonte +”"
+        }
+      ],
+      "rationale": "R1: the box's 'Daily: 9am'; the intentions and calendar (p2, p3) give 9 AM Monday through Saturday and none on Sunday. The website (standrewbrooklyn.com) says '9:00 am Monday-Saturday'. No Saturday vigil Mass is printed anywhere.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": {
+          "start_month": 9,
+          "start_day": null,
+          "end_month": 5,
+          "end_day": null
+        },
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Wednesdays: 7pm en Español (except June, July & August)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Wednesdays: 7pm en Español (except June, July & August)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Wednesdays: 7pm en Español (except June, July & August)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 3,
+          "said": "7pm Mass (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Wednesdays: 7pm en Español (except June, July & August)”"
+        }
+      ],
+      "rationale": "R1: schedule box of all three issues; 'except June, July & August' is the season September-May.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Tuesdays: 7pm en Español (at OLA)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Tuesdays: 7pm en Español (at OLA)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Tuesdays: 7pm en Español (at OLA)"
+        }
+      ],
+      "rationale": "R22: held at Our Lady of Angels (7320 4th Ave), another parish's listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": "12:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Saturday at Our Lady of Angels 11am-12pm and 3:30pm-4:45pm; and at St Andrew by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Saturday at Our Lady of Angels 11am-12pm and 3:30pm-4:45pm; and at St Andrew by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Saturday at Our Lady of Angels 11am-12pm and 3:30pm-4:45pm; and at St Andrew by appointment"
+        }
+      ],
+      "rationale": "R22: Saturday confessions are at Our Lady of Angels, another parish's church; St Andrew's own confession is by appointment (R26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "our-lady-of-angels-bay-ridge",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Saturday at Our Lady of Angels 11am-12pm and 3:30pm-4:45pm; and at St Andrew by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 1,
+          "said": "Saturday at Our Lady of Angels 11am-12pm and 3:30pm-4:45pm; and at St Andrew by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 1,
+          "said": "Saturday at Our Lady of Angels 11am-12pm and 3:30pm-4:45pm; and at St Andrew by appointment"
+        }
+      ],
+      "rationale": "R22: Saturday confessions are at Our Lady of Angels, another parish's church; St Andrew's own confession is by appointment (R26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "and at St Andrew by appointment (call Parish House)"
+        }
+      ],
+      "rationale": "R26: confession at St Andrew by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Hora Santa with Rosary, before the 7 PM Spanish Mass"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 3,
+          "said": "6pm Hora Santa/Rosario/Confesión"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 3,
+          "said": "6pm Hora Santa/Rosario/Confesión"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 3,
+          "said": "6pm Hora Santa/Rosario/Confesión"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “6pm Hora Santa/Rosario/Confesión”"
+        }
+      ],
+      "rationale": "R35, POLICY (a Holy Hour is Adoration even with other prayer): the calendar of all three issues, covering three different weeks, lists Wednesday 6pm Hora Santa at the church. No end printed, so none recorded. No season given for it, though the Wednesday 7 PM Mass it precedes skips June-August; update mode will see a summer change.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "During Adoration"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 3,
+          "said": "6pm Hora Santa/Rosario/Confesión"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 3,
+          "said": "6pm Hora Santa/Rosario/Confesión"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d6cf6055",
+          "page": 3,
+          "said": "6pm Hora Santa/Rosario/Confesión"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 3,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p3 “6pm Hora Santa/Rosario/Confesión”"
+        }
+      ],
+      "rationale": "R30: the calendar lists Confesión within the 6pm Hora Santa line in all three issues (R35), but the schedule box lists confession only at Our Lady of Angels and by appointment at St Andrew. POLICY lets confession during Adoration take the Adoration's times; leaning include at 6 PM with no end, as the Hora Santa has none.",
+      "question": "Add Wednesday 6 PM Confession during the Hora Santa?",
+      "options": [
+        {
+          "label": "Wednesdays 6:00 PM, during the Hora Santa",
+          "entry": {
+            "church_slug": "st-andrew-the-apostle-bay-ridge",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "During Adoration"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1848912a7e47",
+        "at": "2026-12-04T08:42:09Z"
+      }
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 3,
+          "said": "9:30am Adoration of the Blessed Sacrament after Mass / 9:30am Adoración al Santísimo Sacramento"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “9:30am Adoración al Santísimo Sacramento\n9:30am Adoration of the Blessed Sacrament after Mass”"
+        }
+      ],
+      "rationale": "POLICY rule 3, R13, R16: printed only on Friday Dec 4's calendar, not named as First Friday; the Nov 20 and Nov 27 calendars list no Friday Adoration. Dated, after as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, bilingual"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 4,
+          "said": "IMMACULATE CONCEPTION MASS 7PM ... TUESDAY, DECEMBER 8"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 3,
+          "said": "Tuesday, December 8th Feast of the Immaculate Conception 7pm Mass (bilingual)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 1,
+          "said": "Holy Day Masses 9am (English), 7pm (en Español)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “IMMACULATE CONCEPTION MASS 7PM”"
+        }
+      ],
+      "rationale": "R1: the newest issue's tree-lighting flyer (p4 image) prints the 7 PM Mass; the box's holy-day times agree. The 9 AM is the weekly Tuesday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "06:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 5,
+          "said": "Sábado 12 de diciembre, 2026 Mañanitas 5:00 am Santa Misa 6:00 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 5,
+          "said": "Sábado 12 de diciembre, 2026 ... Santa Misa 6:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Sábado 12 de diciembre, 2026\nMañanitas 5:00 am\nSanta Misa 6:00 am”"
+        }
+      ],
+      "rationale": "R1, R16: the St Andrew Guadalupe fiesta flyer (p5 image, under the church's own header) prints a 6:00 AM Mass on Dec 12. The weekly Saturday 9 AM stands (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-andrew-the-apostle-bay-ridge",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 5,
+          "said": "Apariciones (narración) 6:30 pm Santa Misa 7:30 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "4eba2866",
+          "page": 5,
+          "said": "Santa Misa 7:30 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “Sábado 12 de diciembre, 2026\nSanta Misa 7:30 pm”"
+        }
+      ],
+      "rationale": "R1, R16: the same Dec 12 fiesta flyer prints an evening 7:30 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 5,
+          "said": "Novena a la Virgen de Guadalupe del 03 al 11 de diciembre: Jueves 3 ... 7:00 pm ... Viernes 11 ... 7:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 3,
+          "said": "7pm NOVENA-OLG (CH/KH)"
+        }
+      ],
+      "rationale": "R24: the novena nights name no Mass (unlike st-matthias-ridgewood s31; as our-lady-of-lourdes-queens-village s36). Dec 8's 6 PM novena precedes the separately listed 7 PM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "b52fdcd5",
+          "page": 3,
+          "said": "*Church is open from 8:30am-1:00pm for private devotion"
+        }
+      ],
+      "rationale": "R38: a church open for private prayer is not an Adoration schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "3d66c733347eaa1c37ee8af59499dc8d",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T05:47:39.047960+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "b52fdcd574aaec536e9faffdfa59f29ed71cf70879585fa6ff95e820731527ad",
+        "fetched_at": "2026-11-29T17:14:02Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "4eba286610ec3423dfad8ae69563a388a1d4c826cc5f0a0f20be4f370d3d675c",
+        "fetched_at": "2026-11-24T00:14:01Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "d6cf6055ec8cbd4b4a7fe3b2f300b9ecf6a3f9c8288aa5eb927b79ee4fe94dc4",
+        "fetched_at": "2026-11-15T16:29:14Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004129,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Daily: 9am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Daily: 9am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Daily: 9am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAY, November 28th\n9:00 am Josephine Abramonte +"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SATURDAY, November 21st\n9:00 am Eleanor Fulcher +"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "SATURDAY, November 14th\n9:00 am Mary Leyden +"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 10am (English) & 12:30pm (en Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 10am (English) & 12:30pm (en Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 10am (English) & 12:30pm (en Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday: 10am (English) & 12:30pm (en Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday: 10am (English) & 12:30pm (en Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday: 10am (English) & 12:30pm (en Español)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": {
+            "start_month": 9,
+            "start_day": null,
+            "end_month": 5,
+            "end_day": null
+          },
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Wednesdays: 7pm en Español (except June, July & August)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Wednesdays: 7pm en Español (except June, July & August)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Wednesdays: 7pm en Español (except June, July & August)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6pm Hora Santa/Rosario/Confesión"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "6pm Hora Santa/Rosario/Confesión"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "6pm Hora Santa/Rosario/Confesión"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "6pm Hora Santa/Rosario/Confesión"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "6pm Hora Santa/Rosario/Confesión"
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "6pm Hora Santa/Rosario/Confesión"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Holy Day Masses\n9am (English), 7pm (en Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Holy Day Masses\n9am (English), 7pm (en Español)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Holy Day Masses\n9am (English), 7pm (en Español)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Tuesday, December 8th\nFeast of the Immaculate Conception"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception; bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "IMMACULATE CONCEPTION MASS 7PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Tuesday, December 8th\nFeast of the Immaculate Conception\n7pm Mass (bilingual)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "06:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Sábado 12 de diciembre, 2026\nMañanitas 5:00 am\nSanta Misa 6:00 am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Sábado 12 de diciembre, 2026\nMañanitas 5:00 am\nSanta Misa 6:00 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Sábado 12 de diciembre, 2026\nMañanitas 5:00 am\nSanta Misa 6:00 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "Sábado 12 de diciembre, 2026\nSanta Misa 7:30 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 5,
+            "quote": "Sábado 12 de diciembre, 2026\nSanta Misa 7:30 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 5,
+            "quote": "Sábado 12 de diciembre, 2026\nSanta Misa 7:30 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-andrew-the-apostle-bay-ridge",
+          "event_type": "adoration",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-04",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "9:30am Adoración al Santísimo Sacramento\n9:30am Adoration of the Blessed Sacrament after Mass"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "ad9ba5094ff1f6faa3200447208e65d787ac7d11274d9b6c9827a17967ab67d3",
+    "differences": []
+  }
+}

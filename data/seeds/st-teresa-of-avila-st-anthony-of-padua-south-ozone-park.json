@@ -1,0 +1,1333 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-teresa-of-avila-st-anthony-of-padua-south-ozone-park",
+  "status": "approved",
+  "as_of": "2026-11-24T00:18:49Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-03T20:10:25Z",
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:23Z",
+  "summary": "Two churches, St. Teresa and St. Anthony; both read issues (Nov 15, Nov 22) print the same schedule box: Sat 4 PM Confession and 5 PM Mass and Sun 12:30 Spanish at St. Anthony, Sun 9 and 10:30 at St. Teresa, weekdays 8:30 (Mon-Tue St. Teresa, Thu-Fri St. Anthony, no Wednesday Mass). Dated: Thanksgiving 10 AM at St. Teresa with St. Anthony's Thursday Mass cancelled, and a Dec 5 11 AM Indo-Caribbean Mass. Open: three monthly Holy Hours in the convent chapel, whose location is not stated (leaning St. Teresa).",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+      "fetched_at": "2026-11-24T00:18:49Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "cfbe20d363c92f4d0e64c90eaa704b9011574207d02b39af202e559c5c16659f",
+      "fetched_at": "2026-11-15T16:57:54Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+      "bulletins": [
+        "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+        "cfbe20d363c92f4d0e64c90eaa704b9011574207d02b39af202e559c5c16659f"
+      ],
+      "cached": false,
+      "cost_usd": 0.002135,
+      "at": "2026-12-03T20:12:15.919421+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-south-ozone-park",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "Confession - Saturdays 4:00 pm at St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "Confession - Saturdays 4:00 pm at St. Anthony"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Confession - Saturdays 4:00 pm at St. Anthony”"
+        }
+      ],
+      "rationale": "R1: printed in the Sacraments box of both issues; no end time given (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "Saturday Vigil Mass for Sunday 5:00 pm English Mass at St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "Saturday Vigil Mass for Sunday 5:00 pm English Mass at St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 2,
+          "said": "Saturday, November 28 5:00pm Mass in @ St. Anthony"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil Mass for Sunday 5:00 pm English Mass at St. Anthony”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "9:00 am Mass in English at St. Teresa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "9:00 am Mass in English at St. Teresa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “9:00 am Mass in English at St. Teresa”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "10:30 am Mass in Spanish at St. Teresa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "10:30 am Mass in Spanish at St. Teresa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:30 am Mass in Spanish at St. Teresa”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "12:30 pm Mass in Spanish at St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "12:30 pm Mass in Spanish at St. Anthony"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30 pm Mass in Spanish at St. Anthony”"
+        }
+      ],
+      "rationale": "R1: schedule box of both issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "Monday 8:30 am at St. Teresa / Tuesday 8:30 am at St. Teresa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "Monday 8:30 am at St. Teresa / Tuesday 8:30 am at St. Teresa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Monday 8:30 am at St. Teresa”"
+        }
+      ],
+      "rationale": "R1: weekday schedule box of both issues; the intentions agree. Wednesday has no Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "Monday 8:30 am at St. Teresa / Tuesday 8:30 am at St. Teresa"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "Monday 8:30 am at St. Teresa / Tuesday 8:30 am at St. Teresa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday 8:30 am at St. Teresa”"
+        }
+      ],
+      "rationale": "R1: weekday schedule box of both issues; the intentions agree. Wednesday has no Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "Thursday 8:30 am at St. Anthony / Friday 8:30 am at St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "Thursday 8:30 am at St. Anthony / Friday 8:30 am at St. Anthony"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Thursday 8:30 am at St. Anthony”"
+        }
+      ],
+      "rationale": "R1: weekday schedule box of both issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "Thursday 8:30 am at St. Anthony / Friday 8:30 am at St. Anthony"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "Thursday 8:30 am at St. Anthony / Friday 8:30 am at St. Anthony"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Friday 8:30 am at St. Anthony”"
+        }
+      ],
+      "rationale": "R1: weekday schedule box of both issues; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 2,
+          "said": "ANNUAL THANKSGIVING MASS St. Teresa of Avila Church Thursday, November 26 - 10:00 am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday, November 26 THANKSGIVING DAY 10:00 Mass @ St. Teresa”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass after as_of (fetched Nov 24), outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": true,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 2,
+          "said": "Thursday, November 26 THANKSGIVING DAY 10:00am Mass @ St. Teresa No Mass @ St. Anthony"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “10:00am Mass @ St. Teresa No Mass @ St. Anthony”"
+        }
+      ],
+      "rationale": "R1, R16: the bulletin says there is no Mass at St. Anthony on Thanksgiving, the weekly Thursday 8:30 AM there.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-anthony-of-padua-south-ozone-park",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Indo-Caribbean Diaspora Apostolate"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 3,
+          "said": "INDO-CARIBBEAN DIASPORA APOSTOLATE Saturday, December 5, 11:00am MASS AND REFRESHMENTS AT ST. ANTHONY CHURCH JOIN US FOR THIS CULTURAL CELEBRATION!"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “Saturday, December 5, 11:00am MASS AND REFRESHMENTS AT ST. ANTHONY CHURCH”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass open to all ('Join us'), outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish; St. Joseph's Chapel in the Convent"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "Holy Hours: In Spanish, First Fridays 6:00pm ... Each in St. Joseph's Chapel in the Convent"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "Holy Hours: In Spanish, First Fridays 6:00pm ... Each in St. Joseph's Chapel in the Convent"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “In Spanish, First Fridays 6:00pm”"
+        }
+      ],
+      "rationale": "R32: the convent is not in the church list and the bulletin gives no address. Leaning include at St. Teresa: the convent hosts St. Teresa's own groups ('GIRL SCOUTS TROOP 4206 @ ST. TERESA ... in the Convent', p3), while St. Anthony's meet in 'St. Anthony basement', and the rectory is at St. Teresa. R12: no week read holds a first Friday; the box prints it in both issues.",
+      "question": "Add the three monthly Holy Hours in St. Joseph's Chapel in the Convent, at St. Teresa?",
+      "options": [
+        {
+          "label": "Include at St. Teresa",
+          "entry": {
+            "church_slug": "st-teresa-of-avila-south-ozone-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish; St. Joseph's Chapel in the Convent"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:23Z"
+      },
+      "group": "convent-holy-hours"
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English; St. Joseph's Chapel in the Convent"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "Holy Hours: In English, First Saturdays 9:30am ... Each in St. Joseph's Chapel in the Convent"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "Holy Hours: In English, First Saturdays 9:30am ... Each in St. Joseph's Chapel in the Convent"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “In English, First Saturdays 9:30am”"
+        }
+      ],
+      "rationale": "R32: the convent is not in the church list and the bulletin gives no address. Leaning include at St. Teresa: the convent hosts St. Teresa's own groups ('GIRL SCOUTS TROOP 4206 @ ST. TERESA ... in the Convent', p3), while St. Anthony's meet in 'St. Anthony basement', and the rectory is at St. Teresa. R12: no week read holds a first Saturday; the box prints it in both issues.",
+      "question": "Add the three monthly Holy Hours in St. Joseph's Chapel in the Convent, at St. Teresa?",
+      "options": [
+        {
+          "label": "Include at St. Teresa",
+          "entry": {
+            "church_slug": "st-teresa-of-avila-south-ozone-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "09:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "English; St. Joseph's Chapel in the Convent"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:23Z"
+      },
+      "group": "convent-holy-hours"
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-teresa-of-avila-south-ozone-park",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "French; St. Joseph's Chapel in the Convent"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "Holy Hours: In French, Second Fridays 7:00pm ... Each in St. Joseph's Chapel in the Convent"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cfbe20d3",
+          "page": 1,
+          "said": "Holy Hours: In French, Second Fridays 7:00pm ... Each in St. Joseph's Chapel in the Convent"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “In French, Second Fridays 7:00pm”"
+        }
+      ],
+      "rationale": "R32: the convent is not in the church list and the bulletin gives no address. Leaning include at St. Teresa: the convent hosts St. Teresa's own groups ('GIRL SCOUTS TROOP 4206 @ ST. TERESA ... in the Convent', p3), while St. Anthony's meet in 'St. Anthony basement', and the rectory is at St. Teresa. R12: no week read holds a second Friday; the box prints it in both issues.",
+      "question": "Add the three monthly Holy Hours in St. Joseph's Chapel in the Convent, at St. Teresa?",
+      "options": [
+        {
+          "label": "Include at St. Teresa",
+          "entry": {
+            "church_slug": "st-teresa-of-avila-south-ozone-park",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "second"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "French; St. Joseph's Chapel in the Convent"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:23Z"
+      },
+      "group": "convent-holy-hours"
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2e71d16c",
+          "page": 1,
+          "said": "Anointing of the Sick - call the rectory for a home visit"
+        }
+      ],
+      "rationale": "R24/R26: no definite time; Baptism, Matrimony likewise by contact only.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "ce83689fcf545f0196390a40d6e72e51",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-03T20:12:15.919421+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2e71d16c375000a243e6a036ab513b54885403dcfc5ceb21a09ce43a4b97099e",
+        "fetched_at": "2026-11-24T00:18:49Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "cfbe20d363c92f4d0e64c90eaa704b9011574207d02b39af202e559c5c16659f",
+        "fetched_at": "2026-11-15T16:57:54Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002135,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil Mass for Sunday 5:00 pm English Mass at St. Anthony"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil Mass for Sunday 5:00 pm English Mass at St. Anthony"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "9:00 am Mass in English at St. Teresa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "9:00 am Mass in English at St. Teresa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:30 am Mass in Spanish at St. Teresa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:30 am Mass in Spanish at St. Teresa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30 pm Mass in Spanish at St. Anthony"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30 pm Mass in Spanish at St. Anthony"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Monday 8:30 am at St. Teresa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Monday 8:30 am at St. Teresa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday 8:30 am at St. Teresa"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday 8:30 am at St. Teresa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Thursday 8:30 am at St. Anthony"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Thursday 8:30 am at St. Anthony"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Friday 8:30 am at St. Anthony"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Friday 8:30 am at St. Anthony"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-south-ozone-park",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Confession - Saturdays 4:00 pm at St. Anthony"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Confession - Saturdays 4:00 pm at St. Anthony"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-south-ozone-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; St. Joseph’s Chapel in the Convent",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In Spanish, First Fridays 6:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In Spanish, First Fridays 6:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-south-ozone-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English; St. Joseph’s Chapel in the Convent",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In English, First Saturdays 9:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In English, First Saturdays 9:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-south-ozone-park",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "French; St. Joseph’s Chapel in the Convent",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "In French, Second Fridays 7:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "In French, Second Fridays 7:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-teresa-of-avila-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Thanksgiving Day",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, November 26 THANKSGIVING DAY 10:00 Mass @ St. Teresa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Indo-Caribbean Diaspora Apostolate",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "Saturday, December 5, 11:00am MASS AND REFRESHMENTS AT ST. ANTHONY CHURCH"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-anthony-of-padua-south-ozone-park",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:00am Mass @ St. Teresa No Mass @ St. Anthony"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "267b27b00b2ef683973857c2ef0bd26045875debe597b1b3e6c39dbc5f459d73",
+    "differences": []
+  }
+}

@@ -1,0 +1,942 @@
+{
+  "schema_version": 1,
+  "parish_slug": "queen-of-all-saints-fort-greene",
+  "status": "approved",
+  "as_of": "2026-11-29T17:57:12Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T08:34:24Z",
+  "reviewer": "agent:seed-review@55a172b886d3",
+  "approved_at": "2026-12-05T08:57:05Z",
+  "summary": "One church. The three bulletins print no schedule box, only Mass intentions, which agree week to week (Sat 5 PM; Sun 8:30 and 10:30 AM; Mon-Fri 8:30 AM) and match the parish's Mass times page; Saturday Confession 4:15-4:45 PM and the Friday 7:15-8:15 AM Holy Hour come from that page (R6). No open questions; no holy-day or Christmas times are printed yet.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+      "fetched_at": "2026-11-29T17:57:12Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3f425babd6c8f29d5259fa91d9570e7a56d5aa1225944f2569e2a8434c8a4128",
+      "fetched_at": "2026-11-24T00:16:31Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "d2a12fcf99705be675e8b17f1e55d483453270b2424348443d2f1a0e6acbc39b",
+      "fetched_at": "2026-11-15T16:56:12Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+      "bulletins": [
+        "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+        "3f425babd6c8f29d5259fa91d9570e7a56d5aa1225944f2569e2a8434c8a4128",
+        "d2a12fcf99705be675e8b17f1e55d483453270b2424348443d2f1a0e6acbc39b"
+      ],
+      "cached": false,
+      "cost_usd": 0.001625,
+      "at": "2026-12-05T08:36:42.262943+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-all-saints-fort-greene",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "05b81472",
+          "page": 2,
+          "said": "Saturday, December 5 at 5pm / Saturday, November 28 at 5pm / Saturday, November 21 ... 5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f425bab",
+          "page": 2,
+          "said": "Saturday, December 5 at 5pm / Saturday, November 28 at 5pm / Saturday, November 21 ... 5 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2a12fcf",
+          "page": 2,
+          "said": "Saturday, December 5 at 5pm / Saturday, November 28 at 5pm / Saturday, November 21 ... 5 pm"
+        },
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "5:00pm Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturday, December 5 at 5pm”"
+        }
+      ],
+      "rationale": "R35: the Saturday 5 PM Mass appears in the intentions of all three issues' weeks; the website's schedule gives the same. The bulletins print no schedule box.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-all-saints-fort-greene",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "05b81472",
+          "page": 2,
+          "said": "Sunday ... at 8:30 am / 10:30am Pro Populo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f425bab",
+          "page": 2,
+          "said": "Sunday ... at 8:30 am / 10:30am Pro Populo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2a12fcf",
+          "page": 2,
+          "said": "Sunday ... at 8:30 am / 10:30am Pro Populo"
+        },
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "8:30am Sunday 10:30am Sunday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Sunday, November 29 at 8:30 am”"
+        }
+      ],
+      "rationale": "R35: Sunday 8:30 and 10:30 AM appear in the intentions of all three issues' weeks; the website's schedule gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-all-saints-fort-greene",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "05b81472",
+          "page": 2,
+          "said": "Sunday ... at 8:30 am / 10:30am Pro Populo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f425bab",
+          "page": 2,
+          "said": "Sunday ... at 8:30 am / 10:30am Pro Populo"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2a12fcf",
+          "page": 2,
+          "said": "Sunday ... at 8:30 am / 10:30am Pro Populo"
+        },
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "8:30am Sunday 10:30am Sunday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “10:30am Pro Populo,”"
+        }
+      ],
+      "rationale": "R35: Sunday 8:30 and 10:30 AM appear in the intentions of all three issues' weeks; the website's schedule gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-all-saints-fort-greene",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "05b81472",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f425bab",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2a12fcf",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "8:30am Monday-Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Monday, November 30 at 8:30am”"
+        }
+      ],
+      "rationale": "R35: weekday 8:30 AM Masses appear in the intentions of all three issues' weeks (Thursday too, except Thanksgiving Nov 26 at 10:30 and a Nov 19 10:00 memorial Mass, both dated and past, R16); the website gives 8:30am Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-all-saints-fort-greene",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "05b81472",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f425bab",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2a12fcf",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "8:30am Monday-Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Tuesday, December 1st at 8:30am”"
+        }
+      ],
+      "rationale": "R35: weekday 8:30 AM Masses appear in the intentions of all three issues' weeks (Thursday too, except Thanksgiving Nov 26 at 10:30 and a Nov 19 10:00 memorial Mass, both dated and past, R16); the website gives 8:30am Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-all-saints-fort-greene",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "05b81472",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f425bab",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2a12fcf",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "8:30am Monday-Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Wednesday, December 2nd at 8:30am”"
+        }
+      ],
+      "rationale": "R35: weekday 8:30 AM Masses appear in the intentions of all three issues' weeks (Thursday too, except Thanksgiving Nov 26 at 10:30 and a Nov 19 10:00 memorial Mass, both dated and past, R16); the website gives 8:30am Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-all-saints-fort-greene",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "05b81472",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f425bab",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2a12fcf",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "8:30am Monday-Friday"
+        }
+      ],
+      "rationale": "R35: weekday 8:30 AM Masses appear in the intentions of all three issues' weeks (Thursday too, except Thanksgiving Nov 26 at 10:30 and a Nov 19 10:00 memorial Mass, both dated and past, R16); the website gives 8:30am Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-all-saints-fort-greene",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "05b81472",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3f425bab",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "d2a12fcf",
+          "page": 2,
+          "said": "Monday ... at 8:30am; Tuesday ... at 8:30am; Wednesday ... at 8:30am; Friday ... at 8:30 am"
+        },
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "8:30am Monday-Friday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Friday, December 4 at 8:30 am”"
+        }
+      ],
+      "rationale": "R35: weekday 8:30 AM Masses appear in the intentions of all three issues' weeks (Thursday too, except Thanksgiving Nov 26 at 10:30 and a Nov 19 10:00 memorial Mass, both dated and past, R16); the website gives 8:30am Monday-Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-all-saints-fort-greene",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:15",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "Confession Times 4:15-4:45pm Saturdays",
+          "schedule_check": {
+            "checked_at": "2026-12-05T08:36:17Z",
+            "current_because": "The page's Mass times match every weekly time in the intentions of all three read issues (Nov 15, Nov 22, Nov 29), it names no former clergy or past dates, and its Mass, Confession and Adoration Times page is the parish's current page.",
+            "bulletin": "05b81472",
+            "fits_because": "The bulletins print only Mass intentions, no schedule box; 4:15-4:45 PM ends before the 5 PM Saturday Mass printed in 05b8147213e4 p2."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own Mass times page gives it; the bulletins print no confession times at all, so this is a missing mention, not a conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "queen-of-all-saints-fort-greene",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:15",
+        "end_time": "08:15",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Holy Hour with Exposition"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "Holy Hour with Exposition of the Blessed Sacrament, Fridays from 7:15am to 8:15am",
+          "schedule_check": {
+            "checked_at": "2026-12-05T08:36:17Z",
+            "current_because": "The page's Mass times match every weekly time in the intentions of all three read issues (Nov 15, Nov 22, Nov 29), it names no former clergy or past dates, and its Mass, Confession and Adoration Times page is the parish's current page.",
+            "bulletin": "05b81472",
+            "fits_because": "The bulletins print only Mass intentions; the Holy Hour ends before the Friday 8:30 AM Mass printed in 05b8147213e4 p2 (Friday, December 4 at 8:30 am)."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own Mass times page gives it; the bulletins print no devotions, so this is a missing mention, not a conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://qasrcc.org/mass-times",
+          "said": "Miraculous Medal Novena Mondays after the 8:30am Mass"
+        }
+      ],
+      "rationale": "R24: a novena is not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "4f53164e90c0323e06e3d6ddfd58cefc",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T08:36:42.262943+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "05b8147213e47527e02fb3ffb47b53dea36c86ff2fde43ba2ec5fda4d85f28a7",
+        "fetched_at": "2026-11-29T17:57:12Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "3f425babd6c8f29d5259fa91d9570e7a56d5aa1225944f2569e2a8434c8a4128",
+        "fetched_at": "2026-11-24T00:16:31Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "d2a12fcf99705be675e8b17f1e55d483453270b2424348443d2f1a0e6acbc39b",
+        "fetched_at": "2026-11-15T16:56:12Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001625,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": null,
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": null,
+        "wrong_bulletin": true
+      },
+      {
+        "bulletin": "B3",
+        "published_date": null,
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "queen-of-all-saints-fort-greene",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Sunday, November 29 at 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Sunday, November 15 at 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "queen-of-all-saints-fort-greene",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "10:30am Pro Populo,"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "10:30am Pro Populo,"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "queen-of-all-saints-fort-greene",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Monday, November 30 at 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Monday, November 16 at 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "queen-of-all-saints-fort-greene",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Tuesday, December 1st at 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Tuesday, November 17 at 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "queen-of-all-saints-fort-greene",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Wednesday, December 2nd at 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Wednesday, November 18 at 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "queen-of-all-saints-fort-greene",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Friday, December 4 at 8:30 am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Friday, November 20 at 8:30 am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "queen-of-all-saints-fort-greene",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturday, December 5 at 5pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "5 pm Jack Kelly"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "queen-of-all-saints-fort-greene",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-03",
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "1 year Anniversary",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday, December 3rd at 8:30 am Alain Thiam (1 year Anniversary)"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "0b2dd5f44d95bca6bac0fbc3496dd21e2a1ae5aa914a5ee37bc6887d05b8c01e",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s7"
+        ],
+        "opinion_said": "-",
+        "seed_said": "mass Thu 08:30 @queen-of-all-saints-fort-greene",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "05b81472",
+              "page": 2,
+              "said": "Thursday, December 3rd at 8:30 am Alain Thiam (1 year Anniversary)"
+            }
+          ],
+          "why": "R6, R35: the newest intentions print Thursday 8:30 AM like every other weekday, and the parish's Mass times page gives '8:30am Monday-Friday'. The older Thursdays are dated exceptions with their reasons printed (Nov 26 10:30 Thanksgiving Day; Nov 19 10:00 Memorial Mass), not a different weekly time (R40).",
+          "at": "2026-12-05T08:36:56Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s9"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sat 16:15-16:45 @queen-of-all-saints-fort-greene",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s10"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Fri 07:15-08:15 @queen-of-all-saints-fort-greene",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

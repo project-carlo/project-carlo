@@ -1,0 +1,2285 @@
+{
+  "schema_version": 1,
+  "parish_slug": "christ-the-king-st-mary-magdalene-springfield-gardens",
+  "status": "approved",
+  "as_of": "2026-11-29T17:13:17Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T00:22:59Z",
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:32Z",
+  "summary": "Merged parish of two churches (Christ the King, St. Mary Magdalene); the schedule box is identical in all three bulletins (Nov 15, 22, 29) and the intentions agree. Open: when first-Friday exposition starts at each church (box says 'Holy Mass and exposition ... 8:30am' at both). Generic holy-day times (8 AM & 7 PM) are left out as no holy day is dated.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+      "fetched_at": "2026-11-29T17:13:17Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5ec113ef93ac7a8afc5f5ba96131460f00a9f69e84516507b35580888d4b5367",
+      "fetched_at": "2026-11-24T00:12:42Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "814dccbc9b8cb94d25f356f26c2b06c8802dbded963f916be70a0eb86ba8f92d",
+      "fetched_at": "2026-11-15T16:26:41Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+      "bulletins": [
+        "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+        "5ec113ef93ac7a8afc5f5ba96131460f00a9f69e84516507b35580888d4b5367",
+        "814dccbc9b8cb94d25f356f26c2b06c8802dbded963f916be70a0eb86ba8f92d"
+      ],
+      "cached": false,
+      "cost_usd": 0.003872,
+      "at": "2026-12-04T00:25:42.316534+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Christ The King Church Sat. 9:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Christ The King Church Sat. 9:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Christ The King Church Sat. 9:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Saturday Dec. 5th 9:00am For The People of Christ The King ... 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sat. 9:00am & 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Christ the King Mass schedule box of all three bulletins read; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Christ The King Church Sat. 9:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Christ The King Church Sat. 9:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Christ The King Church Sat. 9:00am & 5:00pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Saturday Dec. 5th 9:00am For The People of Christ The King ... 5:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sat. 9:00am & 5:00pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Christ the King Mass schedule box of all three bulletins read; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Christ The King Church Sun. 9:30am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Christ The King Church Sun. 9:30am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Christ The King Church Sun. 9:30am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Sun. Nov. 29th 9:30am The People of Christ The King ... 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sun. 9:30am & 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Christ the King Mass schedule box of all three bulletins read; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Christ The King Church Sun. 9:30am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Christ The King Church Sun. 9:30am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Christ The King Church Sun. 9:30am & 11:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Sun. Nov. 29th 9:30am The People of Christ The King ... 11:30am"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sun. 9:30am & 11:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the Christ the King Mass schedule box of all three bulletins read; the intentions agree.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Monday Nov. 30th 8:00am For The People of Christ The King (and each day Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:00am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 8:00am; Saturday is listed separately, and the intentions give 8:00am Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Monday Nov. 30th 8:00am For The People of Christ The King (and each day Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:00am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 8:00am; Saturday is listed separately, and the intentions give 8:00am Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Monday Nov. 30th 8:00am For The People of Christ The King (and each day Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:00am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 8:00am; Saturday is listed separately, and the intentions give 8:00am Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Monday Nov. 30th 8:00am For The People of Christ The King (and each day Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:00am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 8:00am; Saturday is listed separately, and the intentions give 8:00am Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Christ The King Church ... Weekdays: 8:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Monday Nov. 30th 8:00am For The People of Christ The King (and each day Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:00am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 8:00am; Saturday is listed separately, and the intentions give 8:00am Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalene-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "St.Mary Magdalene Church Sat. 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "St.Mary Magdalene Church Sat. 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "St.Mary Magdalene Church Sat. 9:00am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Saturday Dec. 5th 9:00am For The People of St. Mary Magdalene"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sat. 9:00am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Mary Magdalene schedule box of all three bulletins read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalene-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "St.Mary Magdalene Church Sun. 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "St.Mary Magdalene Church Sun. 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "St.Mary Magdalene Church Sun. 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Sun. Nov. 29th 8:30am The Deceased of the Parish ... 10:30am Paul Joseph"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sun. 8:30am & 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Mary Magdalene schedule box of all three bulletins read; the collection lists give 8:30 and 10:30 SMM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalene-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "St.Mary Magdalene Church Sun. 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "St.Mary Magdalene Church Sun. 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "St.Mary Magdalene Church Sun. 8:30am & 10:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Sun. Nov. 29th 8:30am The Deceased of the Parish ... 10:30am Paul Joseph"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sun. 8:30am & 10:30am”"
+        }
+      ],
+      "rationale": "R1: printed in the St. Mary Magdalene schedule box of all three bulletins read; the collection lists give 8:30 and 10:30 SMM.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalene-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Monday Nov. 30th ... 8:30am For The People of St.Mary Magdalene (and each day Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 8:30am; the intentions give 8:30am Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalene-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Monday Nov. 30th ... 8:30am For The People of St.Mary Magdalene (and each day Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 8:30am; the intentions give 8:30am Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalene-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Monday Nov. 30th ... 8:30am For The People of St.Mary Magdalene (and each day Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 8:30am; the intentions give 8:30am Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalene-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Monday Nov. 30th ... 8:30am For The People of St.Mary Magdalene (and each day Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 8:30am; the intentions give 8:30am Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalene-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "St.Mary Magdalene Church ... Weekdays: 8:30am"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Monday Nov. 30th ... 8:30am For The People of St.Mary Magdalene (and each day Dec 1-4)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays: 8:30am”"
+        }
+      ],
+      "rationale": "R1: the schedule box of all three bulletins gives weekdays 8:30am; the intentions give 8:30am Monday to Friday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Christthe KingConfession Schedule: Saturdays at 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Christthe KingConfession Schedule: Saturdays at 4:00 pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Christthe KingConfession Schedule: Saturdays at 4:00 pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Christthe KingConfession Schedule: Saturdays at 4:00 pm”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three bulletins; no end time is given, so none is recorded (POLICY, Times).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "St. Mary Magdalene Confession Contact the Rectory"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "St. Mary Magdalene Confession Contact the Rectory"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "St. Mary Magdalene Confession Contact the Rectory"
+        }
+      ],
+      "rationale": "R26: Confession at St. Mary Magdalene is by contacting the rectory and has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "Holy Days of Obligations:- 8:00am &7:00pm (both churches)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "Holy Days of Obligations:- 8:00am &7:00pm (both churches)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "Holy Days of Obligations:- 8:00am &7:00pm (both churches)"
+        }
+      ],
+      "rationale": "POLICY, Dates: a generic holy-day line with no date; none of the bulletins pins a holy day (Dec 8 is not printed), so no dated Mass is projected. The 8:00am also matches the weekday Mass at Christ the King.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:00 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "FIRST FRIDAY ADORATION Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "FIRST FRIDAY ADORATION Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "FIRST FRIDAY ADORATION Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Friday Dec. 4th 8:00am For The People of Christ The King / 8:30am For The People of St. Mary Magdalene"
+        },
+        {
+          "source": "c1",
+          "bulletin": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene”"
+        }
+      ],
+      "rationale": "R30: the box names Mass and exposition at 8:30am at both churches, but Christ the King's weekday Mass is 8:00 and the Dec 4 (first Friday) intentions give it no 8:30 Mass, so 8:30 at Christ the King reads as exposition after the 8:00 Mass (also 8:30 by R10). No end time. Leaning to include; weeks-of-month slot printed in all three issues.",
+      "question": "First Friday 'Holy Mass and exposition of the Blessed Sacrament. 8:30am' at Christ the King: add first-Friday Adoration at 8:30 AM?",
+      "options": [
+        {
+          "label": "First Fridays 8:30 AM",
+          "entry": {
+            "church_slug": "christ-the-king-springfield-gardens",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:00 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:32Z"
+      }
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-magdalene-springfield-gardens",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "09:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "After the 8:30 AM Mass"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "FIRST FRIDAY ADORATION Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "FIRST FRIDAY ADORATION Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "FIRST FRIDAY ADORATION Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Friday Dec. 4th 8:30am For The People of St. Mary Magdalene"
+        }
+      ],
+      "rationale": "R30: at St. Mary Magdalene 8:30am is the weekday Mass itself, so the 8:30 names the combined Mass-and-exposition event; POLICY, Final source checks says that does not time the exposition, and R10 puts it 30 minutes after the weekday Mass (9:00). Leaning 9:00 AM, no end time.",
+      "question": "First Friday 'Holy Mass and exposition ... 8:30am' at St. Mary Magdalene: when does Adoration start?",
+      "options": [
+        {
+          "label": "First Fridays 9:00 AM (after the 8:30 Mass)",
+          "entry": {
+            "church_slug": "st-mary-magdalene-springfield-gardens",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "09:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "After the 8:30 AM Mass"
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Fridays 8:30 AM",
+          "entry": {
+            "church_slug": "st-mary-magdalene-springfield-gardens",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:32Z"
+      }
+    },
+    {
+      "id": "s23",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "christ-the-king-springfield-gardens",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 1,
+          "said": "FIRST FRIDAY ADORATION Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5ec113ef",
+          "page": 1,
+          "said": "FIRST FRIDAY ADORATION Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+        },
+        {
+          "source": "agent",
+          "bulletin": "814dccbc",
+          "page": 1,
+          "said": "FIRST FRIDAY ADORATION Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+        },
+        {
+          "source": "agent",
+          "bulletin": "cc55f333",
+          "page": 2,
+          "said": "Friday Dec. 4th 8:00am For The People of Christ The King / 8:30am For The People of St. Mary Magdalene"
+        }
+      ],
+      "rationale": "R30, R28: the box can be read as an 8:30 Mass at both churches (gpt-6-luna's reading), but the Dec 4 (first Friday) intentions give Christ the King only its usual 8:00am Mass and the 8:30am to St. Mary Magdalene, and the schedule box gives Christ the King weekdays 8:00am. Leaning to leave out; see s21 for the exposition time.",
+      "question": "First Friday 'Holy Mass and exposition ... 8:30am at Christ the King and St. Mary Magdalene': is there a first-Friday 8:30 AM Mass at Christ the King?",
+      "options": [
+        {
+          "label": "Leave out (keep the weekly 8:00 AM Mass)",
+          "entry": null,
+          "leaning": true
+        },
+        {
+          "label": "First Fridays 8:30 AM Mass",
+          "entry": {
+            "church_slug": "christ-the-king-springfield-gardens",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "08:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:32Z"
+      }
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "615a3da98caa5314a6dd22a22e1f7fc9",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T00:25:42.316534+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "cc55f3339f19afc418ebdf2de00cb91451b1862ca685f5ede0b7bdc09ed427a5",
+        "fetched_at": "2026-11-29T17:13:17Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5ec113ef93ac7a8afc5f5ba96131460f00a9f69e84516507b35580888d4b5367",
+        "fetched_at": "2026-11-24T00:12:42Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "814dccbc9b8cb94d25f356f26c2b06c8802dbded963f916be70a0eb86ba8f92d",
+        "fetched_at": "2026-11-15T16:26:41Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003872,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 8:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30 amat Christ the King and St. Mary Magdalene"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30 amat Christ the King and St. Mary Magdalene"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sat. 9:00am & 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sat. 9:00am & 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sat. 9:00am & 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sat. 9:00am & 5:00pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sat. 9:00am & 5:00pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sat. 9:00am & 5:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sun. 9:30am & 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sun. 9:30am & 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sun. 9:30am & 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sun. 9:30am & 11:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sun. 9:30am & 11:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sun. 9:30am & 11:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-magdalene-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-magdalene-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-magdalene-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mary-magdalene-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mary-magdalene-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays: 8:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mary-magdalene-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "09:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sat. 9:00am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sat. 9:00am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sat. 9:00am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mary-magdalene-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sun. 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sun. 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sun. 8:30am & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mary-magdalene-springfield-gardens",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sun. 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sun. 8:30am & 10:30am"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sun. 8:30am & 10:30am"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Christthe KingConfession Schedule: Saturdays at 4:00 pm"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Christthe KingConfession Schedule: Saturdays at 4:00 pm"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Christthe KingConfession Schedule: Saturdays at 4:00 pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "christ-the-king-springfield-gardens",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30 amat Christ the King and St. Mary Magdalene"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30 amat Christ the King and St. Mary Magdalene"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mary-magdalene-springfield-gardens",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30am at Christ the King and St. Mary Magdalene"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30 amat Christ the King and St. Mary Magdalene"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Every First Friday of the month. Holy Mass and exposition of the Blessed Sacrament. 8:30 amat Christ the King and St. Mary Magdalene"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "6bc0d746511fc1c620900412e4dce051223e6cc60b1bd6d820e5979dc5cbc5c1",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o21"
+        ],
+        "slots": [
+          "s22"
+        ],
+        "opinion_said": "adoration Fri 08:30 @st-mary-magdalene-springfield-gardens first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o6"
+        ],
+        "slots": [],
+        "opinion_said": "mass Fri 08:30 @christ-the-king-springfield-gardens first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "changed"
+        }
+      },
+      {
+        "id": "d3",
+        "kind": "question",
+        "fields": [],
+        "opinion": [
+          "o6"
+        ],
+        "slots": [
+          "s23"
+        ],
+        "opinion_said": "mass Fri 08:30 @christ-the-king-springfield-gardens first",
+        "seed_said": "-",
+        "resolution": {
+          "how": "asked"
+        }
+      }
+    ]
+  }
+}

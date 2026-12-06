@@ -1,0 +1,3136 @@
+{
+  "schema_version": 1,
+  "parish_slug": "ss-cyril-and-methodius-greenpoint",
+  "status": "approved",
+  "as_of": "2026-11-29T17:26:48Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-05T03:34:18Z",
+  "reviewer": "agent:seed-review@d84817cf68b5",
+  "approved_at": "2026-12-05T03:56:45Z",
+  "summary": "One church, Polish and English. The weekly Masses and Confessions are printed identically in the box of all three issues and match the intentions and the website. Dated additions come from the Advent retreat (Dec 5-9) announced in the Nov 22 issue. No Adoration time is printed; no open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+      "fetched_at": "2026-11-29T17:26:48Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+      "fetched_at": "2026-11-24T00:13:50Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "7de05c2e214c537e9d434923eb4f706f9bf63c8185cb376785ffa0b4ff0f1901",
+      "fetched_at": "2026-11-15T16:28:48Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+      "bulletins": [
+        "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+        "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+        "7de05c2e214c537e9d434923eb4f706f9bf63c8185cb376785ffa0b4ff0f1901"
+      ],
+      "cached": false,
+      "cost_usd": 0.003386,
+      "at": "2026-12-05T03:37:27.498644+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "8:00 AM – Wednesday & Friday / English / Angielska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "8:00 AM – Wednesday & Friday / English / Angielska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "8:00 AM – Wednesday & Friday / English / Angielska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM – Wednesday & Friday / English / Angielska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "8:00 AM – Wednesday & Friday / English / Angielska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "8:00 AM – Wednesday & Friday / English / Angielska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "8:00 AM – Wednesday & Friday / English / Angielska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM – Wednesday & Friday / English / Angielska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "SATURDAY / SOBOTA 4:00 PM English / Angielska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "SATURDAY / SOBOTA 4:00 PM English / Angielska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "SATURDAY / SOBOTA 4:00 PM English / Angielska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “4:00 PM English / Angielska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "SATURDAY / SOBOTA 6:00 PM Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "SATURDAY / SOBOTA 6:00 PM Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "SATURDAY / SOBOTA 6:00 PM Polish / Polska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “6:00 PM Polish / Polska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 8:30 AM Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 8:30 AM Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 8:30 AM Polish / Polska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:30 AM Polish / Polska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 10:00 AM English / Angielska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 10:00 AM English / Angielska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 10:00 AM English / Angielska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “10:00 AM English / Angielska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 11:30 AM Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 11:30 AM Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 11:30 AM Polish / Polska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:30 AM Polish / Polska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Polish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 7:00 PM Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 7:00 PM Polish / Polska"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "SUNDAY / NIEDZIELA 7:00 PM Polish / Polska"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 PM Polish / Polska”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read; the intentions (p2) list it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday - Friday / Wtorek - Piątek 7:45 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read; the parish website's confession times agree. No end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday - Friday / Wtorek - Piątek 7:45 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read; the parish website's confession times agree. No end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday - Friday / Wtorek - Piątek 7:45 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read; the parish website's confession times agree. No end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "CONFESSION / SPOWIEDŹ Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Tuesday - Friday / Wtorek - Piątek 7:45 AM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read; the parish website's confession times agree. No end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read; the parish website's confession times agree. No end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read; the parish website's confession times agree. No end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read; the parish website's confession times agree. No end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "First Friday / Pierwszy Piątek 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "First Friday / Pierwszy Piątek 6:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "First Friday / Pierwszy Piątek 6:00 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “First Friday / Pierwszy Piątek 6:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues; named by its week (POLICY, Weekly or dated, rule 2). Kept beside the weekly Fri 6:45 PM, which the box does not suspend on first Fridays.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "07:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read; the parish website's confession times agree. No end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read; the parish website's confession times agree. No end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 1,
+          "said": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 1,
+          "said": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 1,
+          "said": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Confession box of all three issues read; the parish website's confession times agree. No end is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s26",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "0f62f764",
+          "page": 2,
+          "said": "ADORACJA NAJŚWIĘTSZEGO SAKRAMENTU (under SATURDAY, DECEMBER 5TH FIRST SATURDAY, no time)"
+        }
+      ],
+      "rationale": "R26: a heading with no time; neither the box nor the website gives an Adoration time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s27",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "7de05c2e",
+          "page": 3,
+          "said": "PIĄTEK • 20 LISTOPADA 2026 19:00 Msza Święta z kazaniem / Po Mszy Świętej ADORACJA"
+        }
+      ],
+      "rationale": "R16: the Sacred Heart mission's Adoration and its Nov 21 events are before as_of.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-05",
+        "start_time": "17:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE SOBOTA – 5 grudnia 17:15 – Spowiedź"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “17:15 – Spowiedź”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue announces the Advent retreat; nothing newer contradicts it (the newest intentions keep the Dec 5 6 PM Mass). The weekly Sat 5:30 PM stays (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-06",
+        "start_time": "15:00",
+        "end_time": "16:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE NIEDZIELA – 6 grudnia Spowiedź od 15:00 do 16:00"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “Spowiedź od 15:00 do 16:00”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule; nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE PONIEDZIAŁEK – 7 grudnia 9:30 – Spowiedź"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “9:30 – Spowiedź”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule; nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s31",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat, Polish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE PONIEDZIAŁEK – 7 grudnia 10:00 – Msza święta z nauką rekolekcyjną"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “10:00 – Msza święta z nauką rekolekcyjną”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule; nothing newer contradicts it. Monday has no weekly morning Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s32",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-07",
+        "start_time": "18:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE PONIEDZIAŁEK – 7 grudnia 18:30 – Spowiedź"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “18:30 – Spowiedź”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule. The 7:00 PM retreat Mass is the weekly Mon 7 PM; the weekly 6:45 PM Confession is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s33",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE WTOREK – 8 grudnia 9:30 – Spowiedź"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “9:30 – Spowiedź”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule; nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s34",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; Advent retreat, Polish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE WTOREK – 8 grudnia 10:00 – Msza święta z nauką rekolekcyjną"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “10:00 – Msza święta z nauką rekolekcyjną”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule, on the holy day. The weekly Tue 8 AM is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s35",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "18:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE WTOREK – 8 grudnia 18:15 – Spowiedź"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “18:15 – Spowiedź”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule; nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s36",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception; Advent retreat, Polish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE WTOREK – 8 grudnia 19:00 – Msza święta z nauką rekolekcyjną"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “19:00 – Msza święta z nauką rekolekcyjną”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule; Tuesday has no weekly evening Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s37",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE ŚRODA – 9 grudnia 9:30 – Spowiedź"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “9:30 – Spowiedź”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule; nothing newer contradicts it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s38",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat, Polish"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE ŚRODA – 9 grudnia 10:00 – Msza święta z nauką rekolekcyjną"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “10:00 – Msza święta z nauką rekolekcyjną”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule. The weekly Wed 8 AM is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s39",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "ss-cyril-and-methodius-greenpoint",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-09",
+        "start_time": "18:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Advent retreat"
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "88520ec9",
+          "page": 3,
+          "said": "REKOLEKCJE ADWENTOWE ŚRODA – 9 grudnia 18:15 – Spowiedź"
+        },
+        {
+          "source": "c1",
+          "bulletin": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B2 p3 “18:15 – Spowiedź”"
+        }
+      ],
+      "rationale": "R19: the Nov 22 issue's Advent retreat schedule. The 7:00 PM retreat Mass is the weekly Wed 7 PM; the weekly 6:45 PM Confession is left alone (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "44e3f453a6e5da1798174a6ea149a36c",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-05T03:37:27.498644+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "0f62f764a6aefdfc147d990f1ca8dca75f8756ff004ed28fb2735dbe0360620b",
+        "fetched_at": "2026-11-29T17:26:48Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "88520ec934085b29c68f5772a3d2f11ad80aeccaa5f22a446299cefb4fd4074b",
+        "fetched_at": "2026-11-24T00:13:50Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "7de05c2e214c537e9d434923eb4f706f9bf63c8185cb376785ffa0b4ff0f1901",
+        "fetched_at": "2026-11-15T16:28:48Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003386,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM – Wednesday & Friday / English / Angielska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM – Wednesday & Friday / English / Angielska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM – Wednesday & Friday / English / Angielska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM – Wednesday & Friday / English / Angielska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM – Wednesday & Friday / English / Angielska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM – Wednesday & Friday / English / Angielska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:00 AM – Wtorek, Czwartek i Sobota / Polish / Polska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00 PM – Poniedziałek, Środa i Piątek / Polish / Polska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "4:00 PM English / Angielska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "4:00 PM English / Angielska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "4:00 PM English / Angielska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "6:00 PM Polish / Polska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "6:00 PM Polish / Polska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "6:00 PM Polish / Polska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:30 AM Polish / Polska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:30 AM Polish / Polska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:30 AM Polish / Polska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "10:00 AM English / Angielska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "10:00 AM English / Angielska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "10:00 AM English / Angielska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:30 AM Polish / Polska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:30 AM Polish / Polska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:30 AM Polish / Polska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Polish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 PM Polish / Polska"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 PM Polish / Polska"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00 PM Polish / Polska"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Tuesday - Friday / Wtorek - Piątek 7:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Mon. Wed. Fri. / Poniedziałek, Środa, Piątek 6:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "First Friday / Pierwszy Piątek 6:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "First Friday / Pierwszy Piątek 6:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "First Friday / Pierwszy Piątek 6:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "07:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday / Sobota 7:45AM, 3:30 PM, 5:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "10:00 – Msza święta z nauką rekolekcyjną"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "10:00 – Msza święta z nauką rekolekcyjną"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "19:00 – Msza święta z nauką rekolekcyjną"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "10:00 – Msza święta z nauką rekolekcyjną"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-05",
+          "start_time": "17:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "17:15 – Spowiedź"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-06",
+          "start_time": "15:00",
+          "end_time": "16:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "Spowiedź od 15:00 do 16:00"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "9:30 – Spowiedź"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-07",
+          "start_time": "18:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "18:30 – Spowiedź"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o34",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "9:30 – Spowiedź"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o35",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "18:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "18:15 – Spowiedź"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o36",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "9:30 – Spowiedź"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o37",
+        "entry": {
+          "church_slug": "ss-cyril-and-methodius-greenpoint",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-09",
+          "start_time": "18:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Advent retreat",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "18:15 – Spowiedź"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "9aaefcbee4da03c3f4cb1aaf9dfcf42894190f396720afdf4381759fc5173ef2",
+    "differences": []
+  }
+}

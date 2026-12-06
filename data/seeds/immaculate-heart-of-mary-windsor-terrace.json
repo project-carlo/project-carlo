@@ -1,0 +1,1569 @@
+{
+  "schema_version": 1,
+  "parish_slug": "immaculate-heart-of-mary-windsor-terrace",
+  "status": "approved",
+  "as_of": "2026-11-29T17:56:36Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:43:12Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:40:07Z",
+  "summary": "One church. Weekend (Sat 5 PM; Sun 8:45, 11:45, 4:30 PM Urdu), Mon-Sat 8:45 AM, Saturday Confession 4:00-4:45 and third-Saturday Adoration 3:30-4:30 agree in all three issues and on the website. Dated: Dec 8 7:30 PM, Dec 12 11 AM Guadalupe, Jan 10 1:30 PM Spanish. The monthly Spanish Mass's week is never printed, so only its date is recorded. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+      "fetched_at": "2026-11-29T17:56:36Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "5b3c82751035c85c1f6e864584924cef65f6336988bbf816372566874504c08e",
+      "fetched_at": "2026-11-24T00:15:23Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "fd1b7e0a40bcfb8ac96fa932013c3d0dfb45974f1d9983d43e882962a83fd81d",
+      "fetched_at": "2026-11-15T16:55:31Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+      "bulletins": [
+        "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+        "5b3c82751035c85c1f6e864584924cef65f6336988bbf816372566874504c08e",
+        "fd1b7e0a40bcfb8ac96fa932013c3d0dfb45974f1d9983d43e882962a83fd81d"
+      ],
+      "cached": false,
+      "cost_usd": 0.003318,
+      "at": "2026-12-04T03:46:16.846985+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Saturday Vigil - 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Saturday Vigil - 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Saturday Vigil - 5:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5, 2026 ... 5:00 Hilda & David Sola"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday Vigil - 5:00 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three issues and in the intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three issues; the intentions list both every Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three issues; the intentions list both every Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "16:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Urdu"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 2,
+          "said": "4:30 Urdu Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)”"
+        }
+      ],
+      "rationale": "R1: printed in the Schedule of Masses box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 4,
+          "said": "weekdays: Monday -Saturday 8:45 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5, 2026 ... 8:45 Donald Dennison"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays - 8:45 AM”"
+        }
+      ],
+      "rationale": "R1: the box's 'Weekdays - 8:45 AM' covers Monday-Saturday, as p4 and every day of the intentions show.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 4,
+          "said": "weekdays: Monday -Saturday 8:45 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5, 2026 ... 8:45 Donald Dennison"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays - 8:45 AM”"
+        }
+      ],
+      "rationale": "R1: the box's 'Weekdays - 8:45 AM' covers Monday-Saturday, as p4 and every day of the intentions show.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 4,
+          "said": "weekdays: Monday -Saturday 8:45 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5, 2026 ... 8:45 Donald Dennison"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays - 8:45 AM”"
+        }
+      ],
+      "rationale": "R1: the box's 'Weekdays - 8:45 AM' covers Monday-Saturday, as p4 and every day of the intentions show.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 4,
+          "said": "weekdays: Monday -Saturday 8:45 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5, 2026 ... 8:45 Donald Dennison"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays - 8:45 AM”"
+        }
+      ],
+      "rationale": "R1: the box's 'Weekdays - 8:45 AM' covers Monday-Saturday, as p4 and every day of the intentions show.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 4,
+          "said": "weekdays: Monday -Saturday 8:45 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5, 2026 ... 8:45 Donald Dennison"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Weekdays - 8:45 AM”"
+        }
+      ],
+      "rationale": "R1: the box's 'Weekdays - 8:45 AM' covers Monday-Saturday, as p4 and every day of the intentions show.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Weekdays - 8:45 AM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 4,
+          "said": "weekdays: Monday -Saturday 8:45 a.m. Mass"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 2,
+          "said": "SATURDAY, DECEMBER 5, 2026 ... 8:45 Donald Dennison"
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “8:45 Donald Dennison”"
+        }
+      ],
+      "rationale": "R1: the box's 'Weekdays - 8:45 AM' covers Monday-Saturday, as p4 and every day of the intentions show.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "16:00",
+        "end_time": "16:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Confessions Saturday - 4:00PM. By appointment for all other times."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Confessions Saturday - 4:00PM. By appointment for all other times."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Confessions Saturday - 4:00PM. By appointment for all other times."
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is available every Saturday from 4:00 p.m. - 4:45 p.m. in the church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 4,
+          "said": "The Sacrament of Reconciliation is available every Saturday from 4:00 p.m. - 4:45 p.m. in the church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Saturday - 4:00PM. By appointment for all other times.”"
+        }
+      ],
+      "rationale": "R1, R3: the newest box gives Saturday 4:00 PM; the two older issues give the same weekly slot's end, 4:45 PM, before the 5:00 PM Mass. No conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "third"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Eucharistic Adoration, every third Saturday of the month from 3:30PM-4:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 1,
+          "said": "Eucharistic Adoration, every third Saturday of the month from 3:30PM-4:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 1,
+          "said": "Eucharistic Adoration, every third Saturday of the month from 3:30PM-4:30PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "5b3c8275",
+          "page": 4,
+          "said": "IHM Eucharistic Adoration Saturday, November 21, 2026 3:30 pm - 4:30 pm in the church."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fd1b7e0a",
+          "page": 4,
+          "said": "IHM Eucharistic Adoration Saturday, November 21, 2026 3:30 pm - 4:30 pm in the church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Eucharistic Adoration, every third Saturday of the month from 3:30PM-4:30PM”"
+        }
+      ],
+      "rationale": "R1: printed in the box of all three issues (POLICY, rule 2: weeks-of-the-month slot); Nov 21, a third Saturday, confirms it. The website gives the same.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 3,
+          "said": "Masses at Immaculate Heart of Mary will be celebrated at 8:45 a.m. and 7:30 p.m."
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 5,
+          "said": "There will be a 8:45 a.m. mass and 7:30 p.m. for the Feast of Immaculate Conception on Tuesday, December 8th."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 3,
+          "said": "gpt-6-luna read the same: B1 p3 “On Tuesday, December 8, we will celebrate the Solemnity of the Immaculate Conception of the Blessed Virgin Mary, a holy day of obligation. Masses at Immaculate Heart of Mary will be celebrated at 8:45 a.m. and 7:30 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule; the 8:45 AM is the weekly Tuesday Mass (POLICY rule 6).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 5,
+          "said": "This Mass will take place Saturday, December 12, 2026 at 11:00 a.m., in the Immaculate Heart of Heart of Mary Church."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “The Hispanic Community of the Immaculate Heart of Mary cordially invites all parishioners to the celebration of Our Lady of Guadalupe, the patron saint of the Americas. This Mass will take place Saturday, December 12, 2026 at 11:00 a.m., in the Immaculate Heart of Heart of Mary Church.”"
+        }
+      ],
+      "rationale": "R1, R16: a feast Mass outside the weekly schedule; all parishioners are invited. Nothing cancels the 8:45 AM Saturday Mass (R17).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2027-01-10",
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 5,
+          "said": "The next monthly Spanish mass will be on Sunday, January 10th, 2027 at 1:30 p.m."
+        },
+        {
+          "source": "c1",
+          "bulletin": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+          "page": 5,
+          "said": "gpt-6-luna read the same: B1 p5 “NOTE: There will not be a Spanish monthly mass for the month of December. The next monthly Spanish mass will be on Sunday, January 10th, 2027 at 1:30 p.m.”"
+        }
+      ],
+      "rationale": "R1, R16: a dated Mass after as_of with date, time and church clear (the parish's one church).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, monthly"
+      },
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 5,
+          "said": "NOTE: There will not be a Spanish monthly mass for the month of December. The next monthly Spanish mass will be on Sunday, January 10th, 2027 at 1:30 p.m."
+        }
+      ],
+      "rationale": "R33: a monthly Mass whose week of the month no issue or the website prints (one date, Jan 10, only); recording it weekly or on a guessed week would be false. The Jan 10 date is its own slot; December's skip has no date to cancel.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 3,
+          "said": "we will conclude with Eucharistic Adoration and an opportunity for Confession"
+        },
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 5,
+          "said": "(flyer image) Noon Lunch Provided Followed by Adoration and Confessions; $10 per person; RSVP to the Rectory by December 2nd"
+        }
+      ],
+      "rationale": "R24, R26: the Dec 5 Advent Retreat's Adoration and Confession have no definite time and are part of a paid, registered day (as marys-nativity-st-ann-flushing s29 for a paid formation day). Its 8:45 AM Mass is the weekly Saturday Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Miraculous Medal Novena, Mondays following the 8:45 AM Mass. St. Anthony Novena, Tuesdays following the 8:45 AM Mass."
+        }
+      ],
+      "rationale": "R24: novenas and the Rosary are devotions, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "a2aa1a60",
+          "page": 1,
+          "said": "Confessions ... By appointment for all other times."
+        }
+      ],
+      "rationale": "R26: by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "e8452e7cce17a9fb91a6d3b3d915fa6c",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:46:16.846985+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "a2aa1a60bd5fa22753f0e0868f50f3c42d038910a00e1bf0dfe7609294ae515e",
+        "fetched_at": "2026-11-29T17:56:36Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "5b3c82751035c85c1f6e864584924cef65f6336988bbf816372566874504c08e",
+        "fetched_at": "2026-11-24T00:15:23Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "fd1b7e0a40bcfb8ac96fa932013c3d0dfb45974f1d9983d43e882962a83fd81d",
+        "fetched_at": "2026-11-15T16:55:31Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.003318,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Weekdays - 8:45 AM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "8:45 Donald Dennison"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "8:45 Kathleen Bracken"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "8:45 People of Immaculate Heart of Mary"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "17:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday Vigil - 5:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Saturday Vigil - 5:00 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Saturday Vigil - 5:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "16:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Urdu",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Sunday - 8:45 AM & 11:45 AM & 4:30 PM (Urdu)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "16:00",
+          "end_time": "16:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday - 4:00PM. By appointment for all other times."
+          },
+          {
+            "bulletin": "B2",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation is available every Saturday from 4:00 p.m. - 4:45 p.m. in the church."
+          },
+          {
+            "bulletin": "B3",
+            "page": 4,
+            "quote": "The Sacrament of Reconciliation is available every Saturday from 4:00 p.m. - 4:45 p.m. in the church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "third"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Eucharistic Adoration, every third Saturday of the month from 3:30PM-4:30PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Eucharistic Adoration, every third Saturday of the month from 3:30PM-4:30PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Eucharistic Adoration, every third Saturday of the month from 3:30PM-4:30PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Solemnity of the Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "On Tuesday, December 8, we will celebrate the Solemnity of the Immaculate Conception of the Blessed Virgin Mary, a holy day of obligation. Masses at Immaculate Heart of Mary will be celebrated at 8:45 a.m. and 7:30 p.m."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Our Lady of Guadalupe (Spanish)",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "The Hispanic Community of the Immaculate Heart of Mary cordially invites all parishioners to the celebration of Our Lady of Guadalupe, the patron saint of the Americas. This Mass will take place Saturday, December 12, 2026 at 11:00 a.m., in the Immaculate Heart of Heart of Mary Church."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "immaculate-heart-of-mary-windsor-terrace",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2027-01-10",
+          "start_time": "13:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Monthly Spanish Mass",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 5,
+            "quote": "NOTE: There will not be a Spanish monthly mass for the month of December. The next monthly Spanish mass will be on Sunday, January 10th, 2027 at 1:30 p.m."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "e71eb2bbfe713cf732b2a299817fe8ef3aa34d1a35a2b7962332f0ffecd6b81f",
+    "differences": []
+  }
+}

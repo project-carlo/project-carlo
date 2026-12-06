@@ -1,0 +1,664 @@
+{
+  "schema_version": 1,
+  "parish_slug": "visitation-bvm-red-hook",
+  "status": "approved",
+  "as_of": "2026-11-29T17:58:32Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:28:56Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:57Z",
+  "summary": "One church. All three image-only bulletins print the same Mass Times box (Tue 7 PM Spanish, Thu 7 PM English, Sun 10 AM Spanish and 12:30 PM English). Thursday 10-3 Adoration and Saturday 5 PM Confession come from the parish's new website (R6); the healing Mass and the Dec 8 holy day have no printed time. No open questions.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "3521d4366682d1bf05a3705daf20494b64f2cd3bdd12bc674e4dce8823e83975",
+      "fetched_at": "2026-11-29T17:58:32Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "25ab272a5319fb9073bf351bc01663fba3eabdea1a49ac264d7605b3a0fb0e91",
+      "fetched_at": "2026-11-24T00:19:07Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "3836fe197b388be99a961ce16b151ed5e33b756ec887c6bc6f8fd5a05834226b",
+      "fetched_at": "2026-11-15T16:57:56Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "3521d4366682d1bf05a3705daf20494b64f2cd3bdd12bc674e4dce8823e83975",
+      "bulletins": [
+        "3521d4366682d1bf05a3705daf20494b64f2cd3bdd12bc674e4dce8823e83975",
+        "25ab272a5319fb9073bf351bc01663fba3eabdea1a49ac264d7605b3a0fb0e91",
+        "3836fe197b388be99a961ce16b151ed5e33b756ec887c6bc6f8fd5a05834226b"
+      ],
+      "cached": false,
+      "cost_usd": 0.001453,
+      "at": "2026-12-04T03:31:45.917035+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-red-hook",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3521d436",
+          "page": 1,
+          "said": "Martes/Tuesday 7:00PM Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25ab272a",
+          "page": 1,
+          "said": "Martes/Tuesday 7:00PM Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3836fe19",
+          "page": 1,
+          "said": "Martes/Tuesday 7:00PM Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3521d436",
+          "page": 3,
+          "said": "TUESDAY December 1, 2026 7:00PM por vocaciones al sacerdocio y la vida religiosa"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3521d4366682d1bf05a3705daf20494b64f2cd3bdd12bc674e4dce8823e83975",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Martes/Tuesday 7:00PM Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read; the intentions list it each week.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-red-hook",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3521d436",
+          "page": 1,
+          "said": "Jueves/Thursday 7:00PM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25ab272a",
+          "page": 1,
+          "said": "Jueves/Thursday 7:00PM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3836fe19",
+          "page": 1,
+          "said": "Jueves/Thursday 7:00PM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3521d436",
+          "page": 3,
+          "said": "THURSDAY December 3, 2026 7:00PM † Constantine Jangarathis Sr."
+        },
+        {
+          "source": "c1",
+          "bulletin": "3521d4366682d1bf05a3705daf20494b64f2cd3bdd12bc674e4dce8823e83975",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Jueves/Thursday 7:00PM English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read; the intentions list it each week (Thanksgiving week aside, when Nov 26 was 8:00 AM, now past).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-red-hook",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3521d436",
+          "page": 1,
+          "said": "Domingo/Sunday 10:00AM Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25ab272a",
+          "page": 1,
+          "said": "Domingo/Sunday 10:00AM Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3836fe19",
+          "page": 1,
+          "said": "Domingo/Sunday 10:00AM Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3521d4366682d1bf05a3705daf20494b64f2cd3bdd12bc674e4dce8823e83975",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Domingo/Sunday 10:00AM Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read, and in every week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-red-hook",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3521d436",
+          "page": 1,
+          "said": "Domingo/Sunday 12:30PM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25ab272a",
+          "page": 1,
+          "said": "Domingo/Sunday 12:30PM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3836fe19",
+          "page": 1,
+          "said": "Domingo/Sunday 12:30PM English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "3521d4366682d1bf05a3705daf20494b64f2cd3bdd12bc674e4dce8823e83975",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “Domingo/Sunday 12:30PM English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass Times box of all three bulletins read, and in every week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-red-hook",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "10:00",
+        "end_time": "15:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://visitationbvm-brooklyn.org/mass-times",
+          "said": "Adoration Times Thursday, 10am-3pm",
+          "schedule_check": {
+            "checked_at": "2026-12-04T03:31:15Z",
+            "current_because": "The site is the parish's new website, which the newest bulletin (3521d436 p6) advertises: 'KEEP CALM AND VISIT OUR NEW WEBSITE'; its Mass times match the bulletin's box exactly.",
+            "bulletin": "3521d436",
+            "fits_because": "The bulletin's box lists only Masses and two Wednesday prayer groups and never prints Adoration or Confession; nothing in it contradicts Thursday 10-3 Adoration before the 7 PM Mass."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own current Mass times page; a missing bulletin mention is not a conflict.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-red-hook",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "17:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "website",
+          "url": "https://visitationbvm-brooklyn.org/mass-times",
+          "said": "Confession Times Saturdays at 5pm or by appointment",
+          "schedule_check": {
+            "checked_at": "2026-12-04T03:31:15Z",
+            "current_because": "The site is the parish's new website, which the newest bulletin (3521d436 p6) advertises: 'KEEP CALM AND VISIT OUR NEW WEBSITE'; its Mass times match the bulletin's box exactly.",
+            "bulletin": "3521d436",
+            "fits_because": "The bulletin never prints Confession times; nothing in it contradicts Saturday 5 PM. No end time is given, so none is recorded."
+          }
+        }
+      ],
+      "rationale": "R6: the parish's own current Mass times page; a missing bulletin mention is not a conflict. 'By appointment' has no time (R26).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3521d436",
+          "page": 5,
+          "said": "Misa de sanación (calendar, Wednesday Dec 9; no time)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3836fe19",
+          "page": 5,
+          "said": "Misa de sanación (calendar, Nov 11; no time)"
+        },
+        {
+          "source": "website",
+          "url": "https://visitationbvm-brooklyn.org/mass-times",
+          "said": "Healing Mass on the last Friday of every month (English)"
+        }
+      ],
+      "rationale": "R26: the healing Mass has no time in any source, and the calendar (2nd Wednesdays Nov 11, Dec 9) and website (last Friday) disagree on its day; nothing to record.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 5,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3521d436",
+          "page": 5,
+          "said": "Immaculate Conception (calendar, Tuesday Dec 8; no time)"
+        }
+      ],
+      "rationale": "R26, R17: the calendar names the holy day with no time; the weekly Tuesday 7:00 PM Spanish Mass falls that day and no other time is printed.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "visitation-bvm-red-hook",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Compartiendo la Palabra/Sharing the Word"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "3521d436",
+          "page": 1,
+          "said": "Compartiendo la Palabra/Sharing the Word Miércoles/Wednesday 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "25ab272a",
+          "page": 1,
+          "said": "Compartiendo la Palabra/Sharing the Word Miércoles/Wednesday 7:00PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "3836fe19",
+          "page": 1,
+          "said": "Compartiendo la Palabra/Sharing the Word Miércoles/Wednesday 7:00PM"
+        }
+      ],
+      "rationale": "R24: a Scripture-sharing group under 'During the week', not a Mass; listed apart from the Mass Times.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "f349d051e9e5f3a877c4eb04eb3b66cf",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:31:45.917035+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "3521d4366682d1bf05a3705daf20494b64f2cd3bdd12bc674e4dce8823e83975",
+        "fetched_at": "2026-11-29T17:58:32Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "25ab272a5319fb9073bf351bc01663fba3eabdea1a49ac264d7605b3a0fb0e91",
+        "fetched_at": "2026-11-24T00:19:07Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "3836fe197b388be99a961ce16b151ed5e33b756ec887c6bc6f8fd5a05834226b",
+        "fetched_at": "2026-11-15T16:57:56Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.001453,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "visitation-bvm-red-hook",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Martes/Tuesday 7:00PM Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Martes/Tuesday 7:00PM Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Martes/Tuesday 7:00PM Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "visitation-bvm-red-hook",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Jueves/Thursday 7:00PM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Jueves/Thursday 7:00PM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Jueves/Thursday 7:00PM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "visitation-bvm-red-hook",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "10:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Domingo/Sunday 10:00AM Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Domingo/Sunday 10:00AM Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Domingo/Sunday 10:00AM Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "visitation-bvm-red-hook",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Domingo/Sunday 12:30PM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "Domingo/Sunday 12:30PM English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "Domingo/Sunday 12:30PM English"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "f15abe89b0366f3fc099e98de6dd53d7f310797d7e69d43486ed35e553749a79",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s5"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration Thu 10:00-15:00 @visitation-bvm-red-hook",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s6"
+        ],
+        "opinion_said": "-",
+        "seed_said": "confession Sat 17:00 @visitation-bvm-red-hook",
+        "resolution": {
+          "how": "auto",
+          "reason": "website"
+        }
+      }
+    ]
+  }
+}

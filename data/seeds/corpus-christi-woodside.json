@@ -1,0 +1,2897 @@
+{
+  "schema_version": 1,
+  "parish_slug": "corpus-christi-woodside",
+  "status": "approved",
+  "as_of": "2026-11-29T17:13:21Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T03:08:46Z",
+  "reviewer": "agent:seed-review@1639428345f4",
+  "approved_at": "2026-12-04T05:39:46Z",
+  "summary": "One church, Corpus Christi (partnered with St. Sebastian, another parish). Weekly Masses, Saturday Confession, monthly Spanish Masses and the 24/7 St. Philomena Adoration Chapel agree in all three issues. Dated: Dec 8 holy-day Masses and the Dec 11-12 Guadalupe Masses. Open: the Dec 15-23 Novena de Navidad Masses in the rectory hall.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+      "fetched_at": "2026-11-29T17:13:21Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "ab2e179dea2914baf370f5bcb270585a2df193a7c1d819518e75473260de7236",
+      "fetched_at": "2026-11-24T00:12:44Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9fdb4bc290bdcd5f98979c7889afd5eddd204509f98bd63c64d1f96e224ee4c6",
+      "fetched_at": "2026-11-15T16:26:45Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+      "bulletins": [
+        "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+        "ab2e179dea2914baf370f5bcb270585a2df193a7c1d819518e75473260de7236",
+        "9fdb4bc290bdcd5f98979c7889afd5eddd204509f98bd63c64d1f96e224ee4c6"
+      ],
+      "cached": false,
+      "cost_usd": 0.004296,
+      "at": "2026-12-04T03:11:36.514977+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "SUNDAY | DOMINGO 8:45 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "SUNDAY | DOMINGO 8:45 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "SUNDAY | DOMINGO 8:45 am English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “8:45 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "SUNDAY | DOMINGO 11:00 am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "SUNDAY | DOMINGO 11:00 am Español"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "SUNDAY | DOMINGO 11:00 am Español"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “11:00 am Español”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "12:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "SUNDAY | DOMINGO 12:30 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "SUNDAY | DOMINGO 12:30 pm English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "SUNDAY | DOMINGO 12:30 pm English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “12:30 pm English”"
+        }
+      ],
+      "rationale": "R1: printed in the Mass schedule box of all three issues read.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "15:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "fourth"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Filipino"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "3:00 pm Filipino (4th Sunday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "3:00 pm Filipino (4th Sunday)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "3:00 pm Filipino (4th Sunday)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “3:00 pm Filipino\n       (4th Sunday)”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues; POLICY rule 2 makes it a fourth-Sunday weekly slot. The Nov 22 (4th Sunday) intentions in 9fdb4bc290bd p3 list no 3 PM Mass, but a missing intention proves nothing (R39).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 3,
+          "said": "MON 11/30 ... SAT 12/5 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY TO SATURDAY\n   8:00 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 3,
+          "said": "MON 11/30 ... SAT 12/5 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY TO SATURDAY\n   8:00 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 3,
+          "said": "MON 11/30 ... SAT 12/5 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY TO SATURDAY\n   8:00 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 3,
+          "said": "MON 11/30 ... SAT 12/5 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY TO SATURDAY\n   8:00 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 3,
+          "said": "MON 11/30 ... SAT 12/5 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY TO SATURDAY\n   8:00 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "08:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "English"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "MONDAY TO SATURDAY 8:00 am English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 3,
+          "said": "MON 11/30 ... SAT 12/5 8:00 AM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “MONDAY TO SATURDAY\n   8:00 am English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of all three issues and in each week's intentions.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, Sacred Heart"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "MENSUALES EN ESPAÑOL 7:00 pm 1er Viernes (Sagrado Corazón de Jesús)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "MENSUALES EN ESPAÑOL 7:00 pm 1er Viernes (Sagrado Corazón de Jesús)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "MENSUALES EN ESPAÑOL 7:00 pm 1er Viernes (Sagrado Corazón de Jesús)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 3,
+          "said": "FRI 12/4 ... 7:00 PM (Sp)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 pm 1er Viernes\n(Sagrado Corazón de Jesús)”"
+        }
+      ],
+      "rationale": "R1: monthly Spanish Mass in the schedule box of all three issues; the Dec 4 (first Friday) intentions confirm it.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [
+          "second"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish, Charismatic Prayer Group"
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 1,
+          "said": "MENSUALES EN ESPAÑOL 7:00 pm 2o Miércoles (Grupo de Oración Carismática)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 1,
+          "said": "MENSUALES EN ESPAÑOL 7:00 pm 2o Miércoles (Grupo de Oración Carismática)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 1,
+          "said": "MENSUALES EN ESPAÑOL 7:00 pm 2o Miércoles (Grupo de Oración Carismática)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 1,
+          "said": "gpt-6-luna read the same: B1 p1 “7:00 pm 2o Miércoles\n     (Grupo de Oración\n        Carismática)”"
+        }
+      ],
+      "rationale": "R1: monthly Spanish Mass in the schedule box of all three issues (R11: no issue's week holds a second Wednesday, but the box prints it each time).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "12:00",
+        "end_time": "12:45",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 2,
+          "said": "RECONCILIATION Saturdays, 12:00 PM - 12:45 PM, or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 2,
+          "said": "RECONCILIATION Saturdays, 12:00 PM - 12:45 PM, or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 2,
+          "said": "RECONCILIATION Saturdays, 12:00 PM - 12:45 PM, or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 5,
+          "said": "SATURDAY 12 PM- 12:45 PM |Church Confession | Confesión"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Saturdays, 12:00 PM - 12:45 PM”"
+        }
+      ],
+      "rationale": "R1: printed in all three issues and in this week's activities list.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "adoration",
+        "event_kind": "continuous",
+        "day_of_week": null,
+        "date": null,
+        "start_time": null,
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "St. Philomena Chapel",
+        "access": "code_after_hours",
+        "open_from": "07:00",
+        "open_until": "19:00"
+      },
+      "page": 3,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 3,
+          "said": "PERPETUAL ADORATION ... in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 3,
+          "said": "PERPETUAL ADORATION ... in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 3,
+          "said": "PERPETUAL ADORATION ... in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+        }
+      ],
+      "rationale": "R46: a standing chapel at Corpus Christi Church open around the clock; no code 7 AM-7 PM, so code after hours. 31-31 60th St backs onto the church at 31-30 61st St (the parish center is 31-31 60th St, p5), and the bulletin says the chapel is at the church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s15",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 2,
+          "said": "Saturdays, 12:00 PM - 12:45 PM, or by appointment ... Anointing ... by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 2,
+          "said": "Saturdays, 12:00 PM - 12:45 PM, or by appointment ... Anointing ... by appointment"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9fdb4bc2",
+          "page": 2,
+          "said": "Saturdays, 12:00 PM - 12:45 PM, or by appointment ... Anointing ... by appointment"
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, English"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Monday, December 8 MASS SCHEDULE 12:00 PM: ENGLISH | INGLÉS"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday, December 8\nMASS SCHEDULE\n8:00 AM: ENGLISH\n12:00 PM: ENGLISH\n7:30 PM: BILINGUAL”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule (POLICY rule 7). The 8:00 AM English on the same list is the weekly Monday 8 AM Mass.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-08",
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Immaculate Conception, bilingual"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Monday, December 8 MASS SCHEDULE 7:30 PM: BILINGUAL | BILINGÜE"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same: B1 p4 “Monday, December 8\nMASS SCHEDULE\n8:00 AM: ENGLISH\n12:00 PM: ENGLISH\n7:30 PM: BILINGUAL”"
+        }
+      ],
+      "rationale": "R1, R16: holy-day Mass outside the weekly schedule.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-11",
+        "start_time": "20:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe, with mariachi (Spanish)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 6,
+          "said": "11 de Dic ... 8 pm La Santa Misa con mariachi ... Corpus Christi Roman Catholic Church 31-3- 61ST"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 6,
+          "said": "11 de Dic ... 8 pm La Santa Misa con mariachi ... Corpus Christi Roman Catholic Church 31-3- 61ST"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “11 de Dic\n6 pm\nRosario y Novena\n7pm\nCharla del año Jubilar Guadalupano\n8 pm\nLa Santa Misa con mariachi”"
+        }
+      ],
+      "rationale": "R1, R16: dated feast Mass at the church, printed in the newest and previous issue.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-12",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Our Lady of Guadalupe (Spanish)"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 6,
+          "said": "12 de Dic ... 7 pm Santa Misa ... Corpus Christi Roman Catholic Church"
+        },
+        {
+          "source": "agent",
+          "bulletin": "ab2e179d",
+          "page": 6,
+          "said": "12 de Dic ... 7 pm Santa Misa ... Corpus Christi Roman Catholic Church"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 7,
+          "said": "gpt-6-luna read the same: B1 p7 “12 de Dic\n5-6 pm\nLlegada de los corredores con la antorcha Guadalupana\n7 pm\nSanta Misa”"
+        }
+      ],
+      "rationale": "R1, R16: dated feast Mass at the church; Saturday Dec 12 has no regular evening Mass it could be.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s20",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "adoration",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-03",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Guadalupe novena and rosary"
+      },
+      "page": 6,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 6,
+          "said": "Empezando el 3 de Dic Novena y Rosario 7pm"
+        },
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 5,
+          "said": "THURSDAY 7 PM - 8 PM | Iglesia Novena y Rosario Guadalupana"
+        }
+      ],
+      "rationale": "R24: the Guadalupe novena nights (Dec 3-11, 7 PM; Dec 11 6 PM) are a rosary and novena, not a Mass, Confession or Adoration. Only Dec 4 adds 'y Misa' (p5), which is the first-Friday 7 PM Mass already weekly. Unlike st-matthias-ridgewood s31, no Mass is named for the other nights (as our-lady-of-lourdes-queens-village s36).",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s21",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-sebastian-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-04",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Youth & Young Ministry Night"
+      },
+      "page": 7,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 7,
+          "said": "Friday, December 4 7 PM- Mass ... St. Sebastian Church 58-02 Roosevelt Ave, Woodside"
+        }
+      ],
+      "rationale": "R22: at St. Sebastian, the partner parish's own listed church.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-15",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Novenas de Navidad Con Misas y Aguinaldos ... Del 15 al 23 de diciembre 7:00 PM Salón Carlo Acutis (Sótano de la Rectoría) 31-30 61 calle Woodside"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377”"
+        }
+      ],
+      "rationale": "R30: the flyer says 'Con Misas' (plural) for the nine nights at one time, so leaning include each night, as st-matthias-ridgewood s31 did where the program named a Mass each night (unlike our-lady-of-lourdes-queens-village s36). The hall is the rectory basement at the church's own address (31-30 61st St), so it belongs to the church (POLICY, chapels and rooms). Doubt: it does not say a Mass every night, and a parish hall is an unusual place for Mass.",
+      "question": "Add the Novenas de Navidad 'con Misas' each night Dec 15-23 at 7 PM in the Salón Carlo Acutis (rectory basement)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "corpus-christi-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-15",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:46Z"
+      },
+      "group": "navidad"
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-16",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Novenas de Navidad Con Misas y Aguinaldos ... Del 15 al 23 de diciembre 7:00 PM Salón Carlo Acutis (Sótano de la Rectoría) 31-30 61 calle Woodside"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377”"
+        }
+      ],
+      "rationale": "R30: the flyer says 'Con Misas' (plural) for the nine nights at one time, so leaning include each night, as st-matthias-ridgewood s31 did where the program named a Mass each night (unlike our-lady-of-lourdes-queens-village s36). The hall is the rectory basement at the church's own address (31-30 61st St), so it belongs to the church (POLICY, chapels and rooms). Doubt: it does not say a Mass every night, and a parish hall is an unusual place for Mass.",
+      "question": "Add the Novenas de Navidad 'con Misas' each night Dec 15-23 at 7 PM in the Salón Carlo Acutis (rectory basement)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "corpus-christi-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-16",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:46Z"
+      },
+      "group": "navidad"
+    },
+    {
+      "id": "s24",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-17",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Novenas de Navidad Con Misas y Aguinaldos ... Del 15 al 23 de diciembre 7:00 PM Salón Carlo Acutis (Sótano de la Rectoría) 31-30 61 calle Woodside"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377”"
+        }
+      ],
+      "rationale": "R30: the flyer says 'Con Misas' (plural) for the nine nights at one time, so leaning include each night, as st-matthias-ridgewood s31 did where the program named a Mass each night (unlike our-lady-of-lourdes-queens-village s36). The hall is the rectory basement at the church's own address (31-30 61st St), so it belongs to the church (POLICY, chapels and rooms). Doubt: it does not say a Mass every night, and a parish hall is an unusual place for Mass.",
+      "question": "Add the Novenas de Navidad 'con Misas' each night Dec 15-23 at 7 PM in the Salón Carlo Acutis (rectory basement)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "corpus-christi-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-17",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:46Z"
+      },
+      "group": "navidad"
+    },
+    {
+      "id": "s25",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-18",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Novenas de Navidad Con Misas y Aguinaldos ... Del 15 al 23 de diciembre 7:00 PM Salón Carlo Acutis (Sótano de la Rectoría) 31-30 61 calle Woodside"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377”"
+        }
+      ],
+      "rationale": "R30: the flyer says 'Con Misas' (plural) for the nine nights at one time, so leaning include each night, as st-matthias-ridgewood s31 did where the program named a Mass each night (unlike our-lady-of-lourdes-queens-village s36). The hall is the rectory basement at the church's own address (31-30 61st St), so it belongs to the church (POLICY, chapels and rooms). Doubt: it does not say a Mass every night, and a parish hall is an unusual place for Mass.",
+      "question": "Add the Novenas de Navidad 'con Misas' each night Dec 15-23 at 7 PM in the Salón Carlo Acutis (rectory basement)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "corpus-christi-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-18",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:46Z"
+      },
+      "group": "navidad"
+    },
+    {
+      "id": "s26",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-19",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Novenas de Navidad Con Misas y Aguinaldos ... Del 15 al 23 de diciembre 7:00 PM Salón Carlo Acutis (Sótano de la Rectoría) 31-30 61 calle Woodside"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377”"
+        }
+      ],
+      "rationale": "R30: the flyer says 'Con Misas' (plural) for the nine nights at one time, so leaning include each night, as st-matthias-ridgewood s31 did where the program named a Mass each night (unlike our-lady-of-lourdes-queens-village s36). The hall is the rectory basement at the church's own address (31-30 61st St), so it belongs to the church (POLICY, chapels and rooms). Doubt: it does not say a Mass every night, and a parish hall is an unusual place for Mass.",
+      "question": "Add the Novenas de Navidad 'con Misas' each night Dec 15-23 at 7 PM in the Salón Carlo Acutis (rectory basement)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "corpus-christi-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-19",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:46Z"
+      },
+      "group": "navidad"
+    },
+    {
+      "id": "s27",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-20",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Novenas de Navidad Con Misas y Aguinaldos ... Del 15 al 23 de diciembre 7:00 PM Salón Carlo Acutis (Sótano de la Rectoría) 31-30 61 calle Woodside"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377”"
+        }
+      ],
+      "rationale": "R30: the flyer says 'Con Misas' (plural) for the nine nights at one time, so leaning include each night, as st-matthias-ridgewood s31 did where the program named a Mass each night (unlike our-lady-of-lourdes-queens-village s36). The hall is the rectory basement at the church's own address (31-30 61st St), so it belongs to the church (POLICY, chapels and rooms). Doubt: it does not say a Mass every night, and a parish hall is an unusual place for Mass.",
+      "question": "Add the Novenas de Navidad 'con Misas' each night Dec 15-23 at 7 PM in the Salón Carlo Acutis (rectory basement)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "corpus-christi-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-20",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:46Z"
+      },
+      "group": "navidad"
+    },
+    {
+      "id": "s28",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-21",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Novenas de Navidad Con Misas y Aguinaldos ... Del 15 al 23 de diciembre 7:00 PM Salón Carlo Acutis (Sótano de la Rectoría) 31-30 61 calle Woodside"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377”"
+        }
+      ],
+      "rationale": "R30: the flyer says 'Con Misas' (plural) for the nine nights at one time, so leaning include each night, as st-matthias-ridgewood s31 did where the program named a Mass each night (unlike our-lady-of-lourdes-queens-village s36). The hall is the rectory basement at the church's own address (31-30 61st St), so it belongs to the church (POLICY, chapels and rooms). Doubt: it does not say a Mass every night, and a parish hall is an unusual place for Mass.",
+      "question": "Add the Novenas de Navidad 'con Misas' each night Dec 15-23 at 7 PM in the Salón Carlo Acutis (rectory basement)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "corpus-christi-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-21",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:46Z"
+      },
+      "group": "navidad"
+    },
+    {
+      "id": "s29",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-22",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Novenas de Navidad Con Misas y Aguinaldos ... Del 15 al 23 de diciembre 7:00 PM Salón Carlo Acutis (Sótano de la Rectoría) 31-30 61 calle Woodside"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377”"
+        }
+      ],
+      "rationale": "R30: the flyer says 'Con Misas' (plural) for the nine nights at one time, so leaning include each night, as st-matthias-ridgewood s31 did where the program named a Mass each night (unlike our-lady-of-lourdes-queens-village s36). The hall is the rectory basement at the church's own address (31-30 61st St), so it belongs to the church (POLICY, chapels and rooms). Doubt: it does not say a Mass every night, and a parish hall is an unusual place for Mass.",
+      "question": "Add the Novenas de Navidad 'con Misas' each night Dec 15-23 at 7 PM in the Salón Carlo Acutis (rectory basement)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "corpus-christi-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-22",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:46Z"
+      },
+      "group": "navidad"
+    },
+    {
+      "id": "s30",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "corpus-christi-woodside",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-12-23",
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+      },
+      "page": 4,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "fe74fa0c",
+          "page": 4,
+          "said": "Novenas de Navidad Con Misas y Aguinaldos ... Del 15 al 23 de diciembre 7:00 PM Salón Carlo Acutis (Sótano de la Rectoría) 31-30 61 calle Woodside"
+        },
+        {
+          "source": "c1",
+          "bulletin": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+          "page": 4,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p4 “La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377”"
+        }
+      ],
+      "rationale": "R30: the flyer says 'Con Misas' (plural) for the nine nights at one time, so leaning include each night, as st-matthias-ridgewood s31 did where the program named a Mass each night (unlike our-lady-of-lourdes-queens-village s36). The hall is the rectory basement at the church's own address (31-30 61st St), so it belongs to the church (POLICY, chapels and rooms). Doubt: it does not say a Mass every night, and a parish hall is an unusual place for Mass.",
+      "question": "Add the Novenas de Navidad 'con Misas' each night Dec 15-23 at 7 PM in the Salón Carlo Acutis (rectory basement)?",
+      "options": [
+        {
+          "label": "Each night 7 PM",
+          "entry": {
+            "church_slug": "corpus-christi-woodside",
+            "event_type": "mass",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-12-23",
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Novena de Navidad, Spanish, Salón Carlo Acutis (rectory basement)"
+          },
+          "leaning": true
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@1639428345f4",
+        "at": "2026-12-04T05:39:46Z"
+      },
+      "group": "navidad"
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "6c21800eac0ca47de729240d3fb77ac0",
+    "today": "2026-11-29",
+    "revealed_at": "2026-12-04T03:11:36.514977+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "fe74fa0cefcab613498c0b44cc0333753378a3d8fb2c7235ff4a2d26cfa1e9f7",
+        "fetched_at": "2026-11-29T17:13:21Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "ab2e179dea2914baf370f5bcb270585a2df193a7c1d819518e75473260de7236",
+        "fetched_at": "2026-11-24T00:12:44Z",
+        "published_date": null
+      },
+      {
+        "label": "B3",
+        "content_hash": "9fdb4bc290bdcd5f98979c7889afd5eddd204509f98bd63c64d1f96e224ee4c6",
+        "fetched_at": "2026-11-15T16:26:45Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.004296,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-29",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B3",
+        "published_date": "2026-11-15",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": true,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "8:45 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "8:45 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "8:45 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "11:00 am Español"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "11:00 am Español"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "11:00 am Español"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "12:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "12:30 pm English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "12:30 pm English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "12:30 pm English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "15:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "fourth"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Filipino",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "3:00 pm Filipino\n       (4th Sunday)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "3:00 pm Filipino\n        (4th Sunday)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "3:00 pm Filipino\n       (4th Sunday)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n    8:00 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n    8:00 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n    8:00 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n    8:00 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n    8:00 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "08:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n    8:00 am English"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "MONDAY TO SATURDAY\n   8:00 am English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Sagrado Corazón de Jesús",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 pm 1er Viernes\n(Sagrado Corazón de Jesús)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 pm 1er Viernes\n(Sagrado Corazón de Jesús)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00 pm 1er Viernes\n(Sagrado Corazón de Jesús)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [
+            "second"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish; Grupo de Oración Carismática",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "7:00 pm 2o Miércoles\n     (Grupo de Oración\n        Carismática)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 1,
+            "quote": "7:00 pm 2o Miércoles\n     (Grupo de Oración\n        Carismática)"
+          },
+          {
+            "bulletin": "B3",
+            "page": 1,
+            "quote": "7:00 pm 2o Miércoles\n     (Grupo de Oración\n        Carismática)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "12:00",
+          "end_time": "12:45",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays, 12:00 PM - 12:45 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturdays, 12:00 PM - 12:45 PM"
+          },
+          {
+            "bulletin": "B3",
+            "page": 2,
+            "quote": "Saturdays, 12:00 PM - 12:45 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Philomena Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 | No code needed from 7 AM to 7 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Philomena Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 | No code needed from 7 AM to 7 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Philomena Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 | No code needed from 7 AM to 7 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Philomena Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 | No code needed from 7 AM to 7 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Philomena Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 | No code needed from 7 AM to 7 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Philomena Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 | No code needed from 7 AM to 7 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "00:00",
+          "end_time": "23:59",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "St. Philomena Chapel",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B2",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+          },
+          {
+            "bulletin": "B3",
+            "page": 3,
+            "quote": "All are welcome to adore the Blessed Sacrament in the St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 | No code needed from 7 AM to 7 PM."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday, December 8\nMASS SCHEDULE\n8:00 AM: ENGLISH\n12:00 PM: ENGLISH\n7:30 PM: BILINGUAL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-08",
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Immaculate Conception",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "Monday, December 8\nMASS SCHEDULE\n8:00 AM: ENGLISH\n12:00 PM: ENGLISH\n7:30 PM: BILINGUAL"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-11",
+          "start_time": "20:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Guadalupe celebration; mariachi",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "11 de Dic\n6 pm\nRosario y Novena\n7pm\nCharla del año Jubilar Guadalupano\n8 pm\nLa Santa Misa con mariachi"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-12",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Guadalupe celebration",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 7,
+            "quote": "12 de Dic\n5-6 pm\nLlegada de los corredores con la antorcha Guadalupana\n7 pm\nSanta Misa"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o25",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-15",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Novena; Carlo Acutis Hall, rectory basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o26",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-16",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Novena; Carlo Acutis Hall, rectory basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o27",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-17",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Novena; Carlo Acutis Hall, rectory basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o28",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-18",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Novena; Carlo Acutis Hall, rectory basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o29",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-19",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Novena; Carlo Acutis Hall, rectory basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o30",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-20",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Novena; Carlo Acutis Hall, rectory basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o31",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-21",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Novena; Carlo Acutis Hall, rectory basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o32",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-22",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Novena; Carlo Acutis Hall, rectory basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o33",
+        "entry": {
+          "church_slug": "corpus-christi-woodside",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-12-23",
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Christmas Novena; Carlo Acutis Hall, rectory basement",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 4,
+            "quote": "La Comunidad Hispana de Corpus Christi les invita a la celebración de las Novenas de Navidad\nCon Misas y Aguinaldos\nDel 15 al 23 de diciembre\n7:00 PM\nSalón Carlo Acutis (Sótano de la Rectoría)\n31-30 61 calle Woodside, NY 11377"
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "1ec18509a06ed1c662d8aba8adf23112877559f94ec6702a17b942df71fa3298",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o14",
+          "o15",
+          "o16",
+          "o17",
+          "o18",
+          "o19",
+          "o20"
+        ],
+        "slots": [],
+        "opinion_said": "adoration Mon,Tue,Wed,Thu,Fri,Sat,Sun 00:00-23:59 @corpus-christi-woodside",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "fe74fa0c",
+              "page": 3,
+              "said": "St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+            }
+          ],
+          "why": "R46: a chapel open 24/7 is one continuous 'adoration 24h' slot (s14, code after hours, open 07:00-19:00), never seven 00:00-23:59 weekly slots; luna's reading and s14 describe the same chapel.",
+          "at": "2026-12-04T03:11:48Z"
+        }
+      },
+      {
+        "id": "d2",
+        "kind": "extra",
+        "fields": [],
+        "opinion": [],
+        "slots": [
+          "s14"
+        ],
+        "opinion_said": "-",
+        "seed_said": "adoration None None @corpus-christi-woodside",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "fe74fa0c",
+              "page": 3,
+              "said": "St. Philomena Chapel at Corpus Christi Church (3131 60th St). Open 24/7 No code needed from 7 AM to 7 PM."
+            }
+          ],
+          "why": "R46: a chapel open 24/7 is one continuous 'adoration 24h' slot (s14, code after hours, open 07:00-19:00), never seven 00:00-23:59 weekly slots; luna's reading and s14 describe the same chapel.",
+          "at": "2026-12-04T03:11:52Z"
+        }
+      }
+    ]
+  }
+}

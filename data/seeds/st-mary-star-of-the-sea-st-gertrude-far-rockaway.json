@@ -1,0 +1,2707 @@
+{
+  "schema_version": 1,
+  "parish_slug": "st-mary-star-of-the-sea-st-gertrude-far-rockaway",
+  "status": "approved",
+  "as_of": "2026-11-24T00:18:10Z",
+  "drafted_by": "claude-code/draft-parish-seed",
+  "drafted_at": "2026-12-04T00:40:55Z",
+  "reviewer": "agent:seed-review@92bb28876b6c",
+  "approved_at": "2026-12-04T00:55:44Z",
+  "summary": "Two churches. Sunday Masses are assigned by church in the box; the Saturday 7:30 PM Spanish Mass is placed at St. Mary by the website. The box and website give no church for weekday Masses, Saturday confessions or Friday Exposition: open questions, leaning St. Mary (main church). Also open: first-Sunday Exposition (dropped from the newest box, still on the website) and the dated extra confessions of Nov 25 and 28.",
+  "blocked_reason": null,
+  "bulletins": [
+    {
+      "content_hash": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+      "fetched_at": "2026-11-24T00:18:10Z",
+      "published_date": null,
+      "read": true
+    },
+    {
+      "content_hash": "9cf02b5106d4c8e74d7e1c3b3bb0860563c5bb4575e8b962abf5100d13ec05e7",
+      "fetched_at": "2026-11-15T16:57:22Z",
+      "published_date": null,
+      "read": true
+    }
+  ],
+  "calls": [
+    {
+      "id": "c1",
+      "kind": "opinion",
+      "model": "gpt-6-luna",
+      "classifier_version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+      "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+      "bulletins": [
+        "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+        "9cf02b5106d4c8e74d7e1c3b3bb0860563c5bb4575e8b962abf5100d13ec05e7"
+      ],
+      "cached": false,
+      "cost_usd": 0.002658,
+      "at": "2026-12-04T00:43:35.488988+00:00"
+    }
+  ],
+  "slots": [
+    {
+      "id": "s1",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "SATURDAY EVENING MASS: 7:30 p.m. (Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "SATURDAY EVENING MASS: 7:30 p.m. (Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Saturday (Vigil Mass) St. Mary: 7:30pm (Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “SATURDAY EVENING MASS: 7:30 p.m. (Spanish)”"
+        }
+      ],
+      "rationale": "R1, R6: the schedule box of both issues prints Sat 7:30 PM (Spanish) without a church; the parish's Mass Times page, which otherwise matches the box line for line, places it at St. Mary. The intentions of both issues list Saturday 7:30 pm.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s2",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "08:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "SUNDAY MASSES: St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "SUNDAY MASSES: St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the intentions list them each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s3",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "13:15",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "SUNDAY MASSES: St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "SUNDAY MASSES: St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues; the intentions list them each Sunday.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s4",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "SUNDAY MASSES: St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "SUNDAY MASSES: St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s5",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gertrude-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "09:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "St. Gertrude: 9:30 AM Spanish & 11:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "St. Gertrude: 9:30 AM Spanish & 11:00 AM English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Gertrude: 9:30 AM Spanish & 11:00 AM English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s6",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-gertrude-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "11:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "St. Gertrude: 9:30 AM Spanish & 11:00 AM English"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "St. Gertrude: 9:30 AM Spanish & 11:00 AM English"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “St. Gertrude: 9:30 AM Spanish & 11:00 AM English”"
+        }
+      ],
+      "rationale": "R1: printed in the schedule box of both issues.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s7",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-26",
+        "start_time": "10:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Thanksgiving Day, bilingual"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "Thursday November 26 at 10:30am for our annual Bilingual mass in St. Mary Star of the Sea"
+        },
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 1,
+          "said": "Thursday, November 26, 2026 Thanksgiving 10:30 am - Thanksgiving Mass"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same: B1 p2 “Thursday November 26 at 10:30am for our annual Bilingual mass in St. Mary Star of the Sea”"
+        }
+      ],
+      "rationale": "R1, R16: a dated holiday Mass outside the weekly schedule, on or after as_of. Per R17 no cancellation of the Thursday 12:10/7:00 PM Masses is recorded: the intentions list only the 10:30 but nothing says the others are cancelled.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s8",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Weekday Masses Monday-Friday: 12:10pm Monday-Thursday: 7:00pm Friday: 7:30pm (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)”"
+        }
+      ],
+      "rationale": "R32: box, intentions and website give the times but no church. Leaning St. Mary: it is the main church at the rectory and school address (1920 New Haven Ave), the website puts the Saturday Mass there, St. Gertrude is called the 'mission' church (9cf02b51 p1), and the box names St. Gertrude where a group meets there ('Charismatic Prayer Group ... at St. Gertrude Church').",
+      "question": "At which church are the weekday Masses (Mon-Fri 12:10 PM, Mon-Thu 7:00 PM, Fri 7:30 PM Spanish)?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "weekday-church"
+    },
+    {
+      "id": "s9",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Weekday Masses Monday-Friday: 12:10pm Monday-Thursday: 7:00pm Friday: 7:30pm (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)”"
+        }
+      ],
+      "rationale": "R32: box, intentions and website give the times but no church. Leaning St. Mary: it is the main church at the rectory and school address (1920 New Haven Ave), the website puts the Saturday Mass there, St. Gertrude is called the 'mission' church (9cf02b51 p1), and the box names St. Gertrude where a group meets there ('Charismatic Prayer Group ... at St. Gertrude Church').",
+      "question": "At which church are the weekday Masses (Mon-Fri 12:10 PM, Mon-Thu 7:00 PM, Fri 7:30 PM Spanish)?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "weekday-church"
+    },
+    {
+      "id": "s10",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Weekday Masses Monday-Friday: 12:10pm Monday-Thursday: 7:00pm Friday: 7:30pm (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)”"
+        }
+      ],
+      "rationale": "R32: box, intentions and website give the times but no church. Leaning St. Mary: it is the main church at the rectory and school address (1920 New Haven Ave), the website puts the Saturday Mass there, St. Gertrude is called the 'mission' church (9cf02b51 p1), and the box names St. Gertrude where a group meets there ('Charismatic Prayer Group ... at St. Gertrude Church').",
+      "question": "At which church are the weekday Masses (Mon-Fri 12:10 PM, Mon-Thu 7:00 PM, Fri 7:30 PM Spanish)?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "weekday-church"
+    },
+    {
+      "id": "s11",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Weekday Masses Monday-Friday: 12:10pm Monday-Thursday: 7:00pm Friday: 7:30pm (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)”"
+        }
+      ],
+      "rationale": "R32: box, intentions and website give the times but no church. Leaning St. Mary: it is the main church at the rectory and school address (1920 New Haven Ave), the website puts the Saturday Mass there, St. Gertrude is called the 'mission' church (9cf02b51 p1), and the box names St. Gertrude where a group meets there ('Charismatic Prayer Group ... at St. Gertrude Church').",
+      "question": "At which church are the weekday Masses (Mon-Fri 12:10 PM, Mon-Thu 7:00 PM, Fri 7:30 PM Spanish)?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "weekday-church"
+    },
+    {
+      "id": "s12",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "12:10",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Weekday Masses Monday-Friday: 12:10pm Monday-Thursday: 7:00pm Friday: 7:30pm (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)”"
+        }
+      ],
+      "rationale": "R32: box, intentions and website give the times but no church. Leaning St. Mary: it is the main church at the rectory and school address (1920 New Haven Ave), the website puts the Saturday Mass there, St. Gertrude is called the 'mission' church (9cf02b51 p1), and the box names St. Gertrude where a group meets there ('Charismatic Prayer Group ... at St. Gertrude Church').",
+      "question": "At which church are the weekday Masses (Mon-Fri 12:10 PM, Mon-Thu 7:00 PM, Fri 7:30 PM Spanish)?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "12:10",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "weekday-church"
+    },
+    {
+      "id": "s13",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Monday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Monday-Thursday: 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)”"
+        }
+      ],
+      "rationale": "R32: no church given; same question and leaning as the 12:10 PM Masses.",
+      "question": "At which church are the weekday Masses (Mon-Fri 12:10 PM, Mon-Thu 7:00 PM, Fri 7:30 PM Spanish)?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Monday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "weekday-church"
+    },
+    {
+      "id": "s14",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Tuesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Monday-Thursday: 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)”"
+        }
+      ],
+      "rationale": "R32: no church given; same question and leaning as the 12:10 PM Masses.",
+      "question": "At which church are the weekday Masses (Mon-Fri 12:10 PM, Mon-Thu 7:00 PM, Fri 7:30 PM Spanish)?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Tuesday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "weekday-church"
+    },
+    {
+      "id": "s15",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Wednesday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Monday-Thursday: 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)”"
+        }
+      ],
+      "rationale": "R32: no church given; same question and leaning as the 12:10 PM Masses.",
+      "question": "At which church are the weekday Masses (Mon-Fri 12:10 PM, Mon-Thu 7:00 PM, Fri 7:30 PM Spanish)?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Wednesday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "weekday-church"
+    },
+    {
+      "id": "s16",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Thursday",
+        "date": null,
+        "start_time": "19:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "WEEKDAY MASSES: 12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Monday-Thursday: 7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)”"
+        }
+      ],
+      "rationale": "R32: no church given; same question and leaning as the 12:10 PM Masses.",
+      "question": "At which church are the weekday Masses (Mon-Fri 12:10 PM, Mon-Thu 7:00 PM, Fri 7:30 PM Spanish)?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Thursday",
+            "date": null,
+            "start_time": "19:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "weekday-church"
+    },
+    {
+      "id": "s17",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "mass",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "19:30",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": "Spanish"
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "7:30 PM - Fri. (in Spanish)"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Friday: 7:30pm (in Spanish)"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)”"
+        }
+      ],
+      "rationale": "R32: no church given; same question and leaning as the 12:10 PM Masses.",
+      "question": "At which church are the weekday Masses (Mon-Fri 12:10 PM, Mon-Thu 7:00 PM, Fri 7:30 PM Spanish)?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "mass",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "19:30",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": "Spanish"
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "weekday-church"
+    },
+    {
+      "id": "s18",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "confession",
+        "event_kind": "weekly",
+        "day_of_week": "Saturday",
+        "date": null,
+        "start_time": "15:30",
+        "end_time": "16:30",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "CONFESSIONS: Saturdays 3:30 to 4:30 PM or by appointment."
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "CONFESSIONS: Saturdays 3:30 to 4:30 PM or by appointment."
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Saturdays 3:30-4:30pm, or by appointment."
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Saturdays 3:30 to 4:30 PM or by appointment.”"
+        }
+      ],
+      "rationale": "R32: no church given in the box or on the website. Leaning St. Mary, the main church where the Saturday Mass is (website), as for the weekday Masses. The Nov 28 note (latest p1) confirms the 3:30 confessions continue.",
+      "question": "At which church are Saturday Confessions 3:30-4:30 PM?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "confession",
+            "event_kind": "weekly",
+            "day_of_week": "Saturday",
+            "date": null,
+            "start_time": "15:30",
+            "end_time": "16:30",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      }
+    },
+    {
+      "id": "s19",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Friday",
+        "date": null,
+        "start_time": "13:00",
+        "end_time": "19:00",
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "EXPOSITION OF THE MOST BLESSED SACRAMENT: Every Friday 1:00 PM to 7:00 PM"
+        },
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "EXPOSITION OF THE MOST BLESSED SACRAMENT: Every Friday 1:00 PM to 7:00 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Exposition of the Most Blessed Sacrament: Every Friday 1:00-7:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p2 “Every Friday 1:00 PM to 7:00 PM”"
+        }
+      ],
+      "rationale": "R32: no church given. Leaning St. Mary, the main church, as for the weekday Masses.",
+      "question": "At which church is Friday Exposition 1:00-7:00 PM?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "13:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Friday",
+            "date": null,
+            "start_time": "13:00",
+            "end_time": "19:00",
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      }
+    },
+    {
+      "id": "s20",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "adoration",
+        "event_kind": "weekly",
+        "day_of_week": "Sunday",
+        "date": null,
+        "start_time": "14:30",
+        "end_time": "15:30",
+        "cancelled": false,
+        "weeks_of_month": [
+          "first"
+        ],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": null,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "9cf02b51",
+          "page": 2,
+          "said": "EXPOSITION OF THE MOST BLESSED SACRAMENT: Every Friday 1:00 PM to 7:00 PM First Sundays 2:30 - 3:30 PM"
+        },
+        {
+          "source": "website",
+          "url": "https://saintsmaryandgertrude.org/mass-times",
+          "said": "Exposition of the Most Blessed Sacrament: Every Friday 1:00-7:00pm and first Sundays 2:30-3:30pm."
+        },
+        {
+          "source": "c1",
+          "bulletin": "9cf02b5106d4c8e74d7e1c3b3bb0860563c5bb4575e8b962abf5100d13ec05e7",
+          "page": 2,
+          "said": "gpt-6-luna read the same as the leaning option: B2 p2 “First Sundays 2:30 - 3:30 PM”"
+        }
+      ],
+      "rationale": "R28, R32: the Nov 8 box prints it, but the newest box (Nov 22) drops the line (it adds a Pantry line, so possibly for space); the website, current enough to list the Thanksgiving Mass, still gives it. No church given. Leaning include at St. Mary, the main church, on the website's current schedule; neither issue's week holds a first Sunday (R11).",
+      "question": "Add first-Sunday Exposition 2:30-3:30 PM, and at which church?",
+      "options": [
+        {
+          "label": "First Sundays at St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "14:30",
+            "end_time": "15:30",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "First Sundays at St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "adoration",
+            "event_kind": "weekly",
+            "day_of_week": "Sunday",
+            "date": null,
+            "start_time": "14:30",
+            "end_time": "15:30",
+            "cancelled": false,
+            "weeks_of_month": [
+              "first"
+            ],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      }
+    },
+    {
+      "id": "s21",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "18:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 1,
+          "said": "Extra Confession this week: Wednesday November 25: 6:00pm & 7:45pm Saturday November 28: 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “I will hear confessions on Wednesday, November 25, at 6pm and at 7:45pm.”"
+        }
+      ],
+      "rationale": "R32: dated, on or after as_of (R16), but no church given. Leaning St. Mary, the main church, as for the regular confessions.",
+      "question": "Add the extra confessions of Wed Nov 25 (6:00 and 7:45 PM) and Sat Nov 28 (12:00 PM), and at which church?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-25",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-25",
+            "start_time": "18:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "extra-confession"
+    },
+    {
+      "id": "s22",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-25",
+        "start_time": "19:45",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 1,
+          "said": "Extra Confession this week: Wednesday November 25: 6:00pm & 7:45pm Saturday November 28: 12:00pm"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “I will hear confessions on Wednesday, November 25, at 6pm and at 7:45pm.”"
+        }
+      ],
+      "rationale": "R32: dated, on or after as_of (R16), but no church given. Leaning St. Mary, the main church, as for the regular confessions.",
+      "question": "Add the extra confessions of Wed Nov 25 (6:00 and 7:45 PM) and Sat Nov 28 (12:00 PM), and at which church?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-25",
+            "start_time": "19:45",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-25",
+            "start_time": "19:45",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "extra-confession"
+    },
+    {
+      "id": "s23",
+      "decision": "include",
+      "status": "settled",
+      "entry": {
+        "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+        "event_type": "confession",
+        "event_kind": "specific_date",
+        "day_of_week": null,
+        "date": "2026-11-28",
+        "start_time": "12:00",
+        "end_time": null,
+        "cancelled": false,
+        "weeks_of_month": [],
+        "exclude_weeks": false,
+        "season": null,
+        "note": null
+      },
+      "page": 1,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 1,
+          "said": "Fr. Joe has offered to hear confessions at noon next Saturday"
+        },
+        {
+          "source": "c1",
+          "bulletin": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+          "page": 1,
+          "said": "gpt-6-luna read the same as the leaning option: B1 p1 “Fr. Joe has offered to hear confessions at noon next Saturday.”"
+        }
+      ],
+      "rationale": "R32: dated, on or after as_of (R16), but no church given; same question and leaning as Nov 25. The regular 3:30 PM confession still stands that day.",
+      "question": "Add the extra confessions of Wed Nov 25 (6:00 and 7:45 PM) and Sat Nov 28 (12:00 PM), and at which church?",
+      "options": [
+        {
+          "label": "St. Mary Star of the Sea",
+          "entry": {
+            "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-28",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          },
+          "leaning": true
+        },
+        {
+          "label": "St. Gertrude",
+          "entry": {
+            "church_slug": "st-gertrude-far-rockaway",
+            "event_type": "confession",
+            "event_kind": "specific_date",
+            "day_of_week": null,
+            "date": "2026-11-28",
+            "start_time": "12:00",
+            "end_time": null,
+            "cancelled": false,
+            "weeks_of_month": [],
+            "exclude_weeks": false,
+            "season": null,
+            "note": null
+          }
+        },
+        {
+          "label": "Leave out",
+          "entry": null
+        }
+      ],
+      "answer": {
+        "choice": 0,
+        "by": "agent:seed-review@92bb28876b6c",
+        "at": "2026-12-04T00:55:44Z"
+      },
+      "group": "extra-confession"
+    },
+    {
+      "id": "s24",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "CONFESSIONS: Saturdays 3:30 to 4:30 PM or by appointment."
+        }
+      ],
+      "rationale": "R26: confession by appointment has no time.",
+      "question": null,
+      "options": null,
+      "answer": null
+    },
+    {
+      "id": "s25",
+      "decision": "exclude",
+      "status": "settled",
+      "entry": null,
+      "page": 2,
+      "sources": [
+        {
+          "source": "agent",
+          "bulletin": "2cdca025",
+          "page": 2,
+          "said": "MIRACULOUS MEDAL NOVENA: Mondays after the 12:10 Mass"
+        }
+      ],
+      "rationale": "R24: a novena, not Mass, Confession or Adoration.",
+      "question": null,
+      "options": null,
+      "answer": null
+    }
+  ],
+  "second_opinion": {
+    "model": "gpt-6-luna",
+    "version": "gpt-6-luna+seed-opinion-aed266a5043e+{\"file_detail\":\"low\",\"reasoning_effort\":\"high\",\"strict\":true}",
+    "call": "c1",
+    "request_key": "0307df5b1a93c26f269fff6a1fb1e71a",
+    "today": "2026-11-24",
+    "revealed_at": "2026-12-04T00:43:35.488988+00:00",
+    "bulletins": [
+      {
+        "label": "B1",
+        "content_hash": "2cdca0254854e11eea6abfb61a82203be5800e45916a57a049a9115c9b5b05a0",
+        "fetched_at": "2026-11-24T00:18:10Z",
+        "published_date": null
+      },
+      {
+        "label": "B2",
+        "content_hash": "9cf02b5106d4c8e74d7e1c3b3bb0860563c5bb4575e8b962abf5100d13ec05e7",
+        "fetched_at": "2026-11-15T16:57:22Z",
+        "published_date": null
+      }
+    ],
+    "cost_usd": 0.002658,
+    "reads": [
+      {
+        "bulletin": "B1",
+        "published_date": "2026-11-22",
+        "wrong_bulletin": false
+      },
+      {
+        "bulletin": "B2",
+        "published_date": "2026-11-08",
+        "wrong_bulletin": false
+      }
+    ],
+    "church_list_needs_review": false,
+    "entries": [
+      {
+        "id": "o1",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "SATURDAY EVENING MASS: 7:30 p.m. (Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "SATURDAY EVENING MASS: 7:30 p.m. (Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o2",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "08:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o3",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o4",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "13:15",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Mary: 8:15 AM, 11:30 AM (Spanish), 1:15 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o5",
+        "entry": {
+          "church_slug": "st-gertrude-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "09:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Gertrude: 9:30 AM Spanish & 11:00 AM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Gertrude: 9:30 AM Spanish & 11:00 AM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o6",
+        "entry": {
+          "church_slug": "st-gertrude-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "11:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "English",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "St. Gertrude: 9:30 AM Spanish & 11:00 AM English"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "St. Gertrude: 9:30 AM Spanish & 11:00 AM English"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o7",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o8",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o9",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o10",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o11",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "12:10",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o12",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Monday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o13",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Tuesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o14",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Wednesday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o15",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Thursday",
+          "date": null,
+          "start_time": "19:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o16",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "19:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Spanish",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "12:10 - Monday thru Friday 7:00 PM - Mon. thru Thurs; 7:30 PM - Fri. (in Spanish)"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o17",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "confession",
+          "event_kind": "weekly",
+          "day_of_week": "Saturday",
+          "date": null,
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays 3:30 to 4:30 PM or by appointment."
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Saturdays 3:30 to 4:30 PM or by appointment."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o18",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Friday",
+          "date": null,
+          "start_time": "13:00",
+          "end_time": "19:00",
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Every Friday 1:00 PM to 7:00 PM"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Every Friday 1:00 PM to 7:00 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o19",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "adoration",
+          "event_kind": "weekly",
+          "day_of_week": "Sunday",
+          "date": null,
+          "start_time": "14:30",
+          "end_time": "15:30",
+          "cancelled": false,
+          "weeks_of_month": [
+            "first"
+          ],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "First Sundays 2:30 - 3:30 PM"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o20",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "mass",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-26",
+          "start_time": "10:30",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": "Bilingual",
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Thursday November 26 at 10:30am for our annual Bilingual mass in St. Mary Star of the Sea"
+          },
+          {
+            "bulletin": "B2",
+            "page": 2,
+            "quote": "Thursday November 26 at 10:30am for our annual Bilingual mass in St. Mary Star of the Sea"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o21",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "18:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "I will hear confessions on Wednesday, November 25, at 6pm and at 7:45pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o22",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-25",
+          "start_time": "19:45",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "I will hear confessions on Wednesday, November 25, at 6pm and at 7:45pm."
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o23",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-28",
+          "start_time": "12:00",
+          "end_time": null,
+          "cancelled": false,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Fr. Joe has offered to hear confessions at noon next Saturday."
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "Saturday November 28: 12:00pm"
+          }
+        ],
+        "problems": []
+      },
+      {
+        "id": "o24",
+        "entry": {
+          "church_slug": "st-mary-star-of-the-sea-far-rockaway",
+          "event_type": "confession",
+          "event_kind": "specific_date",
+          "day_of_week": null,
+          "date": "2026-11-28",
+          "start_time": "15:30",
+          "end_time": "16:30",
+          "cancelled": true,
+          "weeks_of_month": [],
+          "exclude_weeks": false,
+          "season": null,
+          "note": null,
+          "access": null,
+          "open_from": null,
+          "open_until": null
+        },
+        "evidence": [
+          {
+            "bulletin": "B1",
+            "page": 2,
+            "quote": "Saturdays 3:30 to 4:30 PM or by appointment."
+          },
+          {
+            "bulletin": "B1",
+            "page": 1,
+            "quote": "next Saturday it would leave Fr. David all alone at 3:30pm therefore, Fr. Joe has offered to hear confessions at noon next Saturday."
+          }
+        ],
+        "problems": []
+      }
+    ],
+    "entries_sha256": "68e9f2677df5574291abac87d7b50ada289b7bf6cceaf4f1417937633494e2ae",
+    "differences": [
+      {
+        "id": "d1",
+        "kind": "missing",
+        "fields": [],
+        "opinion": [
+          "o24"
+        ],
+        "slots": [],
+        "opinion_said": "confession 2026-11-28 15:30-16:30 cancelled @st-mary-star-of-the-sea-far-rockaway",
+        "seed_said": "-",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "2cdca025",
+              "page": 1,
+              "said": "Extra Confession this week: Wednesday November 25: 6:00pm & 7:45pm Saturday November 28: 12:00pm"
+            }
+          ],
+          "why": "R17: nothing cancels the Nov 28 3:30 PM confession. The pastor's note says that without help Fr. David would be 'all alone at 3:30pm', so he still hears confessions then, and the noon session is listed as 'Extra Confession'. That is an addition, not a move.",
+          "at": "2026-12-04T00:43:50Z"
+        }
+      }
+    ]
+  }
+}
