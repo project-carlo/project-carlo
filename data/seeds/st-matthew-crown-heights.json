@@ -851,7 +851,12 @@
         "start_time": "09:30",
         "end_time": "12:00",
         "cancelled": false,
-        "weeks_of_month": [],
+        "weeks_of_month": [
+          "second",
+          "third",
+          "fourth",
+          "fifth"
+        ],
         "exclude_weeks": false,
         "season": null,
         "note": "Exposition after the 9:00 AM Mass"
@@ -869,15 +874,9 @@
           "bulletin": "f6bd0acf",
           "page": 1,
           "said": "Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon"
-        },
-        {
-          "source": "c1",
-          "bulletin": "6c75523b7063995883b13783e4a838c5ea7fa724bc5cf285d9ead58e2ebc21c6",
-          "page": 1,
-          "said": "gpt-6-luna read the same: B1 p1 “Exposition on Wednesdays & Fridays after the 9 A.M. Mass until noon”"
         }
       ],
-      "rationale": "R1, R10: both issues' box; after a weekday 9:00 Mass is 9:30, until noon.",
+      "rationale": "R1, R10: both issues' box; after a weekday 9:00 Mass is 9:30, until noon. On first Fridays the longer first-Friday Exposition s20 (9:30 AM-9:00 PM) contains it, so this slot keeps the other Fridays (POLICY: no overlapping Adoration entries for the same availability).",
       "question": null,
       "options": null,
       "answer": null
@@ -2304,6 +2303,34 @@
         "resolution": {
           "how": "auto",
           "reason": "website"
+        }
+      },
+      {
+        "id": "d4",
+        "kind": "differs",
+        "fields": [
+          "weeks/season"
+        ],
+        "opinion": [
+          "o22"
+        ],
+        "slots": [
+          "s19"
+        ],
+        "opinion_said": "adoration Fri 09:30-12:00 @st-matthew-crown-heights",
+        "seed_said": "adoration Fri 09:30-12:00 @st-matthew-crown-heights second,third,fourth,fifth",
+        "resolution": {
+          "how": "kept",
+          "src": [
+            {
+              "source": "agent",
+              "bulletin": "6c75523b",
+              "page": 7,
+              "said": "We will have Exposition of the Blessed Sacrament on First Friday, December 4th after the 9 A.M. Mass until 9 P.M."
+            }
+          ],
+          "why": "POLICY (no overlapping Adoration for the same availability): the p1 box's Friday 9:30-noon still holds every week, but on first Fridays the reviewer-settled first-Friday Exposition s20 (9:30 AM-9:00 PM, p7) contains it, so s19 lists the other Fridays; together they cover every Friday luna read.",
+          "at": "2026-12-06T21:55:16Z"
         }
       }
     ]
