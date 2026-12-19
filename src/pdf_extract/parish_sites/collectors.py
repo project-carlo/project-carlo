@@ -19,6 +19,7 @@ from collections.abc import Callable
 from dataclasses import dataclass, field, replace
 from datetime import date
 from html.parser import HTMLParser
+from typing import cast
 from urllib.parse import urljoin, urlparse
 
 from pdf_extract.browser import (
@@ -138,8 +139,11 @@ def page_pdf_candidates(
             )
         )
     if any(c.parsed_date is None for c in candidates):
-        candidates = _dated_by_card(_rendered_html(page), base_url=base_url,
+        rendered = _rendered_html(page)
+        candidates = _dated_by_card(rendered, base_url=base_url,
                                     reference_date=reference_date, candidates=candidates)
+        candidates = _dated_by_image(rendered, base_url=base_url,
+                                     reference_date=reference_date, candidates=candidates)
     if is_convincing(candidates, reference_date):
         return candidates
 
@@ -267,6 +271,55 @@ def _dated_by_card(
     ]
 
 
+class _LinkedImageReader(HTMLParser):
+    """The `alt` texts of the images inside each link, by the link's href."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.alts: dict[str, list[str]] = {}
+        self._href: str | None = None
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        values = dict(attrs)
+        if tag == "a":
+            self._href = values.get("href")
+        elif tag == "img" and self._href and values.get("alt"):
+            self.alts.setdefault(self._href, []).append(values["alt"] or "")
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "a":
+            self._href = None
+
+
+def _dated_by_image(
+    html: str, *, base_url: str, reference_date: date, candidates: list[Candidate],
+) -> list[Candidate]:
+    """Date undated PDF links by the one date in the `alt` of the images they wrap.
+
+    Church of the Resurrection, Sunnyvale (Wix) links each issue's cover picture,
+    "Bulletin Cover 12-20-2026.jpg", to a hash-named PDF, with the date in a
+    paragraph outside the link, so the menu's "Financial Reports" was picked.
+    """
+    if all(c.parsed_date for c in candidates):
+        return candidates
+    reader = _LinkedImageReader()
+    reader.feed(html)
+    reader.close()
+    image_dates: dict[str, set[date]] = {}
+    for href, alts in reader.alts.items():
+        url = unwrap_pdf_viewer_url(urljoin(base_url, href))
+        for alt in alts:
+            parsed = parse_date(alt, reference_date)
+            if parsed is not None:
+                image_dates.setdefault(url, set()).add(parsed)
+    return [
+        replace(c, parsed_date=next(iter(dates)))
+        if c.parsed_date is None and len(dates := image_dates.get(c.source_url, set())) == 1
+        else c
+        for c in candidates
+    ]
+
+
 def _pdf_candidates_in_html(
     html: str, *, base_url: str, reference_date: date,
 ) -> list[Candidate]:
@@ -382,6 +435,32 @@ def collect_page_pdfs(site: BulletinPage, found: list[Candidate]) -> list[Candid
         matches=site.matches,
     )
     return later if is_convincing(later, site.reference_date) else candidates
+
+
+# How many times a frame's script gets LATE_CONTENT_WAIT_MS to show its bulletin.
+FRAME_READS = 5
+
+
+def collect_framed_pdfs(site: BulletinPage, found: list[Candidate]) -> list[Candidate]:
+    """The PDFs linked inside the page's frames: St. Martin, Sunnyvale's Wix page
+    passes its bulletins by script to a viewer in a frame, which then links the
+    newest. The frame opened on its own stays empty, so it is read in place.
+
+    Only for a parish whose recipe names it: most frames are maps, videos and ads.
+    """
+    if found:
+        return []
+    for _ in range(FRAME_READS):
+        # The first frame is the page itself.
+        for frame in site.page.frames[1:]:
+            candidates = page_pdf_candidates(
+                page=cast(PageLike, frame), base_url=frame.url,
+                reference_date=site.reference_date, matches=site.matches,
+            )
+            if candidates:
+                return candidates
+        site.page.wait_for_timeout(LATE_CONTENT_WAIT_MS)
+    return []
 
 
 def collect_linked_issue_page(site: BulletinPage, found: list[Candidate]) -> list[Candidate]:
@@ -568,5 +647,6 @@ COLLECTORS: dict[str, Collector] = {
         Collector("linked-issue-page", collect_linked_issue_page, final=True),
         Collector("dated-post", collect_dated_post),
         Collector("page-images", collect_page_images, automatic=False),
+        Collector("framed-pdfs", collect_framed_pdfs, automatic=False),
     )
 }

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import logging
 import os
-from collections.abc import Iterator
+from collections.abc import Iterator, Sequence
 from contextlib import contextmanager
 from typing import Protocol
 from urllib.parse import unquote, urlsplit
@@ -45,6 +45,16 @@ class RequestLike(Protocol):
     def get(self, url: str) -> ResponseLike: ...
 
 
+class FrameLike(Protocol):
+    """A frame of a page: read like a page, but not navigated."""
+
+    def query_selector_all(self, selector: str) -> list[AnchorLike]: ...
+    def content(self) -> str: ...
+
+    @property
+    def url(self) -> str: ...
+
+
 class PageLike(Protocol):
     def goto(self, url: str, wait_until: str = ..., timeout: float = ...) -> None: ...
     def wait_for_selector(
@@ -59,6 +69,11 @@ class PageLike(Protocol):
 
     @property
     def request(self) -> RequestLike: ...
+
+    @property
+    def frames(self) -> Sequence[FrameLike]:
+        """The page's own frame, then every frame in it."""
+        ...
 
 
 def chromium_sandbox_enabled() -> bool:
