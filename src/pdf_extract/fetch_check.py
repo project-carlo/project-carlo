@@ -23,7 +23,7 @@ import json
 import logging
 import re
 from collections import Counter
-from collections.abc import Collection, Iterable, Mapping
+from collections.abc import Collection, Iterable, Mapping, Sequence
 from contextlib import closing
 from dataclasses import dataclass, field
 from datetime import date
@@ -35,7 +35,7 @@ from urllib.parse import unquote, urlsplit
 import pypdfium2 as pdfium
 
 from pdf_extract import fetch
-from pdf_extract.browser import PageLike, launch_stealth_browser
+from pdf_extract.browser import FrameLike, PageLike, launch_stealth_browser
 from pdf_extract.parish_sites import Recipe
 from pdf_extract.parish_sites.dates import parse_date
 from pdf_extract.parish_sites.links import decoded_base64_json
@@ -218,6 +218,10 @@ class SnapshotPage:
     def url(self) -> str:
         return self._current.final_url if self._current else ""
 
+    @property
+    def frames(self) -> list[FrameLike]:
+        return []  # a recording keeps pages, not what their frames held
+
 
 # ── Recording pages ─────────────────────────────────────────────────────────
 
@@ -304,6 +308,10 @@ class RecordingPage:
     @property
     def url(self) -> str:
         return self._page.url
+
+    @property
+    def frames(self) -> Sequence[FrameLike]:
+        return self._page.frames
 
 
 def save_recording(

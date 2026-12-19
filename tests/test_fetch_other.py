@@ -809,6 +809,79 @@ def test_a_google_doc_is_downloaded_as_a_pdf() -> None:
     assert fetch_url == "https://docs.google.com/document/d/18ujWxlm2oDDbN16o-_x/export?format=pdf"
 
 
+def test_a_hash_named_pdf_is_dated_by_the_cover_image_it_links() -> None:
+    # Church of the Resurrection, Sunnyvale: the menu's reports come first, and
+    # each issue is a cover picture linking a hash-named PDF.
+    page = f"{HOME}/about-bulletins"
+    html = (
+        '<a href="/ugd/c5e4_2a6f.pdf">Financial Reports</a>'
+        '<a href="/ugd/c5e4_e913.pdf"><img alt="Bulletin Cover 9-20-2026.jpg"></a>'
+        '<a href="/ugd/c5e4_66db.pdf"><img alt="Bulletin Cover 9-27-2026.jpg"></a>'
+        '<a href="/ugd/c5e4_66db.pdf"><img alt="Read More_edited.jpg"></a>'
+    )
+    link = build_latest_other_bulletin_links(
+        provider_id=page, reference_date=TODAY, page=_site({page: html}), recipe="page-pdfs",
+    )
+    assert link.source_url == f"{HOME}/ugd/c5e4_66db.pdf"
+    assert link.how == f"page-pdfs on {page}: current"
+
+
+def test_an_image_naming_two_dates_for_one_pdf_dates_nothing() -> None:
+    page = f"{HOME}/bulletins"
+    html = (
+        '<a href="/first.pdf">Report</a>'
+        '<a href="/ugd/c5e4_66db.pdf"><img alt="Cover 9-20-2026"></a>'
+        '<a href="/ugd/c5e4_66db.pdf"><img alt="Cover 9-27-2026"></a>'
+    )
+    link = build_latest_other_bulletin_links(
+        provider_id=page, reference_date=TODAY, page=_site({page: html}), recipe="page-pdfs",
+    )
+    assert link.source_url == f"{HOME}/first.pdf"
+
+
+# ── Bulletins linked inside a frame ─────────────────────────────────────────
+
+def _framed_site(page: str, frame_html: str) -> SnapshotPage:
+    """A page whose viewer frame holds `frame_html` once its script has run."""
+    frame_url = "https://example.filesusr.com/html/viewer.html"
+    frame = _site({frame_url: frame_html})
+    frame.goto(frame_url)
+
+    class FramedPage(SnapshotPage):
+        ready = False
+
+        def wait_for_timeout(self, timeout: int) -> None:
+            self.ready = True
+
+        @property
+        def frames(self) -> list[SnapshotPage]:  # type: ignore[override]
+            return [self, frame] if self.ready else [self]
+
+    html = '<a href="/bulletin">Bulletin</a><iframe src="viewer"></iframe>'
+    return FramedPage([PageSnapshot(requested_url=page, final_url=page, html=html)])
+
+
+def test_a_bulletin_linked_in_a_frame_is_read_by_recipe() -> None:
+    # St. Martin, Sunnyvale: the viewer's frame links the newest issue, moments
+    # after the page has loaded.
+    page = f"{HOME}/bulletin-1"
+    pdf = "https://static.wixstatic.com/ugd/f5e4_e6dc.pdf"
+    link = build_latest_other_bulletin_links(
+        provider_id=page, reference_date=TODAY, recipe="framed-pdfs",
+        page=_framed_site(page, f'<a href="{pdf}">View bulletin</a>'),
+    )
+    assert link.source_url == pdf
+
+
+def test_frames_without_a_pdf_are_no_bulletin() -> None:
+    page = f"{HOME}/bulletin-1"
+    with pytest.raises(ValueError, match="No PDF links found"):
+        build_latest_other_bulletin_links(
+            provider_id=page, reference_date=TODAY, recipe="framed-pdfs",
+            page=_framed_site(page, '<a href="https://maps.example/x">Map</a>'),
+        )
+
+
 # ── Bulletins posted as images ──────────────────────────────────────────────
 
 CDN = "https://images.squarespace-cdn.com/content/v1/56b2"

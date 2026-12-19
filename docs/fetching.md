@@ -125,9 +125,12 @@ exit code ignore verification, so read the two separately.
    viewer plugin keeps in base64 JSON (PDF Embedder's `pdfemb-data`, 3D
    FlipBook's `FB3D_CLIENT_DATA`), and takes Google Drive files, Google Docs
    (exported as PDF), Concrete CMS and DotNetNuke (`LinkClick.aspx`) downloads
-   as PDFs. One more collector runs only when a recipe names it:
+   as PDFs. An undated link takes the date in its card, or in the `alt` of the
+   image it wraps. Two more collectors run only when a recipe names them:
    `page-images`, for a parish that posts each issue as an image (a JPEG per
-   weekend); `fetch` stores the image as a one-page PDF.
+   weekend; `fetch` stores the image as a one-page PDF), and `framed-pdfs`, for
+   a page whose bulletin is linked only inside a viewer in a frame. The replay
+   tests can't cover `framed-pdfs`, since a recording keeps no frames.
 3. **Choose** this week's issue among them (`choose.py`), and say why:
    `current` (the newest dated within a week of today, and no later than the
    coming Sunday when one is), or a fallback (`newest-recent`, `titled`,
