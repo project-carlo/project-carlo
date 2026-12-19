@@ -1,9 +1,9 @@
 ---
 name: St. Joseph
-website: https://www.sjpmv.org/news/bulletin
-bulletin_provider: other
-provider_id: page-pdfs
-publication: ['po-container:05/1428']
+website: https://www.sjpmv.org
+bulletin_provider: parishes_online
+provider_id: st-joseph-catholic-church-94041
+publication: ['po-org:st-joseph-catholic-church-94041', 'po-container:05/1428']
 group: ''
 evidence:
 - url: https://container.parishesonline.com/bulletins/05/1428/20261220B.pdf
@@ -15,6 +15,10 @@ evidence:
   seen: 2026-12-19
   note: The parish's site, on the page that lists its bulletins, read in a browser (parish-site-access
     visit.py).
+- url: https://parishesonline.com/organization/st-joseph-catholic-church-94041
+  seen: 2026-12-19
+  note: 'probe po: St. Joseph Catholic Church, 582 Hope St, Mountain View, publishes po-container:05/1428,
+    newest issue 20 December 2026.'
 promoted: 2026-12-19
 bulletin_status: available
 ---
@@ -29,9 +33,7 @@ One church. The page 1 Mass schedule gives: Saturday Vigil 5:30pm, then 7:00pm i
 
 ## Website and bulletin provider
 
-The Solutio site answers probe url with 403 but opens in a browser (visit.py). Its bulletin page links each issue in a pdf.js viewer whose `file=` is the ParishesOnline container 05/1428. No ParishesOnline organization slug was found, so the row reads the parish's page. Page 3 says the 20 December issue is the last of 2026, so no 27 December issue is expected.
-
-The recipe `page-pdfs` reads that page; fetch:check picked the 20 December issue on 2026-12-19.
+The row reads the ParishesOnline organization `st-joseph-catholic-church-94041`, whose publication is container 05/1428, the same one the parish's own bulletin page links. The parish's Solutio site is not read: its bulletin page answers probe url with 403, and timed out in the 2026-12-19 refresh on GitHub's runner, though it opens in a local browser (visit.py). Page 3 says the 20 December issue is the last of 2026, so no 27 December issue is expected.
 
 ## Not yet confirmed
 
