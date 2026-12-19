@@ -24,6 +24,7 @@ import type {
   TileLayerOptions,
 } from "leaflet";
 import { LeafletMapContext, useMap } from "@/lib/leafletMap";
+import { installPinchZoom } from "@/lib/pinchZoom";
 
 /*
  * The few Leaflet layers the map needs, as React components, in place of
@@ -107,6 +108,7 @@ export function MapContainer({
   // the browser paints the empty box.
   useLayoutEffect(() => {
     const instance = L.map(containerRef.current!, initial.options);
+    installPinchZoom(instance);
     instance.setView(initial.center, initial.zoom);
     initial.whenReady?.(instance);
     setMap(instance);
