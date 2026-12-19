@@ -33,7 +33,7 @@ One church. The page 1 Mass schedule gives: Saturday Vigil 5:30pm, then 7:00pm i
 
 ## Website and bulletin provider
 
-The row reads the ParishesOnline organization `st-joseph-catholic-church-94041`, whose publication is container 05/1428, the same one the parish's own bulletin page links. The parish's Solutio site is not read: its bulletin page answers probe url with 403, and timed out in the 2026-12-19 refresh on GitHub's runner, though it opens in a local browser (visit.py). Page 3 says the 20 December issue is the last of 2026, so no 27 December issue is expected.
+The row reads the ParishesOnline organization `st-joseph-catholic-church-94041`, whose publication is container 05/1428, the same one the parish's own bulletin page links. The parish's Solutio site is not read: its bulletin page answers probe url with 403, and timed out in the 2026-12-19 refresh on GitHub's runner, though it opens in a local browser (visit.py). Page 3 calls the 20 December issue the last of 2026, but a 27 December issue was posted by 2026-12-19.
 
 ## Not yet confirmed
 
