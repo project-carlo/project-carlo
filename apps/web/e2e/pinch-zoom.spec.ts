@@ -15,21 +15,30 @@ async function openMap(page: Page): Promise<CDPSession> {
   return page.context().newCDPSession(page);
 }
 
-/** Two fingers moving from `from` to `to` pixels apart, then lifted. */
-async function pinch(cdp: CDPSession, from: number, to: number) {
-  const fingers = (apart: number) => [
-    { x: FINGERS.x, y: FINGERS.y - apart / 2, id: 0 },
-    { x: FINGERS.x, y: FINGERS.y + apart / 2, id: 1 },
-  ];
-  const steps = 25;
+/** Two fingers moving from `from` to `to` pixels apart, and `up` the screen,
+ *  then lifted. */
+async function pinch(
+  cdp: CDPSession,
+  from: number,
+  to: number,
+  { steps = 25, up = 0 } = {},
+) {
+  const fingers = (done: number) => {
+    const apart = from + (to - from) * done;
+    const y = FINGERS.y - up * done;
+    return [
+      { x: FINGERS.x, y: y - apart / 2, id: 0 },
+      { x: FINGERS.x, y: y + apart / 2, id: 1 },
+    ];
+  };
   await cdp.send("Input.dispatchTouchEvent", {
     type: "touchStart",
-    touchPoints: fingers(from),
+    touchPoints: fingers(0),
   });
   for (let step = 1; step <= steps; step++) {
     await cdp.send("Input.dispatchTouchEvent", {
       type: "touchMove",
-      touchPoints: fingers(from + ((to - from) * step) / steps),
+      touchPoints: fingers(step / steps),
     });
     await new Promise((resolve) => setTimeout(resolve, 16));
   }
@@ -56,11 +65,20 @@ for (const { name, from, to, zoom } of [
   });
 }
 
-test("a pinch begun while the last one settles still zooms", async ({
+test("quick pinches one after another each zoom", async ({ page }) => {
+  const cdp = await openMap(page);
+  // Each is over before the one before it would have settled.
+  await pinch(cdp, 150, 190, { steps: 4 });
+  await pinch(cdp, 150, 190, { steps: 4 });
+  await pinch(cdp, 150, 190, { steps: 4 });
+  await expect(page).toHaveURL(atZoom(14));
+});
+
+test("two fingers panning keep the zoom, though they drift apart", async ({
   page,
 }) => {
   const cdp = await openMap(page);
-  await pinch(cdp, 150, 190);
-  await pinch(cdp, 100, 260);
-  await expect(page).toHaveURL(atZoom(13));
+  await pinch(cdp, 140, 165, { up: 200 });
+  await expect(page).not.toHaveURL(/[?&]lat=43\.15(&|$)/);
+  await expect(page).toHaveURL(atZoom(START_ZOOM));
 });
